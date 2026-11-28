@@ -1,0 +1,140 @@
+{
+  "schema": "T6_Q13_EXECUTION_BINDING_BATCH18_V1",
+  "mother": "T6=2332 OPEN",
+  "status": "AUTHOR_SOURCE_CHECKED / UNREVIEWED / NOT_ADMITTED",
+  "frozen_science": "d84bd940cfb093cdc60e569f15cad58772a51dca",
+  "scope": "split (6,7), lengths 1–4, original source and shard observation binding; no search replay",
+  "authority": {
+    "conversation": "chatgpt-research-onhour-enterprise-math-20260923",
+    "activity": "RA-A468735D7C934B25C4B9614F",
+    "researcher": "EM-DIRECT-D03BC9",
+    "session": "MCP-7f3df4435e40430b832e8d5ff2137718",
+    "protected_claim_run": "UNVERIFIED; own recovery untruncated, no runs/uploads",
+    "ordinary_pending_request": "onhour-20261128-0200-recovery-v1",
+    "issue": 7066
+  },
+  "control_head_observed": "767bdef3f8df4f50df6ce1f8324c0456a4cb90cf",
+  "prior": "81f459b478d921d90da37356ba3d2a032c7682b2:research_checks/T6_P13_Q13_EXECUTION_BINDING_BATCH17_20261129.json",
+  "source_bindings": {
+    "initializer": {
+      "commit": "835b12d07713b8d4ef1b325cdf4bb82f37d6f8fa",
+      "path": "research_checks/T6_P13_Q13_BRC_FIBER_20261126/run.py",
+      "blob": "cc284a4ebb9e3ba7dddfbcb0abbae8e227aaf46f",
+      "sha256": "38ff23a124d3db54ecc819642b7559cb17dbc42112b08aac12a74204276e4c69",
+      "prefix_sha256": "22d0469739581b7cac3c5bdd3064859ef77255e656618e792af53d3a1427bee8"
+    },
+    "kernel": {
+      "commit": "853502e89745fae74aedb9891fc88298333c38ef",
+      "path": "research_checks/T6_P13_Q13_BRC_FIBER_20261126/exact_fiber_shard.cpp",
+      "blob": "89e0f5aea7f6efcfd79dc32f29b84fa510f5d95e",
+      "sha256": "de41b77313f1e9bd4d8fcf0bb5b7b011fbf37e2f65efa67283e5d4c6bd91780c"
+    }
+  },
+  "batches": [
+    {
+      "negative_length": 1,
+      "coverage_audit": {
+        "commit": "d1cedac84f86e5e4682ddf8de4f72ea7255b3675",
+        "path": "research_checks/T6_P13_Q13_SPLIT6_7_LEN1_COVERAGE_FIBER_AUDIT_20261128.json"
+      },
+      "pairs": 11,
+      "original_certificates": 1,
+      "shards": 11,
+      "totals": {
+        "search_domain": 511368,
+        "common_feasible": 0,
+        "representative_search": 511368,
+        "nodes": 864843,
+        "representative_leaves": 0,
+        "leaves": 0,
+        "valid": 0
+      }
+    },
+    {
+      "negative_length": 2,
+      "coverage_audit": {
+        "commit": "5138b62ee7310a6c6506c538dd0bb3b6affa28aa",
+        "path": "research_checks/T6_P13_Q13_SPLIT6_7_LEN2_COVERAGE_FIBER_AUDIT_20261128.json"
+      },
+      "pairs": 33,
+      "original_certificates": 1,
+      "shards": 33,
+      "totals": {
+        "search_domain": 18409248,
+        "common_feasible": 2025504,
+        "representative_search": 16552536,
+        "nodes": 27264515,
+        "representative_leaves": 1,
+        "leaves": 1,
+        "valid": 0
+      }
+    },
+    {
+      "negative_length": 3,
+      "coverage_audit": {
+        "commit": "b59fc0378055e5b9ef794e6322c8bec9fc7a4135",
+        "path": "research_checks/T6_P13_Q13_SPLIT6_7_LEN3_COVERAGE_FIBER_AUDIT_20261128.json"
+      },
+      "pairs": 44,
+      "original_certificates": 4,
+      "shards": 44,
+      "totals": {
+        "search_domain": 193297104,
+        "common_feasible": 55042128,
+        "representative_search": 142584552,
+        "nodes": 229250057,
+        "representative_leaves": 3,
+        "leaves": 3,
+        "valid": 0
+      }
+    },
+    {
+      "negative_length": 4,
+      "coverage_audit": {
+        "commit": "fe8a1382e4c568aa2581043970f5156b1bddc2d2",
+        "path": "research_checks/T6_P13_Q13_SPLIT6_7_LEN4_COVERAGE_FIBER_AUDIT_20261128.json"
+      },
+      "pairs": 33,
+      "original_certificates": 6,
+      "shards": 37,
+      "totals": {
+        "search_domain": 850916352,
+        "common_feasible": 394222416,
+        "representative_search": 484425348,
+        "nodes": 762768455,
+        "representative_leaves": 4,
+        "leaves": 4,
+        "valid": 0
+      }
+    }
+  ],
+  "totals": {
+    "search_domain": 1063134072,
+    "common_feasible": 451290048,
+    "representative_search": 644073804,
+    "nodes": 1020147870,
+    "representative_leaves": 8,
+    "leaves": 8,
+    "valid": 0
+  },
+  "checks": {
+    "executed": [
+      "Read original source bytes at every audit.result.sources immutable commit and path; compared Git blob and recomputed SHA256 for all 12 original certificates",
+      "Re-read initializer and kernel exact commit/path, compared SHA256 and Git blob, plus first 3081-character initializer SHA256",
+      "Checked original frozen science, p=13, valuation=1, q=13, budget=2331, split [6,7], kernel and initializer pins",
+      "For each original row zip columns with row values; normalize pp=pos_pattern, np=row.neg_pattern or certificate.neg_pattern, range=negative_roster_range, n=negative_roster_count or negative_roster_count_per_pattern",
+      "Match exact JSON key [pp,np,range] to corresponding audit.result.rows[].shards[] with same source path and n; compare all seven integer fields; consume each key once; require empty remaining map",
+      "Check each audit pair ranges contiguous from zero to negative_rosters; compare original totals and witness/rep_witness lengths; compare audit total domain/common/reps/nodes/leaves/fibers with accumulated counts; all valid counts zero"
+    ],
+    "result": "all assertions passed",
+    "detail_reuse": "The exact original records, shard keys and observations are already retained in each coverage audit; this compact checkpoint references them without duplication. The first attempted save exceeded Code Mode tool-call limit; fresh main path read returned 404, so the compact artifact is the first confirmed publication."
+  },
+  "debt": [
+    "historical binary and runtime parameter digest absent in these 12 records",
+    "historical driver digest absent; previously unlocated driver hashes from batches 9 and 16 retained",
+    "observation-envelope audit open",
+    "D24 native execution not performed; D25 issue 1559 separate",
+    "original ordinary request 7066 no comments, no replay"
+  ],
+  "next": "split (6,7) lengths 5–7: 44 pairs; then classify all-domain historical provenance and observation evidence"
+}
