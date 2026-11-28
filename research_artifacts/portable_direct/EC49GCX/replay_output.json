@@ -1,0 +1,147 @@
+{
+  "models": 350,
+  "states": 2920,
+  "originalSubsets": 376960,
+  "rejected": 230,
+  "referenceSubsets": 507400,
+  "frontChecks": 8760,
+  "witnessChecks": 9819,
+  "partitionChecks": 2920,
+  "rankChecks": 2920,
+  "small": {
+    "GCV": {
+      "candidates": 17453,
+      "convolution": 15037,
+      "peakPairBatch": 112,
+      "peakRetained": 41,
+      "uniform": 11061,
+      "separatorSplits": 39,
+      "components": 11100
+    },
+    "GCW": {
+      "candidates": 17453,
+      "convolution": 15037,
+      "peakPairBatch": 112,
+      "peakRetained": 41,
+      "uniform": 11061,
+      "separatorSplits": 39,
+      "components": 11100
+    },
+    "directEnum": {
+      "candidates": 76538,
+      "convolution": 11986,
+      "peakPairBatch": 4095,
+      "peakRetained": 5,
+      "uniform": 0,
+      "separatorSplits": 0,
+      "components": 11100
+    },
+    "ms": {
+      "rowBuild": 30,
+      "GCVbasis": 1088,
+      "GCWbasis": 1124,
+      "GCVsep": 142,
+      "GCWsep": 98,
+      "directEnum": 299,
+      "reference": 1468
+    }
+  },
+  "uniform": [
+    {
+      "d": 10,
+      "labels": 20,
+      "front": 10,
+      "candidates": 10,
+      "GCVbasisMs": 3,
+      "GCWbasisMs": 3,
+      "uniformSolveMs": 0,
+      "referenceDPMs": 1
+    },
+    {
+      "d": 30,
+      "labels": 60,
+      "front": 30,
+      "candidates": 30,
+      "GCVbasisMs": 49,
+      "GCWbasisMs": 59,
+      "uniformSolveMs": 1,
+      "referenceDPMs": 20
+    },
+    {
+      "d": 60,
+      "labels": 120,
+      "front": 60,
+      "candidates": 60,
+      "GCVbasisMs": 369,
+      "GCWbasisMs": 357,
+      "uniformSolveMs": 1,
+      "referenceDPMs": 77
+    },
+    {
+      "d": 100,
+      "labels": 200,
+      "front": 100,
+      "candidates": 100,
+      "GCVbasisMs": 1667,
+      "GCWbasisMs": 1683,
+      "uniformSolveMs": 0,
+      "referenceDPMs": 355
+    }
+  ],
+  "connectedExponential": [
+    {
+      "n": 5,
+      "labels": 11,
+      "front": 32,
+      "ms": 1,
+      "candidates": 22,
+      "convolution": 297,
+      "peakPairBatch": 94,
+      "peakRetained": 63,
+      "uniform": 0,
+      "separatorSplits": 1,
+      "components": 1
+    },
+    {
+      "n": 8,
+      "labels": 17,
+      "front": 256,
+      "ms": 3,
+      "candidates": 34,
+      "convolution": 2528,
+      "peakPairBatch": 766,
+      "peakRetained": 511,
+      "uniform": 0,
+      "separatorSplits": 1,
+      "components": 1
+    },
+    {
+      "n": 10,
+      "labels": 21,
+      "front": 1024,
+      "ms": 10,
+      "candidates": 42,
+      "convolution": 10202,
+      "peakPairBatch": 3070,
+      "peakRetained": 2047,
+      "uniform": 0,
+      "separatorSplits": 1,
+      "components": 1
+    },
+    {
+      "n": 12,
+      "labels": 25,
+      "front": 4096,
+      "ms": 41,
+      "candidates": 50,
+      "convolution": 40916,
+      "peakPairBatch": 12286,
+      "peakRetained": 8191,
+      "uniform": 0,
+      "separatorSplits": 1,
+      "components": 1
+    }
+  ],
+  "mismatches": 0,
+  "scope": "Exact auxiliary strict-Hall all-budget objective; frozen small generator and residual draws; analytic large families and explicitly added objective inputs. Wall times are one V8 run, millisecond clock, reference separate; peakPairBatch and peakRetained are logical record counts, not process RSS. No physical or native BRC calculation."
+}
