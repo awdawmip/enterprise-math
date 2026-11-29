@@ -1,0 +1,6 @@
+# T6 p13 Q8 (2,6): certified interval [12,24)
+
+Continuation of ca853bcfffb8c8563cbb222969fcc55a8c7e403d:research_notes/portable_direct/2026-11-30_driver_t6_p13_q8_split26_interval_0_12.md, same hypotheses, exact source and contributor history. Attempt [12,90) timed out at 120 seconds without a complete interval receipt; no results from it counted. Resume smaller [12,24) using the exact pinned interval source (blob a0bbec5c606ff7b1a24efef442e0e9fa0eb9ba4b) and pinned split17 sibling. Normal exit, 90 and 42614 roster states, 237 mass groups, independent per-support DP agrees with mask counts. Complete disjoint pairs 296742, cyclic interval hits 194766, exact recursion nodes 606884. Two relaxed leaves:
+A=(15,22), B=(20,24,27,38), low vector (52,14,9,7,6,3,1,8,0,10,-1,5), masses (5746,1555).
+A=(15,24), B=(16,20,20,21,38), low vector (-14,-6,-26,11,8,3,-1,2,-3,3,-1,-4), masses (2402,3996).
+Original six congruences checked for both; neither admissible. Loop 5.991798229 seconds. Certified cumulative [0,24): 585111 pairs, 385160 filter hits, 1202953 recursion nodes, 5 relaxed leaves, zero admissible. Next smallest unfinished interval [24,36), then further disjoint intervals through 90. No complete split26 theorem, no Result/Task acceptance.
