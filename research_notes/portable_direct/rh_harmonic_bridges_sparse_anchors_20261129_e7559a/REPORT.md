@@ -23,8 +23,7 @@ q_D(y)=y(1+\gamma-\log y)
 
 \[
 F(n)=n-\theta(n),\qquad
-b_m=1-\mathbf1_{\{m\ {
-m prime}\}}\log m\le1.
+b_m=1-\mathbf1_{\{m\ {\mathrm{prime}}\}}\log m\le1.
 \]
 
 所有闭窗口继续使用
@@ -89,8 +88,7 @@ M_k=X_k/r_k=2^{\lceil k/4\rceil},
 
 \[
 H[c,d)-H[a,b)
-=\sum_m\Omega(m)-\sum_{p\ {
-m prime}}\Omega(p)\log p,
+=\sum_m\Omega(m)-\sum_{p\ {\mathrm{prime}}}\Omega(p)\log p,
 \qquad a<b\le c<d.
 \]
 
