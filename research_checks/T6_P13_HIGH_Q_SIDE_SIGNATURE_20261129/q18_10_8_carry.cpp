@@ -1,0 +1,38 @@
+#define main high_q_previous_main
+#include "high_q.cpp"
+#undef main
+#include <atomic>
+#include <thread>
+#include <mutex>
+#include <fstream>
+#include <sys/mman.h>
+#include <sys/stat.h>
+#include <fcntl.h>
+#include <unistd.h>
+constexpr int L4=2197,K4=4826809; constexpr uint64_t KEYS4=uint64_t(K4)*L4;
+const int fw4[4]={12,25,38,51}; Sig f4[4]; int I4[4][4];
+int red4(int64_t x,int m){int64_t r=x%m;return int(r<0?r+m:r);}
+struct Coord4{array<int,4>x;array<int,5>h;};
+Coord4 coord4(Sig s){Coord4 r{};for(int i=0;i<4;i++){int64_t v=0;for(int j=0;j<4;j++)v+=int64_t(I4[i][j])*s[j+2];r.x[i]=red4(v,L4);}int ix=0;for(int k=0;k<6;k++){if(k==2)continue;int64_t v=s[k];for(int j=0;j<4;j++)v-=int64_t(r.x[j])*f4[j][k];int h=red4(v,mod[k]);if(k>2){assert(h%L4==0);h/=L4;}r.h[ix++]=h;}return r;}
+uint64_t key4(array<int,5> h){return (((uint64_t(h[0])*169+h[1])*13+h[2])*169+h[3])*L4+h[4];}
+struct Row4{uint64_t key,packed;}; static_assert(sizeof(Row4)==16);
+vector<Row4> table4; Row4* mapped4=nullptr; uint64_t n4=0;vector<uint32_t> off4;
+struct Stats4{uint64_t visits=0,base=0,probes=0,pairs=0,budget=0,matches=0;array<uint64_t,2332> hist{};};
+mutex mu4; constexpr int QA=10,QB=8,RA=C-169*QA,RB=C-169*QB;
+void init4(){for(int b=1;b<=179;b++)if(b%13){Atom a{b,b/13,13*(b%13)-1,{}};for(int k=0;k<6;k++){int z=inv(b,mod[k]);int64_t t=1;for(int j=0;j<=k;j++)t=t*z%mod[k];a.s[k]=int(t);}if(b<=4)f4[b-1]=a.s;else atoms.push_back(a);}int m[4][8]{};for(int i=0;i<4;i++)for(int j=0;j<4;j++){m[i][j]=f4[j][i+2]%L4;m[i][j+4]=(i==j);}for(int i=0;i<4;i++){int j=i;while(j<4&&m[j][i]%13==0)j++;assert(j<4);for(int k=0;k<8;k++)swap(m[i][k],m[j][k]);int v=inv(m[i][i],L4);for(int k=0;k<8;k++)m[i][k]=red4(int64_t(v)*m[i][k],L4);for(int j2=0;j2<4;j2++)if(j2!=i){int v2=m[j2][i];for(int k=0;k<8;k++)m[j2][k]=red4(m[j2][k]-int64_t(v2)*m[i][k],L4);}}for(int i=0;i<4;i++)for(int j=0;j<4;j++)I4[i][j]=m[i][j+4];for(int i=0;i<4;i++){auto t=coord4(f4[i]);for(int j=0;j<4;j++)assert(t.x[j]==(i==j));for(auto x:t.h)assert(x==0);}}
+void emit4(int rem,Sig s,const vector<int>&path,Stats4&z,bool build){++z.base;++z.hist[C-rem];auto r=coord4(s);if(build){uint64_t p=rem;for(int j=0;j<4;j++)p|=uint64_t(r.x[j])<<(10+12*j);table4.push_back({key4(r.h),p});return;}
+ array<int,4> carry{};auto probe=[&](auto&& self,int j,array<int,5> h)->void{if(j<4){carry[j]=0;self(self,j+1,h);int sign=0;if(r.x[j]<RA/fw4[j])sign=-1;else if(r.x[j]>=L4-rem/fw4[j])sign=1;if(sign){carry[j]=sign;for(int k=0;k<3;k++)h[k+2]=red4(h[k+2]+int64_t(sign)*f4[j][k+3],mod[k+3]/L4);self(self,j+1,h);}return;}++z.probes;uint64_t key=key4(h),bucket=key/L4;uint32_t lo=off4[bucket],hi=off4[bucket+1];auto it=lower_bound(mapped4+lo,mapped4+hi,key,[](const Row4&a,uint64_t k){return a.key<k;});for(;it!=mapped4+hi&&it->key==key;++it){++z.pairs;int rp=it->packed&1023,aa=0,bb=0;array<int,4>d{};bool same=true;for(int t=0;t<4;t++){int x=(it->packed>>(10+12*t))&4095;int dx=r.x[t]-x;int c=dx>L4/2?1:dx< -L4/2?-1:0;if(c!=carry[t]){same=false;break;}d[t]=dx-c*L4;if(d[t]>0)aa+=d[t]*fw4[t];else bb-=d[t]*fw4[t];}if(!same||aa>rp||bb>rem)continue;++z.budget; // The key relation plus actual carries proves all six congruences.
+ // Reconstruct left full signature from h and x; independently check each original congruence.
+ int ix=0;bool ok=true;for(int k=0;k<6;k++){int64_t left=0;if(k!=2){left=h[ix++];if(k>2)left*=L4;}for(int t=0;t<4;t++){int x=(it->packed>>(10+12*t))&4095;left+=int64_t(x+d[t])*f4[t][k];}if(red4(left-s[k],mod[k]))ok=false;}assert(ok);++z.matches;lock_guard<mutex>g(mu4);cout<<"MATCH key "<<it->key<<" packed "<<it->packed<<" rem "<<rem<<" delta";for(int x:d)cout<<" "<<x;cout<<" right";for(int b:path)cout<<" "<<b;cout<<"\n"<<flush;}};probe(probe,0,r.h);
+}
+struct Job4{int start,q,rem;Sig s;vector<int>path;};vector<Job4> jobs4;
+void walk4(int start,int q,int rem,Sig s,vector<int>&p,Stats4&z,bool build,int split=-1){if(split==0){jobs4.push_back({start,q,rem,s,p});return;}++z.visits;if(q==0)emit4(rem,s,p,z,build);for(int i=start;i<(int)atoms.size();i++){auto a=atoms[i];if(a.q>q)break;if(a.w>rem||(q>a.q&&rem-a.w<12))continue;p.push_back(a.b);walk4(i,q-a.q,rem-a.w,add(s,a.s),p,z,build,split<0?-1:split-1);p.pop_back();}}
+void out4(const char*tag,int i,int j,const Stats4&z){cout<<tag<<" "<<i<<" "<<j<<" base "<<z.base<<" visits "<<z.visits<<" probes "<<z.probes<<" key_pairs "<<z.pairs<<" budget_hits "<<z.budget<<" full_matches "<<z.matches<<"\nHIST";for(int i=0;i<=C;i++)if(z.hist[i])cout<<" "<<i<<":"<<z.hist[i];cout<<"\n"<<flush;}
+int main(int argc,char**argv){init4();string mode=argc>1?argv[1]:"build";vector<int>p;constexpr uint64_t NT=92886667;
+ if(mode=="build"){table4.reserve(NT);Stats4 z;walk4(0,QA,RA,{},p,z,true);assert(z.base==NT);out4("BUILD",0,1,z);sort(table4.begin(),table4.end(),[](auto a,auto b){return a.key<b.key||(a.key==b.key&&a.packed<b.packed);});FILE*fp=fopen("carry4_table.bin.tmp","wb");assert(fp);assert(fwrite(table4.data(),sizeof(Row4),NT,fp)==NT);assert(fclose(fp)==0);assert(rename("carry4_table.bin.tmp","carry4_table.bin")==0);cout<<"TABLE_COMPLETE "<<NT<<"\n"<<flush;return 0;}
+ int fd=open("carry4_table.bin",O_RDONLY);assert(fd>=0);struct stat sb{};assert(fstat(fd,&sb)==0&&uint64_t(sb.st_size)==NT*sizeof(Row4));mapped4=(Row4*)mmap(nullptr,sb.st_size,PROT_READ,MAP_SHARED,fd,0);assert(mapped4!=MAP_FAILED);n4=NT;off4.resize(K4+1);uint32_t j=0;for(int k=0;k<K4;k++){off4[k]=j;while(j<n4&&mapped4[j].key/L4==uint64_t(k))j++;}off4[K4]=j;assert(j==NT);cout<<"TABLE_LOADED "<<NT<<"\n"<<flush;
+ Stats4 shallow;walk4(0,QB,RB,{},p,shallow,false,3);out4("SHALLOW",0,0,shallow);
+ int N=atoms.size();vector<uint64_t> dp(size_t(N+1)*(QB+1)*(RB+1));auto D=[&](int i,int q,int r)->uint64_t&{return dp[(size_t(i)*(QB+1)+q)*(RB+1)+r];};for(int r=0;r<=RB;r++)D(N,0,r)=1;for(int i=N-1;i>=0;i--)for(int q=0;q<=QB;q++)for(int r=0;r<=RB;r++){auto a=atoms[i];D(i,q,r)=D(i+1,q,r);if(q>=a.q&&r>=a.w)D(i,q,r)+=D(i,q-a.q,r-a.w);}assert(D(0,QB,RB)==596093709ull);
+ struct Work{Job4 j;uint64_t count;};vector<Work> work;Stats4 pre;auto refine=[&](auto&& self,int start,int q,int rem,Sig s,vector<int>&p)->void{auto n=D(start,q,rem);if(n<=1000000){work.push_back({{start,q,rem,s,p},n});return;}++pre.visits;if(q==0)emit4(rem,s,p,pre,false);for(int i=start;i<N;i++){auto a=atoms[i];if(a.q>q)break;if(a.w>rem||(q>a.q&&rem-a.w<12))continue;p.push_back(a.b);self(self,i,q-a.q,rem-a.w,add(s,a.s),p);p.pop_back();}};for(auto&j:jobs4)refine(refine,j.start,j.q,j.rem,j.s,j.path);out4("REFINE_PREFIX",0,jobs4.size(),pre);
+ vector<pair<size_t,size_t>> chunks;size_t start=0;uint64_t weight=0,sum=shallow.base+pre.base;for(size_t k=0;k<work.size();k++){sum+=work[k].count;if(k>start&&weight+work[k].count>20000000){chunks.push_back({start,k});start=k;weight=0;}weight+=work[k].count;}chunks.push_back({start,work.size()});assert(sum==596093709);cout<<"PLAN "<<jobs4.size()<<" "<<work.size()<<" "<<chunks.size()<<"\n"<<flush;
+ size_t lo=argc>2?stoull(argv[2]):0,hi=argc>3?min(chunks.size(),size_t(stoull(argv[3]))):chunks.size();for(size_t ci=lo;ci<hi;ci++){auto [x,y]=chunks[ci];atomic<size_t>next{x};vector<Stats4>ss(4);vector<thread>ts;for(int t=0;t<4;t++)ts.emplace_back([&,t](){while(true){size_t k=next.fetch_add(1);if(k>=y)break;auto&j=work[k].j;walk4(j.start,j.q,j.rem,j.s,j.path,ss[t],false);}});for(auto&t:ts)t.join();Stats4 z;for(auto&t:ss){z.base+=t.base;z.visits+=t.visits;z.probes+=t.probes;z.pairs+=t.pairs;z.budget+=t.budget;z.matches+=t.matches;for(int i=0;i<=C;i++)z.hist[i]+=t.hist[i];}uint64_t expect=0;for(size_t k=x;k<y;k++)expect+=work[k].count;assert(z.base==expect);out4("CHUNK",ci,ci+1,z);}cout<<"COMPLETE "<<lo<<" "<<hi<<"\n"<<flush;return 0;}
