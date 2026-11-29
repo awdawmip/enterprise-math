@@ -1,0 +1,31 @@
+Running certify_harmonic_green.py
+Harmonic Green certificate reproduced exactly.
+{"actual_grid_energy_bounds": 2040, "actual_grid_point_bounds": 26376, "continuous_rational_kernel_probes": 49730, "direct_coarse_energy_bounds": 2040, "exact_invisible_sources": 82, "geometries": 82, "harmonic_closed_forms": 882, "harmonic_hat_identifications": 883916, "invisible_lower_energy_bounds": 58, "linear_time_coarse_reconstructions": 1812, "local_bubble_identities": 5292, "original_coarse_reconstructions": 5292, "refined_grid_residual_bounds": 1224, "sharp_constant_sandwiches": 23, "source_instances": 492, "weighted_cone_point_bounds": 5292, "weighted_mean_hat_identities": 1320, "zero_coarse_grid_residuals": 492}
+PASS: exact saved certificate reproduced
+Running check_harmonic_bridge.py
+{"certificate": "/tmp/em-r10-replay-zjpjh2mw/harmonic_bridge_certificate.json", "counts": {"weight_geometries": 120, "source_trapezoids": 480, "nonnegative_coefficients": 10800, "background_identities": 480, "mean_comparisons": 2470, "statistic_comparisons": 140, "finite_road_identity": 1269, "positive_source_parabola": 460, "sawtooth_windows": 12, "sawtooth_bridges": 11}}
+PASS: exact saved certificate reproduced
+Running certify_sparse_anchor.py
+{"status": "PASS", "geometries": 44, "sequences": 528, "closed_points": 14832, "hidden_geometries": 40, "hidden_source_nodes": 4840, "output": "/tmp/em-r10-replay-zjpjh2mw/sparse.json"}
+PASS: exact saved certificate reproduced
+Running verify_transfer_weights.py
+{"status": "PASS", "arithmetic": "exact fractions", "grids": 46, "node_weights": 429, "uniform_bounds": 42, "identity": "closed-window second anchor moment and first moment; all endpoints counted once"}
+PASS: exact saved certificate reproduced
+Running certify_new_observations.py
+{"windows": 14, "means_per_family": 88, "directed_pairs_per_family": 190, "lag_groups_per_family": 32, "bridges": 13, "distinct_complete_history_q_star_samples": 89, "new_prime_log_intervals": 3512, "new_sieves": 1, "sieve_largest_integer": 32768, "full_integer_prefix_entries": 32768, "new_thickness_exponentials": 0, "old_certificates_regenerated": 0}
+2 0.00000000000000000000000000000000000 0.00000000000000000000000000000000000 1.34228143225927780577715590495222102
+4 0.00582409057719092752433999260940456 0.01310420379867958692976498337116026 0.56254584701706581613571483128876455
+8 0.00622526346706347026908685157959492 0.01400684280089280810544541605408858 0.24318518290446935633754950774113083
+16 0.11308121532402099519456631583738504 0.25443273447904723918777421063411635 0.11450889014390990389733882000865134
+32 0.04881437799984528387924626078628931 0.12890800631102953412392039315798645 0.05507638607621052630312963780691498
+64 0.01360303514085590154151354426451524 0.02444402156327684789039432283691296 0.02689939038239667224672562308801977
+128 0.01951473939430091709181884798548606 0.04700553755554469109732981670912061 0.01304949184259375514413368078673974
+256 0.12732848520103975582135676765056052 0.20071926594913294856924453014435292 0.00685110255836621218958546127404826
+512 0.08345590046272247009521028721160009 0.20052103624317678212981811818857233 0.00333212061195964959945768264037313
+1024 0.16598092013168109752198900491712650 0.35238601764245051604996625032454001 0.00180114213571803708232887692469282
+2048 0.18687495249413306692955082061794311 0.40464757330087278081433135524472380 0.00080578991521986296546122534515339
+4096 0.09800705853340710836878451945026030 0.19863299252132491846074070840174462 0.00050350435294979399685881968100540
+8192 0.23473370814585473201878136497847252 0.47729843515632304580048596097112407 0.00021095924362964719589651299246417
+16384 0.27153579981238640722826565355107113 0.63281588271018199513510152253336711 0.00017538999384775833289961960251504
+PASS: exact saved certificate reproduced
+PASS: five new certificates; 9 pinned predecessor files; no old program executed.
