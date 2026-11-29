@@ -33,7 +33,7 @@ R=json.load(open('section1171.json'))['runs'][1];L=R['L'];records=R['records'];a
 a=[-x*K/L**2 for x in A];b=[x*H/L for x in B]
 def dot(x,y):return sum(a*b for a,b in zip(x,y))
 def inv(cols):
-    d=len(cols);T=[[F(cols[j][i]) for j in range(d)]+[F(int(i==j)) for i in range(d)] for i in range(d)]
+    d=len(cols);T=[[F(cols[j][i]) for j in range(d)]+[F(int(i==j)) for j in range(d)] for i in range(d)]
     for k in range(d):
         j=next(j for j in range(k,d) if T[j][k]);T[k],T[j]=T[j],T[k];p=T[k][k];T[k]=[x/p for x in T[k]]
         for j in range(d):
