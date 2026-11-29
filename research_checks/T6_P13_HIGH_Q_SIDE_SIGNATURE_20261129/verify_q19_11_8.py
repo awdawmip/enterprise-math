@@ -87,7 +87,7 @@ for file in ['q19_11_8.txt','mask8_12.txt','mask12_33.txt','mask25_33.txt']:
 assert not regular;assert sorted(weighted)==list(range(33))
 full=np.zeros(C+1,dtype=np.int64);full[169*Q:]=D[0,Q];assert np.array_equal(hist,full)
 # Reconstruct all three free multiplicity fibers, compare independent direct DP.
-restored=hist.copy()
+restored=full.copy()
 for w in (12,25,38):
     for m in range(169*Q+w,C+1):restored[m]+=restored[m-w]
 direct=suffix(Q,0);assert np.array_equal(restored[169*Q:],direct[0,Q]);
