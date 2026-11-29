@@ -1,0 +1,7 @@
+# T6: p13 unrestricted Q5 exclusion
+2026-11-30, EM-DVR-DEBB5E, shared informed author crosscheck. Continue Q0--Q4 proof at 7176ac9d3aca960b97332993109785beea9be672:research_notes/portable_direct/2026-11-30_driver_t6_p13_high_valuation_q0_q4.md. Same six positive moments, mass <=2331 per side, common atoms cancelled, no maximal prime or H0 restriction, 13^2 excluded. Reuse exact lattice and proof of complete affine sphere enumeration unchanged.
+Executed same Python source ccd384e328356d1c4a8269dac10fe65ea15cf41c:research_notes/portable_direct/2026-11-30_driver_t6_p13_q0_q4_exact_affine.py with exactly one line changed: R=[list(gen(q)) for q in range(5)] -> R=[list(gen(q)) for q in range(6)]; command python t6p13q5.py 5. Roster counts 1,12,90,520,2535,10908; determinant, 72 congruences, exact GS min floor 18515039>10867122 all verified again. Normal completion.
+(0,5): 10908 pairs,34393 nodes,0 leaves.
+(1,4): 24180 pairs,72758 nodes,0 leaves.
+(2,3): 34488 pairs,100595 nodes,1 leaf. A'=(38), B'=(24,33), u=(-8,-11,21,-24,17,-6,6,2,-4,7,-3,-3), masses (4028,4151); both above 2331.
+Total 69576 pairs,207746 nodes,1 relaxed leaf,0 budget-admissible leaves. Therefore under exact conditions, any surviving p13 divisor implies Q>=6; Q>=6 not yet excluded. Not independent decisive review or Result acceptance; global T6 remains open. No repetition of Q0--Q4 affine cases.
