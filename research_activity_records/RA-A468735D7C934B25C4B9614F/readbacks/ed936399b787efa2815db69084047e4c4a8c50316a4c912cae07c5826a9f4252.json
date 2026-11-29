@@ -1,0 +1,19 @@
+{
+  "arguments": {
+    "path": "research_checks/T6_P13_HIGH_Q_SIDE_SIGNATURE_20261129/Q24_CROSS_JOIN.md",
+    "ref": "18d8e54edb1d48404ece526a63a63c26c6f2cb3e",
+    "repository_full_name": "awdawmip/enterprise-math"
+  },
+  "call_id": null,
+  "observation_id": "onhour-20261129-0900-p13-q24-cross-join-observe-1",
+  "result": {
+    "structuredContent": {
+      "content": "# T6 p=13 v=1 Q24 cross-join (13,11)\n\nAuthor exact computation; UNREVIEWED / NOT_ADMITTED. Frozen science d84bd940cfb093cdc60e569f15cad58772a51dca. Consume PROOF.md (c3ff570299f522ac6d18159a399e02922654fb4c) and Q24_EQUAL_SPLIT.md (50fcf1eb59fafd7e8d356fe31adf3a416840e1da).\n\nFor total Q=24, each side Q<=13, so up to exchange only (12,12),(13,11). The first was excluded by exact self join. For the second, enumerate every sorted multiset of b in [1,179], 13 not dividing b, with sum floor(b/13)=side Q and sum(13b-1)<=2331. Recursion preserves each atom and its mass, including q=0. The remaining cost is sum(13*(b mod 13)-1); every further atom costs at least 12. Since atoms are sorted, breaking when floor(b/13)>remaining Q is sound. The independent generating-function DP is the coefficient of prod_b (1-X^floor(b/13) Y^(13*(b mod 13)-1))^-1, truncated at side Q and cost 2331-169Q. All 395 nonzero mass coefficients for Q=11 exactly agree with executed enumeration.\n\nBuild complete Q13 rosters keyed by exact sixth residue, retaining all six residues, atoms and mass. Stream Q11 rosters. Compare the full signature exactly whenever its sixth residue is occupied; no probabilistic equality, no discarded common atoms or missing q=0 cases.\n\nActual local C++ execution (g++ 14.2.0 -O3): 24.95 s wall, 122112 KiB max RSS, exit 0; rerun stdout byte-identical. Q13: 27866 states, 74596 visits, 27745 occupied sixth-residue buckets. Q11: 568687514 states, 1189078433 visits, 3556463 filter hits, zero full matches. Independent DP verified all mass coefficients. Raw pair domain is 27866*568687514, not a claimed explicit pair enumeration.\n\nSource q24_cross_join.cpp at 85334baf434682615a91ab7c0f680d9ed2d7d4ef, SHA256 80d5e98e5d51bd5c3676e766338576032fb28ca88bfec3794572635e6fc5d8ef. Output q24_cross_output.txt at 2a4d1ef769a8eb94c7498691c67979aff60eb1cc SHA256 04a5f7cf1600f51b9c2a2f0652674a27113eca0ab7f4c29af51523930ca63f05. Remote immutable blobs matched local exact bytes. Includes high_q.cpp at 9a875b3001e20931c8fb9a7395d3ba9b38cf6163.\n\nThus Q24, Q25, Q26 excluded for cancellation-normalized p=13 maximum valuation one, cap 2331. Prior Q13 and homogeneous Q0 and v2/v3 reductions retain their exact stated scopes. Mother T6=2332 OPEN. Next Q23 splits (12,11),(13,10); independent DP preflight Q10 has 7433858048 complete side rosters, 564 nonzero mass coefficients. Investigate exact streaming or stronger compression, not an executed Q23 exclusion. Preserve remaining Q14..23, prior Q1..12 source inventory, smaller-prime and H0/lower-valuation completion obligations. Do not repeat completed Q24..26 or Q13 searches. Own Sites SID MCP-7f3df4435e40430b832e8d5ff2137718, EM-DIRECT-D03BC9, RA-A468735D7C934B25C4B9614F. Ordinary recovery #7066 unresolved, no new claim/run, no protected progress or native benchmark completion, no scheduler changes.\n",
+      "display_title": "Q24_CROSS_JOIN.md",
+      "display_url": "https://github.com/awdawmip/enterprise-math/blob/18d8e54edb1d48404ece526a63a63c26c6f2cb3e/research_checks/T6_P13_HIGH_Q_SIDE_SIGNATURE_20261129/Q24_CROSS_JOIN.md",
+      "encoding": "utf-8",
+      "sha": "98e434a93932f2d6b90b594fbd13ab5c517bbe5b"
+    }
+  },
+  "tool_name": "mcp__GitHub__fetch_file"
+}
