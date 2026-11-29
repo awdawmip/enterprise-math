@@ -449,3 +449,60 @@ All 100 bracket signs certified; old modular missing list as shown. With LC/JR/K
 
 ## 5. Next question
 Exploit complementarity of even/odd fibers and derive a closed first-tail convolution for S_{d,r} or bound its exceptional prime assignments. In particular j=2,3,4 give an eligible structural fiber for every d mod 3. Prove uniform exact nonvanishing (or classify higher-order zeros) rather than inferring it from finite modular samples. LC j=1 sign remains open in this note. The unbounded integer exclusion, native tool admission and independent review remain open.
+
+## Appendix: exact rational sign exploration (separate finite evidence)
+
+A separate Python Fraction implementation evaluated every (d,r) with 4<=d<=99 and r in I_d, including m0=0. There are 800 pairs: all original V,Q,A,E vanish; 32 cases j=2 have S>0, the remaining 768 cases j>=3 have S<0. No S=0 in this finite domain. In a separate LC boundary scan of r=2..20, all 19 T_r were negative. Neither sign pattern is yet a theorem outside the finite range. These are candidates for a future analytic sign proof, not an independent review of the structural theorem.
+
+Examples: S_(4,2)=268838/1225; S_(6,3)=-1328915132/12006225; S_(8,4)=-19767953692/27054027.
+
+Exact rational reproduction (the evaluated derivatives are normalized by B):
+```python
+from fractions import Fraction as F
+from math import comb
+from collections import Counter
+
+def jets(d,r):
+    u=d-r; m=d-2*r; q=-r
+    def rr(n,a):
+        R=[F(1)]; D=[F(0)]
+        for i in range(d):
+            x=F(n-i,n+i+3); dx=F(a*(2*i+3),(n+i+3)**2)
+            R.append(R[-1]*x); D.append(D[-1]*x+R[-2]*dx)
+        return R,D
+    U,Ud=rr(u,1); M,Md=rr(m,2)
+    J=2*u*(2*u+1); Jd=8*u+2
+    V=Q=A=Vd=Qd=Ad=F(0)
+    for k in range(d+1):
+        l=d-k
+        v=F((u-k)*(u+k+2),J); vd=F(2*u+2,J)-v*F(Jd,J)
+        a=(k+1)*(l+1)*U[k]*M[l]
+        ad=(k+1)*(l+1)*(Ud[k]*M[l]+U[k]*Md[l])
+        b=bd=0
+        if l:
+            b=(k+1)*l*U[k]*M[l-1]
+            bd=(k+1)*l*(Ud[k]*M[l-1]+U[k]*Md[l-1])
+        V+=a; Q+=b; A+=v*(a+b)
+        Vd+=ad; Qd+=bd; Ad+=vd*(a+b)+v*(ad+bd)
+    E=U[d]*F(q*(2*d+3)*(m+2),2*(2*u+1)*(4*m+2))
+    Ed=Ud[d]*F(q*(2*d+3)*(m+2),2*(2*u+1)*(4*m+2))
+    scale=comb(2*u+2,u)*comb(2*m+2,m)
+    return V,Q,A,E,Vd*scale,Qd*scale,Ad*scale,Ed*scale
+
+counts=Counter(); zeros=[]
+for d in range(4,100):
+    for r in range((d+4)//3,d//2+1):
+        V,Q,A,E,v,b,a,e=jets(d,r)
+        assert V==Q==A==E==0
+        j=3*r-d; z=-r*a+b+v
+        S=-3*r*(-4*r+3*d+1)**2*(a+e)*b-32*(1-j)*z*z
+        counts[(j,(S>0)-(S<0))]+=1
+        if not S: zeros.append((d,r))
+print(counts,zeros)
+for r in range(2,21):
+    V,Q,A,E,v,b,a,e=jets(3*r-1,r)
+    T=-3*r*(5*r-2)**2*(a+e)/(2*r*r)-96
+    print(r,T)
+```
+
+Observed aggregate: j=2 positive 32; j=3..49 negative 768; zeros empty. LC r=2..20 negative 19. The exact observed j=2 vs j>=3 sign split suggests that the second-jet multiplicity-two statement may admit a uniform analytic proof; the next route should exploit signed tail convolution rather than treating samples as proof.
