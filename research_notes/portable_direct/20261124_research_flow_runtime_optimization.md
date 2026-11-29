@@ -1,8 +1,49 @@
 # 研究流程减负：实现与线上效果
 
-日期：2026-11-24（香港时间）。角色：`CONTROL_PLANE_MAINTENANCE`。
+更新至：2026-11-29（香港时间）。角色：`CONTROL_PLANE_MAINTENANCE`。
 
-## 21:48 继续追查：两处重复已修源码，线上收益待新部署验证
+## 2026-11-29 11:06 HKT 状态复核：补丁已部署；常规 CI 已减负；完整读取仍有排队
+
+本轮为控制维护现状复核。GitHub 当前核查 Source 为 `4b9af0333188c7793ecad07d35003a15bfdbd755`，MCP main 为 `b5bd80b76460362187d599461089c388c6dcd981`；11:01 HKT 轻量线上状态可达，runtime 为 `b4e888db316cf3605d07e2499e696f2ee25c549cb41b63de127405efe0f787dd`。
+
+### 已关闭的旧待办
+
+11 月 24 日记录中的本批待部署项已经完成。11 月 25 日 11:38 HKT 实际部署 app `dca87f2240b7085740c917725b9c38eda3d1f059`，reviewed EM code 切换为 `377d036316e10ade56d6c555358cd394e73a6e90`，164 个代码 blob 仅 follow-up 一项变化。同次验证 2→1 已由完整 checkout 和实际主机上的 22 项原生检查验证。生产回执已确认 `root_recursive_truncated=true`，旧的“生产是否进入截断回退”未知也已关闭。
+
+11 月 27 日又实际安装了锁忙原 ID 重试（`df3547f20c85ed93298b3673e07d95389e77dc40`）、固定树 HTTP 连接复用（`44bac1ac8c68fdffa7fa6b2dfad591b1d0634163`）和数据树块跨重启缓存（`9661c0d522d35c7f4aa8c49ea0bba78b8994e344`）。runtime 字段来自继承安装清单的 archive hash，不能用 b4e888 字段未变推断这些增量未安装。最新已记录的 transport blob 为 `ebc06736a2586475dc2507a5da937ad8b9be5609`，与当前 MCP main 一致。
+
+依据：[11/25 部署](https://github.com/awdawmip/em-research-mcp/blob/b5bd80b76460362187d599461089c388c6dcd981/docs/evidence/research-flow-optimization-20261124/READ_PATH_DEPLOYMENT_20261125.md)；[锁等待续行](https://github.com/awdawmip/em-research-mcp/blob/b5bd80b76460362187d599461089c388c6dcd981/docs/evidence/research-flow-optimization-20261124/FOLLOWED_READ_LOCK_RETRY_DEPLOYMENT_20261127.md)；[连接复用](https://github.com/awdawmip/em-research-mcp/blob/b5bd80b76460362187d599461089c388c6dcd981/docs/evidence/research-flow-optimization-20261124/SOURCE_TREE_CONNECTION_REUSE_DEPLOYMENT_20261127.md)；[跨重启缓存](https://github.com/awdawmip/em-research-mcp/blob/b5bd80b76460362187d599461089c388c6dcd981/docs/evidence/research-flow-optimization-20261124/DURABLE_DATA_TREE_CHUNKS_DEPLOYMENT_20261127.md)。
+
+### GitHub 流程负担
+
+固定 EM main 中 quality、reference-integrity、bilingual-sync、lean、control-plane-surface、researcher-startup-context-validation、control-plane-pr-focused-validation 及 supervisor 部署均只声明 workflow_dispatch。上述主要检查不由普通研究 notes/docs push 或 PR 自动触发。dispatch bridge 只盯精确的调度请求文件；canary push 只盯自身 YAML。
+
+11 月 29 日 11:02—11:04 HKT 读取：两仓库按 `created>=2026-11-23T00:00:00Z` 过滤均无新增 Actions；EM 最新 20 条实际运行都在 11 月 22 日，11 success、9 cancelled，最新 [44975464654](https://github.com/awdawmip/enterprise-math/actions/runs/44975464654) 于 02:18:50 UTC 成功结束。MCP 当前 main 无 workflows 目录，Actions 历史 total_count=0。这里确认的是主要源码触发和观察窗口，不把手动触发写成平台 disabled。状态过滤 API 的 queued/in_progress 总数与空明细不一致，未据此宣布所有历史队列已清空。
+
+配置依据：[quality](https://github.com/awdawmip/enterprise-math/blob/4b9af0333188c7793ecad07d35003a15bfdbd755/.github/workflows/quality.yml)、[reference-integrity](https://github.com/awdawmip/enterprise-math/blob/4b9af0333188c7793ecad07d35003a15bfdbd755/.github/workflows/reference-integrity.yml)、[bilingual-sync](https://github.com/awdawmip/enterprise-math/blob/4b9af0333188c7793ecad07d35003a15bfdbd755/.github/workflows/bilingual-sync.yml)、[Lean](https://github.com/awdawmip/enterprise-math/blob/4b9af0333188c7793ecad07d35003a15bfdbd755/.github/workflows/lean.yml)。
+
+### 速记本轻读取现场抽查
+
+同一旧入口 `X6.R90.near-directions.sharp-port.20261123.routing.v1` 返回 native_revision_slot / unique，当前候选已前进到 `X6.R90.near-directions.sharp-port.20261127.routing.v28`，current=true、revises=v27。旧入口和当前条目的工具往返分别为 1.025、1.028 秒。当前条目有 37 条固定来源。
+
+沿当前来源 #1 读取 `40334090ce5d25e6d7d44aed05e57ce22357f6bd:research_notes/portable_direct/2026-11-27_x6_negative_x_adjacent_swap/README.md#L1-L39`，去除网关行号后与同 commit 的 GitHub 39 行原文完全一致；文件 blob `9b9bb813f81bfde4a4f8095550d1650ed874a301`。这是该入口更新和来源接续的当前抽查。其他命题的覆盖与数学等价仍按各自原文判断。
+
+### 当前完整任务查询的实际卡点
+
+本轮只发起一个 C78 只读请求：`state-20261129-0303-f52de59801bc-c78-v1`。它于 11:02:35 HKT 创建；截至 **11:06:44 HKT**，已过 **249 秒**，仍为 **QUEUED**。最新一次实际尝试记录 `EVENT_READ_CONTROL_BUSY / SOURCE_LOCK_BUSY`，automatic_resume=true，retry_attempt=23，retry_after_seconds=1；没有进入材料准备和 native 阶段，也没有终态 Source/code 回执。
+
+最后进度是 11:03:06.727 HKT，计时 28.687912 秒，其中 NON_RUNNING_WAIT 为 24.876410 秒；这个数字是上次进度快照，不是当前总等待。调度源码的“一秒”是 next_due 入队资格；到期 Future 仍排在单线程 native executor 后面。排队不更新 read_progress，普通 result 也只返回持久快照。当前具体占锁者、队列前项及调度线程现场健康未知，因此不把快照静止认定为重试失效或正常推进。
+
+依据：[当前执行器](https://github.com/awdawmip/em-research-mcp/blob/b5bd80b76460362187d599461089c388c6dcd981/src/control_jobs.py#L59-L70)、[入队和资源重试](https://github.com/awdawmip/em-research-mcp/blob/b5bd80b76460362187d599461089c388c6dcd981/src/control_jobs.py#L386-L478)。后续直接消费这个原 request ID；不要因等待另发同项查询或重放未知写入。
+
+### 最近已完成的整段耗时
+
+本轮还重新消费了原回执 `em-control-9661c0d5-postdeploy-c78-read1`：11 月 27 日 17:19:55 HKT 已 SUCCEEDED / COMPLETE，总 observer 417.222785 秒。其中 GitHub 主限流相关非运行等待 323.700640 秒，树元数据 42.413806 秒，native 30.782248 秒，事件页复核 11.437091 秒；data tree GET=71、chunk reuse=0。Source `1b6e6da3876d9cb56890c84f78d28fbd3dcd781e`，code `377d036316e10ade56d6c555358cd394e73a6e90`，事件 1776 条、hash `6ada23d68be393fd1081bf691be36863861f4e7975248a10025cc94307fe764a`。这是当时冷读及限流条件，不是当前平均延迟。
+
+目前判断：常规托管 CI 已明显减负，速记本轻读取可用；完整任务状态读取仍受共享锁/串行队列、冷树请求和 native 初始化成本影响。下一项有意义的维护是核明等待中的队列前项与锁生命周期，评估减少完整只读查询对共享执行通道的占用，再依实际热缓存回执核量收益。此次仅核查、保存状态，没有改运行代码、CI 设置、调度、身份或 CLAIM。
+
+---
+## 2026-11-24 21:48 追查记录（历史；部署状态以上方更新为准）
 
 本轮独立 C78 只读请求 `trace-flow-20261124-1329-f52de59801bc-c78-v1` 成功，总 observer 时间 **86.381814 秒**：材料准备 **44.023203 秒**、旧 `NATIVE_RUNNER` 复合阶段 **40.511458 秒**、其他 **1.847154 秒**，没有 `REVALIDATING`。Source 为 `7abe4ae0b36be17894c8bb74f7d0710ec5c8c50b`，执行代码仍为 `b9520e62e47016fc45e702b1cbfa17af8a38774f`；1,776 条事件 hash 为 `6ada23d68be393fd1081bf691be36863861f4e7975248a10025cc94307fe764a`。这与前次 113.94 秒的输入不同，不构成严格同输入提速对照。
 
