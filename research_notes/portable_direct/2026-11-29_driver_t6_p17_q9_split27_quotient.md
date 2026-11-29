@@ -1,0 +1,18 @@
+# T6 unrestricted p17 Q9 split (2,7): exact two-atom quotient exclusion
+
+Progress event dvr-20261129-2105-p17-q9-split27. Same informed Driver author-side context; not independent decisive review or a new claimed Task. Retain all original authors, observer and squared-17 bridge, cancellation, separate side exponent mass <=2331 and H1..H5 equality from the previous Q<=9 result (9b7bcee5abec09fd1ac627e919e524641c29cd13). No maximal-prime or H0 restriction. Once-17 atoms a=1..137, 17 does not divide a, cost 17a-1, vertical order floor(a/17), signatures s_k=sum a^(-k) mod 17^k, k=1..5. Previous split (1,8) evidence 4f7bb1b0d730c149181e0cd1f870fb6efdd8a545.
+
+## Exact quotient and bounded reconstruction
+Remove atoms a=1,2 from BOTH sides. Denote remaining multisets U,V and signed removed multiplicities x=m_A(1)-m_B(1), y=m_A(2)-m_B(2). Their costs are 16 and 33; |x|<=145, |y|<=70. Vertical orders remain unchanged. Put M=17^4=83521, c_k=2^(-k) mod 17^k. The determinant c_5-c_4 modulo M is a unit since 2^(-5)-2^(-4)=-2^(-5) mod 17. For any signature s define linear functions over Z/M:
+Y(s)=(s_5-s_4)/(c_5-c_4), X(s)=s_4-c_4 Y(s).
+Then (X,Y) sends the first removed atom signature to (1,0) and the second to (0,1). Define additive quotient P_k(s)=s_k-X(s)-c_k Y(s) mod 17^k for k=1,2,3. This is well-defined because 17^k divides M; P kills both removed atoms. Thus P(s(U))=P(s(V)) is necessary. On a matching pair, the unique residues of x,y modulo M are X(s(V)-s(U)), Y(s(V)-s(U)). The centered representatives are uniquely required by the signed budget bounds because both bounds are <M/2. If they pass, enforce the remaining per-side budgets using max(x,0), max(-x,0), etc. This is a necessary condition even without cancellation (common removed multiplicities can only cost more); with cancellation it is exact for the removed atoms. Finally check all five original congruences, including modulus 17^5 in the fifth row. No floating point, quotient hash collision, or loss of original multiplicity scope.
+
+Enumerate all remaining positive vertical rosters in nondecreasing atom order, and recursively append nondecreasing low atoms 3..16 within the total cost cap. Each remaining multiset has exactly one such representation; the pruning lower bound 289 times residual vertical order is safe since each positive atom of order j has cost >=289j+16. Independent unbounded integer knapsack DP counts both reduced and full states. Index every q7 reduced multiset by the exact mixed-radix quotient key of size 17^6; linked lists retain every member, not only one representative. Query all q2 reduced multisets. All 806139 matching quotient pairs fail the signed bounds already. Hence no feasible full signature match exists, so split (2,7) and its reverse are excluded. Q<=9 remains until (3,6),(4,5) are also excluded.
+
+## Executed evidence
+Source 716dc9d2e1de407642bc573dc5f5e098d76402dc:research_notes/portable_direct/2026-11-29_driver_t6_p17_q9_split27_quotient.cpp, verified Git blob 0b57b4993d53e71cbf8828d85ada0fa93cbced0e, local SHA256 120e23d8608ed4d20fd9ca1840c977b38ff95966bd7b7520cce8315bc1195895. Compile g++ -O3 -std=c++17 (assertions enabled); /usr/bin/time -f 'elapsed=%e maxrss=%M' executable. Exit 0.
+```
+q2_q7 rosters2=152 rosters7=8697 reduced2=547228856 reduced7=35580 projection_pairs=806139 signed_bounds=0 budget_pass=0 exact_hits=0 full2=30964104903 full7=204322
+elapsed=33.78 maxrss=97980
+```
+Peak RSS KiB. Reduced counts independently checked against DP. Full counts are covered by quotient elimination, not individual traversal. Full T6 mother goal remains OPEN. This quotient method is a reusable exact mathematical reduction for other vertical splits, not a new shared-tool admission.
