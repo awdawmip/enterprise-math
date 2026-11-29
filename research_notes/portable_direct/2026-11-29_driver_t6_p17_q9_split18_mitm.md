@@ -1,0 +1,17 @@
+# T6 unrestricted p17 Q9 split (1,8) excluded by two-group exact join
+
+Progress event: dvr-20261129-1958-p17-q9-split18. Same informed Driver author-side context, not an independent decisive review or new claimed Task. Prior Q<=9 proof at 9b7bcee5abec09fd1ac627e919e524641c29cd13:research_notes/portable_direct/2026-11-29_driver_t6_p17_unrestricted_q10_full_exclusion.md, blob 9d9b233712e333c21af68bf43195a38d0a5544da, read back in this run. Preserve exact observer and squared-17 bridge, common denominator cancellation, separate exponent mass <=2331, H1..H5 equality; no H0 or maximal-prime restriction. Once-17 atom a is 1..137, 17∤a; mass 17a-1, order floor(a/17); signature s_k=sum a^(-k) modulo 17^k for k=1..5.
+
+## Proof and complete coverage
+Order 8 side has only a=137: mass 2328; equivalently each positive order j requires a>=17j+1, giving mass >=289j+16; two or more positive atoms of total order 8 cost >=2344. No additional zero atom fits the leftover mass 3. Order 1 side has exactly one a in 18..33; all other atoms are from 1..16. Thus write the low multiset uniquely as disjoint alphabet components A={1,5,6,8,10,12,14,16}, C={2,3,4,7,9,11,13,15}. Each low component costs at most 2026 = 2331-(17*18-1). Enumerate ALL nonnegative multiplicity vectors on each component under this cap. For each signature of A store its least cost (sorted exact mixed-radix key then cost, retaining first). For each C vector and each a=18..33 with nonnegative residual budget, exact necessary condition is
+sigma(A)=sigma({137})-sigma({a})-sigma(C)
+in the product of the five residue rings. Test the exact key and cost. This covers every feasible original multiset: each decomposed component falls within the enumerated cap, and replacing a component by an equal-signature minimum-cost representative never removes a feasible match. Each key is injective on the residue tuple (17^15<2^64); modular arithmetic uses exact integer operations. No hash collision ambiguity, floating point or disjointness relaxation that could invalidate an exclusion. The join found no key match even without the final A-cost check, hence no feasible match. (1,8) and its reverse excluded. Independent integer unbounded knapsack DP checks both low-component counts and the original q1 and q8 total counts. The original DP state count is not a claim that all full states were individually visited.
+
+## Actual executed evidence
+Exact source ffc66f14f265334fba243d5409445e11ca0daaf8:research_notes/portable_direct/2026-11-29_driver_t6_p17_q9_split18_mitm.cpp; Git blob b1dbd6506475a126549c9a287b0f870c05fda896 matches local git hash-object. Local SHA256 3d1373e62fdb892bb76b3821e58785801e5334662d3c509f0929fcb106bb8d35.
+Compile g++ -O3 -std=c++17 /tmp/em_q18.cpp -o /tmp/em_q18; execute /usr/bin/time -f 'elapsed=%e maxrss=%M' /tmp/em_q18. Exit zero. Actual output:
+```
+A=1317124 distinctA=1317124 C=2114780 queries=23023332 raw=0 hits=0 dp1=34086191006 dp8=1
+elapsed=8.25 maxrss=34388
+```
+maxrss KiB. Assertions enabled; independent DP counts match both enumeration counts. The new complete split excludes a domain of 34,086,191,006 q1 full states with 23,023,332 exact complement queries and 3,431,904 enumerated component states. This is a new exact two-component join rather than re-executing the old q2/q8 streaming proof. Remaining Q9 splits (2,7),(3,6),(4,5) open; Q<=9 unchanged and T6=2332 open. Preserve historical contributions, no new Result, Task completion, or independent review asserted.
