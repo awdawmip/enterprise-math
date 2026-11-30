@@ -1,0 +1,62 @@
+{
+  "schema": "POWER_R85_INTAKE_MANIFEST_V1",
+  "date": "2026-11-30",
+  "researcher_id": "EM-DIRECT-FCB02A",
+  "activity_id": "RA-A961EC29A79C28177BCEE152",
+  "power_source_commit": "2937bc216e6ade1645d9581d783b8b1e51587604",
+  "scope": "Current-source intake plus exact local mod4 coverage theorem and finite enumeration; not a CLAIM or formal Result for the first/third tasks",
+  "power_integration": "NOT_PERFORMED",
+  "files": [
+    {
+      "name": "power_round85_progress.md",
+      "bytes": 13528,
+      "sha256": "3330b4047cbb91556afd6a672cc06aa2873e681ecdfc8309ab1ecd797e22590a"
+    },
+    {
+      "name": "cf_denominator_repro.py",
+      "bytes": 5443,
+      "sha256": "3e29c7d32a552a8da8715c653a3397549ea9eb74747b62ad24ff1f76b1098252"
+    },
+    {
+      "name": "cf_denominator_repro_result.json",
+      "bytes": 2357,
+      "sha256": "c25a585db6b89d9f6ba7a7be65540046445c736b97691a0126690130908b2cd8"
+    },
+    {
+      "name": "mod4_frobenius_note.md",
+      "bytes": 9883,
+      "sha256": "facf0560b77a978146750e9835ec8d82253651a93ee7458a3a5b971b36be70de"
+    },
+    {
+      "name": "audit_mod4_frobenius.py",
+      "bytes": 4081,
+      "sha256": "b8ddb627576464e3af0118b53be4477b42e4ece51e0691327a4b28a8c48fece4"
+    },
+    {
+      "name": "mod4_frobenius_result.json",
+      "bytes": 388180,
+      "sha256": "e13e42b1fe681b7abaf7ec94f38a902bf78a42ca5f0e0d4c4cfb455c72749a0a"
+    },
+    {
+      "name": "repro_r81_cap.py",
+      "bytes": 3678,
+      "sha256": "2bf936ee6fdb849182f68348ff719597d941ce7b93c126a991ab7859bd11bb00"
+    },
+    {
+      "name": "r81_cap_witness.json",
+      "bytes": 4054,
+      "sha256": "5e79f8e55db3c0c37ff4ec9a9a4b8f9fce84f0ecde2e93742631d302e034b809"
+    },
+    {
+      "name": "source_bundle.json",
+      "bytes": 279482,
+      "sha256": "58279ca539b5bde701bb4ddc4635550d9bdf347026b6b670e0a1050524d3bde0"
+    }
+  ],
+  "reproduce": [
+    "python audit_mod4_frobenius.py",
+    "python cf_denominator_repro.py",
+    "python repro_r81_cap.py"
+  ],
+  "dependencies": "Python 3.12 standard library; original source bytes are bundled for the R81 cap witness"
+}
