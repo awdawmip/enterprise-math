@@ -1,0 +1,41 @@
+# R921 companion — exact local-cell capacity and exploratory global search
+
+2026-12-01 Asia/Shanghai; AUTHOR_EXACT_FINITE_AUXILIARY_CHECK / NOT_REVIEWED. Same frozen input and role/owner limitations as R921@2a0219d2fa1ac50cc989e8772b481a7eb7078393. R918 patterns.txt SHA256 6d7b422e679fe6a460876ecaa63e744ae77237eb3a5e855502d58b9535cc809f.
+
+## Result
+For each of the 59 viable t and each of 26 groups j, define a_j to be the largest independent phase subset in the original same-group graph (local differences permitted); b_j the largest such subset with every distinct difference NONuniversal. Both are computed as clique numbers of the corresponding allowed-difference circulants. Translation allows anchoring a vertex at 0; enumerate all cliques of its neighborhood with greedy coloring bounds, which are proper colorings and hence valid clique bounds. Every maximum includes a recorded witness. A separate include/exclude decision procedure checked all 3068 maxima and witnesses, using a distinct greedy coloring order.
+
+a_j histogram size:count = 4:3,5:21,6:21,7:34,8:175,9:315,10:293,11:476,12:196. b_j histogram = 3:5,4:22,5:122,6:251,7:305,8:390,9:244,10:111,11:68,12:16. Main search nodes 140672+58361; second decision verifier 318616 nodes. local.txt SHA256 203a26c81aa54d553b1803760429d2a3bdada918d48b4e13cd59111d788f585e.
+
+For arbitrary proper 32-colorings, R920's nonuniversal-pair graph F is a disjoint union over group-color cells. Each occupied cell can retain at least one vertex, so tau(F) <= 11 times the number of defective cells (since a_j<=12), and each group contributes at most 61-ceil(61/a_j)<=55 to tau(F). Thus the general R920 lower bound 18 forces at least 2 defective cells; the stronger bound 114 in its 20 pair-only-universal directions forces at least 11 defective cells and 3 defective groups even without imposing pair-limited shapes. Also each color covers at most 61 vertices since each phase column is a clique. If d colors are defective and every clean color covers at most b=49 (46 in the special 20), then 1586 <= (32-d)b+61d, forcing d>=2 (8 in special 20). These are necessary conditions, not general 32-color impossibility. The stronger pair-limited result (>=20 defective colors) is in the main R921 note.
+
+## Exact source and reproduction
+Run local.cpp against the frozen patterns, then verify_local.cpp. Each row of local.txt is t,j,a_j, anchored witness mask, search nodes,b_j, anchored witness mask, search nodes. Both source files reproduced below.
+
+~~~cpp
+#include <bits/stdc++.h>
+using namespace std;using U=uint64_t;const int p=61,n=26;const U ALL=(1ULL<<p)-1;U A[p];int best;U win;long long nodes;int pop(U x){return __builtin_popcountll(x);}int mod(int x){return (x%61+61)%61;}void dfs(U q,U path){++nodes;int k=pop(path);if(k>best)best=k,win=path;int order[p],bounds[p],m=0,col=0;U left=q;while(left){++col;U avail=left;while(avail){int v=__builtin_ctzll(avail);U b=1ULL<<v;order[m]=v;bounds[m++]=col;left^=b;avail&=~(b|A[v]);}}for(int i=m-1;i>=0;i--){if(k+bounds[i]<=best)return;int v=order[i];U b=1ULL<<v;dfs(q&A[v],path|b);q^=b;}}
+int main(){ifstream f("patterns.txt");vector<array<int,4>> P;array<int,4>x;while(f>>x[0]>>x[1]>>x[2]>>x[3])P.push_back(x);assert(P.size()==12670);for(int t=0;t<=61;t++){bool D[n][p]={};for(auto [i,j,a,b]:P)if(i==j)D[i][t==61?b:mod(a+t*b)]=true;bool loop=false;for(int j=0;j<n;j++)loop|=D[j][0];if(loop)continue;bool Uv[p]={};for(int d=1;d<p;d++){Uv[d]=true;for(int j=0;j<n;j++)Uv[d]&=!D[j][d];}for(int j=0;j<n;j++){cout<<t<<' '<<j;for(int mode=0;mode<2;mode++){for(int u=0;u<p;u++){A[u]=0;for(int v=0;v<p;v++)if(u!=v&&!D[j][mod(v-u)]&&(!mode||!Uv[mod(v-u)]))A[u]|=1ULL<<v;}best=0;win=0;nodes=0;dfs(A[0],1);cout<<' '<<best<<' '<<win<<' '<<nodes;}cout<<'\n';}}}
+~~~
+
+~~~cpp
+#include <bits/stdc++.h>
+using namespace std; using U=uint64_t; constexpr int p=61,n=26; U adj[p]; long long nodes=0; int pop(U x){return __builtin_popcountll(x);} int mod(int a){return (a%p+p)%p;}
+bool exists(U q,int need){++nodes;if(need<=0)return true;if(pop(q)<need)return false;
+ U left=q;int colors=0;while(left){++colors;U r=left;while(r){int v=-1,bd=-1;U z=r;while(z){int u=__builtin_ctzll(z);z&=z-1;int d=pop(r&adj[u]);if(d>bd)v=u,bd=d;}U b=1ULL<<v;left&=~b;r&=~(b|adj[v]);}if(colors>=need)break;}if(colors<need)return false;
+ int v=-1,bd=INT_MAX;U r=q;while(r){int u=__builtin_ctzll(r);r&=r-1;int d=pop(q&adj[u]);if(d<bd)v=u,bd=d;}U b=1ULL<<v;return exists(q&adj[v],need-1)||exists(q&~b,need);}
+int main(){ifstream f("patterns.txt"),g("local.txt");vector<array<int,4>> P;array<int,4>x;while(f>>x[0]>>x[1]>>x[2]>>x[3])P.push_back(x);assert(P.size()==12670);int t,j,sz[2];U mask[2];long long orig;int rows=0;set<pair<int,int>> seen;while(g>>t>>j>>sz[0]>>mask[0]>>orig>>sz[1]>>mask[1]>>orig){assert(t>=1&&t<=60&&t!=24&&j>=0&&j<n&&seen.insert({t,j}).second);bool D[n][p]={};for(auto [i,k,a,b]:P)if(i==k)D[i][mod(a+t*b)]=true;bool uni[p]={};for(int d=1;d<p;d++){uni[d]=true;for(int i=0;i<n;i++){assert(!D[i][0]);uni[d]&=!D[i][d];}}for(int m=0;m<2;m++){for(int u=0;u<p;u++){adj[u]=0;for(int v=0;v<p;v++)if(u!=v&&!D[j][mod(v-u)]&&(!m||!uni[mod(v-u)]))adj[u]|=1ULL<<v;}for(int u=0;u<p;u++)for(int v=0;v<p;v++)assert(bool(adj[u]>>v&1)==bool(adj[v]>>u&1));assert(pop(mask[m])==sz[m]&&(mask[m]&1));for(int u=0;u<p;u++)if(mask[m]>>u&1)assert((mask[m] & ~(1ULL<<u) & ~adj[u])==0);assert(!exists(adj[0],sz[m]));}++rows;}assert(rows==59*26);cout<<rows<<" rows; "<<nodes<<" decision nodes; all verified\n";}
+~~~
+
+## Exploratory global independent-set search (negative heuristic, NOT an upper bound)
+For each of the 62 directions, built the original full graph with 1586 vertices and verified symmetry. Ran random maximal extension, one-for-two local improvement, low-conflict perturbation, 2000 iterations per direction, mt19937 seed 921+t. No 50-vertex witness emerged: best-found sizes 27:1,28:27,29:28,30:3. Three loop directions rejected. Each witness was checked pairwise against the original graph. This is only a search result, not evidence of infeasibility. Exact source search.cpp SHA256 da82b882973af817136d3b7109a66a0ccfdc646a45d5a9da2ff56ef5ef73e4b6, search.txt b509fcb51bc8c72165f555a814778994abe18725fcbc7367cdd89265fa4a47cb. Reproduction below. Use C++17, same compiler RNG/distribution implementation and iteration ordering.
+
+~~~cpp
+#include <bits/stdc++.h>
+using namespace std; constexpr int N=26*61; bool adj[N][N]; vector<int> nb[N]; int cf[N]; bool in[N]; vector<int> cur,best; mt19937 rng(921); int mod(int a){return (a%61+61)%61;}
+void add(int v){assert(!in[v]);in[v]=1;cur.push_back(v);for(int u:nb[v])cf[u]++;}
+void del(int v){assert(in[v]);in[v]=0;cur.erase(find(cur.begin(),cur.end(),v));for(int u:nb[v])cf[u]--;}
+void extend(){while(true){int v=-1,k=0;for(int u=0;u<N;u++)if(!in[u]&&!cf[u]&&rng()%++k==0)v=u;if(v<0)break;add(v);}}
+bool improve(){vector<int> tight[N];for(int v=0;v<N;v++)if(!in[v]&&cf[v]==1){for(int u:cur)if(adj[u][v]){tight[u].push_back(v);break;}}int u0=-1,v0=-1,w0=-1,k=0;for(int u:cur){auto &a=tight[u];for(int i=0;i<(int)a.size();i++)for(int j=i+1;j<(int)a.size();j++)if(!adj[a[i]][a[j]]&&rng()%++k==0)u0=u,v0=a[i],w0=a[j];}if(u0<0)return false;del(u0);add(v0);add(w0);return true;}
+int main(int argc,char**argv){int t=atoi(argv[1]),iters=atoi(argv[2]);rng.seed(921+t);ifstream f("patterns.txt");int i,j,a,b;bool D[26][26][61]={};while(f>>i>>j>>a>>b)D[i][j][t==61?b:mod(a+t*b)]=true;for(i=0;i<26;i++)if(D[i][i][0]){cout<<t<<" LOOP\n";return 0;}for(int u=0;u<N;u++)for(int v=0;v<N;v++){adj[u][v]=D[u/61][v/61][mod(v%61-u%61)];assert(u!=v||!adj[u][v]);if(adj[u][v])nb[u].push_back(v);}for(int u=0;u<N;u++)for(int v=0;v<N;v++)assert(adj[u][v]==adj[v][u]);extend();for(int z=0;z<iters;z++){while(improve())extend();if(cur.size()>best.size()){best=cur;if(best.size()>=50)break;}if(z%1000==999){while(!cur.empty())del(cur.back());extend();continue;}int v=-1,k=0,minc=N;for(int u=0;u<N;u++)if(!in[u]){if(cf[u]<minc)minc=cf[u],k=0;if(cf[u]==minc&&rng()%++k==0)v=u;}if(z%11==0){do{v=rng()%N;}while(in[v]||cf[v]>minc+2);}vector<int> rem;for(int u:cur)if(adj[u][v])rem.push_back(u);for(int u:rem)del(u);add(v);extend();}sort(best.begin(),best.end());for(int u:best)for(int v:best)assert(!adj[u][v]);cout<<t<<' '<<best.size();for(int u:best)cout<<' '<<u;cout<<'\n';}
+~~~
