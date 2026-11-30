@@ -1,0 +1,273 @@
+{
+  "coefficient_field": "Q(a), a != 0; integer family a=t^3, t in Z\\{0}",
+  "variables": [
+    "x",
+    "y",
+    "z"
+  ],
+  "input_generators": [
+    "-a*x + x**2",
+    "x*z - y**2",
+    "-a + y*z"
+  ],
+  "equivalent_ideal_generators": [
+    "-a + x",
+    "-y + z**2",
+    "-a + z**3"
+  ],
+  "ideal_inclusion_certificates": [
+    {
+      "target": "-a + x",
+      "coefficients": [
+        "z**3/a**2",
+        "z**2*(a - x)/a**2",
+        "(a - x)*(a + y*z)/a**2"
+      ],
+      "max_total_degree_of_summands": 5
+    },
+    {
+      "target": "-a*z + y**2",
+      "coefficients": [
+        "z**4/a**2",
+        "-1 + z**3*(a - x)/a**2",
+        "z*(a - x)*(a + y*z)/a**2"
+      ],
+      "max_total_degree_of_summands": 6
+    },
+    {
+      "target": "-y + z**2",
+      "coefficients": [
+        "-z**5/a**3",
+        "z/a - z**4*(a - x)/a**3",
+        "y/a - z**2*(a - x)*(a + y*z)/a**3"
+      ],
+      "max_total_degree_of_summands": 7
+    },
+    {
+      "target": "-a + z**3",
+      "coefficients": [
+        "-z**6/a**3",
+        "z*(z/a - z**4*(a - x)/a**3)",
+        "z*(y/a - z**2*(a - x)*(a + y*z)/a**3) + 1"
+      ],
+      "max_total_degree_of_summands": 8
+    }
+  ],
+  "reverse_ideal_inclusion_certificates": [
+    {
+      "target": "-a*x + x**2",
+      "coefficients": [
+        "x",
+        "0",
+        "0"
+      ],
+      "max_total_degree_of_summands": 2
+    },
+    {
+      "target": "x*z - y**2",
+      "coefficients": [
+        "z",
+        "y + z**2",
+        "-z"
+      ],
+      "max_total_degree_of_summands": 4
+    },
+    {
+      "target": "-a + y*z",
+      "coefficients": [
+        "0",
+        "-z",
+        "1"
+      ],
+      "max_total_degree_of_summands": 3
+    }
+  ],
+  "quotient_basis": [
+    "1",
+    "y",
+    "z"
+  ],
+  "quotient_isomorphism": "Q(a)[x,y,z]/I == Q(a)[z]/(z^3-a), x=a, y=z^2",
+  "multiplication_matrix_convention": "column j gives coefficients of coordinate*basis[j]",
+  "multiplication_matrices": {
+    "x": [
+      [
+        "a",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "a",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "a"
+      ]
+    ],
+    "y": [
+      [
+        "0",
+        "0",
+        "a"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "a",
+        "0"
+      ]
+    ],
+    "z": [
+      [
+        "0",
+        "a",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "boundary_original_ideal_certificates": [
+    {
+      "target": "-a + x",
+      "coefficients": [
+        "z**3/a**2",
+        "z**2*(a - x)/a**2",
+        "(a - x)*(a + y*z)/a**2"
+      ],
+      "max_total_degree_of_summands": 5
+    },
+    {
+      "target": "-a*y + x*y",
+      "coefficients": [
+        "y*z**3/a**2",
+        "y*z**2*(a - x)/a**2",
+        "y*(a - x)*(a + y*z)/a**2"
+      ],
+      "max_total_degree_of_summands": 6
+    },
+    {
+      "target": "-a*z + x*z",
+      "coefficients": [
+        "z**4/a**2",
+        "z**3*(a - x)/a**2",
+        "z*(a - x)*(a + y*z)/a**2"
+      ],
+      "max_total_degree_of_summands": 6
+    },
+    {
+      "target": "0",
+      "coefficients": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_total_degree_of_summands": 0
+    },
+    {
+      "target": "-a*z + y**2",
+      "coefficients": [
+        "z**4/a**2",
+        "-1 + z**3*(a - x)/a**2",
+        "z*(a - x)*(a + y*z)/a**2"
+      ],
+      "max_total_degree_of_summands": 6
+    },
+    {
+      "target": "-a + y*z",
+      "coefficients": [
+        "0",
+        "0",
+        "1"
+      ],
+      "max_total_degree_of_summands": 2
+    },
+    {
+      "target": "0",
+      "coefficients": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max_total_degree_of_summands": 0
+    },
+    {
+      "target": "-a + y*z",
+      "coefficients": [
+        "0",
+        "0",
+        "1"
+      ],
+      "max_total_degree_of_summands": 2
+    },
+    {
+      "target": "-y + z**2",
+      "coefficients": [
+        "-z**5/a**3",
+        "z/a - z**4*(a - x)/a**3",
+        "y/a - z**2*(a - x)*(a + y*z)/a**3"
+      ],
+      "max_total_degree_of_summands": 7
+    }
+  ],
+  "degree6_obstruction": {
+    "functional_support": [
+      {
+        "monomial_exponents": [
+          0,
+          0,
+          2
+        ],
+        "coefficient": "1"
+      },
+      {
+        "monomial_exponents": [
+          0,
+          1,
+          3
+        ],
+        "coefficient": "a"
+      },
+      {
+        "monomial_exponents": [
+          1,
+          0,
+          5
+        ],
+        "coefficient": "a**2"
+      },
+      {
+        "monomial_exponents": [
+          0,
+          2,
+          4
+        ],
+        "coefficient": "a**2"
+      }
+    ],
+    "shifted_original_rows_annihilated": 105,
+    "functional_on_z2_minus_y": 1,
+    "consequence": "z^2-y is outside the original-generator Macaulay row span at D<=6"
+  },
+  "integer_solution_when_a_is_t3": [
+    "t^3",
+    "t^2",
+    "t"
+  ],
+  "checks_passed": true
+}

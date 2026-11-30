@@ -1,0 +1,75 @@
+{
+  "schema": "POWER_VERONESE_CONTINUATION_MANIFEST_V1",
+  "date": "2026-11-30",
+  "power_source_commit": "2937bc216e6ade1645d9581d783b8b1e51587604",
+  "task_id": "RS-POWER-LOW-CORANK-VERONESE-RECOVERY-20261129",
+  "publication_id": "TP2-8A4C2D65BCCB2973E119",
+  "researcher_id": "EM-DIRECT-FCB02A",
+  "activity_id": "RA-A961EC29A79C28177BCEE152",
+  "claim_id": "MCP-dd76be37e3296103deb58993",
+  "run_id": "RUN-69ceb456da478d788ef91840",
+  "source_exposure": "INFORMED_CURRENT_POWER_SOURCE; no blind or formal independent review claim",
+  "dependencies": [
+    "Python 3.12",
+    "SymPy 1.14.0"
+  ],
+  "commands": [
+    "python verify_quotient_examples.py",
+    "python verify_family_certificate.py",
+    "python repro_macaulay_degree.py"
+  ],
+  "mathematical_scope": "Finite quotient certificate soundness, exact It family, original D5/6 behavior and D7 relation threshold; broader task remains open",
+  "power_integration": "NOT_PERFORMED",
+  "files": [
+    {
+      "name": "power85_veronese_return.md",
+      "bytes": 14267,
+      "sha256": "ac54529b9d8815435e1ae2dee1b13c81e78dcacc89cbd290de7e1736a490ef47"
+    },
+    {
+      "name": "certified_quotient.py",
+      "bytes": 11778,
+      "sha256": "116db09af15b0b525287da4440a8b14c83a42bf05453422c5fcbb9f8072178f6"
+    },
+    {
+      "name": "verify_quotient_examples.py",
+      "bytes": 4885,
+      "sha256": "6b220088badc3c2116f86081092fe84057219468338eb35fd4f00d537896cc32"
+    },
+    {
+      "name": "quotient_verification.json",
+      "bytes": 31088,
+      "sha256": "0bbea74eed55b2a54a5a7bac59fa1bf324c2d4e36c5d5c2cf082229b22a91ffd"
+    },
+    {
+      "name": "original_power_solver.py",
+      "bytes": 3934,
+      "sha256": "2d61783f9ebbe6675f41b77e517c64cbf14e9dccb850f6760c173b952d25dd52"
+    },
+    {
+      "name": "repro_macaulay_degree.py",
+      "bytes": 3584,
+      "sha256": "b3b33692405bc1ef593cb7c8ddd152016e54a314821c9df6225c4e51b073c9d5"
+    },
+    {
+      "name": "macaulay_degree_result.json",
+      "bytes": 32448,
+      "sha256": "1a2916957a80ec3a104802f140e9010366c20c44f6dc722a040f30966f2d4c68"
+    },
+    {
+      "name": "verify_family_certificate.py",
+      "bytes": 5471,
+      "sha256": "2c82568fb02ab25f5ea9ceae823b8a2fa3458b6b429adf1858fb4d5c869993ce"
+    },
+    {
+      "name": "family_certificate_result.json",
+      "bytes": 5000,
+      "sha256": "8e67b166e6449c623889f7fab4c2d29ec12dd3188fc23a069f59f7085a893046"
+    },
+    {
+      "name": "source_bundle.json",
+      "bytes": 299929,
+      "sha256": "36561b1a6786f5ff3bd05f6ebe5c07d357f82d7b40aa010c71513e3bc0d25f89"
+    }
+  ]
+}
