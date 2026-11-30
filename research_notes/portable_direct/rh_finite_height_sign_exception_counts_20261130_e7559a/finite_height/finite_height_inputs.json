@@ -1,0 +1,70 @@
+{
+  "schema": "EM_FINITE_HEIGHT_SIGN_INPUTS_V1",
+  "date": "2026-11-30",
+  "researcher": "EM-DIRECT-E7559A / TASK_RESEARCH",
+  "frozen_round11_source": "26e4da82e916de0191dc55181ff70de1b92e7fdf",
+  "prior_certificate_basename": "prime_bias_constants_certificate.json",
+  "prior_certificate_sha256": "4df1492d99051c6fc30568359d4787299f16960a42c036ea24684a514167ccb8",
+  "continuous_certificate_sha256": "a59552f5269e2c90fe0c12c4ce711688d76903071893687fea4fbbcdd5911042",
+  "ratio_certificate_sha256": "32a1b7407e2673e28f597bcbcf3ae131e1b5d74fec752f30ec76f3620a1c5177",
+  "delta_lower": "0.21997921744308347363772603210364505",
+  "verified_RH_height_used": 3000000000000,
+  "verified_RH_height_published": 3000175332800,
+  "target_ratio_lower": "1/50",
+  "zero_tail_upper": "3/1000000000000",
+  "sqrt2_upper": "283/200",
+  "pi_lower": "157/50",
+  "log_height_upper": "29",
+  "log_two_pi_lower": "9/5",
+  "arctan_terms": 12,
+  "exponential_polynomial_degree": 100,
+  "finite_bridge": {
+    "x_lower": 8192,
+    "x_upper": 4000000,
+    "sqrt_x_lower_strict": 90,
+    "sqrt_x_upper": 2000,
+    "Q2_normalized_lower": "43/100",
+    "C_T_upper": "133/500",
+    "spectral_tail_payment_upper": "1/10000000",
+    "safe_normalized_G_lower": "7/50"
+  },
+  "auxiliary_ratio_16": {
+    "a": 16,
+    "x_lower": 4000000,
+    "x_upper": 1000000000000000000000,
+    "sqrt_x_lower": 2000,
+    "sqrt_x_upper": 32000000000,
+    "theta_eta": "793/200",
+    "log_sqrt_x_lower": "38/5",
+    "target_normalized_G_lower": "1/2"
+  },
+  "stages": [
+    {
+      "name": "small_theta_constant",
+      "x_lower": 4000000,
+      "x_upper": 100000000000000,
+      "sqrt_x_lower": 2000,
+      "sqrt_x_upper": 10000000,
+      "log_sqrt_x_lower": "38/5",
+      "theta_eta": "793/200",
+      "theta_log_power": 2,
+      "theta_threshold_strict": 2
+    },
+    {
+      "name": "large_theta_constant",
+      "x_lower": 100000000000000,
+      "x_upper": 30000000000000000000,
+      "sqrt_x_lower": 10000000,
+      "sqrt_x_upper": 5478000000,
+      "log_sqrt_x_lower": "16",
+      "theta_eta": "1/5",
+      "theta_log_power": 2,
+      "theta_threshold_strict": 3594641
+    }
+  ],
+  "source_urls": {
+    "finite_height_RH": "https://arxiv.org/pdf/2004.09765",
+    "theta_bounds": "https://arxiv.org/pdf/1002.0442",
+    "zero_count_statement": "https://www.cs.uleth.ca/~kadiri/articles/New-Bounds-for-Psi-Math-Comp-Faber-Sept2013.pdf"
+  }
+}
