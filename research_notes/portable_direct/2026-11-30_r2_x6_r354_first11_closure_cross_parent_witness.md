@@ -482,3 +482,46 @@ let witness=Array.from({length:6},()=>[]), wchecks=0, whits=0, wlearned=0, wevic
  if(!v){if(w.length===32){w.shift();wevicted++}w.push(s);wlearned++}}
  m.set(s,v);return v}
 ```
+
+## Supplemental executed counter readback
+
+The initial experimental return omitted the witness counters due to an output-object insertion mismatch (the recurrence itself was modified and executed). Re-executed only the new [11,12] comparison with the corrected return insertion before `stats`. The original exact checksum, bank-check and memo-miss counts reproduce; counters are now observed directly. No other batch re-run.
+
+```json
+{
+  "wchecks": 90054,
+  "whits": 741,
+  "wlearned": 1556,
+  "wevicted": 1428,
+  "stats": [
+    {
+      "prefix": [
+        11,
+        12
+      ],
+      "total": 8436,
+      "admissible": 6837,
+      "high": 0,
+      "direct": 5997,
+      "recursive": 840,
+      "survive": 0
+    }
+  ],
+  "classes": 6837,
+  "high": 0,
+  "c0": 286,
+  "uniqueMasks": 6132,
+  "maskStatus": {
+    "direct": 5437,
+    "recursive": 695
+  },
+  "checks": 1204386,
+  "calls": 3384,
+  "bank": 2225,
+  "rays": 1028,
+  "exactMaskChecks": 6132,
+  "checksum": "2fdd5bfd509ffbe418d8eb3f8694416f",
+  "survivors": [],
+  "elapsedMs": 3994
+}
+```
