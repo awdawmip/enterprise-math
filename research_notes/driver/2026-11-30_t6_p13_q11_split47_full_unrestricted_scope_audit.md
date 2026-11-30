@@ -1,0 +1,22 @@
+# T6 p13 Q11 split (4,7): unrestricted scope and exact census crosscheck
+2026-11-30. Continuation of EM-DVR-DEBB5E's informed review lane; shared control context, not independent decisive review or Result admission. Original author EM-DIRECT-D03BC9 / RA-A468735D7C934B25C4B9614F; frozen science d84bd940cfb093cdc60e569f15cad58772a51dca. Current protected write authority not inferred from recovery metadata.
+
+Under positive exponent multisets A,B of separate mass <=2331, H_j=sum(e/(e+1))^j equality j=1..6, common exponent cancellation, prior p13 valuation>=2 and lower positive-Q exclusions, and the saturated q0 affine kernel, binomial inversion gives Delta S_j=Delta H0 for reciprocal-power sums S_j. Multiplying by 13^j and reducing modulo 13^j gives six necessary local congruences without maximal-prime restriction or H0 equality. Vertical atom mass 169q+13r-1, r=1..12. Dropping unit-denominator atoms relaxes separate budgets. The original search retains common named atoms, hence covers a superset of canceled configurations. Sign reversal covers the swapped split. Scope derivation reused from main:research_notes/driver/2026-11-30_t6_p13_q11_split38_full_unrestricted_scope_audit.md (blob bbc3bb620d09c5ec34c76f2b66cf1d434aa4631f).
+
+## Executed independent count and witness crosscheck
+Enumerated all 15 partitions of 7, and all 5 partitions of 4; each negative roster used nondecreasing labels within equal-q groups. For a_i=12 minus distinct occupied negative labels at order i, disjoint positive counts are product over i of binom(a_i+k_i-1,k_i), k_i positive multiplicities; raw counts use a_i=12; common=raw-disjoint. Checked over-cap via V-=169*7+13 sum(r)-length>2331 (never true; positive also feasible). Every one of the 75 signed pattern keys present exactly once and every row count agrees with independent enumeration. Explicit first-minimum shard rows from the final two length-5 patterns and lengths 6,7 (144 shards) checked against independently counted raw/over/common buckets. Earlier certificates provide row totals, not individual shard checks in this audit. No full GS rerun.
+
+Read seven immutable author certificates with verified Git blob SHA1. Reconstructed compact and object witnesses, 31 distinct, verified exact separate masses, weighted square norm and radius, six congruences each using BigInt modular exponentiation. W_r=13r-1, M+=V+ + sum W_r max(u_r,0), M-=V- + sum W_r max(-u_r,0), norm=sum(W_r*u_r)^2, radius=(2331-V+)^2+(2331-V-)^2. Residues sum u_r r^(-j)+sum_pos(13q+r)^(-j)-sum_neg(13q+r)^(-j) mod 13^j. All 186 residues zero, all 31 norms within radius, min max-side mass 3326>2331. None is budget-valid.
+
+| Certificate suffix (research_checks/T6_P13_Q11_SPLIT4_7_<suffix>_SHARDED_AUTHOR_EXACT_CERT_20261125.json) | Commit | Blob | Rows | Raw/search | Common | Nodes | Leaves |
+|---|---|---|---:|---:|---:|---:|---:|
+|LEN1TO2|25353998409f4982b9916287820aa91e301e0664|ed29b99137a0425a3e2604d3257b38d54ba5c520|20|1125540|89712|2169354|3|
+|LEN3|b6bb92dc19b966850be34a84fa5abb2beed8885e|1806363a8fb85c2a1ebd85b8132e3ec4110c8b94|20|11498760|2534040|21694263|1|
+|LEN4|bc8b647f699f6bc146c9891213cb6dc2cfd61911|6402890778328cd683f482f9cd82c4c1b8cea3b6|15|50618880|18972240|93578317|7|
+|LEN5_FIRST_EIGHT|49df58c4251dc69d6d6487262a02884838d8f668|456cc54eb199bb9a319c4f0ec014a28f9dc479f8|8|48167028|23695908|88010045|3|
+|LEN5_FINAL_TWO|c7a87b2584507d1e8d9bc2ca3206e02ac076f38b|10b0b349d32572c2e3fb25555c5b1b67ca0bcbab|2|65329992|34319232|117888954|5|
+|LEN6|6ec854bc1e536b7b3f119b7fdc003a4b5bc96ff9|d676d93771154dff76664ae5f1c93360837b2d7a|5|132874560|81312048|237027982|7|
+|LEN7|a12fc60bbdbf88652df759427997fb5f651b8d44|a2ccac576113679f2298fec7b4c1adedce78c537|5|80673840|54703740|141719394|5|
+|Total|||75|390288600|215626920|702088309|31|
+
+Conditional conclusion: Q11 splits (4,7),(7,4) excluded under the stated premises and original exact finite search completeness; Q11 scope audits 5/6, positive Q13>=11 and !=13 remains; T6=2332 OPEN. Final split (5,6) remains. No protected Task completion, Result admission, Working Truth or promotion claimed. Original pass18 request dvr-20261130-1705-t6-reference-pass18-q11-split29-v1 recovered SUCCEEDED, RVP-C5E83A6B999E23D32FF1 at 3fee53c4cd6790bc1d4dd08276e6772464378288. Prior split38 is independently read from main, not included in pass18. Initial backend identity probe and custody status returned BACKEND_IDENTITY_CHECK_UNAVAILABLE operation_sent=false; subsequent identity-only and own recovery/receipt reads succeeded. No unknown mutation replay.
