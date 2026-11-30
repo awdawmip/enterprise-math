@@ -1,0 +1,23 @@
+# T6 p13 Q11 split (5,6): unrestricted scope and exact census crosscheck; Q11 coverage complete
+2026-11-30. Continuing informed review lane EM-DVR-DEBB5E, shared control context; not independent decisive review or Result admission. Original author EM-DIRECT-D03BC9 / RA-A468735D7C934B25C4B9614F; frozen science d84bd940cfb093cdc60e569f15cad58772a51dca.
+
+Hypotheses: positive exponent multisets A,B with separate masses <=2331, H_j=sum(e/(e+1))^j equality j=1..6, common exponent cancellation, prior p13 valuation>=2 and lower positive-Q exclusions, saturated q0 affine kernel. Binomial inversion gives integer reciprocal-power differences Delta S_j=Delta H0; multiplying by 13^j and reducing modulo 13^j yields necessary six local congruences without H0 equality or maximal-prime restriction. Vertical atom mass 169q+13r-1, r=1..12. Dropping unit-denominator atoms relaxes budgets, and the original search retaining common named atoms covers a superset of canceled configurations. Sign reversal preserves hypotheses. See 517b674bbb7646a4224e94d03fb1c968f7e9e2a6:research_notes/driver/2026-11-30_t6_p13_q11_split47_full_unrestricted_scope_audit.md.
+
+## Executed verification
+Independently enumerated all 11 partitions of 6 and 7 partitions of 5, using labels 1..12 nondecreasing within equal-q groups. For a_i=12 minus the distinct negative labels at q=i, disjoint positive roster count is product_i binom(a_i+k_i-1,k_i); raw count uses a_i=12, common=raw-disjoint. All 77 signed pattern keys present exactly once, all raw/over/common/search counts verified; over=0 (both vertical masses <=2331). Checked all 60 first-minimum shards explicitly present in final length4 and length5 records against independent buckets and row totals. The 6 prior partial length4 shards and one prior partial length5 shard match their recovered complete rows exactly on raw/over/common/nodes/leaves; partial length5 witness also matches the complete row, counted only once. Earlier rows without individual shard records checked at row level.
+
+Reconstructed all 29 distinct object witnesses; checked pattern membership, actual masses, exact weighted norm and radius, six congruences each via BigInt modular exponentiation. W_r=13r-1; M+=V+ + sum W_r max(u_r,0); M-=V- + sum W_r max(-u_r,0); norm=sum(W_r*u_r)^2; radius=(2331-V+)^2+(2331-V-)^2. Residues sum u_r r^(-j)+sum_pos(13q+r)^(-j)-sum_neg(13q+r)^(-j) mod 13^j. All 174 residues zero, all norms within radius, min max-side mass 2951>2331. No full GS rerun; completeness of original exact search remains a premise.
+
+| Certificate suffix (research_checks/T6_P13_Q11_SPLIT5_6_<suffix>_20261125.json) | Commit | Blob | Complete rows | Raw/search | Common | Nodes | Leaves |
+|---|---|---|---:|---:|---:|---:|---:|
+|LEN1_SHARDED_AUTHOR_EXACT_CERT|0df5e45b148a57793ac450a50dbb9086d9bb7c24|4c7d85f7ddd6a3c6d99e73e73c77bff8c5190663|7|130896|0|252654|0|
+|LEN2_SHARDED_AUTHOR_EXACT_CERT|9e5d1db1e6d5d46bb10ea457262b42f9d53ada9b|86dd695976f7d1291fa84a23c0eae337f198973a|21|3992328|454752|7475302|0|
+|LEN3_SHARDED_AUTHOR_EXACT_CERT|ba09c17e74c2b76a79fadfff508af9f458875e2e|33e903c87057dec47cff62f1173d91b5eaa17394|21|33029424|9711936|60133508|3|
+|LEN4_PARTIAL_SHARD_RECOVERY|41985eb2972cccf16ef6eb31888a90b90572af52|87f4359877bddb62380f81a8bb6444f69a21bcc6|11|55165968|25861680|98424312|6|
+|LEN4_FINAL_THREE_SHARDED_AUTHOR_EXACT_CERT|df3722506d00f219a31f9de2fcafa193ad27a9b2|21cadb88ad63d9528836915675e57872e6990383|3|58844448|28007136|103840584|6|
+|LEN5_PARTIAL_SHARD_RECOVERY|3a8f76a2347e72472173074155c631a10f982a02|c7887a9f904659c2b1dbdd5f97ed47030ffa5363|5|35577360|13450320|64041269|5|
+|LEN5_FINAL_TWO_SHARDED_AUTHOR_EXACT_CERT|40b9b6c658683c1eb9083ec7cf9a516de5fbc7e3|d51ba7a5ff4544d31f71dc0cd2cb6d1a85beb3fb|2|143095680|94590432|245293698|6|
+|LEN6_SHARDED_AUTHOR_EXACT_CERT|9b2abeb9b8c83e67b7426d93082ac6c254c07f12|c3b0c354e9b03d23a9c6d606a09e342847a58d64|7|134997408|92781144|228616291|3|
+|Total|||77|464833512|264857400|808077618|29|
+
+All eight pinned blob SHA1 values verified; aggregate agrees with main:research_checks/T6_P13_Q11_ALL_SPLITS_AUTHOR_EXACT_COVERAGE_AGGREGATE_20261125.json (blob 3bdfc504a7261a1ee54fed15badf386faaeaaeed). Conditional conclusion: Q11 (5,6),(6,5) excluded; combining all six previously scoped splits, Q11 unrestricted scope audit complete. Under prior lower-Q and Q13 exclusions, if positive Q13 remains then Q13>=12 and Q13 !=13. Mother T6=2332 OPEN, Q12 and other branches not settled here. Author exact finite certificates reused, not an independent decisive review of the entire GS search. No Result acceptance, Task completion, Working Truth or promotion.
