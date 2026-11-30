@@ -1,0 +1,1682 @@
+{
+  "all_assertions_passed": true,
+  "case_count": 14,
+  "cases": [
+    {
+      "name": "published_triangle_corank_three",
+      "result": {
+        "status": "FINITE_CERTIFIED",
+        "variables": [
+          "x",
+          "y"
+        ],
+        "generators": [
+          "x**2 + x*y",
+          "x**2 + 2*x*y - 2*x",
+          "x**2 + 3*x*y - 2*x + 2*y**2 - 2*y"
+        ],
+        "input_rank": 3,
+        "input_corank": 3,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": {
+          "status": "FINITE_CERTIFIED",
+          "degree": 2,
+          "variables": [
+            "x",
+            "y"
+          ],
+          "generators": [
+            "x**2 + x*y",
+            "x**2 + 2*x*y - 2*x",
+            "x**2 + 3*x*y - 2*x + 2*y**2 - 2*y"
+          ],
+          "basis": [
+            "1",
+            "x",
+            "y"
+          ],
+          "dimension": 3,
+          "matrix_convention": "columns: x_i*b_j = sum_k M_i[k,j]*b_k",
+          "multiplication_matrices": [
+            [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "-2",
+                "2"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "2",
+                "-1"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ]
+            ]
+          ],
+          "border_certificates": [
+            {
+              "variable": 0,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 0,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "2",
+                "-1",
+                "0"
+              ]
+            },
+            {
+              "variable": 0,
+              "basis_index": 2,
+              "generator_multipliers": [
+                "-1",
+                "1",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "-1",
+                "1",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 2,
+              "generator_multipliers": [
+                "1/2",
+                "-1",
+                "1/2"
+              ]
+            }
+          ],
+          "unit_witness": [],
+          "positive_dimensional_component": false,
+          "reason": "complete input-corank <= 3 reduction"
+        },
+        "parameter": null,
+        "parameterization": [],
+        "linear_witnesses": [],
+        "commutator_subspace_dimension": 0
+      },
+      "integer_points": [
+        [
+          -2,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "equivalent_invertible_row_basis",
+      "result": {
+        "status": "FINITE_CERTIFIED",
+        "variables": [
+          "x",
+          "y"
+        ],
+        "generators": [
+          "3*x**2 + 5*x*y - 4*x",
+          "4*x**2 + 11*x*y - 8*x + 6*y**2 - 6*y",
+          "x**2 + 3*x*y - 2*x + 2*y**2 - 2*y"
+        ],
+        "input_rank": 3,
+        "input_corank": 3,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": {
+          "status": "FINITE_CERTIFIED",
+          "degree": 2,
+          "variables": [
+            "x",
+            "y"
+          ],
+          "generators": [
+            "3*x**2 + 5*x*y - 4*x",
+            "4*x**2 + 11*x*y - 8*x + 6*y**2 - 6*y",
+            "x**2 + 3*x*y - 2*x + 2*y**2 - 2*y"
+          ],
+          "basis": [
+            "1",
+            "x",
+            "y"
+          ],
+          "dimension": 3,
+          "matrix_convention": "columns: x_i*b_j = sum_k M_i[k,j]*b_k",
+          "multiplication_matrices": [
+            [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "-2",
+                "2"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "2",
+                "-1"
+              ],
+              [
+                "1",
+                "0",
+                "1"
+              ]
+            ]
+          ],
+          "border_certificates": [
+            {
+              "variable": 0,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 0,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "2",
+                "-5",
+                "15"
+              ]
+            },
+            {
+              "variable": 0,
+              "basis_index": 2,
+              "generator_multipliers": [
+                "-1",
+                "3",
+                "-9"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "-1",
+                "3",
+                "-9"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 2,
+              "generator_multipliers": [
+                "1/2",
+                "-2",
+                "13/2"
+              ]
+            }
+          ],
+          "unit_witness": [],
+          "positive_dimensional_component": false,
+          "reason": "complete input-corank <= 3 reduction"
+        },
+        "parameter": null,
+        "parameterization": [],
+        "linear_witnesses": [],
+        "commutator_subspace_dimension": 0
+      },
+      "integer_points": [
+        [
+          -2,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "nonreduced_length_three",
+      "result": {
+        "status": "FINITE_CERTIFIED",
+        "variables": [
+          "x",
+          "y"
+        ],
+        "generators": [
+          "x**2",
+          "x*y",
+          "y**2"
+        ],
+        "input_rank": 3,
+        "input_corank": 3,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": {
+          "status": "FINITE_CERTIFIED",
+          "degree": 2,
+          "variables": [
+            "x",
+            "y"
+          ],
+          "generators": [
+            "x**2",
+            "x*y",
+            "y**2"
+          ],
+          "basis": [
+            "1",
+            "x",
+            "y"
+          ],
+          "dimension": 3,
+          "matrix_convention": "columns: x_i*b_j = sum_k M_i[k,j]*b_k",
+          "multiplication_matrices": [
+            [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "border_certificates": [
+            {
+              "variable": 0,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 0,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 0,
+              "basis_index": 2,
+              "generator_multipliers": [
+                "0",
+                "1",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "0",
+                "1",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 2,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "1"
+              ]
+            }
+          ],
+          "unit_witness": [],
+          "positive_dimensional_component": false,
+          "reason": "complete input-corank <= 3 reduction"
+        },
+        "parameter": null,
+        "parameterization": [],
+        "linear_witnesses": [],
+        "commutator_subspace_dimension": 0
+      },
+      "integer_points": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "noncommuting_provisional_basis_shrinks_to_double_point",
+      "result": {
+        "status": "FINITE_CERTIFIED",
+        "variables": [
+          "x",
+          "y"
+        ],
+        "generators": [
+          "x**2 - x",
+          "x*y",
+          "-x + y**2"
+        ],
+        "input_rank": 3,
+        "input_corank": 3,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": {
+          "status": "FINITE_CERTIFIED",
+          "degree": 3,
+          "variables": [
+            "x",
+            "y"
+          ],
+          "generators": [
+            "x**2 - x",
+            "x*y",
+            "-x + y**2"
+          ],
+          "basis": [
+            "1",
+            "y"
+          ],
+          "dimension": 2,
+          "matrix_convention": "columns: x_i*b_j = sum_k M_i[k,j]*b_k",
+          "multiplication_matrices": [
+            [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ]
+          ],
+          "border_certificates": [
+            {
+              "variable": 0,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "-1",
+                "y",
+                "-x"
+              ]
+            },
+            {
+              "variable": 0,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "0",
+                "1",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "-1",
+                "y",
+                "1 - x"
+              ]
+            }
+          ],
+          "unit_witness": [],
+          "positive_dimensional_component": false,
+          "reason": "complete input-corank <= 3 reduction"
+        },
+        "parameter": null,
+        "parameterization": [],
+        "linear_witnesses": [],
+        "commutator_subspace_dimension": 1
+      },
+      "integer_points": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "noncommuting_provisional_basis_shrinks_to_one_point",
+      "result": {
+        "status": "FINITE_CERTIFIED",
+        "variables": [
+          "x",
+          "y"
+        ],
+        "generators": [
+          "x**2 - x",
+          "x*y - 1",
+          "y**2 - 1"
+        ],
+        "input_rank": 3,
+        "input_corank": 3,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": {
+          "status": "FINITE_CERTIFIED",
+          "degree": 3,
+          "variables": [
+            "x",
+            "y"
+          ],
+          "generators": [
+            "x**2 - x",
+            "x*y - 1",
+            "y**2 - 1"
+          ],
+          "basis": [
+            "1"
+          ],
+          "dimension": 1,
+          "matrix_convention": "columns: x_i*b_j = sum_k M_i[k,j]*b_k",
+          "multiplication_matrices": [
+            [
+              [
+                "1"
+              ]
+            ],
+            [
+              [
+                "1"
+              ]
+            ]
+          ],
+          "border_certificates": [
+            {
+              "variable": 0,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "y",
+                "1 - x",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "y",
+                "-x - y + 1",
+                "x"
+              ]
+            }
+          ],
+          "unit_witness": [],
+          "positive_dimensional_component": false,
+          "reason": "complete input-corank <= 3 reduction"
+        },
+        "parameter": null,
+        "parameterization": [],
+        "linear_witnesses": [],
+        "commutator_subspace_dimension": 2
+      },
+      "integer_points": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "commutator_closure_certifies_unit_ideal",
+      "result": {
+        "status": "EMPTY_CERTIFIED",
+        "variables": [
+          "x",
+          "y"
+        ],
+        "generators": [
+          "x**2",
+          "x*y - 1",
+          "y**2"
+        ],
+        "input_rank": 3,
+        "input_corank": 3,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": {
+          "status": "EMPTY_CERTIFIED",
+          "degree": 4,
+          "variables": [
+            "x",
+            "y"
+          ],
+          "generators": [
+            "x**2",
+            "x*y - 1",
+            "y**2"
+          ],
+          "basis": [],
+          "dimension": 0,
+          "matrix_convention": "columns: x_i*b_j = sum_k M_i[k,j]*b_k",
+          "multiplication_matrices": [],
+          "border_certificates": [],
+          "unit_witness": [
+            "y**2",
+            "-x*y - 1",
+            "0"
+          ],
+          "positive_dimensional_component": false,
+          "reason": "unit belongs to the commutator-invariant relation space"
+        },
+        "parameter": null,
+        "parameterization": [],
+        "linear_witnesses": [],
+        "commutator_subspace_dimension": 3
+      },
+      "integer_points": []
+    },
+    {
+      "name": "irrational_quadratic_points",
+      "result": {
+        "status": "FINITE_CERTIFIED",
+        "variables": [
+          "x",
+          "y"
+        ],
+        "generators": [
+          "y",
+          "x*y",
+          "x**2 - 2"
+        ],
+        "input_rank": 3,
+        "input_corank": 3,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": {
+          "status": "FINITE_CERTIFIED",
+          "degree": 2,
+          "variables": [
+            "x",
+            "y"
+          ],
+          "generators": [
+            "y",
+            "x*y",
+            "x**2 - 2"
+          ],
+          "basis": [
+            "1",
+            "x"
+          ],
+          "dimension": 2,
+          "matrix_convention": "columns: x_i*b_j = sum_k M_i[k,j]*b_k",
+          "multiplication_matrices": [
+            [
+              [
+                "0",
+                "2"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ],
+            [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ]
+          ],
+          "border_certificates": [
+            {
+              "variable": 0,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 0,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "1"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "x",
+                "0",
+                "0"
+              ]
+            }
+          ],
+          "unit_witness": [],
+          "positive_dimensional_component": false,
+          "reason": "complete input-corank <= 3 reduction"
+        },
+        "parameter": null,
+        "parameterization": [],
+        "linear_witnesses": [],
+        "commutator_subspace_dimension": 0
+      },
+      "integer_points": []
+    },
+    {
+      "name": "three_variables_corank_two",
+      "result": {
+        "status": "FINITE_CERTIFIED",
+        "variables": [
+          "x",
+          "y",
+          "z"
+        ],
+        "generators": [
+          "-13*x**2/9 - 7*x*y/9 + x*z",
+          "-x**2/2 - 7*x*y/4 + y**2",
+          "-7*x**2/18 - 101*x*y/36 + y*z",
+          "-43*x**2/18 - 119*x*y/36 + z**2",
+          "-x**2/3 - x*y/3 + x",
+          "-x**2/6 - 11*x*y/12 + y",
+          "-11*x**2/18 - 43*x*y/36 + z",
+          "-x**2/6 - 5*x*y/12 + 1"
+        ],
+        "input_rank": 8,
+        "input_corank": 2,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": {
+          "status": "FINITE_CERTIFIED",
+          "degree": 3,
+          "variables": [
+            "x",
+            "y",
+            "z"
+          ],
+          "generators": [
+            "-13*x**2/9 - 7*x*y/9 + x*z",
+            "-x**2/2 - 7*x*y/4 + y**2",
+            "-7*x**2/18 - 101*x*y/36 + y*z",
+            "-43*x**2/18 - 119*x*y/36 + z**2",
+            "-x**2/3 - x*y/3 + x",
+            "-x**2/6 - 11*x*y/12 + y",
+            "-11*x**2/18 - 43*x*y/36 + z",
+            "-x**2/6 - 5*x*y/12 + 1"
+          ],
+          "basis": [
+            "1",
+            "z"
+          ],
+          "dimension": 2,
+          "matrix_convention": "columns: x_i*b_j = sum_k M_i[k,j]*b_k",
+          "multiplication_matrices": [
+            [
+              [
+                "-7/2",
+                "-45/2"
+              ],
+              [
+                "3/2",
+                "17/2"
+              ]
+            ],
+            [
+              [
+                "13/2",
+                "45/2"
+              ],
+              [
+                "-3/2",
+                "-11/2"
+              ]
+            ],
+            [
+              [
+                "0",
+                "-15"
+              ],
+              [
+                "1",
+                "8"
+              ]
+            ]
+          ],
+          "border_certificates": [
+            {
+              "variable": 0,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "1",
+                "0",
+                "-3/2",
+                "7/2"
+              ]
+            },
+            {
+              "variable": 0,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "3/2",
+                "z",
+                "0",
+                "-3*z/2 - 12",
+                "7*z/2 + 45/2"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "1",
+                "3/2",
+                "-13/2"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "-3/2",
+                "0",
+                "z",
+                "3*z/2 + 12",
+                "-13*z/2 - 45/2"
+              ]
+            },
+            {
+              "variable": 2,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 2,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "1",
+                "0",
+                "0",
+                "-8",
+                "15"
+              ]
+            }
+          ],
+          "unit_witness": [],
+          "positive_dimensional_component": false,
+          "reason": "complete input-corank <= 3 reduction"
+        },
+        "parameter": null,
+        "parameterization": [],
+        "linear_witnesses": [],
+        "commutator_subspace_dimension": 0
+      },
+      "integer_points": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          -1,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "bounded_and_congruence_filtered_points",
+      "result": {
+        "status": "FINITE_CERTIFIED",
+        "variables": [
+          "x",
+          "y",
+          "z"
+        ],
+        "generators": [
+          "-13*x**2/9 - 7*x*y/9 + x*z",
+          "-x**2/2 - 7*x*y/4 + y**2",
+          "-7*x**2/18 - 101*x*y/36 + y*z",
+          "-43*x**2/18 - 119*x*y/36 + z**2",
+          "-x**2/3 - x*y/3 + x",
+          "-x**2/6 - 11*x*y/12 + y",
+          "-11*x**2/18 - 43*x*y/36 + z",
+          "-x**2/6 - 5*x*y/12 + 1"
+        ],
+        "input_rank": 8,
+        "input_corank": 2,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": {
+          "status": "FINITE_CERTIFIED",
+          "degree": 3,
+          "variables": [
+            "x",
+            "y",
+            "z"
+          ],
+          "generators": [
+            "-13*x**2/9 - 7*x*y/9 + x*z",
+            "-x**2/2 - 7*x*y/4 + y**2",
+            "-7*x**2/18 - 101*x*y/36 + y*z",
+            "-43*x**2/18 - 119*x*y/36 + z**2",
+            "-x**2/3 - x*y/3 + x",
+            "-x**2/6 - 11*x*y/12 + y",
+            "-11*x**2/18 - 43*x*y/36 + z",
+            "-x**2/6 - 5*x*y/12 + 1"
+          ],
+          "basis": [
+            "1",
+            "z"
+          ],
+          "dimension": 2,
+          "matrix_convention": "columns: x_i*b_j = sum_k M_i[k,j]*b_k",
+          "multiplication_matrices": [
+            [
+              [
+                "-7/2",
+                "-45/2"
+              ],
+              [
+                "3/2",
+                "17/2"
+              ]
+            ],
+            [
+              [
+                "13/2",
+                "45/2"
+              ],
+              [
+                "-3/2",
+                "-11/2"
+              ]
+            ],
+            [
+              [
+                "0",
+                "-15"
+              ],
+              [
+                "1",
+                "8"
+              ]
+            ]
+          ],
+          "border_certificates": [
+            {
+              "variable": 0,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "1",
+                "0",
+                "-3/2",
+                "7/2"
+              ]
+            },
+            {
+              "variable": 0,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "3/2",
+                "z",
+                "0",
+                "-3*z/2 - 12",
+                "7*z/2 + 45/2"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "1",
+                "3/2",
+                "-13/2"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "-3/2",
+                "0",
+                "z",
+                "3*z/2 + 12",
+                "-13*z/2 - 45/2"
+              ]
+            },
+            {
+              "variable": 2,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 2,
+              "basis_index": 1,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "1",
+                "0",
+                "0",
+                "-8",
+                "15"
+              ]
+            }
+          ],
+          "unit_witness": [],
+          "positive_dimensional_component": false,
+          "reason": "complete input-corank <= 3 reduction"
+        },
+        "parameter": null,
+        "parameterization": [],
+        "linear_witnesses": [],
+        "commutator_subspace_dimension": 0
+      },
+      "integer_points": [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "rational_line_integrality_crt_and_box",
+      "result": {
+        "status": "LINE_CERTIFIED",
+        "variables": [
+          "x",
+          "y",
+          "z"
+        ],
+        "generators": [
+          "-3*x/2 + y - 1/2",
+          "-3*x**2/2 + x*y - x/2",
+          "-3*x*y/2 + y**2 - y/2",
+          "-3*x*z/2 + y*z - z/2",
+          "-x/3 + z + 2/3",
+          "-x**2/3 + x*z + 2*x/3",
+          "-x*y/3 + y*z + 2*y/3",
+          "-x*z/3 + z**2 + 2*z/3"
+        ],
+        "input_rank": 7,
+        "input_corank": 3,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": null,
+        "parameter": "z",
+        "parameterization": [
+          "3*z + 2",
+          "9*z/2 + 7/2",
+          "z"
+        ],
+        "linear_witnesses": [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "-3",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1/2",
+            "0",
+            "-3/2",
+            "-21/4",
+            "-9/4",
+            "3/2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "commutator_subspace_dimension": null
+      },
+      "integer_points": [
+        [
+          -19,
+          -28,
+          -7
+        ],
+        [
+          -13,
+          -19,
+          -5
+        ],
+        [
+          -7,
+          -10,
+          -3
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          5,
+          8,
+          1
+        ],
+        [
+          11,
+          17,
+          3
+        ],
+        [
+          17,
+          26,
+          5
+        ]
+      ],
+      "integer_line_description": {
+        "status": "INTEGER_LINE",
+        "parameter_residue": 1,
+        "parameter_modulus": 2,
+        "base": [
+          5,
+          8,
+          1
+        ],
+        "step": [
+          6,
+          9,
+          2
+        ],
+        "k_bounds": [
+          -4,
+          2
+        ],
+        "congruences": [
+          [
+            "36*k**2 + 69*k + 33",
+            5,
+            0
+          ]
+        ]
+      },
+      "polynomial_congruence_filtered_points": [
+        [
+          -13,
+          -19,
+          -5
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          17,
+          26,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "line_with_inconsistent_integer_congruences",
+      "result": {
+        "status": "LINE_CERTIFIED",
+        "variables": [
+          "x",
+          "y",
+          "z"
+        ],
+        "generators": [
+          "-x/2 + y",
+          "-x**2/2 + x*y",
+          "-x*y/2 + y**2",
+          "-x*z/2 + y*z",
+          "-x/2 + z + 1/2",
+          "-x**2/2 + x*z + x/2",
+          "-x*y/2 + y*z + y/2",
+          "-x*z/2 + z**2 + z/2"
+        ],
+        "input_rank": 7,
+        "input_corank": 3,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": null,
+        "parameter": "z",
+        "parameterization": [
+          "2*z + 1",
+          "z + 1/2",
+          "z"
+        ],
+        "linear_witnesses": [
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "-2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "-2",
+            "-1",
+            "-1",
+            "2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "commutator_subspace_dimension": null
+      },
+      "integer_points": []
+    },
+    {
+      "name": "four_variables_corank_one",
+      "result": {
+        "status": "FINITE_CERTIFIED",
+        "variables": [
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "generators": [
+          "x - 1",
+          "x**2 - x",
+          "x*y - y",
+          "x*z - z",
+          "w*x - w",
+          "y + 2",
+          "x*y + 2*x",
+          "y**2 + 2*y",
+          "y*z + 2*z",
+          "w*y + 2*w",
+          "z - 3",
+          "x*z - 3*x",
+          "y*z - 3*y",
+          "z**2 - 3*z",
+          "w*z - 3*w",
+          "w - 4",
+          "w*x - 4*x",
+          "w*y - 4*y",
+          "w*z - 4*z",
+          "w**2 - 4*w"
+        ],
+        "input_rank": 14,
+        "input_corank": 1,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": {
+          "status": "FINITE_CERTIFIED",
+          "degree": 2,
+          "variables": [
+            "x",
+            "y",
+            "z",
+            "w"
+          ],
+          "generators": [
+            "x - 1",
+            "x**2 - x",
+            "x*y - y",
+            "x*z - z",
+            "w*x - w",
+            "y + 2",
+            "x*y + 2*x",
+            "y**2 + 2*y",
+            "y*z + 2*z",
+            "w*y + 2*w",
+            "z - 3",
+            "x*z - 3*x",
+            "y*z - 3*y",
+            "z**2 - 3*z",
+            "w*z - 3*w",
+            "w - 4",
+            "w*x - 4*x",
+            "w*y - 4*y",
+            "w*z - 4*z",
+            "w**2 - 4*w"
+          ],
+          "basis": [
+            "1"
+          ],
+          "dimension": 1,
+          "matrix_convention": "columns: x_i*b_j = sum_k M_i[k,j]*b_k",
+          "multiplication_matrices": [
+            [
+              [
+                "1"
+              ]
+            ],
+            [
+              [
+                "-2"
+              ]
+            ],
+            [
+              [
+                "3"
+              ]
+            ],
+            [
+              [
+                "4"
+              ]
+            ]
+          ],
+          "border_certificates": [
+            {
+              "variable": 0,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "1/4",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "1/4",
+                "-1/4",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 1,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "1/4",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "-1/2",
+                "0",
+                "-1/4",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "variable": 2,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "1/4",
+                "3/4",
+                "0",
+                "0",
+                "-1/4",
+                "0"
+              ]
+            },
+            {
+              "variable": 3,
+              "basis_index": 0,
+              "generator_multipliers": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "1",
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            }
+          ],
+          "unit_witness": [],
+          "positive_dimensional_component": false,
+          "reason": "complete input-corank <= 3 reduction"
+        },
+        "parameter": null,
+        "parameterization": [],
+        "linear_witnesses": [],
+        "commutator_subspace_dimension": 0
+      },
+      "integer_points": [
+        [
+          1,
+          -2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "corank_zero",
+      "result": {
+        "status": "EMPTY_CERTIFIED",
+        "variables": [
+          "x",
+          "y"
+        ],
+        "generators": [
+          "1",
+          "x",
+          "y",
+          "x**2",
+          "x*y",
+          "y**2"
+        ],
+        "input_rank": 6,
+        "input_corank": 0,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": {
+          "status": "EMPTY_CERTIFIED",
+          "degree": 0,
+          "variables": [
+            "x",
+            "y"
+          ],
+          "generators": [
+            "1",
+            "x",
+            "y",
+            "x**2",
+            "x*y",
+            "y**2"
+          ],
+          "basis": [],
+          "dimension": 0,
+          "matrix_convention": "columns: x_i*b_j = sum_k M_i[k,j]*b_k",
+          "multiplication_matrices": [],
+          "border_certificates": [],
+          "unit_witness": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "positive_dimensional_component": false,
+          "reason": "constant in the generated ideal"
+        },
+        "parameter": null,
+        "parameterization": [],
+        "linear_witnesses": [],
+        "commutator_subspace_dimension": null
+      },
+      "integer_points": []
+    },
+    {
+      "name": "univariate_no_equations",
+      "result": {
+        "status": "LINE_CERTIFIED",
+        "variables": [
+          "x"
+        ],
+        "generators": [],
+        "input_rank": 0,
+        "input_corank": 3,
+        "input_space": "all monomials of total degree <= 2, including 1",
+        "certificate": null,
+        "parameter": "x",
+        "parameterization": [
+          "x"
+        ],
+        "linear_witnesses": [
+          []
+        ],
+        "commutator_subspace_dimension": null
+      },
+      "integer_points": [
+        [
+          -1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    }
+  ],
+  "outside_scope_boundary": "input corank 4 is outside the proved r <= 3 scope",
+  "sympy_version": "1.14.0",
+  "method": "exact affine reduction and invariant commutator quotient; no Groebner or Macaulay degree loop",
+  "theorem_scope": "r=codimension of input row span in all polynomials of total degree <=2; r<=3"
+}

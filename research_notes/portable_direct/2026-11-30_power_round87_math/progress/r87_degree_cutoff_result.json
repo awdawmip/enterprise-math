@@ -1,0 +1,864 @@
+{
+  "power_pin": "30e30ac81bad6472d4cbf463bbe8813327845d57",
+  "source": "src/power/weapons/cascade_frustum_k4_124b_4d_veronese_monic_ntt_2lp_and_dickson210.py",
+  "source_git_blob": "f5924da0c168b0e658500a91ee748566a49904e9",
+  "verified_helper_sources": [
+    {
+      "path": "src/power/weapons/macaulay_stickelberger_veronese_lipschitz_zeta16_and_r880.py",
+      "git_blob": "31b8976f281978ef5db8293a8699f62713a30360",
+      "bytes": 138793,
+      "sha256": "3eb0fb2e939f52b667cc53f374bbbbc5dfd68a37c24cc58c0bf3bbfa7a8d6a80"
+    },
+    {
+      "path": "src/power/weapons/saturated_macaulay_veronese_frobenius_zeta16_and_cyclotomic_suyama.py",
+      "git_blob": "df25d504b4c70abac0a647dac60bcd2271c97dd5",
+      "bytes": 152760,
+      "sha256": "d01b2bf6c36c6128e0ea13b5a0c8f5594f19c76675f18262058e5ccd1ae62de0"
+    }
+  ],
+  "loaded_new_nodes": [
+    {
+      "name": "graded_general_monomials",
+      "line": 2148,
+      "end_line": 2174
+    },
+    {
+      "name": "solve_general_saturated_veronese_scheme",
+      "line": 2177,
+      "end_line": 2437
+    }
+  ],
+  "sympy_version": "1.14.0",
+  "cases": [
+    {
+      "num_vars": 3,
+      "polynomials": [
+        "x**2 - x",
+        "x*z - y**2",
+        "y*z - 1"
+      ],
+      "groebner_basis": [
+        "x - 1",
+        "y - z**2",
+        "z**3 - 1"
+      ],
+      "requested_degree": null,
+      "expected_integer_roots": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "result": {
+        "num_vars": 3,
+        "input_rank": 3,
+        "canonical_rref_basis": [
+          [
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "macaulay_degree_used": 4,
+        "raw_standard_monomials": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        "infinity_saturated_monomials": [],
+        "infinity_ghost_monomials_pruned": 7,
+        "saturation_iterations": 6,
+        "stickelberger_closed": false,
+        "has_positive_dim_component": true,
+        "integer_roots": [],
+        "mode_used": "POSITIVE_DIMENSIONAL_UNCLOSED"
+      },
+      "seconds": 0.004381
+    },
+    {
+      "num_vars": 3,
+      "polynomials": [
+        "x**2 - x",
+        "x*z - y**2",
+        "y*z - 1"
+      ],
+      "groebner_basis": [
+        "x - 1",
+        "y - z**2",
+        "z**3 - 1"
+      ],
+      "requested_degree": 6,
+      "expected_integer_roots": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "result": {
+        "num_vars": 3,
+        "input_rank": 3,
+        "canonical_rref_basis": [
+          [
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "macaulay_degree_used": 6,
+        "raw_standard_monomials": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            5
+          ]
+        ],
+        "infinity_saturated_monomials": [],
+        "infinity_ghost_monomials_pruned": 7,
+        "saturation_iterations": 6,
+        "stickelberger_closed": false,
+        "has_positive_dim_component": true,
+        "integer_roots": [],
+        "mode_used": "POSITIVE_DIMENSIONAL_UNCLOSED"
+      },
+      "seconds": 0.035815
+    },
+    {
+      "num_vars": 3,
+      "polynomials": [
+        "x**2 - x",
+        "x*z - y**2",
+        "y*z - 1"
+      ],
+      "groebner_basis": [
+        "x - 1",
+        "y - z**2",
+        "z**3 - 1"
+      ],
+      "requested_degree": 7,
+      "expected_integer_roots": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "result": {
+        "num_vars": 3,
+        "input_rank": 3,
+        "canonical_rref_basis": [
+          [
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "macaulay_degree_used": 7,
+        "raw_standard_monomials": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            6
+          ]
+        ],
+        "infinity_saturated_monomials": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "infinity_ghost_monomials_pruned": 4,
+        "saturation_iterations": 4,
+        "stickelberger_closed": true,
+        "has_positive_dim_component": false,
+        "integer_roots": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "mode_used": "SATURATED_GENERAL_STICKELBERGER"
+      },
+      "seconds": 0.088702
+    },
+    {
+      "num_vars": 4,
+      "polynomials": [
+        "x**2 - x",
+        "x*z - y**2",
+        "y*z - 1",
+        "w"
+      ],
+      "groebner_basis": [
+        "x - 1",
+        "y - z**2",
+        "z**3 - 1",
+        "w"
+      ],
+      "requested_degree": null,
+      "expected_integer_roots": [
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "result": {
+        "num_vars": 4,
+        "input_rank": 4,
+        "canonical_rref_basis": [
+          [
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "macaulay_degree_used": 4,
+        "raw_standard_monomials": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ]
+        ],
+        "infinity_saturated_monomials": [],
+        "infinity_ghost_monomials_pruned": 7,
+        "saturation_iterations": 6,
+        "stickelberger_closed": false,
+        "has_positive_dim_component": true,
+        "integer_roots": [],
+        "mode_used": "POSITIVE_DIMENSIONAL_UNCLOSED"
+      },
+      "seconds": 0.01532
+    },
+    {
+      "num_vars": 4,
+      "polynomials": [
+        "x**2 - x",
+        "x*z - y**2",
+        "y*z - 1",
+        "w"
+      ],
+      "groebner_basis": [
+        "x - 1",
+        "y - z**2",
+        "z**3 - 1",
+        "w"
+      ],
+      "requested_degree": 6,
+      "expected_integer_roots": [
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "result": {
+        "num_vars": 4,
+        "input_rank": 4,
+        "canonical_rref_basis": [
+          [
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "macaulay_degree_used": 6,
+        "raw_standard_monomials": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0
+          ]
+        ],
+        "infinity_saturated_monomials": [],
+        "infinity_ghost_monomials_pruned": 7,
+        "saturation_iterations": 6,
+        "stickelberger_closed": false,
+        "has_positive_dim_component": true,
+        "integer_roots": [],
+        "mode_used": "POSITIVE_DIMENSIONAL_UNCLOSED"
+      },
+      "seconds": 0.274926
+    },
+    {
+      "num_vars": 4,
+      "polynomials": [
+        "x**2 - x",
+        "x*z - y**2",
+        "y*z - 1",
+        "w"
+      ],
+      "groebner_basis": [
+        "x - 1",
+        "y - z**2",
+        "z**3 - 1",
+        "w"
+      ],
+      "requested_degree": 7,
+      "expected_integer_roots": [
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "result": {
+        "num_vars": 4,
+        "input_rank": 4,
+        "canonical_rref_basis": [
+          [
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "macaulay_degree_used": 7,
+        "raw_standard_monomials": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0
+          ]
+        ],
+        "infinity_saturated_monomials": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "infinity_ghost_monomials_pruned": 4,
+        "saturation_iterations": 4,
+        "stickelberger_closed": true,
+        "has_positive_dim_component": false,
+        "integer_roots": [
+          [
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "mode_used": "SATURATED_GENERAL_STICKELBERGER"
+      },
+      "seconds": 0.885929
+    }
+  ],
+  "assertions_passed": true,
+  "scope": "Focused exact source-definition replay; no full repository or factorization benchmark."
+}
