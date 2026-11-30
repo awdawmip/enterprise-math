@@ -32,7 +32,7 @@ Fixing X therefore either contradicts an implication or gives a fixed implicatio
 
 Scaled integers D=2M, epsilon numerator 1, lambda numerator M+1, pin capacity 3D. JS integer operations are exact within safe integer range for these small cases; BigInt masks for p and relation sets. Fully enumerate p and all selector assignments for c=2,4; c=6 enumerate every p for matched singleton selectors, nine selected p for all unmatched singleton pairs and eight other selector patterns; c=8 six selected p, all matched pairs, cyclic mismatches and eight other patterns. Each checked full candidate boundary minimum is exact enumeration of b, with gadget and star minima analytically factored. Local masks checked for all p when c<=6; c=8 sampled. This is not a rerun of the generic tree executor and not an exhaustive c=8 antichain. The liveness and size for all c are proved above. No original frozen run replay.
 
-Actual results:
+Actual results (corrected selector-loop coverage):
 ```json
 [
   {
@@ -75,11 +75,11 @@ Actual results:
     "distinct_masks": 1024,
     "local": 65536,
     "midchecks": 20480,
-    "selectorCases": 808,
-    "lifts": 1764608,
-    "lowerChecks": 27563,
+    "selectorCases": 408,
+    "lifts": 1534208,
+    "lowerChecks": 23963,
     "highChecks": 9,
-    "upperErrors": 17317,
+    "upperErrors": 13717,
     "liveChecks": 10240,
     "exhaustive_selectors_and_p": false
   },
@@ -91,11 +91,11 @@ Actual results:
     "distinct_masks": 6,
     "local": 1536,
     "midchecks": 420,
-    "selectorCases": 78,
-    "lifts": 119808,
-    "lowerChecks": 462,
+    "selectorCases": 148,
+    "lifts": 227328,
+    "lowerChecks": 882,
     "highChecks": 6,
-    "upperErrors": 246,
+    "upperErrors": 666,
     "liveChecks": 210,
     "exhaustive_selectors_and_p": false
   }
@@ -136,14 +136,17 @@ function test(c){
  if(c<=4){const subsets=Array.from({length:2**s},(_,m)=>Array.from({length:s},(_,i)=>i).filter(i=>m&(1<<i)));for(const u of subsets)for(const v of subsets)evaluate(u,v,all)}
  else{
    for(let i=0;i<s;i++)evaluate([i],[i],all);
-   if(c===6)for(let i=0;i<s;i++)for(let j=0;j<s;j++)if(i!==j)evaluate([i],[j],selected);
-   else for(let i=0;i<s;i++)evaluate([i],[(i+1)%s],selected);
+   if(c===6){for(let i=0;i<s;i++)for(let j=0;j<s;j++)if(i!==j)evaluate([i],[j],selected);}
+   else {for(let i=0;i<s;i++)evaluate([i],[(i+1)%s],selected);}
    for(const [u,v] of [[[],[]],[[0],[]],[[],[0]],[[0,1],[0]],[[0],[0,1]],[[0,1],[0,1]],[Array.from({length:s},(_,i)=>i),[]],[[],Array.from({length:s},(_,i)=>i)]])evaluate(u,v,selected);
  }
  for(const x of mid){ck(L[x]===2*M-1,"middle level");ck(tables.some(a=>a[x]===L[x]),"live witness sampled")}
+ ck(selectorCases===(c<=4?2**(2*s):c===6?s*s+8:2*s+8),"selector coverage");
  return {c,M,D,patterns:patterns.length,distinct_masks:masks.size,local,midchecks,selectorCases,lifts,lowerChecks,highChecks,upperErrors,liveChecks,exhaustive_selectors_and_p:c<=4};
 }
 console.log(JSON.stringify([2,4,6,8].map(test),null,2));
 ```
+
+Coverage correction: the initial execution at commit 77d2c21a5e936616d9a5a15804a3b92a53cef9e0 had a dangling else in the selector sampling loop, causing repeated cyclic mismatches for c=6 and omitting them at c=8. The corrected code above was rerun with explicit braces and exact selector-count assertions. All checks passed. The analytical theorem and local mask counts are unchanged.
 
 Next: because positive-radius explicit antichain growth is now unavoidable even at radius 1, investigate symbolic masks using the fixed reference cell language and compositional quantified implication representations; distinguish state-space lower bounds from decision-time lower bounds. A concrete question: can all low-root tight continuations for r=1 be covered by polynomially many implication systems from single positive reference residual arcs, allowing a verifier with singly exponential width dependence, without explicit masks? Do not interpret external directed-cut evidence as a native physical theorem.
