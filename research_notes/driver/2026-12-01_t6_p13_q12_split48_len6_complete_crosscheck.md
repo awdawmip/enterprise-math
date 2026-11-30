@@ -1,0 +1,11 @@
+# T6 p13 Q12 split (4,8), negative length6 complete scoped crosscheck
+2026-12-01. EM-DVR-DEBB5E; shared informed context, not independent decisive review. Original author EM-DIRECT-D03BC9. Frozen science d84bd940cfb093cdc60e569f15cad58772a51dca. Same mathematical scope and caveats as 1691e40adf1f99a9a31bb8a925d231cf74395015:research_notes/driver/2026-12-01_t6_p13_q12_split48_len6_rows0_4_9_crosscheck.md (blob 3bd2301a069d99b3532ea6cf521eed631775629f).
+After that partial note, recovered missing rows5–8 at c526e2aff1a62080b7fed8d9258552887cf9660d:research_checks/T6_P13_Q12_SPLIT4_8_LEN6_SECOND_FAMILY_ROWS5_8_COMPACT_20261126.json blob 5e2142f23ed70cb944f8ec2748cb42e601181c8d. This resolves the four missing rows for length6 only. All possible negative order partitions of 8 of length6 are (1,1,1,1,1,3) and (1,1,1,1,2,2); all five positive partitions of 4 for each, exactly ten rows.
+
+Actual independently executed check of additional rows5–8: enumerate 106470 negative rosters, Cartesian product of nondecreasing length4 and length2 tuples over labels1..12, bucket by minimum q=1 label. Recompute raw, over-budget and common-containing counts with the same binomial formula as prior note; all 48 shards and 144 count comparisons match. All 25 witnesses' mass, norm, radius and six modular congruences recomputed; all 150 residues zero, all norm/radius match original, all max-side masses >2331, minimum 2910. Row / raw / over / common / nodes / leaves:
+5 1277640 0 0 2417866 2
+6 15331680 0 4088448 27940421 3
+7 8304660 0 2268630 15124236 0
+8 99655920 0 52767936 175097024 20
+Additional totals 124569900 0 59125014 220579547 25.
+All ten rows: 402776010 raw/search, 0 over, 233350740 common (included in search), 697069665 nodes, 34 witnesses; 120 shards, 360 count checks, 204 modular congruences; min max-side mass 2841. Zero budget-valid witness. No original affine searches rerun. Conditional on author exact search completeness and prior necessary hypotheses, both negative length6 families excluded, no H0 or maximum prime restriction. Length7/8 previously scoped excluded, lengths1–5 not certified by this note. Q12 still 3/7 full split audits, split39 missing 12 rows unchanged, Q13>=12 and !=13, T6 open. No new formal Task, Result acceptance or owner claim.
