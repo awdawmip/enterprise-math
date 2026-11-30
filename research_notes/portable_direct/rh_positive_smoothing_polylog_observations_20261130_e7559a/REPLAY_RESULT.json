@@ -1,0 +1,71 @@
+{
+  "schema": "EM_R13_UNIFIED_REPLAY_V1",
+  "status": "PASS",
+  "verified_predecessors": [
+    {
+      "path_in_previous": "REPORT.md",
+      "sha256": "c39fa339e36bd5ddab6ac73c2164b757fec940eb16f92fe5addf7e9386ba1780"
+    },
+    {
+      "path_in_previous": "SPECTRAL_EXPONENT_AND_EXCEPTION_COUNTS.md",
+      "sha256": "1ba98a6d0bf04605ac0e051608a434bc8e4d4a3990994c2ce544ebb8cdf1b5d3"
+    },
+    {
+      "path_in_previous": "continuous_sign/QUARTER_POWER_SINGLE_KERNEL_GRID.md",
+      "sha256": "f535f246e47c7659307218d077a40af86f7afdadce91c12042adf4677e95a267"
+    },
+    {
+      "path_in_previous": "previous/riemann_single_kernel_bias_convex_fiber_20261130/laplace_deficit/ONE_HARMONIC_TRAPEZOID_AND_RH.md",
+      "sha256": "2679f6515a4c0c2da368d1d3bf42b94b8a620843a17d94971f458d3a83ef321b"
+    },
+    {
+      "path_in_previous": "previous/riemann_single_kernel_bias_convex_fiber_20261130/previous/riemann_harmonic_bridges_sparse_anchors_20261129/previous/riemann_block_means_green_anchor_cost_20261128/previous/riemann_directed_dyadic_integer_return_20261128/previous/riemann_sparse_lengths_canonical_return_20261126/prior/riemann_coherent_tail_interval_spectrum_20261126/prior/riemann_three_thickness_green_macro_20261126/prior/riemann_calibrated_green_sparse_20261126/prior/riemann_signed_green_thickness_phase_20261124/prior/riemann_native_residual_growth_20261124/prior/riemann_matching_isotonic_anchors_20261124/prior/riemann_directed_local_20261124/prior/riemann_cumulative_haar_20261123/dependencies/certify_fast_harmonic_energy.py",
+      "sha256": "d1c3201cfe08d770d3b7de48548b7ab575860c984fa823ce9e9ba42765be1377"
+    }
+  ],
+  "certificates": [
+    {
+      "certificate": "smooth_sampling/positive_quadrature_certificate.json",
+      "status": "BYTE_EXACT",
+      "bytes": 1321203,
+      "sha256": "31ebcfc9660f0a9820e31b2390dd387a5f1bb81acd8268c25a58c54c99b58adb"
+    },
+    {
+      "certificate": "finite_smoothing/finite_smoothing_certificate.json",
+      "status": "BYTE_EXACT",
+      "bytes": 1962839,
+      "sha256": "87d38c90799138bc35758b635d7e3c0e69452e7f956ce7881a2a8d7edb0ab5cd"
+    },
+    {
+      "certificate": "geometric_smoothing/geometric_smoothing_certificate.json",
+      "status": "BYTE_EXACT",
+      "bytes": 6174,
+      "sha256": "0da1ef0826ca15c5c130707d64403ebbd6aa91d99c3107b5e52676eac7f4a9dd"
+    },
+    {
+      "certificate": "finite_return_certificate.json",
+      "status": "BYTE_EXACT",
+      "bytes": 100325,
+      "sha256": "43646699f0ae40b38922ff25fda8506c8d0ca638c1e0b3de1372d249daf0e028"
+    }
+  ],
+  "actual_additional_execution": {
+    "current_generators": 4,
+    "archived_main_programs": 0,
+    "finite_prime_sieve_upper": 311,
+    "finite_prime_logarithms": 64,
+    "new_rational_box_logarithms": 4,
+    "total_atanh_logarithm_calls_including_import_log2": 68,
+    "terms_per_atanh_series": 100,
+    "helper_import_harmonic_prefix_lengths": [
+      256,
+      256
+    ],
+    "helper_import_Bernoulli_max_order": 48,
+    "exponential_calls_in_finite_source_calculation": 0,
+    "zero_queries": 0,
+    "thickness_queries": 0,
+    "large_tail_Gauss_rules_generated": 0
+  },
+  "scope": "Author byte-exact replay, not independent Review or an infinite-window arithmetic proof."
+}

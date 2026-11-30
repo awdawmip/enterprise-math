@@ -1,0 +1,138 @@
+{
+  "schema": "enterprise_math_r13_geometric_smoothing_certificate_v1",
+  "status": "all_exact_checks_passed",
+  "author": "EM-DIRECT-E7559A / TASK_RESEARCH",
+  "scientific_predecessor_source": "11b17f47212ecdbc90b65e8951e4f15ff5c897d8",
+  "input_sha256": "0cd14f25a94b25585b3900ab84cd2582b182e5b6659ef8f10bf9a024d1aba3da",
+  "script_sha256": "f440e7e806a2a402ad2dd24b121d7d03cada0fbf83a0c179653fae0a3062259c",
+  "proof_sha256": "c0fea66ae31332ba206aeccbe6b1abc195d18cb1397fdd43a31b83ff3500710b",
+  "verified_dependencies": [
+    {
+      "path": "research_round11/laplace_deficit/ONE_HARMONIC_TRAPEZOID_AND_RH.md",
+      "sha256": "2679f6515a4c0c2da368d1d3bf42b94b8a620843a17d94971f458d3a83ef321b"
+    },
+    {
+      "path": "research_round12/SPECTRAL_EXPONENT_AND_EXCEPTION_COUNTS.md",
+      "sha256": "1ba98a6d0bf04605ac0e051608a434bc8e4d4a3990994c2ce544ebb8cdf1b5d3"
+    }
+  ],
+  "counts": {
+    "rational_width_lower_bounds": 64,
+    "leibniz_coefficient_inequalities": 2145,
+    "window_parameter_rows": 1024,
+    "legendre_orthogonality_moments": 78,
+    "legendre_squared_norms": 12,
+    "polynomial_branch_compact_grid_crosscheck": 2
+  },
+  "support": {
+    "R4": "25245/16384",
+    "R_infinity_strict_upper": "25245/15872",
+    "simplified_R_infinity_strict_upper": "8/5",
+    "centre_window_source_ratio_strict_upper": "64/5",
+    "safe_matching_source_ratio": 16,
+    "inherited_finite_G_positive_limit_T": "30000000000000000000",
+    "inherited_F_positive_centre_limit": "18750000000000000000/1"
+  },
+  "display_windows": [
+    {
+      "k": 1,
+      "X": "2",
+      "finite_box_count_J": 1,
+      "Gauss_order_m": 2,
+      "composite_segments_q": "128",
+      "outer_observations_N_upper": "256",
+      "weight_precision_M_power_of_2": 14,
+      "quadrature_binary_exponent": -10,
+      "required_binary_exponent_at_most": -4,
+      "source_upper_rational": "128/5",
+      "safe_source_B": "32",
+      "truncation_plus_rounding_L0_units_strict_upper": "14/5"
+    },
+    {
+      "k": 4,
+      "X": "16",
+      "finite_box_count_J": 4,
+      "Gauss_order_m": 3,
+      "composite_segments_q": "512",
+      "outer_observations_N_upper": "1536",
+      "weight_precision_M_power_of_2": 29,
+      "quadrature_binary_exponent": -21,
+      "required_binary_exponent_at_most": -16,
+      "source_upper_rational": "1024/5",
+      "safe_source_B": "256",
+      "truncation_plus_rounding_L0_units_strict_upper": "14/5"
+    },
+    {
+      "k": 16,
+      "X": "65536",
+      "finite_box_count_J": 16,
+      "Gauss_order_m": 6,
+      "composite_segments_q": "32768",
+      "outer_observations_N_upper": "196608",
+      "weight_precision_M_power_of_2": 84,
+      "quadrature_binary_exponent": -78,
+      "required_binary_exponent_at_most": -64,
+      "source_upper_rational": "4194304/5",
+      "safe_source_B": "1048576",
+      "truncation_plus_rounding_L0_units_strict_upper": "14/5"
+    },
+    {
+      "k": 64,
+      "X": "18446744073709551616",
+      "finite_box_count_J": 64,
+      "Gauss_order_m": 12,
+      "composite_segments_q": "134217728",
+      "outer_observations_N_upper": "1610612736",
+      "weight_precision_M_power_of_2": 289,
+      "quadrature_binary_exponent": -300,
+      "required_binary_exponent_at_most": -256,
+      "source_upper_rational": "1180591620717411303424/5",
+      "safe_source_B": "295147905179352825856",
+      "truncation_plus_rounding_L0_units_strict_upper": "14/5"
+    },
+    {
+      "k": 256,
+      "X": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+      "finite_box_count_J": 256,
+      "Gauss_order_m": 23,
+      "composite_segments_q": "562949953421312",
+      "outer_observations_N_upper": "12947848928690176",
+      "weight_precision_M_power_of_2": 1080,
+      "quadrature_binary_exponent": -1081,
+      "required_binary_exponent_at_most": -1024,
+      "source_upper_rational": "7410693711188236507108543040556026102609279018600996098525285376506440296955904/5",
+      "safe_source_B": "1852673427797059126777135760139006525652319754650249024631321344126610074238976",
+      "truncation_plus_rounding_L0_units_strict_upper": "14/5"
+    },
+    {
+      "k": 1024,
+      "X": "179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137216",
+      "finite_box_count_J": 1024,
+      "Gauss_order_m": 46,
+      "composite_segments_q": "39614081257132168796771975168",
+      "outer_observations_N_upper": "1822247737828079764651510857728",
+      "weight_precision_M_power_of_2": 4199,
+      "quadrature_binary_exponent": -4278,
+      "required_binary_exponent_at_most": -4096,
+      "source_upper_rational": "11505236063118821809467553221049758295155052665230762065499525194094891251552061640493342548634082305351687288311769174890162545204122663839542235560926343960177145179191391057683342054479750023644997308933440369205641643669917624414330439074612943178454432683813523087356623740062701843509462805095950344781824/5",
+      "safe_source_B": "2876309015779705452366888305262439573788763166307690516374881298523722812888015410123335637158520576337921822077942293722540636301030665959885558890231585990044286294797847764420835513619937505911249327233360092301410410917479406103582609768653235794613608170953380771839155935015675460877365701273987586195456",
+      "truncation_plus_rounding_L0_units_strict_upper": "14/5"
+    }
+  ],
+  "scope": {
+    "arithmetic": "Python exact int and Fraction only",
+    "performed": [
+      "fixed predecessor hashes",
+      "rational constants and parameter inequalities",
+      "Legendre polynomial orthogonality and norms"
+    ],
+    "not_performed": [
+      "prime or zero table generation",
+      "actual G or F_J source evaluation",
+      "Gauss node and weight numerical generation",
+      "large-window acquisition or timing experiment",
+      "independent Review or formal Result"
+    ],
+    "analytic_proof": "The unbounded claims are proved in the companion paper; finite checks do not infer them."
+  }
+}
