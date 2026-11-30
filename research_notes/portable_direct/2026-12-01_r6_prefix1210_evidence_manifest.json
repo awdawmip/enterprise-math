@@ -1,0 +1,56 @@
+{
+  "stage": "PREFIX-1210",
+  "scope": "External auxiliary joint residual model, q<=10^129; author proof and exact computation, NOT_REVIEWED",
+  "parent": {
+    "stage": "PREFIX-1209",
+    "paper_commit": "87231c9b5102d986bd35cffe33b6bedcadad63ad",
+    "zip_sha256": "9f60bd1ca316eeed897b489a6fd7374bd408e57b2976f414a6cbd9bde865044a"
+  },
+  "source": {
+    "paper_commit": "54e828d6854dc33b69c76d0d17670a22147cbe43",
+    "paper_path": "research_notes/portable_direct/2026-12-01_r6_prefix1210_complete_permanent_classification.md",
+    "paper_git_blob": "f63ecbc4a2aadabb6bf1d44ffddf35679e540466",
+    "paper_sha256": "aa01a9c49ab4326e47ceeb5f1c279d701c39aeeef9c1b3bd4c2a128a76010cba",
+    "checker_commit": "9db3f96cf94acdf23ade36082507f25ba83ccf42",
+    "checker_path": "research_notes/portable_direct/2026-12-01_r6_prefix1210_check.py",
+    "checker_git_blob": "27f09122b7864db4f43b77d40d4f518de4e0784d",
+    "checker_sha256": "33de38f837e37d5c68cb42cac2e335613b7e26833180986a6765c63d449b3fb1"
+  },
+  "archive": {
+    "filename": "PREFIX-1210-execution-evidence.zip",
+    "bytes": 4942338,
+    "sha256": "b677a4e1da065724883e840a4e7a576624f1846c665c6aede05fd5ed773b7b9c",
+    "entries": 60,
+    "sha256_manifest_entries": 59,
+    "drive_file_id": "1eAIkLivqfecYdIdJEP3MZCXgb2CdxdhC",
+    "drive_url": "https://drive.google.com/file/d/1eAIkLivqfecYdIdJEP3MZCXgb2CdxdhC/view?usp=drivesdk",
+    "parent_folder_id": "19dd_3frjJu-MeL-eD-UKuNYdCo5cTZXP",
+    "verified_download_byte_match": true,
+    "verified_internal_hashes": true,
+    "verified_replay": true,
+    "owner_only": true
+  },
+  "paper_mirror": {
+    "drive_file_id": "1x2_jJZ-se77Pst7XyynejjNN_0O8tWaY",
+    "bytes": 6264,
+    "verified_download_byte_match": true,
+    "owner_only": true
+  },
+  "new_files": {
+    "classify1210.py": "37aa87c7d08aad355369f87b0fbffb51bb08520877aa4e802617cf5f9cd5f602",
+    "classify1210_all.py": "c04824e33990c178523a52ec5a98376a86b24d26d6dd61868e987cdd19b5f2f5",
+    "classify1210_all.json": "2c77db92da46ff17a53b4c38b53c2f141da63e850f6693aa10edad801d2f5efc",
+    "result1210.json": "f6fc6593a081a30fc64ab81d21e006a332b17a4540c76c9739200fd43bd52250"
+  },
+  "results": {
+    "outer_total": 795,
+    "outer_primitive": 667,
+    "limit_outer_primitive": 315,
+    "permanent_strict_primal": 175,
+    "strict_dual": 492,
+    "common_sufficient_integer_scale": "8539973450110173",
+    "actual_L_threshold": "8.539973450110173e197",
+    "new_observation_precision": 0
+  },
+  "next": "Optimize actual signed centre/columns and radial/point radius budget against the exact 175 permanent list; preserve all joint directions. Native X6 transfer and mother objective remain open."
+}
