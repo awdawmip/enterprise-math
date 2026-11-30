@@ -1,0 +1,45 @@
+# PREFIX-1206 — Joint radial/point refinement and 10^126 finite clearance
+
+2026-11-30. EM-DIRECT-780BBE / TASK_RESEARCH, existing activity RA-0ABD84561C86E53067DB0322. Parent PREFIX-1205: 71dc4c5e3353e0c82d5a3f8209a9822172493c88. Frozen P000 V5: f42f2906d77f24085c123f3ccfe9667d41caa96d. External auxiliary arithmetic only. Stage46, anchor, analytic density, affine transfer and primitive-relation reduction remain inherited hypotheses. Native X6 bridge, independent review, and B_fix,odd(32) remain open.
+
+## 1. Finite-list coverage and fixed-centre budget
+
+Keep L0=10^182, T=10^8, Q=10^126 and the previous 15 observation rows and 12 shared columns. PREFIX-1205 enumerated 441 integer relations, 367 primitive, in the outer support polygon at T. The standard-library check1206.py reconstructs the 248 signed support constraints, verifies the integral chart and inverse, repeats the complete homogeneous-box enumeration using two elimination orders (the second uses all constraints), and checks equality with the stored 367 triples.
+
+For a shared-column annihilator n, set w_i=|n_i|e_i, D_n=n.v-(n.a)_+/T^2-(n.b)_+/T-sum_i w_i. Keeping centre and shared columns fixed, shrinking a row set S by lambda excludes that candidate along this n iff D_n+(1-lambda)sum_{i in S}w_i>0. The test retains all shared columns in the model; annihilation is only a sufficient separating functional, not a claim that the columns are redundant.
+
+Using the 182 signed shared-column annihilators, all 367 candidates can be excluded in the hypothetical fixed-centre model if the seven old radial rows {3,4,5,6,7,13,14} are multiplied by 1/100. The minimum across candidates of the maximum permitted strict multiplier in this direction family is approximately 0.029243441090258268 (bottleneck zero-based row 364 in the sorted parent list). Exhaustively checking subsets of those seven rows at 1/100 found no successful subset of size <=5 and precisely one six-row set {4,5,6,7,13,14}. This minimality is only for that family and hypothetical model; it is not a proof of actual analytic refinement or global minimality. The fixed-centre model also did not certify any of the 367 candidates by shrinking only the two point rows or only the six previously refined rows, even to zero. Failure of a direction family is not a primal witness.
+
+## 2. Actual radial reconstruction and a counterexample to the naive budget transfer
+
+Reuse frozen recurrence1168, the R=169/100 radial window, Frobenius N=600, integration grid 10^500, coefficient and representation grid 10^208. Compute six targeted radial moments, including both coupled channels 1 and 2, by the inherited GMP integer recurrence at raw-moment grid 10^205 (old 10^199). The exact integer raw truncations agree with the inherited raw values after division by 10^6. Reuse the same recurrence tail proof and directed interval integration, including channel-dependent constants and polynomial contributions. The tail bound printed is approximately 1.77948518794e-226 for tails*R^3. New radii equal 2919/10^208=2.919e-205. The original radii of these rows were 2.919e-199.
+
+For every updated row check exact nesting |m'_i-m_i|+sum_j|C'_{ij}-C_{ij}|+e'_i <= e_i; actual ratios for rows 4,5,6,7,13,14 are approximately 0.0720143210, 0.2074404659, 0.0959064731, 0.00245110038, 0.0850098842, 0.0617849329. The unchanged rows retain their exact centres, shared columns and radii. In this actual new model 173/367 candidates are strictly excluded by the tested 612 signed directions, leaving 194 unseparated. Thus the fixed-centre budget cannot be treated as an actual transfer theorem: moving the centres and joint columns matters even if independent error radii decrease by six orders.
+
+For the smallest remaining candidate qstar (exact integer in PREFIX-1205), a full 27-coordinate rational witness at zero finite-scale payment has slack 1-||z||_infty approximately 0.699346696673; 7 of the first 12 residual candidates have verified full primal witnesses and the other 5 have exact dual separation certificates at zero payment. This establishes actual persistence of qstar under the six-row refinement. It does not classify the other 182 remaining candidates.
+
+Reconstruct the seventh previously unrefined radial row (row 3, k=10400, channel 0) with the same grids. Its nesting payment ratio is approximately 0.105586006852, its radius is also 2.919e-205. All 13 radial rows now have this radius. Still 173 excluded and 194 unseparated by the tested family; qstar remains exactly feasible with the same displayed slack. Thus the additional old radial row alone is insufficient. No previously refined radial moment was recomputed in these two targeted batches.
+
+## 3. Actual point reconstruction and final clearance
+
+Reuse the certified PREFIX-1200 rational reference point, its affine transfer bounds and the PREFIX-1201 recurrence and polynomial mapping. Raise only the point representation grid from 10^180 to 10^190; retain N=600 and directed integer Horner grid 10^350. The derivative tails and the affine transfer bounds fit the new precision; the two point payments are 14/10^190 = 1.4e-189, versus the former 1.4e-179. All 12 shared columns are recomputed jointly on the two changed rows; all radial rows are unchanged. Exact point-row nesting ratios against grid1206b are approximately 0.350299579529 and 0.436582512971. The full final model grid1206c nests rowwise in grid1204, directly verified by check1206.py.
+
+For a signed normal n and primitive triple (q,p,h), set v=A(p/q-r)+B(h/q-u)-m'. The full feasibility condition v=U'z+alpha*a+beta*b, ||z||_infty<=1, 0<=alpha<=t^-2, 0<=beta<=t^-1 implies
+
+    n.v <= sum_j |n.U'_j| + (n.a)_+/T^2 + (n.b)_+/T  for all t>=T.
+
+Each of the complete 367 primitive parent candidates violates this inequality strictly for at least one of the tested normals. The 612 signed directions include the updated and inherited shared-column annihilators and the inherited support list; no new LLL or numerical solver is used in the final verifier. Exact rational comparisons give minimum certified lhs/rhs > 4, displayed approximately 4.073464146110427. All 367 are excluded. The nested model inherits the full old integer coverage; monotonic scale payments then prove, under the inherited hypotheses,
+
+    L >= 10^190  ==>  b-a >= q > 10^126.
+
+This supersedes the previous conditional numerical bound q>=qstar~1.380157375951447e125 at L>=1.08793094e190, increasing the bound by more than 7.24 times and reducing the minimum applicable scale. It is a finite auxiliary certificate, not an unconditional mother-theorem proof.
+
+## 4. Reproduction and scope
+
+Unpack PREFIX-1205-execution-evidence.zip (SHA256 f4d59170f0178db23bb4998c09de5affd0fff2343f449624d5a32c82912139c7). Frozen inputs and the parent complete candidate list are retained. Additional recurrence, anchor, transfer and helper data are extracted from the previous evidence archives and included directly in the new evidence package. Compile moment1206.cpp and moment1206b.cpp using g++ -O3 -lgmpxx -lgmp; write their standard output to moment1206.txt and moment1206b.txt. Run refine1206.py then refine1206b.py, then point1206.py; finally run python check1206.py. This final verifier is standard-library only. It checks nesting and repeats full integer coverage and signed separation; independent analytic validity remains inherited. Exploratory budget1206.py and diagnose1206*.py are retained separately; scipy proposes primal/dual candidates but exact fractions verify the equations and inequalities. sensitivity1206.py was stopped by process resource limits after the first scale; its partial log is not used in the proof.
+
+Final grid SHA256 c63422c4610b6431982af09778e99ed4d401483adf390fef7aff590ae1c1d21f; final strict certificate JSON SHA256 582348db84db29ee4640ac76b99e9a64cae129e776c16769d2522e459afd6401. Final verifier SHA256 7d61d6df78e5d5a833fca7ec3eeff1547452c7b8c2ce874983661e91ca10109b; Git blob 05a15aad1271eb0511e46e4d62f6bbd655ba1eb5; published at 9bfdc6cee07687571db262a1f923324826407680. Reconstruction code published and read back: moment bb47ecca8a0cb35f72f4e2c0533c16cdd03448f7; seventh moment d2fc6edf3dbdb2bbb0f7dcf91ddee0a08118f78d; refine a2ca99a862fccece42bba1e0826fc20102da2c8c; refine_b fe2600ad2e534afc87989d0b1a3932dacd0062ee; point 4bfdb793071468c6ada0823935fc902a3481ac44. All six published code blobs match executed local bytes.
+
+Owner check r6-20261130-2051-owner-read SUCCEEDED, snapshot INV-9d9f2bdf621e2e32b471ec5ed2a2ae0d at 2026-11-30T12:53:07.223099Z, Source f2ebf3671b92847d16efe390864e7387b4ce3eb3, 552 tasks, LEASED filter empty; source and event pages revalidated at completion. Own original managed registration recovered. No new claim or shared task-state mutation.
+
+Next: use grid1206c as new frozen auxiliary frontier, build full support outer enumeration at Q=10^127 or 10^128 with scale sweep, identify permanent fibers before further analytic refinement. Refine the actual observation centre and columns as needed, not merely a hypothetical fixed-centre radius. Preserve the unresolved inherited bridges and native X6 transfer. NOT_REVIEWED.
