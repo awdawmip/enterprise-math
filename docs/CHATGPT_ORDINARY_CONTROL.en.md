@@ -92,7 +92,7 @@ Check status and reuse an existing session in this conversation. For a genuinely
 
 Optional `task_id` binds a known task. Declare actual prior contribution IDs; an empty example is not permission to omit existing contributions. Driver uses role/mode RESEARCH_DRIVER; role and mode cannot be mixed. Only one unclosed service session per conversation. Real session IDs/keys, role IDs, claims, ERs, publication/taskbook pins and generation are server-derived. Keys remain private on the server. Chats pass their successful prerequisite request IDs, never session_key, manual pins or fabricated identities.
 
-Normal chain: dispatch → session_start → prepare → claim (returned run is already open; legacy claim-only receipts use open) → artifact_upload → publish_checkpoint → freeze. Wait for each prerequisite SUCCEEDED and inspect its exact scope; session/prepare is not a winning claim.
+Reuse this lane’s valid registered session. Scheduled science first obtains a mother-problem slot under [equal shares](MOTHER_PROBLEM_EQUAL_SHARE.md); a saved unfinished frontier does not confer another slot. Reconcile original unknown requests and safely persist genuinely in-flight work first. Within the allocated mother, use exact task/continuation → prepare_exact or typed continuation → claim/open, consuming the original successful receipts. Advertised GitHub Chat worker_pull(task_id=selected_task) may obtain a packet and continue from it; it recovers own runs first, so a lawful persistence/release boundary is required before switching. Sites retains its existing native identity and exact route. A budget ticket, registration or prepare is not a CLAIM. Existing GitHub evidence may still use freeze_github when an actual formal Result is needed.
 
 | Operation | Required payload | Notes |
 |---|---|---|
@@ -184,7 +184,7 @@ Released predecessor claims use exact continuation and `continuation_prepare`; o
 
 ## 0.6.5: restore work after context loss
 
-Scheduled conversations follow the [autonomous research execution protocol](AUTONOMOUS_RESEARCH_OPERATIONS.en.md): restore existing work before claiming new tasks.
+Scheduled conversations follow the [autonomous research execution protocol](AUTONOMOUS_RESEARCH_OPERATIONS.en.md) and [equal mother-problem shares](MOTHER_PROBLEM_EQUAL_SHARE.md): reconcile unknown effects and safely preserve started work first, then allocate each new scientific slot. An unfinished own frontier cannot confer indefinite continuation. The same real logical conversation preserves its ID across compaction; a new conversation uses its own identity and Source continuation.
 
 Use `recovery_status` with payload `{}` before fresh dispatch. No session registration is required for this read-only operation. It lists only the authenticated subject's pending requests, unopened own claims, current local run pointers and complete unpublished upload pointers, with a concrete `next_action`. It submits no native request, refreshes no claim, observes no chat liveness and grants no current Source authority. Discover it through `status.recovery_hint`.
 

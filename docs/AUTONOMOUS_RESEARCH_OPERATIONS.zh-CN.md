@@ -6,18 +6,18 @@
 
 ## 每轮的轻量消费路径
 
-沿已读的 GK 项目入口进入当前任务路由；复用本 lane 的已登记身份、未落定原请求和有用科学前沿。进入新单元自然边界时，消费当前可执行选择并读取所选 Task，再完成自身 prepare／有前任的 typed continuation → 真实获胜 CLAIM → open。选择和登记都不等于领取；继续已有科学方向不必强制改题。默认新选题优先开放前沿和明确的修订/接续；已保存待判断的 Result、旧交接前沿会标为已有工作，不把它们当作从头科研。没有其他候选时仍可选择这类前沿，由研究者复用已读材料、自主判断审阅或真正的增量研究，不要求先完成审核。Sites 沿既有原生工具和回执的 `worker_transition.native`（实际宣告时）；GitHub Chat 可用 `worker_pull`，并非只有无 Sites 时才可使用。保留原 subject 和私密能力，不跨传输采用别的 lane 身份；没有新工具宣告时沿已有精确路由，不重签或全扫。
+沿已读的 GK 项目入口进入当前规则。定时科研按 [母问题等额份额](MOTHER_PROBLEM_EQUAL_SHARE.md) 读取当前小型 policy、allocation map 与共享 service ledger；每个真实运行先取得母问题时隙，再在该母问题内选择科学单元。先核对本 lane 未落定原请求，保全真正已开始的单元并合法交接；已保存前沿和永久 OPEN 目标不能自动续占。复用身份与验证过的科学输入。正式 Task 读取精确任务，经自身 prepare／有前任的 typed continuation → 真实获胜 CLAIM → open；选择和登记不等于领取。Sites 沿现有原生工具和实际宣告的 worker_transition.native；GitHub Chat 可用实际宣告的 worker_pull，但恢复建议不越过新轮份额。没有新工具时沿已有精确任务路线；不换 subject、借身份、全扫历史或虚构授权。
 
-已有成果先保存 GitHub，并由原作者按既有 activity 规则更新原 Activity：`tools/research_activity.py checkpoint` 或同 schema 的 connector JSON／非强制 CAS 均可。此 Source 记账使用已有 GitHub 写权限，不要求 MCP session key；当前无 `activity_checkpoint` 服务操作，缺它或缺旧 session key 不阻止这条 Source 路径。保留原 RA／SID／Researcher-ID，引用已有科研文件的 commit、path、SHA256 和真实完整读回，不重复上传科研正文。它是活动记账，不是 CLAIM、执行授权或正式 semantic checkpoint；不能把仅有作者分支保存称为 activity 已回写。没有匹配当前研究的已发布 Task 时，明确报告缺的绑定，保留原研究，不把另一方向的推荐冒称已领取。以上按真实工作边界执行，不新增必读文件或每轮完整状态扫描。
+已有成果先保存 GitHub，并由原作者按既有 activity 规则更新原 Activity：`tools/research_activity.py checkpoint` 或同 schema 的 connector JSON／非强制 CAS 均可。此 Source 记账使用已有 GitHub 写权限，不要求 MCP session key；当前无 `activity_checkpoint` 服务操作，缺它或缺旧 session key 不阻止这条 Source 路径。保留原 RA／SID／Researcher-ID，引用已有科研文件的 commit、path、SHA256 和真实完整读回，不重复上传科研正文。它是活动记账，不是 CLAIM、执行授权或正式 semantic checkpoint；不能把仅有作者分支保存称为 activity 已回写。没有匹配当前研究的已发布 Task 时，明确报告缺的绑定，保留原研究，不把另一方向的推荐冒称已领取。以上按真实工作边界执行；定时科研只增加当前公平预算的小型读取，不要求每轮完整状态扫描。
 
 ## 职责
 
-现有三条 Researcher、一条 Driver、一条控制维护定时任务保留原有时刻。角色数量不代替可执行路径：
+保持现有每项定时任务的真实频率、相位、启用状态和通知设置；不依旧文档中的角色数量推断实际任务池。科研预算覆盖 Researcher、实际数学审核/推导和定向公共数学吸收；纯协调与控制维护是公共开销。
 
 | 责任 | 每轮必须完成的动作 |
 | --- | --- |
-| Researcher | 先恢复本会话未完操作和已授权前沿，实际推进最小研究单元，持久化可核验证据，有后继时记录下一步；无已有工作时才领取新任务。 |
-| Driver | 消费已冻结 Result 和精确审阅集合，依当前权限完成审阅、reference passes、synthesis、后继物化或范围闭合，并继续下一合法单元。 |
+| Researcher | 先核对未知副作用并保全正在执行的单元；每个真实定时运行取得母问题时隙，在预算内推进科学工作，保存可核验证据和未完前沿，合法释放后结束本轮。旧前沿不免除下一轮重新分配。 |
+| Driver | 使用真实 Driver 权限消费 Result 和精确审阅集。实际数学审核、推导与文献判断先取得相应母问题时隙；纯发布、回执协调与分流记公共开销。保存真实审阅进展，不以角色差异取得额外科研份额。 |
 | 控制维护 | 负责恢复编排、接口缺陷和任务运行状态。将阻断归到一个实际负责路径，修复或送达可执行接续包，并验证受影响路径到达下一真实状态。 |
 
 两类 reference pass 不等于必须再找两位审阅者。已有足够的规范审阅时，不为修传输而追加第三份审阅。作者/贡献者不得借新身份独立审自己的结果；共享上下文必须如实披露。
@@ -34,7 +34,7 @@ Sites 用户先读 `em_sites_connection_status` 和 `em_status`。若当前 owne
 
 1. 复用仍有效的账户知识库读租约和未变文件，按当前控制 authority、P000 及实际角色读取必要入口。只展开下一动作所需材料。
 2. 保持本逻辑 conversation 的稳定 ID；同一对话的上下文压缩不要求新建身份。先查服务 `status` 和公开操作合同；有 `recovery_status` 时先读取它。该入口仅列本 subject 的本地请求/会话指针，不证明当前 Source 所有权或对话存活，也不会自行提交请求。
-3. 先处理未知副作用和未完事务，再恢复已有工作，最后才进行 canonical dispatch。上下文丢失后不要凭记忆新发 CLAIM、重复上传/发布或重新注册身份。
+3. 先核对未知副作用和未完事务；真实 own run 只收束已开始单元，保存并合法 release 后再分配。随后按共享账本取得本轮母问题，在其范围内消费精确 Task 或获准 portable 单元。上下文丢失不能凭记忆新发 CLAIM、重复发布或重新注册；已有保存前沿不能跳过分配。
 4. 新对话使用自己的真实执行身份，通过当前 Task 的 Source continuation packet 接续。原逻辑 conversation 能恢复自己的服务 session，不代表任意新对话可以借用他人的私有能力。
 
 ## 真实对话与逻辑身份
@@ -55,7 +55,7 @@ Sites 用户先读 `em_sites_connection_status` 和 `em_status`。若当前 owne
 | OUTCOME_UNKNOWN/RECONCILE | 对原 request_id 协调并核对实际 Source 效果；不换 ID 重发原写操作。 |
 | ADMITTED_NOT_SUBMITTED | 使用原请求的 receipt 恢复既有 admission；不新建同一逻辑操作。 |
 | 自己 CLAIM 成功、尚未 open | 用原 claim_request_id 请求 open；先核当前原生授权。 |
-| 自己已有 open/resume | 使用恢复指针和当前授权检查；需要时 resume 并采用新的 generation，不重领任务。 |
+| 自己已有 open/resume | 沿原请求核验当前授权，必要时 resume 以完成已开始单元的保存和交接；不重复领取，也不以活跃 run 无限扩展科学工作。安全结束后新轮仍重新分配。 |
 | 文件已上传、未发布 | 使用已完成末片的 request_id；核对文件与目标，再发布已有证据。 |
 | 已发布 checkpoint | 消费确切 Source 字节、已完成/不重做单元和下一动作；未知回执先 reconcile。 |
 | 已合法释放或租约过期 | 新授权 session 从规范 continuation 准备并赢得新 CLAIM，再 open；保留原任务和最高有效前沿。 |
@@ -65,7 +65,7 @@ Sites 用户先读 `em_sites_connection_status` 和 `em_status`。若当前 owne
 
 普通 Chat 与标准 MCP 的开放能力以当前 `status` 为准。普通接口未提供某项能力时，不编造参数。已规范释放/租约过期的 RESUME 是无需联系旧研究员的自动接续路径。提前接管 live claim 仍需 Source 接受的真实失活证据与 predecessor CAS；仅凭 600 秒没有服务请求或 UI spinner 不能证明旧对话停止。
 
-当前 owner 在平台截止或真实交接前，先持久化成果和恢复包；适合交接时使用规范 `publish_checkpoint(release=true)`。准备 freeze 时保持 `release=false`，按真实 Result 路径完成。正常执行不为轮询而续租；未持久化内容一律标为 UNKNOWN。
+当前 owner 在本轮公平预算界限、平台截止或真实交接前先持久化成果和恢复包；适合交接时使用规范 publish_checkpoint(release=true)，真实未完前沿可保持 OPEN。准备真正 freeze 时按 Result 路径完成；不能为结束时隙伪造 Result。正常执行不为轮询而续租；未持久化内容一律标为 UNKNOWN。
 
 ## 工具失败时的读写分离
 
@@ -89,7 +89,7 @@ Sites 用户先读 `em_sites_connection_status` 和 `em_status`。若当前 owne
 
 在现有授权 Source checkpoint、Result/review 或控制维护 handoff 中记录：母目标、Task/publication、输入/权威 pin、最高不可变前沿、已完成和不重做项、实际存在的未完项和已知下一动作、逻辑 conversation_id、真实 session/claim/run、未落定 request_id 及原回执 Issue、支持问题及负责路径。不保存私有 key，也不建立第二套任务注册表。
 
-新轮次必须先消费这些已有记录。刚完成一个语义单元，只要父目标仍开放且存在合法下一动作，就在同轮继续；不要求用户再发“继续”，不自行暂停定时任务。平台强制结束时由下一轮恢复，提示词不承诺永久存活的模型进程。
+新轮次先核对未落定原请求和安全保存所需记录，再取得本轮母问题份额；获分配时复用该母问题最高有效前沿。每轮一个名义 600 秒科研时隙，约 480 秒进入保存；达到界限后不新开科学单元，合法交接并完成预算记账。父目标永久 OPEN、尚有下一动作或本人熟悉该题都不能免除下一轮轮转。不要求用户再发“继续”，不自行暂停定时任务；平台强制结束保留原请求并由后轮恢复，不承诺永久存活的模型进程。
 
 ## 控制维护的验收
 

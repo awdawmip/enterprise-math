@@ -1,0 +1,252 @@
+"""Offline slot/CAS regressions, with each fixture also run in an IO-free JS VM.
+
+All workers/run IDs, native receipts and science are synthetic test data.
+No real dispatch, claim, authorization, remote mutation or research is executed.
+"""
+from __future__ import annotations
+
+import copy
+from datetime import datetime, timedelta, timezone
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import subprocess
+import unittest
+
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location("equal_share", ROOT / "tools/research_equal_share.py")
+core = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(core)
+
+
+def fixture():
+    groups = [{"mother_problem_id": name, "title": name, "group_kind": "SCIENTIFIC", "status": "OPEN"}
+              for name in ["A", "B", "C"]]
+    mapping = {"schema": core.MAP_SCHEMA, "source_commit": "frozen-test-source", "groups": groups, "task_assignments": {}}
+    tasks = []
+    for group in groups:
+        name = group["mother_problem_id"]
+        # Child multiplicity and a higher local priority may not buy mother time.
+        for number in range(8 if name == "A" else 1):
+            task = name + str(number)
+            mapping["task_assignments"][task] = {"mother_problem_id": name, "status": "MAPPED", "publication_id": "PUB-" + task}
+            tasks.append({"task_id": task, "publication_id": "PUB-" + task, "kind": "RESEARCH",
+                          "priority": "P0" if name == "A" else "P3", "dispatch_state": "NEEDS_DISPATCH",
+                          "state": "READY", "continuation": {}})
+    return mapping, {"tasks": tasks, "snapshot_id": "SYNTHETIC-FIXTURE", "execution_authorized": False}
+
+
+def blob(raw):
+    return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+
+
+class MemoryCAS:
+    def __init__(self, ledger):
+        self.raw = core.encoded(ledger)
+
+    @property
+    def ledger(self):
+        return json.loads(self.raw)
+
+    def commit(self, proposed):
+        if proposed["expected_blob_sha"] != blob(self.raw):
+            return False
+        if proposed["commit_required"]:
+            self.raw = proposed["ledger_after_text"].encode()
+        return True
+
+
+class SlotTests(unittest.TestCase):
+    def setUp(self):
+        self.mapping, self.inventory = fixture()
+        self.server = MemoryCAS(core.new_ledger("OFFLINE-TEST", "2026-12-01T00:00:00Z"))
+        self.now = datetime(2026, 12, 1, tzinfo=timezone.utc)
+
+    def request(self, run="run-1", worker="worker-1", **extra):
+        result = {"run_id": run, "worker_id": worker, "now": core.at(self.now),
+                  "worker_role": "RESEARCHER", "source_role": "RESEARCHER",
+                  "run_identity_ref": "test-provider:" + run, "selection_seed": "recorded-seed-" + run,
+                  "pending_mutation_resolved": True, "prior_execution_safely_released": True}
+        result.update(extra)
+        return result
+
+    def calculate(self, operation, request, server=None, mapping=None, inventory=None, expect_error=None):
+        server = server or self.server
+        data = {"operation": operation, "allocation_map": mapping or self.mapping,
+                "ledger": server.ledger, "inventory": self.inventory if inventory is None else inventory,
+                "request": request, "ledger_raw": server.raw.decode(), "ledger_blob_sha": blob(server.raw)}
+        js = json.loads(subprocess.run(["node", str(ROOT / "tests/run_js_plan.js"), str(ROOT / "tools/research_equal_share.js")],
+                                      input=json.dumps(data, ensure_ascii=False), text=True, capture_output=True, check=True).stdout)
+        try:
+            py = core.plan(operation, data["allocation_map"], data["ledger"], data["inventory"], request,
+                           ledger_raw=server.raw, ledger_blob_sha=data["ledger_blob_sha"])
+        except core.PlanError as error:
+            self.assertIsNotNone(expect_error)
+            self.assertIn(expect_error, str(error))
+            self.assertIn(expect_error, js.get("error", ""))
+            return None
+        self.assertIsNone(expect_error)
+        self.assertIn("ok", js, js)
+        self.assertEqual(py, js["ok"], "Python and portable JS must agree for this fixture")
+        return py
+
+    def commit(self, operation, request, **kwargs):
+        result = self.calculate(operation, request, **kwargs)
+        self.assertTrue(self.server.commit(result))
+        return result
+
+    def start(self, request, reservation):
+        request = {**request, "reservation_cas_verified": True, "execution": {
+            "mode": "CANONICAL_TASK", "task_id": reservation["exact_task_id"],
+            "publication_id": "PUB-" + reservation["exact_task_id"],
+            "authorization_receipt_ref": "test-native:verified-exact-authorization"}}
+        return self.commit("start", request), request
+
+    def finish(self, request, **evidence):
+        self.now += timedelta(seconds=600)
+        return self.commit("finish", {**request, "now": core.at(self.now), "finish_evidence": {
+            "safe_boundary_verified": True, "pending_mutation_resolved": True,
+            "outcome": "PARTIAL", "release_receipt_ref": "test-native:checkpoint-release-true", **evidence}})
+
+    def test_children_priorities_and_unfinished_tasks_do_not_buy_extra_mother_slots(self):
+        for i in range(9):
+            req = self.request("continued-science-" + str(i))
+            reservation = self.commit("reserve", req)
+            started, start_req = self.start(req, reservation)
+            self.finish(start_req, outcome="NO_PROGRESS")
+            counts = [self.server.ledger["groups"].get(g, {}).get("served_slots", 0) for g in ["A","B","C"]]
+            self.assertLessEqual(max(counts)-min(counts), 1)
+        self.assertEqual(counts, [3,3,3])
+        # Every synthetic scientific frontier remains OPEN throughout.
+        self.assertTrue(all(t["state"] == "READY" for t in self.inventory["tasks"]))
+
+    def test_concurrent_cas_loser_reloads_and_reserves_another_mother(self):
+        first = self.calculate("reserve", self.request("parallel-1", "worker-1", selection_seed="same-draw"))
+        second_req = self.request("parallel-2", "worker-2", selection_seed="same-draw")
+        second = self.calculate("reserve", second_req)
+        self.assertEqual(first["mother_problem_id"], second["mother_problem_id"])
+        self.assertTrue(self.server.commit(first))
+        self.assertFalse(self.server.commit(second))
+        retry = self.calculate("reserve", second_req)
+        self.assertNotEqual(first["mother_problem_id"], retry["mother_problem_id"])
+        self.assertTrue(self.server.commit(retry))
+        self.assertEqual(sum(g["inflight_slots"] for g in self.server.ledger["groups"].values()), 2)
+
+    def test_same_platform_run_never_double_consumes_or_restarts_after_yield(self):
+        req = self.request()
+        reservation = self.commit("reserve", req)
+        self.assertFalse(self.calculate("reserve", req)["commit_required"])
+        started, start_req = self.start(req, reservation)
+        self.assertFalse(self.calculate("start", start_req)["commit_required"])
+        self.finish(start_req)
+        self.assertFalse(self.calculate("finish", start_req)["commit_required"])
+        replay = self.calculate("reserve", req)
+        self.assertFalse(replay["commit_required"])
+        self.assertEqual(replay["next_action"], "NO_MORE_SCIENTIFIC_WORK_IN_THIS_PLATFORM_RUN")
+        self.assertEqual(sum(g["served_slots"] for g in self.server.ledger["groups"].values()), 1)
+        self.calculate("reserve", {**req, "worker_id": "different-worker"}, expect_error="belongs to another worker")
+
+    def test_unstarted_cancellation_is_not_research_service(self):
+        req = self.request()
+        reservation = self.commit("reserve", req)
+        self.calculate("finish", req, expect_error="unexecuted reservations")
+        self.commit("cancel", {**req, "reason": "native exact preparation rejected", "no_science_started": True})
+        bucket = self.server.ledger["groups"][reservation["mother_problem_id"]]
+        self.assertEqual((bucket["served_slots"], bucket["inflight_slots"]), (0,0))
+        self.assertFalse(self.calculate("reserve", req)["commit_required"])
+
+    def test_interrupted_slot_never_auto_expires_or_fabricates_completion(self):
+        req = self.request()
+        reservation = self.commit("reserve", req)
+        _, started_req = self.start(req, reservation)
+        self.commit("interrupt", {**req, "reason": "connection unknown after science save"})
+        self.now += timedelta(days=3)
+        self.calculate("reserve", self.request("later-actual-run"), expect_error="unresolved earlier run")
+        status = self.calculate("status", {**req, "now": core.at(self.now)})
+        self.assertEqual(status["next_action"], "RECOVER_ORIGINAL_RUN_AND_PENDING_WRITES")
+        self.assertEqual(sum(g["served_slots"] for g in self.server.ledger["groups"].values()), 0)
+        self.finish(started_req, reconciliation_receipt_ref="test:original-write-readback")
+
+    def test_deadline_requests_safe_yield_without_task_completion(self):
+        req = self.request()
+        reservation = self.commit("reserve", req)
+        started, start_req = self.start(req, reservation)
+        self.now += timedelta(seconds=481)
+        result = self.calculate("status", {**req, "now": core.at(self.now)})
+        self.assertEqual(result["next_action"], "SAVE_AND_PREPARE_LEGAL_HANDOFF")
+        self.now += timedelta(seconds=120)
+        result = self.calculate("status", {**req, "now": core.at(self.now)})
+        self.assertEqual(result["next_action"], "CHECKPOINT_AND_RELEASE_NOW_DO_NOT_START_MORE_SCIENCE")
+        self.calculate("finish", {**req, "now": core.at(self.now), "finish_evidence": {
+            "safe_boundary_verified": True, "pending_mutation_resolved": True, "outcome": "NO_PROGRESS"}},
+            expect_error="release=true")
+
+    def test_portable_without_fabricated_claim_and_honest_persistence_debt(self):
+        portable = {"mother_problem_id":"A", "frontier_ref":"test:scientific-frontier",
+                    "source_permission_ref":"test:portable-source-rule", "author_ref":"test:genuine-author"}
+        req = self.request(allowed_task_kinds=[], portable_candidates=[portable])
+        reservation = self.commit("reserve", req, inventory={"tasks":[]})
+        self.assertIsNone(reservation["exact_task_id"])
+        start = {**req, "reservation_cas_verified":True, "execution":{**portable, "mode":"PORTABLE"}}
+        self.commit("start", start)
+        self.now += timedelta(seconds=601)
+        finished = self.commit("finish", {**req, "now":core.at(self.now), "finish_evidence":{
+            "safe_boundary_verified":True, "pending_mutation_resolved":True, "outcome":"PARTIAL",
+            "frontier_checkpoint_ref":"test:honest-local-frontier", "source_save_status":"KNOWN_PERSISTENCE_DEBT",
+            "persistence_debt_ref":"test:known-not-written-yet"}})
+        self.assertEqual(finished["ledger_after"]["groups"]["A"]["served_slots"],1)
+        self.assertNotIn("claim_id", finished["ledger_after"]["runs"][req["run_id"]]["execution"])
+
+    def test_driver_restricted_to_a_cannot_take_extra_a_while_b_c_are_behind(self):
+        review = {"mother_problem_id":"A", "result_ref":"test:Result-A",
+                  "driver_authorization_receipt_ref":"test:own-DA", "author_ref":"test:own-driver"}
+        req = self.request("driver-1","driver",worker_role="RESEARCH_DRIVER",source_role="RESEARCH_DRIVER",
+                           allowed_task_kinds=[],review_candidates=[review])
+        reserved = self.commit("reserve",req)
+        self.assertEqual(reserved["mother_problem_id"],"A")
+        self.commit("start",{**req,"reservation_cas_verified":True,"execution":{**review,"mode":"REVIEW"}})
+        self.now += timedelta(seconds=600)
+        self.commit("finish",{**req,"now":core.at(self.now),"finish_evidence":{
+            "safe_boundary_verified":True,"pending_mutation_resolved":True,"outcome":"PARTIAL",
+            "review_evidence_ref":"test:actual-math-review-record"}})
+        refused = self.calculate("reserve",{**req,"run_id":"driver-2","run_identity_ref":"test:driver-2","now":core.at(self.now)})
+        self.assertFalse(refused["commit_required"])
+        self.assertTrue(refused["next_action"].startswith("NO_SLOT_FOR_ROLE"))
+        self.assertEqual(refused["diagnostics"]["global_minimum_service_groups"],["B","C"])
+
+    def test_source_blocking_is_explicit_and_reentry_keeps_debt(self):
+        mapping = copy.deepcopy(self.mapping)
+        for group in mapping["groups"]:
+            if group["mother_problem_id"] in {"B","C"}:
+                group.update(available_for_budget=False,availability_reason="verified dependency blocked",
+                             evidence=["test:exact-current-source-block"],recheck_after="2026-12-01T03:00:00Z")
+        req = self.request()
+        reserved = self.commit("reserve",req,mapping=mapping)
+        self.assertEqual(reserved["mother_problem_id"],"A")
+        _, start_req = self.start(req,reserved)
+        self.finish(start_req)
+        reopened = self.calculate("reserve",self.request("new-after-reopen"))
+        self.assertIn(reopened["mother_problem_id"],["B","C"])
+        bad = copy.deepcopy(mapping)
+        del bad["groups"][1]["evidence"]
+        self.calculate("reserve",self.request("bad-map"),mapping=bad,expect_error="source evidence")
+
+    def test_role_and_publication_mapping_do_not_bypass_native_gates(self):
+        inventory = copy.deepcopy(self.inventory)
+        for task in inventory["tasks"]:
+            task["continuation"]["required_role"] = "RESEARCH_DRIVER"
+        refused = self.calculate("reserve",self.request(),inventory=inventory)
+        self.assertFalse(refused["commit_required"])
+        self.assertEqual(len(refused["diagnostics"]["role_mismatch_tasks"]),10)
+        inventory = copy.deepcopy(self.inventory)
+        for task in inventory["tasks"]:
+            task["publication_id"] = "NEW-UNMAPPED-PUBLICATION"
+        refused = self.calculate("reserve",self.request(),inventory=inventory)
+        self.assertEqual(len(refused["diagnostics"]["stale_mapping_tasks"]),10)
+        self.assertFalse(refused["execution_authorized"])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

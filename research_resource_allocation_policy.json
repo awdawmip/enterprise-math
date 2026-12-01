@@ -1,0 +1,95 @@
+{
+  "schema": "ENTERPRISE_MATH_EQUAL_MOTHER_RESOURCE_ALLOCATION_V1",
+  "directive_id": "EM-EQUAL-MOTHER-RESOURCE-20261201",
+  "status": "ACTIVE_USER_DIRECTIVE",
+  "effective_date": "2026-12-01",
+  "timezone": "Asia/Hong_Kong",
+  "authority": "EXPLICIT_CURRENT_USER_INSTRUCTION",
+  "source_user_text": "每一个问题都会永久性开放的，不会说是有终结的时候的。如何合理地分配资源需要重新考虑。平均分配，要求每一个母问题都得到同样的算力支持。",
+  "scope": "Existing scheduled Enterprise Math scientific work, including permitted portable research, mathematical review and targeted public-mathematics intake",
+  "principle": "Each distinct scientific mother problem receives one equal resource account; open-endedness and child-task count confer no additional share.",
+  "allocation": {
+    "account_unit": "EXPLICIT_SCIENTIFIC_MOTHER_PROBLEM",
+    "account_map": "research_controls/mother_problem_allocation_map.json",
+    "global_equal_weight": 1,
+    "eligible_population": "All Source-mapped OPEN SCIENTIFIC mothers with available_for_budget=true. A worker's role or private candidate subset never changes the global denominator.",
+    "selection": "Choose from globally least-served accounts including outstanding reservations; intersect with this worker's genuinely authorized candidates; seeded random tie-break; no extra share for a role-limited worker's over-served old topic.",
+    "within_mother": "Choose a lawful bounded task or portable/review/literature unit using preserved scientific frontier, existing within-mother priority and waiting information; the child does not acquire a new mother-level share.",
+    "parent_open_requires_continued_same_worker": false,
+    "mother_completion_required_before_rotation": false,
+    "subtask_creation_increases_share": false,
+    "same_mother_across_workers_shares_budget": true,
+    "single_worker_private_pool_is_global_fairness": false,
+    "no_eligible_minimum_for_worker": "Return a truthful unserved reason; broaden only within actual role/scope or do public coordination, never silently return to an over-served mother.",
+    "temporarily_unavailable": "Keep the mother, counts and recovery obligation in the shared map with exact availability reason/evidence and recheck action. A task-local block does not freeze other eligible mothers.",
+    "new_mother_admission": "Explicit independent mother question and source-backed mapping. Reuse existing parent aliases; splitting, renaming or publishing another child does not reset accumulated service."
+  },
+  "budget": {
+    "measure": "NOMINAL_RESEARCH_TIME_SLOTS",
+    "nominal_seconds": 600,
+    "begin_save_by_seconds": 480,
+    "max_new_slot_per_platform_run": 1,
+    "inference_started_not_only_successful_output_counts": true,
+    "inputs_failed_routes_and_mathematical_review_within_slot": true,
+    "preserve_long_problem_by_checkpoint": true,
+    "duration_evidence": "Record actual observed elapsed time separately when available; label gaps honestly.",
+    "actual_cpu_gpu_token_equality_proved": false,
+    "physical_turn_preemption_supported": false,
+    "deadline": "Cooperative save/handoff boundary; finish necessary safe persistence without beginning another science unit. Disclose overruns and pending effects.",
+    "historical_utilization": "No invented retroactive token or runtime debt; initialize the new policy epoch prospectively while preserving all scientific history."
+  },
+  "implementation": {
+    "planner_js": "tools/research_equal_share.js",
+    "planner_python": "tools/research_equal_share.py",
+    "ledger": "research_controls/mother_problem_service_ledger.json",
+    "guide": "docs/MOTHER_PROBLEM_EQUAL_SHARE.md",
+    "application": "Existing scheduled workers read current Source and execute the no-IO planner using available code mode; publish plans through the existing GitHub connector's exact-blob CAS.",
+    "no_new_daemon_or_schedule": true,
+    "no_native_backend_deployment_dependency": true,
+    "current_native_dispatch_advice": "Old global priority-weighted dispatch/recovery advice does not allocate a mother-problem resource share; exact Task authorization remains under the current native contracts.",
+    "runtime_success_criterion": "An actual scheduled worker consumes a real reservation, starts authorized science, preserves a real frontier and finishes or truthfully interrupts the same platform run."
+  },
+  "identity_and_authority": {
+    "run_identity": "Use the actual platform automation run_id and stable automation worker_id; recover the same operation and reservation on retry.",
+    "concurrent_plans": "Only successful current-blob CAS changes the shared allocation ledger; losing/unknown writes reconcile before consumption.",
+    "allocation_is_task": false,
+    "allocation_is_claim": false,
+    "allocation_is_role_authorization": false,
+    "allocation_is_mathematical_acceptance": false,
+    "active_foreign_owner_preempted": false,
+    "own_existing_run": "Resolve pending/unknown effects and safely checkpoint/handoff the already-started unit under the genuine identity before switching. Saved unfinished science does not reserve all future time.",
+    "native_task_execution": "Use exact current Task/publication, typed predecessor continuation where applicable, and genuine prepare/CLAIM/run/authorize.",
+    "portable_execution": "Retain real author, lawful source scope and preserved frontier under the existing portable protocol; do not fabricate Task/CLAIM/Result.",
+    "scientific_constraints": "P000, frozen scientific inputs, source firewall, contribution provenance and independent review retain their scope.",
+    "explicit_user_directed_work": "A specific foreground user request remains an explicit scoped direction; do not silently reinterpret it as a permanently reserved scheduled share."
+  },
+  "shared_overhead": {
+    "pure_control_coordination": "Common overhead, not an artificial scientific mother problem.",
+    "driver_mathematics": "Charge the supported scientific mother when the review/coordination worker actually performs mathematical review or derivation.",
+    "public_mathematics": "Use the assigned mother to target relevant public results and charge that same account.",
+    "backlog_driver": "Verify actual worker consumption, maintain mapping/availability and resolve precise handoff blockers; zero new service is not successful redistribution."
+  },
+  "automation_change_scope": {
+    "change": "Prompts and their current Source entry rules",
+    "preserve": [
+      "title",
+      "schedule",
+      "phase",
+      "timezone",
+      "is_enabled",
+      "notification_intent",
+      "existing genuine identity and recoverable science"
+    ],
+    "paused_workers": "Remain paused; applicable equal-share behavior is prepared for an authorized later resumption.",
+    "clean_free_phase_a": "Preserve its discovery firewall. Do not expose the agenda or mother roster merely to allocate a slot; phase-ineligible inputs remain unavailable."
+  },
+  "precedence": {
+    "overrides_for_resource_allocation": [
+      "Global P0/P1/P2/P3 preference among different mothers",
+      "Default Heartbeat-World preference as an extra mother-level share",
+      "Automatic perpetual continuation merely because a mother remains OPEN or a saved frontier exists"
+    ],
+    "preserves": "Task execution authority, mathematical validity and source constraints; priority and tool reuse may still guide work within a granted mother share.",
+    "canonical_source": "This Source policy and its allocation map, ledger and executable planner; a stored prompt, note or stale continuation packet does not freeze old budget behavior."
+  }
+}

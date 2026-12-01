@@ -72,7 +72,7 @@ QUEUED/RUNNING/POSTING/RECONCILE 时继续读原请求；OUTCOME_UNKNOWN 时发 
 
 `task_id` 可省略；若有旧贡献身份，必须填入 `prior_contribution_ids`，示例空数组只表示确实没有既往贡献。Driver 用 `role=RESEARCH_DRIVER`、`research_mode=RESEARCH_DRIVER`。角色/模式不允许混搭；一个 conversation 同时只有一个未关闭服务会话。服务生成 session、Researcher/Driver ID、CLAIM、ER、publication/taskbook pin、generation 和授权；**对话只传前一步 request_id，不抄 pin、不手拼身份，不传 session_key。** 私有 session key 保存在服务器，不写 GitHub。
 
-已有本 lane 的合法 session 先复用；当前有用研究先继续。新单元经 `dispatch → 理解所选 Task → prepare／typed continuation → claim（成功回执含 run 即已打开；旧回执仍可 open）`，每步消费原成功回执。GitHub Chat 可调用实际已宣告的 `worker_pull`：先恢复原工作或取得建议，模型决定采用后按返回的 selection／packet 请求继续，直至真实 `RUN_READY`。Sites 使用既有原生接口，按实际宣告的 `worker_transition.native` 续下一步；无需迁移为 Chat 身份。注册或 prepare 成功不等于 CLAIM，选题不等于领取；不为此另加启动全扫描。已有 GitHub 成果在需要正式 Result 时可用 `freeze_github`，无需再复制正文。
+已有本 lane 的合法 session 继续复用。定时科研先按 [母问题等额份额](MOTHER_PROBLEM_EQUAL_SHARE.md) 取得本轮母问题，已保存的未完前沿不自动续占；未知原请求和真实 in-flight 单元先安全保存。所选母问题内的正式 Task 走精确 task/continuation → prepare_exact／typed continuation → claim（成功回执含 run 即已打开；旧回执仍可 open）。每步消费原成功回执。GitHub Chat 可用实际宣告的 worker_pull(task_id=所选任务)，再沿返回 packet 继续；它优先恢复 own run，所以切换前须合法保存/release。Sites 使用现有原生接口，不迁移身份。预算 ticket、注册和 prepare 都不是 CLAIM；无需为此全扫历史。已有 GitHub 成果需要正式 Result 时仍可 freeze_github。
 
 | operation | payload 必填 | 行为/注意 |
 |---|---|---|
@@ -181,7 +181,7 @@ V2 checkpoint 的可选备注包括字符串数组 `completed_units`、`do_not_r
 
 ## 0.6.5：上下文丢失后的只读恢复
 
-定时对话按 [自主研究执行协议](AUTONOMOUS_RESEARCH_OPERATIONS.zh-CN.md) 先恢复已有工作，再领取新任务。同一逻辑对话在上下文压缩后继续稳定 conversation_id；新逻辑对话使用自己的身份和 Source continuation，不借旧身份。
+定时对话按 [自主研究执行协议](AUTONOMOUS_RESEARCH_OPERATIONS.zh-CN.md) 和 [母问题等额份额](MOTHER_PROBLEM_EQUAL_SHARE.md) 执行：未知副作用优先核对，正在执行单元安全保存；每个新科研时隙重新分配母问题，不能因尚有自己的前沿无限续占。同一真实逻辑对话在压缩后保持 conversation_id；新对话使用自己的身份及 Source continuation，不借旧身份。
 
 `recovery_status` 的 payload 为 `{}`，无需先注册 session。它只查询本 subject 的已有请求、领取后未 open 的指针、run/generation、已完成但未发布的上传末片，并返回具体 `next_action`。它不提交 native 请求、不刷新 claim、不推断对话失活，也不授予当前 Source 权限。`status` 的 `recovery_hint` 可发现此入口。
 

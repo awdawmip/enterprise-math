@@ -1,0 +1,943 @@
+{
+  "status": "PASS",
+  "scope": "ONE_OFF_READ_ONLY_REAL_DATA_INTEGRATION_AND_SEPARATE_SYNTHETIC_ROTATION",
+  "remote_writes": 0,
+  "native_dispatches": 0,
+  "native_claims": 0,
+  "real_research_units_executed": 0,
+  "real_ledger_changed": false,
+  "input": {
+    "source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+    "map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+    "as_of": "2026-12-01T11:20:18.156885+00:00",
+    "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+    "map_inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+    "map_sha256": "a9c108be0f605804fe5eb3bf031506717a629847831e14f183cb3fbb936bfd19",
+    "inventory_sha256": "7094d589a6d05f24a3fb701adc6e8fac21f081983c94cc03deaf0331b1391338",
+    "planner_sha256": "a4cf956e43f0b193e1a6d2f47a983bb28702d7f47dbb9b304a29dabd4f5ac60c"
+  },
+  "join": {
+    "candidate_tasks": 349,
+    "assignment_status_counts": {
+      "GOVERNANCE": 26,
+      "MAPPED": 323
+    },
+    "missing_assignments": [],
+    "publication_mismatches": [],
+    "missing_group_references": [],
+    "scientific_accounts": 78,
+    "global_budget_available": 75,
+    "temporarily_unavailable": 3,
+    "governance_accounts": 7
+  },
+  "real_data_read_only_preview": {
+    "synthetic_context": true,
+    "proposed_write_discarded": true,
+    "execution_authorized": false,
+    "next_action": "COMMIT_RESERVATION_CAS_THEN_VERIFY_EXACT_AUTHORIZATION",
+    "proposed_mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
+    "proposed_exact_task_id": "RS-RH-WEIL-L5-SCHUR-CERT",
+    "global_denominator": 75,
+    "role_mismatch_tasks": [],
+    "stale_mapping_tasks": [],
+    "minimum_groups_without_worker_candidate": [
+      "MP-R1-R284-INTEGER-NONZERO",
+      "MP-R2-X6-K6",
+      "MP-R3-X6-FIXED-MAP-BITS",
+      "MP-R4-BRC-M14-RESIDUAL-FIDELITY",
+      "MP-R6-BFIXODD32"
+    ],
+    "source_unavailable_groups": [
+      {
+        "mother_problem_id": "OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE",
+        "reason": "No reviewed canonical NEEDS_DISPATCH member or explicit bounded portable entry maps to this still-OPEN objective in the complete 349-candidate source join. This is missing executable-unit preparation, not mathematical closure or proof of inherent unavailability.",
+        "evidence": [
+          "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_objective_heads/OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE.json",
+          "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_objective_records/OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE/OG-15318E228599F6A76626.json",
+          {
+            "inventory_source": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+            "inventory_as_of": "2026-12-01T11:20:18.156885+00:00",
+            "complete_NEEDS_DISPATCH_publications_checked": 349,
+            "matching_members": 0
+          }
+        ],
+        "recheck_after": "2026-12-01T12:20:18.156885+00:00",
+        "recheck_due": false
+      },
+      {
+        "mother_problem_id": "OBJ-PUBLIC-MATH-ABSORPTION-20261007",
+        "reason": "No reviewed canonical NEEDS_DISPATCH member or explicit bounded portable entry maps to this still-OPEN objective in the complete 349-candidate source join. This is missing executable-unit preparation, not mathematical closure or proof of inherent unavailability.",
+        "evidence": [
+          "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_objective_heads/OBJ-PUBLIC-MATH-ABSORPTION-20261007.json",
+          "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_objective_records/OBJ-PUBLIC-MATH-ABSORPTION-20261007/OG-9C0E1497D407F544BF64.json",
+          {
+            "inventory_source": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+            "inventory_as_of": "2026-12-01T11:20:18.156885+00:00",
+            "complete_NEEDS_DISPATCH_publications_checked": 349,
+            "matching_members": 0
+          }
+        ],
+        "recheck_after": "2026-12-01T12:20:18.156885+00:00",
+        "recheck_due": false
+      },
+      {
+        "mother_problem_id": "RS-NATIVE-FILAMENT-COUPLED-SELECTION-INDEPENDENT-AUDIT",
+        "reason": "No reviewed canonical NEEDS_DISPATCH member or explicit bounded portable entry maps to this still-OPEN objective in the complete 349-candidate source join. This is missing executable-unit preparation, not mathematical closure or proof of inherent unavailability.",
+        "evidence": [
+          "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_objective_heads/RS-NATIVE-FILAMENT-COUPLED-SELECTION-INDEPENDENT-AUDIT.json",
+          "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_objective_records/RS-NATIVE-FILAMENT-COUPLED-SELECTION-INDEPENDENT-AUDIT/OG-7190F25EA3CAE970C90A.json",
+          {
+            "inventory_source": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+            "inventory_as_of": "2026-12-01T11:20:18.156885+00:00",
+            "complete_NEEDS_DISPATCH_publications_checked": 349,
+            "matching_members": 0
+          }
+        ],
+        "recheck_after": "2026-12-01T12:20:18.156885+00:00",
+        "recheck_due": false
+      }
+    ]
+  },
+  "synthetic_rotation": {
+    "synthetic": true,
+    "warning": "NO REAL PLATFORM RUN, AUTHORIZATION, SCIENCE, SOURCE SAVE OR SERVICE OCCURRED",
+    "units": 75,
+    "transitions": 225,
+    "all_available_groups_received_exactly_one_slot": true,
+    "served_slots_per_group": {
+      "BRC-BASELINE-RESIDUAL-LAWS": 1,
+      "COHERENT_BRC_WORKING_EXTENSION": 1,
+      "EM-1162-DISCRETE-ROTATION-SPECTRUM": 1,
+      "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION": 1,
+      "EM-FREE-F6D046-RAMANUJAN-GEOMETRY": 1,
+      "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION": 1,
+      "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": 1,
+      "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION": 1,
+      "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917": 1,
+      "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING": 1,
+      "EM-PI-POWER-SPECTRAL-SELECTOR": 1,
+      "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY": 1,
+      "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD": 1,
+      "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION": 1,
+      "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY": 1,
+      "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM": 1,
+      "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT": 1,
+      "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION": 1,
+      "MP-OAI003-QUASI-RIEMANN": 1,
+      "MP-OAI023-CUBIC-GAUSS": 1,
+      "MP-OAI028-GAUSSIAN-PRIME-WALKS": 1,
+      "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": 1,
+      "MP-OAI116-NONCOMMUTATIVE-HITTING": 1,
+      "MP-OAI142-PRIME-FIELD-FACTORIZATION": 1,
+      "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": 1,
+      "MP-R1-R284-INTEGER-NONZERO": 1,
+      "MP-R2-X6-K6": 1,
+      "MP-R3-X6-FIXED-MAP-BITS": 1,
+      "MP-R4-BRC-M14-RESIDUAL-FIDELITY": 1,
+      "MP-R6-BFIXODD32": 1,
+      "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY": 1,
+      "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION": 1,
+      "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002": 1,
+      "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929": 1,
+      "OBJ-BRC-UINT64-RESIDUAL-SORTING": 1,
+      "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916": 1,
+      "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910": 1,
+      "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026": 1,
+      "OBJ-EARLY-BOTTLENECK-REVISIT-20260930": 1,
+      "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": 1,
+      "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830": 1,
+      "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS": 1,
+      "OBJ-INVENTORY-RATIONALIZATION-20261123": 1,
+      "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS": 1,
+      "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION": 1,
+      "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916": 1,
+      "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY": 1,
+      "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION": 1,
+      "OBJ-POWER-RESEARCH-TRANSFER-20261124": 1,
+      "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION": 1,
+      "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE": 1,
+      "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE": 1,
+      "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124": 1,
+      "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS": 1,
+      "OBJ-RH-APPLICATIONS-WEIGHTED-20261122": 1,
+      "OBJ-RH-BRC-CARRY-CLOSURE-20260909": 1,
+      "OBJ-RH-COMPOSITE-ROAD-20260905": 1,
+      "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": 1,
+      "OBJ-RH-METHOD-HARVEST-20261121": 1,
+      "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125": 1,
+      "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M": 1,
+      "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION": 1,
+      "OBJ-X6-CRAIG-PATH-REFINEMENT": 1,
+      "OBJ-X6-FACTOR-LAYER-20260906": 1,
+      "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917": 1,
+      "P022_OBSERVATION_HISTORY_IDENTIFIABILITY": 1,
+      "PO-HBW-WEIGHTED-REPAIR-20260927": 1,
+      "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927": 1,
+      "PO-QFT-NATIVE-APPROX-SAMPLING-20260927": 1,
+      "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93": 1,
+      "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905": 1,
+      "PO-X6-UPPER-STRUCTURE-20260906": 1,
+      "POINCARE-BRC-RECOGNITION-20260909": 1,
+      "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY": 1,
+      "RSA_COLLISION_COLLAPSE_PRACTICE_20260827": 1
+    },
+    "inflight_slots_remaining": 0,
+    "excluded_groups_with_service": [],
+    "steps": [
+      {
+        "synthetic": true,
+        "ordinal": 1,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-001",
+        "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 2,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-002",
+        "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 3,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-003",
+        "mother_problem_id": "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 4,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-004",
+        "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 5,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-005",
+        "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 6,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-006",
+        "mother_problem_id": "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 7,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-007",
+        "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 8,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-008",
+        "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 9,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-009",
+        "mother_problem_id": "OBJ-X6-FACTOR-LAYER-20260906",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 10,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-010",
+        "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 11,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-011",
+        "mother_problem_id": "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 12,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-012",
+        "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 13,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-013",
+        "mother_problem_id": "MP-R6-BFIXODD32",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 14,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-014",
+        "mother_problem_id": "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 15,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-015",
+        "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 16,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-016",
+        "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 17,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-017",
+        "mother_problem_id": "POINCARE-BRC-RECOGNITION-20260909",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 18,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-018",
+        "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 19,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-019",
+        "mother_problem_id": "MP-R2-X6-K6",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 20,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-020",
+        "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 21,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-021",
+        "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 22,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-022",
+        "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 23,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-023",
+        "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 24,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-024",
+        "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 25,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-025",
+        "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 26,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-026",
+        "mother_problem_id": "PO-HBW-WEIGHTED-REPAIR-20260927",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 27,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-027",
+        "mother_problem_id": "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 28,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-028",
+        "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 29,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-029",
+        "mother_problem_id": "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 30,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-030",
+        "mother_problem_id": "BRC-BASELINE-RESIDUAL-LAWS",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 31,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-031",
+        "mother_problem_id": "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 32,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-032",
+        "mother_problem_id": "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 33,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-033",
+        "mother_problem_id": "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 34,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-034",
+        "mother_problem_id": "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 35,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-035",
+        "mother_problem_id": "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 36,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-036",
+        "mother_problem_id": "P022_OBSERVATION_HISTORY_IDENTIFIABILITY",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 37,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-037",
+        "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 38,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-038",
+        "mother_problem_id": "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 39,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-039",
+        "mother_problem_id": "OBJ-RH-BRC-CARRY-CLOSURE-20260909",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 40,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-040",
+        "mother_problem_id": "RSA_COLLISION_COLLAPSE_PRACTICE_20260827",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 41,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-041",
+        "mother_problem_id": "MP-R4-BRC-M14-RESIDUAL-FIDELITY",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 42,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-042",
+        "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 43,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-043",
+        "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 44,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-044",
+        "mother_problem_id": "PO-QFT-NATIVE-APPROX-SAMPLING-20260927",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 45,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-045",
+        "mother_problem_id": "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 46,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-046",
+        "mother_problem_id": "COHERENT_BRC_WORKING_EXTENSION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 47,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-047",
+        "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 48,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-048",
+        "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 49,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-049",
+        "mother_problem_id": "OBJ-X6-CRAIG-PATH-REFINEMENT",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 50,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-050",
+        "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 51,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-051",
+        "mother_problem_id": "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 52,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-052",
+        "mother_problem_id": "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 53,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-053",
+        "mother_problem_id": "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 54,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-054",
+        "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 55,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-055",
+        "mother_problem_id": "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 56,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-056",
+        "mother_problem_id": "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 57,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-057",
+        "mother_problem_id": "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 58,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-058",
+        "mother_problem_id": "OBJ-BRC-UINT64-RESIDUAL-SORTING",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 59,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-059",
+        "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 60,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-060",
+        "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 61,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-061",
+        "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 62,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-062",
+        "mother_problem_id": "OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 63,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-063",
+        "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 64,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-064",
+        "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 65,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-065",
+        "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 66,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-066",
+        "mother_problem_id": "OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 67,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-067",
+        "mother_problem_id": "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 68,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-068",
+        "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-20260905",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 69,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-069",
+        "mother_problem_id": "OBJ-INVENTORY-RATIONALIZATION-20261123",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 70,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-070",
+        "mother_problem_id": "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 71,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-071",
+        "mother_problem_id": "OBJ-RH-METHOD-HARVEST-20261121",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 72,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-072",
+        "mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 73,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-073",
+        "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 74,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-074",
+        "mother_problem_id": "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      },
+      {
+        "synthetic": true,
+        "ordinal": 75,
+        "run_id": "SYNTHETIC-PLATFORM-RUN-075",
+        "mother_problem_id": "EM-1162-DISCRETE-ROTATION-SPECTRUM",
+        "service_score_before": 0,
+        "nominal_seconds": 600,
+        "scientific_output": "NONE; SIMULATION ONLY"
+      }
+    ]
+  },
+  "limits": [
+    "Synthetic portable candidates validate allocation only; they are NOT evidence of actual permission for every role.",
+    "The real-data preview keeps native exact authorization outstanding and is discarded.",
+    "Group status OPEN is a resource-account status; legacy parents do not become formal Objective authority.",
+    "Nominal slots do not establish CPU/token equality; no runtime deployment or scientific completion was tested."
+  ],
+  "runtime_followup": {
+    "status": "PASS",
+    "runtime_bytes": 146730,
+    "runtime_sha256": "4b57b2bcf74c540d531e5296063963a0c67f8ca6f0cc48802451d8c069d32ed8",
+    "all_349_assignments_mapped": true,
+    "kind_counts": {
+      "RESEARCH": 323,
+      "GOVERNANCE": 26
+    },
+    "mapping_errors": [],
+    "compact_vs_audit_budget_fields_equal": false,
+    "compact_vs_audit_assignment_fields_equal": true,
+    "same_75_group_set_as_completed_synthetic_rotation": true,
+    "global_denominator": 75,
+    "temporarily_unavailable": [
+      {
+        "mother_problem_id": "OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE",
+        "reason": "FORMAL_OPEN_WITHOUT_PREPARED_UNIT_IN_COMPLETE_CANDIDATE_JOIN; preserve entitlement and service deficit, prepare a lawful bounded unit and recheck",
+        "evidence": [
+          "research_objective_heads/OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE.json"
+        ],
+        "recheck_after": "2026-12-01T12:20:18.156885+00:00",
+        "recheck_due": false
+      },
+      {
+        "mother_problem_id": "OBJ-PUBLIC-MATH-ABSORPTION-20261007",
+        "reason": "FORMAL_OPEN_WITHOUT_PREPARED_UNIT_IN_COMPLETE_CANDIDATE_JOIN; preserve entitlement and service deficit, prepare a lawful bounded unit and recheck",
+        "evidence": [
+          "research_objective_heads/OBJ-PUBLIC-MATH-ABSORPTION-20261007.json"
+        ],
+        "recheck_after": "2026-12-01T12:20:18.156885+00:00",
+        "recheck_due": false
+      },
+      {
+        "mother_problem_id": "RS-NATIVE-FILAMENT-COUPLED-SELECTION-INDEPENDENT-AUDIT",
+        "reason": "FORMAL_OPEN_WITHOUT_PREPARED_UNIT_IN_COMPLETE_CANDIDATE_JOIN; preserve entitlement and service deficit, prepare a lawful bounded unit and recheck",
+        "evidence": [
+          "research_objective_heads/RS-NATIVE-FILAMENT-COUPLED-SELECTION-INDEPENDENT-AUDIT.json"
+        ],
+        "recheck_after": "2026-12-01T12:20:18.156885+00:00",
+        "recheck_due": false
+      }
+    ],
+    "portable_only_groups_without_native_candidate": [
+      "MP-R1-R284-INTEGER-NONZERO",
+      "MP-R2-X6-K6",
+      "MP-R3-X6-FIXED-MAP-BITS",
+      "MP-R4-BRC-M14-RESIDUAL-FIDELITY",
+      "MP-R6-BFIXODD32"
+    ],
+    "governance_kind_scientific_mother_edge": {
+      "synthetic_context": true,
+      "proposed_write_discarded": true,
+      "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
+      "exact_task_id": "GOV-T6-SHAPE-MOMENT-PERSISTENT-LINE-DRIVER",
+      "kind": "GOVERNANCE",
+      "source_role": "RESEARCH_DRIVER",
+      "assignment_status": "MAPPED",
+      "execution_authorized": false
+    },
+    "rotation_repeated": false,
+    "remote_writes": 0,
+    "native_claims": 0,
+    "compact_vs_audit_structural_budget_fields_equal": true,
+    "compact_evidence_is_retained_subset_of_audit_paths": true,
+    "text_compression_note": "Literal prose/evidence-URL byte comparison is false by design: runtime shortens availability text and uses relative Source paths. Structural budget fields match; retained evidence paths match the audit subset. Full audit preserves exact source commits and full absence evidence."
+  },
+  "publication_map_reference_edit": {
+    "bytes": 146718,
+    "sha256": "898520359d1ff5ef56e07fd8dbe5f300455abbf63e1560feac034337f54b82b6",
+    "scope": "Replace unpublished full-audit locator by published mapping_report_path; scientific budget and task-mapping fields unchanged",
+    "complete_rotation_rerun": false
+  }
+}

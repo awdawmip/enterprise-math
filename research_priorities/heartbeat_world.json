@@ -8,7 +8,12 @@
   "world_id": "HEARTBEAT_WORLD",
   "priority_tier": "FIRST_TIER",
   "scope": "research_portfolio_planning_and_applicable_tool_reuse",
-  "default_preference": "HEARTBEAT_WORLD_BEFORE_OTHER_UNDIRECTED_ELIGIBLE_RESEARCH",
+  "resource_allocation_override": {
+    "policy": "research_resource_allocation_policy.json",
+    "directive_id": "EM-EQUAL-MOTHER-RESOURCE-20261201",
+    "rule": "Existing scheduled research gives each scientific mother problem an equal nominal budget. Heartbeat World method and within-mother preferences do not confer additional mother-level service."
+  },
+  "default_preference": "APPLICABLE_HEARTBEAT_WORLD_METHODS_WITHIN_THE_GRANTED_MOTHER_PROBLEM_BUDGET",
   "world_contract": {
     "spatial_dimension": 6,
     "time_dimension": 1,
@@ -20,7 +25,7 @@
     "PRESERVE_SYSTEM_SAFETY_P000_AND_TASK_GATES",
     "HONOR_CURRENT_EXPLICIT_USER_TARGET",
     "PRESERVE_VALID_ACTIVE_CLAIMS_AND_REQUIRED_DEPENDENCIES",
-    "PREFER_ELIGIBLE_HEARTBEAT_WORLD_RESEARCH",
+    "ALLOCATE_EQUAL_SCIENTIFIC_MOTHER_BUDGET_THEN_APPLY_WITHIN_MOTHER_PREFERENCES",
     "USE_EXISTING_EXECUTABLE_METHOD_BEFORE_CREATING_NEW_FAMILY",
     "CONTINUE_OTHER_ELIGIBLE_WORK_WHEN_HEARTBEAT_DEPENDENCIES_BLOCK"
   ],
@@ -57,3 +62,4 @@
   "library_ref": "research_toolkits/heartbeat_world.json",
   "human_ref": "docs/HEARTBEAT_WORLD_RESEARCH_PRIORITY.md"
 }
+

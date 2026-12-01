@@ -92,6 +92,20 @@
     "static_mcp_bundle_is_current_live_task_authority": false,
     "live_control_and_pinned_source_bundle_are_explicitly_distinct": true
   },
+  "resource_allocation": {
+    "policy": "research_resource_allocation_policy.json",
+    "guide": "docs/MOTHER_PROBLEM_EQUAL_SHARE.md",
+    "planner": "tools/research_equal_share.js",
+    "account_map": "research_controls/mother_problem_allocation_map.json",
+    "service_ledger": "research_controls/mother_problem_service_ledger.json",
+    "scope": "Equal nominal research-time budgets across scientific mother problems for existing scheduled workers, including portable science and mathematical review",
+    "authority": "EXPLICIT_USER_EQUAL_MOTHER_RESOURCE_DIRECTIVE_20261201",
+    "budget_selection_precedes_new_scientific_unit": true,
+    "open_parent_reserves_future_slots": false,
+    "child_task_count_increases_parent_share": false,
+    "task_and_claim_authority_unchanged": true,
+    "source_planner_requires_native_backend_upgrade": false
+  },
   "live_dispatch": {
     "contract": "research_dispatch_contract.json",
     "canonical_entrypoint": "research_control_dispatch.py",
@@ -309,3 +323,4 @@
     ]
   }
 }
+
