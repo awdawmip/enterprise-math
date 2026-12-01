@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "197b7492-5790-8326-b862-3b93e0dab74c"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -151,9 +149,9 @@
       "started_slots": 1
     },
     "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 413.539,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916": {
@@ -237,7 +235,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 112,
+  "revision": 113,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -392,6 +390,7 @@
     "197b7492-5790-8326-b862-3b93e0dab74c": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T18:19:55.108Z",
+      "ended_at": "2026-12-01T18:16:48.647Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 197b7492-5790-8326-b862-3b93e0dab74c; no native SID asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/1059c2d890791769bea972aa537132b80a9a976b/research_tasks/RR133_COVERAGE_PROSPECTIVE_GEN2.md",
@@ -399,9 +398,21 @@
         "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/1059c2d890791769bea972aa537132b80a9a976b/docs/PORTABLE_RESEARCH_PROTOCOL.md"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING/unconfirmed; no native CLAIM or mutation; exact owner SUCCEEDED HANDOFF_READY actor/claim null; original reads reconciled",
+        "boundary_note": "Prior sampler/converse overlap corrected after late owner receipt; probability selection witnesses and finite-support observer corollary saved; no universal inclusion.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/2c69537195fef8509816e739546c2cfb763f227c/research_notes/portable_direct/2026-12-02_r2_ncoupled_effective_probability_boundary_197b7492.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/2c69537195fef8509816e739546c2cfb763f227c/research_notes/portable_direct/2026-12-02_r2_ncoupled_effective_probability_boundary_197b7492.md blob 6b215b7ef86a02d20cd730132b65ae354c90ae9c; immutable/main complete byte equality; global journal 2ffaec941b92073980be60772b91a0bfeea45563 verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 413.539,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T18:09:40.221Z",
       "run_id": "197b7492-5790-8326-b862-3b93e0dab74c",
@@ -418,7 +429,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T18:09:55.108Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -2083,5 +2094,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T18:12:49.721Z"
+  "updated_at": "2026-12-01T18:16:48.647Z"
 }
