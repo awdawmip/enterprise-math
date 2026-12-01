@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "e53c86d1-02c8-8331-bbb6-f50859dceda9"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -232,6 +234,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "P022_OBSERVATION_HISTORY_IDENTIFIABILITY": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 380.839,
@@ -259,7 +267,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 125,
+  "revision": 126,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2014,6 +2022,29 @@
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
+    "e53c86d1-02c8-8331-bbb6-f50859dceda9": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "P022_OBSERVATION_HISTORY_IDENTIFIABILITY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T19:10:25.583Z",
+      "run_id": "e53c86d1-02c8-8331-bbb6-f50859dceda9",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-01T19:10:00Z started_at 2026-12-01T19:08:23.267725Z chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run e53c86d1-02c8-8331-bbb6-f50859dceda9; native SID unconfirmed; no shared claim",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/603ef1c72245612359f8b59cab7a492de21a9166/src/enterprise_math/p022_barlow_forced_midpoint_scale_hasse.py",
+        "mode": "PORTABLE",
+        "mother_problem_id": "P022_OBSERVATION_HISTORY_IDENTIFIABILITY",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/00b684eb15f085d5ff34a70c40dc8d26d5c45b3e/docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
+      "selection_seed": "9995f71ba25481dcd67590be4556a48b",
+      "service_score_before": 0,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
+    },
     "e56cb7c7-4d84-8329-8346-186199219433": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T15:08:29.751Z",
@@ -2319,5 +2350,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T19:08:54.367Z"
+  "updated_at": "2026-12-01T19:10:25.583Z"
 }
