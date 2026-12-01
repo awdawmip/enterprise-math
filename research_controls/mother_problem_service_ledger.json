@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "342f04c5-6044-832e-8f1a-60c2a65a0412",
     "6aca19ad73b48191855f3936035e18f4": "1163db4c-e830-8323-aa79-be2570ab79bd",
     "6adb18415ee4819092680958855e79c9": "006956d4-5fac-8321-bf9e-ab6266321ce8"
   },
@@ -21,9 +20,9 @@
       "started_slots": 1
     },
     "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 249.666,
+      "served_slots": 1,
       "started_slots": 1
     },
     "MP-R1-R284-INTEGER-NONZERO": {
@@ -65,7 +64,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 24,
+  "revision": 25,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -149,6 +148,7 @@
     "342f04c5-6044-832e-8f1a-60c2a65a0412": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T13:14:24.861Z",
+      "ended_at": "2026-12-01T13:08:34.527Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-342f04c5-own-recovery runs=[]; no unresolved own mutation",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-155-D-20261007-6F2A81/TP2-2FEFB81DBDDBC6D4D0ED.json",
@@ -157,9 +157,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting external-model lemma only; fixed inventory INV-3184faea89d7947d4f2a0f813b7c0007, fresh owner read in progress, no assertion of live owner state or formal Task execution",
         "unit": "Independent external tiling encoding lemma: distinguish simultaneous equations, periodicity stabilizers, and integer-to-real transfer; no formal Task completion or review."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "52af8dc1544a65599fe7c0932f6871d644307c0a:research_notes/portable_direct/2026-12-01_r1_oai155_explicit_rigid_transversal_and_period_lift.md",
+        "outcome": "AUTHOR_PROOF_AND_EXACT_FINITE_CERTIFICATE; NOT_REVIEWED; MOTHER_OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback verified note 52af8dc1544a65599fe7c0932f6871d644307c0a blob 848f346cd7e8a2c6738d84295bfa6b894690cfad; Activity af59b942f25263ea0fdf4ab154e4b8bf216ec5ff full readback, strict observation audit pending; journal 176014ad8556767ea649e00cc320193edace8f85 full readback. Own recovery no native run; fresh owner observation SUCCEEDED. No protected run or unresolved write.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 249.666,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T13:03:59.437Z",
       "run_id": "342f04c5-6044-832e-8f1a-60c2a65a0412",
@@ -187,7 +197,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T13:04:24.861Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -497,5 +507,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T13:08:16.370Z"
+  "updated_at": "2026-12-01T13:08:34.527Z"
 }
