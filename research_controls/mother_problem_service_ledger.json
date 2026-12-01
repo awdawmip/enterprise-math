@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "3d1416da-bff0-832f-855f-863627106d12",
     "6adb18415ee4819092680958855e79c9": "76213efa-da38-8328-b1fc-0af10af1ce31"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -173,6 +174,12 @@
       "observed_wall_elapsed_seconds": 260.571,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "OBJ-EARLY-BOTTLENECK-REVISIT-20260930": {
       "inflight_slots": 0,
@@ -357,7 +364,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 172,
+  "revision": 173,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -959,6 +966,29 @@
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T13:04:24.861Z",
       "state": "YIELDED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
+    "3d1416da-bff0-832f-855f-863627106d12": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T22:03:35.530Z",
+      "run_id": "3d1416da-bff0-832f-855f-863627106d12",
+      "run_identity_ref": "automations.peek 2026-12-01T22:00Z in_progress",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4",
+        "frontier_ref": "awdawmip/enterprise-math@7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-DISC-COMPAT-20261026-00/TP2-20EC0ABD05545665A8D3.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc (independent informed research; no claim)"
+      },
+      "selection_seed": "1cd1bac782768f9400b4b1dfb46fae9b",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -3187,5 +3217,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T22:01:05.892Z"
+  "updated_at": "2026-12-01T22:03:35.530Z"
 }
