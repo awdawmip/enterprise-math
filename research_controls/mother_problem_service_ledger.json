@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "b334e3d8-1efc-8331-9e8f-a879f30fbe35"
+    "6aca1ac514408191a3ac482c59f5b7c5": "b334e3d8-1efc-8331-9e8f-a879f30fbe35",
+    "6adb18415ee4819092680958855e79c9": "76213efa-da38-8328-b1fc-0af10af1ce31"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -62,6 +63,12 @@
     },
     "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT": {
       "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
+    "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION": {
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
       "started_slots": 0
@@ -351,7 +358,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 169,
+  "revision": 170,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1676,6 +1683,40 @@
       "started_at": "2026-12-01T20:05:28.238Z",
       "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "TASK_RESEARCH"
+    },
+    "76213efa-da38-8328-b1fc-0af10af1ce31": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T21:58:50.938Z",
+      "run_id": "76213efa-da38-8328-b1fc-0af10af1ce31",
+      "run_identity_ref": "automations.peek:6adb18415ee4819092680958855e79c9:76213efa-da38-8328-b1fc-0af10af1ce31; scheduled_for=2026-12-01T22:00:01Z; in_progress",
+      "selection": {
+        "mode": "CANONICAL_TASK",
+        "publication_id": "TP2-B1E5DDBA1F327733882C",
+        "selection": {
+          "canonical_claim_count_available": false,
+          "canonical_waiting_history_available": false,
+          "method": "SEEDED_PRIORITY_AND_WAITING_WITHIN_SELECTED_MOTHER",
+          "priority_weights": {
+            "P0": 0.4,
+            "P1": 0.3,
+            "P2": 0.2,
+            "P3": 0.1
+          },
+          "selected_task_weight": 1,
+          "waiting_days": 0
+        },
+        "task_id": "RS-P021-FOCUSING-DIRECTION"
+      },
+      "selection_seed": "af19bec63fc7aab43391b5d83deee0811a2c185b1fadef6b22d79219d1cd570c",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
     "82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1": {
@@ -3126,5 +3167,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T21:53:08.059Z"
+  "updated_at": "2026-12-01T21:58:50.938Z"
 }
