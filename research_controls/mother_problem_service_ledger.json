@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "342f04c5-6044-832e-8f1a-60c2a65a0412",
     "6aca19ad73b48191855f3936035e18f4": "1163db4c-e830-8323-aa79-be2570ab79bd",
     "6aca1ac514408191a3ac482c59f5b7c5": "6639f9c1-3664-8330-aabb-d411d7be2b13"
   },
@@ -18,6 +19,12 @@
       "observed_wall_elapsed_seconds": 537.242,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "MP-R1-R284-INTEGER-NONZERO": {
       "inflight_slots": 1,
@@ -52,7 +59,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 19,
+  "revision": 20,
   "runs": {
     "1163db4c-e830-8323-aa79-be2570ab79bd": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -86,6 +93,40 @@
       "started_at": "2026-12-01T12:25:16.507Z",
       "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "RESEARCHER"
+    },
+    "342f04c5-6044-832e-8f1a-60c2a65a0412": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T13:03:59.437Z",
+      "run_id": "342f04c5-6044-832e-8f1a-60c2a65a0412",
+      "run_identity_ref": "automations.peek:6aca187128148191bc105970e7e1e7cf:in_progress:2026-12-01T13:00:00Z:started=2026-12-01T13:01:59.385541Z;chat_ref=null",
+      "selection": {
+        "mode": "CANONICAL_TASK",
+        "publication_id": "TP2-2FEFB81DBDDBC6D4D0ED",
+        "selection": {
+          "canonical_claim_count_available": false,
+          "canonical_waiting_history_available": false,
+          "method": "SEEDED_PRIORITY_AND_WAITING_WITHIN_SELECTED_MOTHER",
+          "priority_weights": {
+            "P0": 0.4,
+            "P1": 0.3,
+            "P2": 0.2,
+            "P3": 0.1
+          },
+          "selected_task_weight": 1,
+          "waiting_days": 0
+        },
+        "task_id": "RS-OAI7-155-D-20261007-6F2A81"
+      },
+      "selection_seed": "c71ba3f2-67ac-48b1-a3d0-41fbf82e86af",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
     "5996629e-1e64-8323-bcb2-71d7a1f61ec6": {
@@ -383,5 +424,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T12:54:54.916Z"
+  "updated_at": "2026-12-01T13:03:59.437Z"
 }
