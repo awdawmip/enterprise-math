@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "c945d6bf-bd14-832b-ac0c-9862bbbffdf7",
     "6aca19ad73b48191855f3936035e18f4": "1163db4c-e830-8323-aa79-be2570ab79bd",
     "6adb18415ee4819092680958855e79c9": "006956d4-5fac-8321-bf9e-ab6266321ce8"
   },
@@ -30,6 +31,12 @@
       "observed_wall_elapsed_seconds": 572.457,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "MP-R2-X6-K6": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "MP-R3-X6-FIXED-MAP-BITS": {
       "inflight_slots": 0,
@@ -64,7 +71,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 25,
+  "revision": 26,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -449,6 +456,29 @@
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
+    "c945d6bf-bd14-832b-ac0c-9862bbbffdf7": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "MP-R2-X6-K6",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T13:10:37.798Z",
+      "run_id": "c945d6bf-bd14-832b-ac0c-9862bbbffdf7",
+      "run_identity_ref": "automations.peek: in_progress scheduled 2026-12-01T13:10:00Z started 2026-12-01T13:09:11.021489Z; chat_ref=null; same automation",
+      "selection": {
+        "author_ref": "ChatGPT informed independent research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run c945d6bf-bd14-832b-ac0c-9862bbbffdf7; no native SID asserted",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_notes/portable_direct/2026-12-01_r2_x6_r388_prefix30_closed_recursive_width2_frontier.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R2-X6-K6",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
+      "selection_seed": "1bbf27ad28f56bf6e2bcfd5cb5054aa3",
+      "service_score_before": 0,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
+    },
     "e6a598b2-8ce0-8325-a90b-aa7c7b2b91f5": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:07:58.756Z",
@@ -507,5 +537,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T13:08:34.527Z"
+  "updated_at": "2026-12-01T13:10:37.798Z"
 }
