@@ -202,7 +202,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION": {
       "inflight_slots": 0,
@@ -249,7 +249,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 117,
+  "revision": 118,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -596,6 +596,15 @@
     },
     "2d7d770b-fb9c-8322-8bf4-9b6bb7ce013c": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T19:01:19.309Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322, actual own registration and recovery verified",
+        "frontier_ref": "0167ddc4612356575fccf06a2e8ed70e63b1f858:research_task_records/RS-PERFECT-PRIME-AP-CHRISTOFFEL-J-TRANSVERSALITY-DEFORMATION/TP2-7A1C9E54B2306D8F41AA.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@0167ddc4612356575fccf06a2e8ed70e63b1f858 blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting analytical work only, no canonical Task execution; own recovery r6-2d7d770b-recovery empty runs/uploads, original session start SUCCEEDED, owner read r6-2d7d770b-owner SUCCEEDED with LEASED empty, events revalidated, only intervening own budget commit",
+        "unit": "Independent symbolic local deformation lemma related to the selected AP Christoffel problem; retain original task and source pins, no native claim."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
       "nominal_seconds": 600,
@@ -603,6 +612,7 @@
       "reserved_at": "2026-12-01T18:50:39.879Z",
       "run_id": "2d7d770b-fb9c-8322-8bf4-9b6bb7ce013c",
       "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-01T18:50:00Z started 18:47:43.139625Z chat_ref null",
+      "save_by_at": "2026-12-01T18:59:19.309Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-7A1C9E54B2306D8F41AA",
@@ -624,7 +634,8 @@
       "selection_seed": "8518fbab8f9b3231d618920edde1768600f7df28ddf81f5d88c8342cda0b19c0",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T18:51:19.309Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -2186,5 +2197,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T18:50:39.879Z"
+  "updated_at": "2026-12-01T18:51:19.309Z"
 }
