@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "7247c878-297c-8322-abc6-278c619e0316"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "7247c878-297c-8322-abc6-278c619e0316",
+    "6aca19ad73b48191855f3936035e18f4": "4fa59d5e-24c4-8325-bd14-c75e78b30070"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -23,6 +24,12 @@
       "observed_wall_elapsed_seconds": 334.259,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "MP-OAI028-GAUSSIAN-PRIME-WALKS": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": {
       "inflight_slots": 0,
@@ -105,7 +112,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 47,
+  "revision": 48,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -312,6 +319,29 @@
       "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
+    },
+    "4fa59d5e-24c4-8325-bd14-c75e78b30070": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "portable-only; owner inventory read pending",
+      "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T14:22:07.317Z",
+      "run_id": "4fa59d5e-24c4-8325-bd14-c75e78b30070",
+      "run_identity_ref": "automations.peek: 2026-12-01T14:20:00Z; in_progress; exact last_run.id 4fa59d5e-24c4-8325-bd14-c75e78b30070; chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT portable informed researcher; actual worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-028-A-20261007-6F2A81/TP2-F062BB4BD4A4B8501766.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research only; no Task mutation"
+      },
+      "selection_seed": "c1b42b401affe7faf91f1394da887d7a",
+      "service_score_before": 0,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
     },
     "5996629e-1e64-8323-bcb2-71d7a1f61ec6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -900,5 +930,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T14:13:19.128Z"
+  "updated_at": "2026-12-01T14:22:07.317Z"
 }
