@@ -1,0 +1,338 @@
+{
+  "schema": "EM_20261201_SCIENTIFIC_DEPENDENCIES_V1",
+  "date": "2026-12-01",
+  "author_context": "EM-DIRECT-56ED42",
+  "scope": "Provenance and replay metadata assembled from already retrieved immutable sources and existing local results. No remote retrieval/write, old generator execution, or large Fourier rerun was performed for this document.",
+  "scientific_sources": [
+    {
+      "id": "R11_FIXED_RAW_KERNEL",
+      "repository": "awdawmip/enterprise-math",
+      "commit": "26e4da82e916de0191dc55181ff70de1b92e7fdf",
+      "source_prefix": "research_notes/portable_direct/rh_single_kernel_bias_convex_fiber_20261130_e7559a",
+      "role": "Same ordinary-prime kernel G, Mellin transform and nonzero residues, global Lipschitz envelope, RH square-root bound and strict positive margin; original G intervals are reused.",
+      "files": [
+        {
+          "path": "research_notes/portable_direct/rh_single_kernel_bias_convex_fiber_20261130_e7559a/REPORT.md"
+        },
+        {
+          "path": "research_notes/portable_direct/rh_single_kernel_bias_convex_fiber_20261130_e7559a/laplace_deficit/ONE_HARMONIC_TRAPEZOID_AND_RH.md"
+        },
+        {
+          "path": "research_notes/portable_direct/rh_single_kernel_bias_convex_fiber_20261130_e7559a/PRIME_SQUARE_BIAS_AND_SIGN_CRITERION.md"
+        },
+        {
+          "path": "research_notes/portable_direct/rh_single_kernel_bias_convex_fiber_20261130_e7559a/prime_trapezoid/prime_trapezoid_certificate.json",
+          "role": "Original finite arithmetic input",
+          "bytes": 794927,
+          "sha256": "9bed9ef6da3cbd533bfca52b1141735a7cbcb4814b37a84245131e86d681de00",
+          "git_blob_sha1": "16308188384b6d45fa6bdd2428104514d743a762"
+        }
+      ]
+    },
+    {
+      "id": "R12_QUARTER_GRID_AND_SPECTRAL_BASELINE",
+      "repository": "awdawmip/enterprise-math",
+      "commit": "11b17f47212ecdbc90b65e8951e4f15ff5c897d8",
+      "source_prefix": "research_notes/portable_direct/rh_finite_height_sign_exception_counts_20261130_e7559a",
+      "role": "Published raw-kernel quarter-power sampling and one-sided spectral exponent/exception-count baseline. These predecessor results are not counted as new results of this package.",
+      "files": [
+        {
+          "path": "research_notes/portable_direct/rh_finite_height_sign_exception_counts_20261130_e7559a/REPORT.md",
+          "bytes": 23371,
+          "sha256": "c39fa339e36bd5ddab6ac73c2164b757fec940eb16f92fe5addf7e9386ba1780",
+          "git_blob_sha1": "9a3a9f9e6e4e2d9372f586ad3b79b17f2f7ff7e8"
+        },
+        {
+          "path": "research_notes/portable_direct/rh_finite_height_sign_exception_counts_20261130_e7559a/continuous_sign/QUARTER_POWER_SINGLE_KERNEL_GRID.md",
+          "bytes": 8689,
+          "sha256": "f535f246e47c7659307218d077a40af86f7afdadce91c12042adf4677e95a267",
+          "git_blob_sha1": "fdeebc666916cb8b4daf9f6c77625f3e5b0b0ecb"
+        },
+        {
+          "path": "research_notes/portable_direct/rh_finite_height_sign_exception_counts_20261130_e7559a/SPECTRAL_EXPONENT_AND_EXCEPTION_COUNTS.md",
+          "bytes": 10479,
+          "sha256": "1ba98a6d0bf04605ac0e051608a434bc8e4d4a3990994c2ce544ebb8cdf1b5d3",
+          "git_blob_sha1": "cbedfdd8cc483f598f3eb4fee04c2816cfe19403"
+        }
+      ],
+      "finite_height_scope": "The new replay programs do not rerun or use the R12 finite-height positivity calculation; its external finite-height inputs remain upstream dependencies of that separate predecessor claim."
+    },
+    {
+      "id": "R13_FIXED_INFINITE_SMOOTHING",
+      "repository": "awdawmip/enterprise-math",
+      "commit": "ec2e0c96394c64da59b11fcbb7f622711ab4aed4",
+      "source_prefix": "research_notes/portable_direct/rh_positive_smoothing_polylog_observations_20261130_e7559a",
+      "role": "The same fixed positive infinite smoothing F, support and Wallis product, RH observation criterion, finite-box construction, existing centered-tail mean/variance argument, and old labels/F_J intervals.",
+      "files": [
+        {
+          "path": "research_notes/portable_direct/rh_positive_smoothing_polylog_observations_20261130_e7559a/REPORT.md",
+          "bytes": 19423,
+          "sha256": "d2f18b91de3c725ba9197a3bab38faba1beab168ca9fc81bd091d8a24f56ea09",
+          "git_blob_sha1": "fdff2ec51bf0f7601fda9f273fccaea2ef17631e"
+        },
+        {
+          "path": "research_notes/portable_direct/rh_positive_smoothing_polylog_observations_20261130_e7559a/smooth_sampling/POSITIVE_SMOOTHING_POLYLOG_SAMPLING.md",
+          "bytes": 22690,
+          "sha256": "909d426e33cc7ea6fc5f6f9737419e0a625478e3cc0cc70d3455660030db103d",
+          "git_blob_sha1": "fe519812554ea712a019ec25a1202d4da5e2af77"
+        },
+        {
+          "path": "research_notes/portable_direct/rh_positive_smoothing_polylog_observations_20261130_e7559a/FINITE_POSITIVE_SMOOTHING_RETURN.md",
+          "bytes": 13654,
+          "sha256": "03793aee0576dbbff1f8a41d3809514a7c9c5c699caaa351af5eaa18975e014b",
+          "git_blob_sha1": "7bf69492462ad99da09b63f7f4c8503a166885d7"
+        },
+        {
+          "path": "research_notes/portable_direct/rh_positive_smoothing_polylog_observations_20261130_e7559a/finite_smoothing/FINITE_BOX_KERNELS_AND_TAIL_COMPRESSION.md",
+          "bytes": 14430,
+          "sha256": "4dcc17601e3c36309472d56fa8fe30e9ee0d4297eb482b2fd39aff2600d6d31f",
+          "git_blob_sha1": "1a5a94da68870a19d096b8e1a233c76c80104dce"
+        },
+        {
+          "path": "research_notes/portable_direct/rh_positive_smoothing_polylog_observations_20261130_e7559a/finite_smoothing/finite_smoothing_certificate.json",
+          "role": "Original finite arithmetic input",
+          "bytes": 1962839,
+          "sha256": "87d38c90799138bc35758b635d7e3c0e69452e7f956ce7881a2a8d7edb0ab5cd",
+          "git_blob_sha1": "8c23bf1d95edb973c81fde89f93f60b176607ca3"
+        }
+      ]
+    }
+  ],
+  "previous_own_continuation": {
+    "repository": "awdawmip/enterprise-math",
+    "commit": "186fbfd11ba570254d32b5f23d409302ac1dfb36",
+    "source_prefix": "research_notes/portable_direct/rh_quarter_kernel_curvature_20261130_56ed42",
+    "role": "Previous own quarter-grid result; preserve authorship and established finite inputs without reclaiming another session."
+  },
+  "external_mathematical_inputs": [
+    {
+      "id": "BPT_ZERO_COUNT",
+      "authors": [
+        "Richard P. Brent",
+        "David J. Platt",
+        "Timothy S. Trudgian"
+      ],
+      "title": "Accurate estimation of sums over zeros of the Riemann zeta-function",
+      "journal": "Mathematics of Computation 90 (2021), 2923-2935",
+      "doi": "10.1090/mcom/3652",
+      "url": "https://maths-people.anu.edu.au/brent/pd/rpb276-MC-preprint.pdf",
+      "used_statement": "Section 2, equations (5)-(7): unconditional multiplicity-counted N(T)=O(T log(2+T)); no finite-height RH hypothesis is used for this estimate.",
+      "local_evidence": "arbitrary_power/ARBITRARY_POWER_SAMPLING.md sections 2 and 12; this turn's author manuscript records reading the author PDF."
+    },
+    {
+      "id": "MV_INTERVAL_PRIME_COUNT",
+      "authors": [
+        "H. L. Montgomery",
+        "R. C. Vaughan"
+      ],
+      "title": "The large sieve",
+      "journal": "Mathematika 20 (1973), 119-134",
+      "doi": "10.1112/S0025579300004708",
+      "url": "https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf",
+      "used_statement": "Printed page 121, Theorem 2, equation (1.12): pi(M+N)-pi(M)<2N/log N for real M>0, N>1.",
+      "local_evidence": "curvature/UNIFORM_PRIME_RETURN.md section 2; this turn's author manuscript records checking the PDF page image."
+    }
+  ],
+  "runtime": {
+    "python_version_observed": "3.12.14",
+    "arbitrary_power": "Python standard library, exact integers and fractions.Fraction",
+    "fourier": {
+      "name": "mpmath.iv",
+      "version": "1.3.0",
+      "dps": 65
+    },
+    "dependency_installation_performed_for_this_document": false
+  },
+  "entry_points": {
+    "arbitrary_power": {
+      "path": "arbitrary_power/reaggregate_log_midpoints.py",
+      "defaults_read_from_parser": {
+        "source_certificate": null,
+        "input": "script-directory/fixed_input_excerpt.json",
+        "output": "script-directory/certificate.json"
+      },
+      "help_invoked_successfully": true
+    },
+    "fourier": {
+      "path": "fourier/certify_fourier_smoothing.py",
+      "defaults_read_from_parser": {
+        "source_certificate": "script-directory/fixed_input_excerpt.json",
+        "max_k": 4,
+        "dps": 65,
+        "output": "script-directory/fourier_certificate.json"
+      },
+      "help_invoked_successfully": true,
+      "smoke_override": "--max-k 1",
+      "preserve_existing_certificates": "Pass an explicit output path for every replay."
+    }
+  },
+  "input_excerpts": {
+    "arbitrary_power": {
+      "path": "arbitrary_power/fixed_input_excerpt.json",
+      "source_id": "R11_FIXED_RAW_KERNEL",
+      "epsilon": "1/16",
+      "k_range": [
+        1,
+        12
+      ],
+      "occurrences": 24,
+      "distinct_centers": 24,
+      "all_original_lower_bounds_strictly_positive": true,
+      "membership_and_complete_G_records_checked_against_original": true,
+      "duplicates_policy": "Retain multiplicity; no duplicates occur in the current 24 observations."
+    },
+    "fourier": {
+      "path": "fourier/fixed_input_excerpt.json",
+      "source_id": "R13_FIXED_INFINITE_SMOOTHING",
+      "distinct_labels": 309,
+      "label_range": [
+        2,
+        310
+      ],
+      "copied_F_J_intervals": 28,
+      "sample_J_values": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sample_x_values": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "exact_record_match": true,
+      "record_match_scope": "All labels equal the deduplicated original source pulses; all complete F_J interval objects equal their original samples. Other unused outer sample metadata is omitted. Root performed this check during the turn; documentation assembly also checked the stored original without executing a generator.",
+      "source_coverage_limit": "Current source-range requirement is [X,11X]. Existing labels support k<=4; k=5 would require labels through 352, beyond the excerpt maximum 310."
+    }
+  },
+  "completed_checks": {
+    "arbitrary_power": {
+      "status": "PASS",
+      "counts": {
+        "windows": 12,
+        "node_occurrences": 24,
+        "distinct_centers": 24,
+        "strictly_positive_distinct_centers": 24,
+        "maximum_window_node_occurrences": 2,
+        "maximum_window_distinct_centers": 2,
+        "new_sieves": 0,
+        "new_logarithms": 0,
+        "new_G_evaluations": 0,
+        "old_generator_runs": 0,
+        "floating_point_node_decisions": 0
+      },
+      "all_negative_square_budgets_exact_zero": true,
+      "standalone_excerpt_replay": "BYTE_IDENTICAL",
+      "comparison_exception": null
+    },
+    "fourier_full": {
+      "path": "fourier/fourier_certificate.json",
+      "status": "PASS",
+      "k_range": [
+        1,
+        4
+      ],
+      "counts": {
+        "source_terms": 304,
+        "source_moment_updates": 554928,
+        "coefficient_sinc_factors": 56448,
+        "observations": 12,
+        "new_prime_sieves": 0,
+        "subset_terms": 0,
+        "tail_gauss_parameters": 0,
+        "finite_box_crosschecks": 16,
+        "all_infinite_enclosures_positive": true
+      },
+      "elapsed_seconds_recorded": 46.127,
+      "comparison_exception": "elapsed_seconds is wall-clock metadata and is expected to differ on replay."
+    },
+    "fourier_excerpt_smoke": {
+      "path": "verification/fourier_excerpt_smoke.json",
+      "status": "PASS",
+      "k_range": [
+        1,
+        1
+      ],
+      "counts": {
+        "source_terms": 21,
+        "source_moment_updates": 12117,
+        "coefficient_sinc_factors": 7488,
+        "observations": 3,
+        "new_prime_sieves": 0,
+        "subset_terms": 0,
+        "tail_gauss_parameters": 0,
+        "finite_box_crosschecks": 8,
+        "all_infinite_enclosures_positive": true
+      },
+      "elapsed_seconds_recorded": 2.158,
+      "execution": "Executed by root from the default fixed excerpt with explicit --max-k 1; this documentation task only read back the result."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "arbitrary_power/reaggregate_log_midpoints.py",
+      "role": "Current exact reaggregation entry point",
+      "bytes": 8305,
+      "sha256": "c93170f4a6e1f2c9d5decd8dd7cf4dcfc723ff927d375de525aac1790b0752b1",
+      "git_blob_sha1": "6cfa85bc5e2cb1c300977948ce71695b832712dc"
+    },
+    {
+      "path": "arbitrary_power/fixed_input_excerpt.json",
+      "role": "Self-contained excerpt of selected original G records",
+      "bytes": 23525,
+      "sha256": "de5671c62d2bc168de0c5f2d5cb10c8a29348bc4caae2f6bce4c331f6811d00f",
+      "git_blob_sha1": "d8a84e8d00cc2c68df887b15c690bf61a853fda7"
+    },
+    {
+      "path": "arbitrary_power/certificate.json",
+      "role": "Completed finite exact reaggregation",
+      "bytes": 25070,
+      "sha256": "7b30e76a2ac87e87a024ab2d81b585d7198a236dc9379b06d6e68c140a49183c",
+      "git_blob_sha1": "a23a5dbd52a78d04881cba8645d7d661c69e03a0"
+    },
+    {
+      "path": "fourier/certify_fourier_smoothing.py",
+      "role": "Current interval Fourier entry point",
+      "bytes": 9643,
+      "sha256": "c80019b69e3cfde41dac1ef8f4ded10c3bcb8b82a7dd30c1e3eff9f20b3fe999",
+      "git_blob_sha1": "d7ee52737bb374ca6fc36e6b83e7f564d3e8e29f"
+    },
+    {
+      "path": "fourier/fixed_input_excerpt.json",
+      "role": "Self-contained old labels and F_J interval excerpt",
+      "bytes": 27447,
+      "sha256": "3236c0937ede5b4fab61caa9b5aadc7a87aee6cf58c141e9aece37ad5d96b1f6",
+      "git_blob_sha1": "3dc8d5473828efa4becc6aac11640aa8e7e1b8a4"
+    },
+    {
+      "path": "fourier/fourier_certificate.json",
+      "role": "Completed full k=1,...,4 Fourier certificate",
+      "bytes": 29867,
+      "sha256": "aa4399d92bf08c404a6beccaf53265f05d3bad60b74e70cd0ff54b6091c2e932",
+      "git_blob_sha1": "f2a2339117e4f5c3412fe7e41cae8b23e6a4e722"
+    },
+    {
+      "path": "verification/fourier_excerpt_smoke.json",
+      "role": "Completed default-excerpt k=1 smoke certificate, read back before documentation assembly",
+      "readback_workspace_path": "verification/fourier_excerpt_smoke.json",
+      "bytes": 11637,
+      "sha256": "859fdd559036270cbbef8b08b6d405c98b983662c44b1eeaa065a9698732ffc7",
+      "git_blob_sha1": "a53a43d4ab4cae64d956ebb3f888e6809a8680b6"
+    }
+  ],
+  "limits": [
+    "Only the retained 12 raw-kernel windows and Fourier k<=4 have completed finite certificates; no general large-k implementation validation is claimed.",
+    "Fourier smoke explicitly sets max-k=1; the actual parser default is max-k=4.",
+    "Raw-kernel reaggregation introduces no new sieve, logarithm, G evaluation, or floating-point node decision.",
+    "The Fourier scheme reuses primality labels but performs new interval logarithm and trigonometric evaluations; zero new sieves does not mean zero new arithmetic.",
+    "The Fourier full certificate has 12 new observations and 16 old-interval containment checks; the stored excerpt contains 28 old intervals, not 28 new observations.",
+    "The infinite-tail cost is paid analytically; no infinite-tail Gauss parameters or 2^J subset expansion are evaluated.",
+    "The source scan still costs O(X); observation count is not total arithmetic complexity.",
+    "All checks are author checks. They do not constitute independent Review or a proof of the remaining unbounded prime inequalities."
+  ]
+}
