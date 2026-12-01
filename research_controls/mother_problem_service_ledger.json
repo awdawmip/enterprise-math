@@ -12,7 +12,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": {
       "inflight_slots": 1,
@@ -305,7 +305,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 142,
+  "revision": 143,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1950,6 +1950,14 @@
     },
     "b4720b00-5b2c-832a-97b0-2828abdeb18a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T20:20:28.340Z",
+      "execution": {
+        "author_ref": "ChatGPT informed portable research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run b4720b00-5b2c-832a-97b0-2828abdeb18a; native identity unconfirmed; no native claim",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/10062c1f3adc422aa366a539c7a4af1cadd4dd51/research_task_records/RS-EMF6D046-R106-TWO-ADIC-HERMITIAN-UNITARY/TP2-402BA15B13CB1466DCBD.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/10062c1f3adc422aa366a539c7a4af1cadd4dd51/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
       "nominal_seconds": 600,
@@ -1957,6 +1965,7 @@
       "reserved_at": "2026-12-01T20:10:07.691Z",
       "run_id": "b4720b00-5b2c-832a-97b0-2828abdeb18a",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-01T20:10:00Z started_at 2026-12-01T20:07:39.151405Z chat_ref=null",
+      "save_by_at": "2026-12-01T20:18:28.340Z",
       "selection": {
         "author_ref": "ChatGPT informed portable research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run b4720b00-5b2c-832a-97b0-2828abdeb18a; native identity unconfirmed; no native claim",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/10062c1f3adc422aa366a539c7a4af1cadd4dd51/research_task_records/RS-EMF6D046-R106-TWO-ADIC-HERMITIAN-UNITARY/TP2-402BA15B13CB1466DCBD.json",
@@ -1967,7 +1976,8 @@
       "selection_seed": "296c4151de16c9fd4bed104d58b658c3",
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T20:10:28.340Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -2661,5 +2671,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T20:10:07.691Z"
+  "updated_at": "2026-12-01T20:10:28.340Z"
 }
