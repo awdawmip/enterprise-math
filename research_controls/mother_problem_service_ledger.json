@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "f1fa6074-8244-8327-8825-c14efe56865b",
     "6adb18415ee4819092680958855e79c9": "981e8679-ab64-8331-80fe-4fca065ca60d"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -62,9 +61,9 @@
       "started_slots": 1
     },
     "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 298.719,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
@@ -94,7 +93,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 40,
+  "revision": 41,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -745,6 +744,7 @@
     "f1fa6074-8244-8327-8825-c14efe56865b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T14:06:16.576Z",
+      "ended_at": "2026-12-01T14:01:15.295Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 (verified registration and own session metadata; independent portable author, not canonical task execution)",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-BRC-SHOR-PROJECTED-ALLOCATION-CERTIFICATE-20261002/TP2-61935F6466C4DE64B801.json",
@@ -753,9 +753,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md (independent non-overwriting research); original owner read r6-f1fa6074-owner SUCCEEDED, no LEASED; own session recovery r6-f1fa6074-recovery runs=[]; BRC-only constraint applies",
         "unit": "Independent symbolic extension-certificate proof for the two pinned allocation and effect branches; no native numerical arithmetic, CLAIM or formal task state mutation"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "460a8f225c3e99f57c8e334e3772a0feec1252a5:research_notes/portable_direct/2026-12-01_r6_brc_shor_support_extension.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_METADATA_ENUMERATION / CONDITIONAL_SUPPORT_DESCENT / NOT_REVIEWED; exact common extension, fee extrema, pre-expansion gate; no native scientific kernel or workload rerun",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof immutable commit 460a8f225c3e99f57c8e334e3772a0feec1252a5 blob 3f82e268c0355e79c74944becb3820fff9b7adfd; checker 6de8085c89d44889e694eb34bb70f038dac8bc71 blob 054a612c784a8c77ac83021d1ae60dd0afa8f75a; both exact full readback. Independent portable, no native run; Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-2029a098b5d1ddb2787b8e3eb4bd243a",
       "mother_problem_id": "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 298.719,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T13:55:48.318Z",
       "run_id": "f1fa6074-8244-8327-8825-c14efe56865b",
@@ -783,11 +793,11 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T13:56:16.576Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T13:59:36.649Z"
+  "updated_at": "2026-12-01T14:01:15.295Z"
 }
