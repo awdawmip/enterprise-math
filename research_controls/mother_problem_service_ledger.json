@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "fb7c7e73-bb94-8321-8f4e-aff5495e11d8"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -109,9 +107,9 @@
       "started_slots": 1
     },
     "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 260.571,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
@@ -183,7 +181,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 86,
+  "revision": 87,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1522,6 +1520,7 @@
     "fb7c7e73-bb94-8321-8f4e-aff5495e11d8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T16:45:28.162Z",
+      "ended_at": "2026-12-01T16:39:48.733Z",
       "execution": {
         "author_ref": "portable ChatGPT research4; identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-CFD-SPARSE-FACE-RESIDUAL-20260929/TP2-82C34758CCE581473908.json",
@@ -1529,9 +1528,20 @@
         "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "9d121d2ea51c466062dd45b0017864e6bf041a9e:research_notes/portable_direct/cfd_block_discharge_20261202_fb7c7e73/REPORT.md",
+        "next_action": "On next allocated slot sharpen full-field relative L2 envelope and compare compact 3-bit full carry versus block discharge on frozen pilot profiles and full cost; original ZIP not yet retrieved; independent review and Activity association pending.",
+        "outcome": "PARTIAL_AUTHOR_PROVED_BLOCK_DISCHARGE_ERROR_CONTRACT_AND_REACHABLE_COLLISION_EXACT_FINITE_CHECKS_NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "9d121d2ea51c466062dd45b0017864e6bf041a9e:research_notes/portable_direct/cfd_block_discharge_20261202_fb7c7e73/REPORT.md blob 46965a640df8ece9c163b7cade051565da1f2094 exact full byte readback; code dc1165a3c1edf4ed06662abb8724d66e1993243c:research_notes/portable_direct/cfd_block_discharge_20261202_fb7c7e73/verify.js blob f2698c27422c6767a957e6535fb0d0a42e7d7567 exact readback and rerun; portable no protected native execution; Activity pending",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 260.571,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T16:35:07.779Z",
       "run_id": "fb7c7e73-bb94-8321-8f4e-aff5495e11d8",
@@ -1548,7 +1558,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T16:35:28.162Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -1600,5 +1610,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:35:28.162Z"
+  "updated_at": "2026-12-01T16:39:48.733Z"
 }
