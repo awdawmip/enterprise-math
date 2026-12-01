@@ -24,7 +24,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "MP-R1-R284-INTEGER-NONZERO": {
       "inflight_slots": 1,
@@ -59,7 +59,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 20,
+  "revision": 21,
   "runs": {
     "1163db4c-e830-8323-aa79-be2570ab79bd": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -97,6 +97,15 @@
     },
     "342f04c5-6044-832e-8f1a-60c2a65a0412": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T13:14:24.861Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-342f04c5-own-recovery runs=[]; no unresolved own mutation",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-155-D-20261007-6F2A81/TP2-2FEFB81DBDDBC6D4D0ED.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting external-model lemma only; fixed inventory INV-3184faea89d7947d4f2a0f813b7c0007, fresh owner read in progress, no assertion of live owner state or formal Task execution",
+        "unit": "Independent external tiling encoding lemma: distinguish simultaneous equations, periodicity stabilizers, and integer-to-real transfer; no formal Task completion or review."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING",
       "nominal_seconds": 600,
@@ -104,6 +113,7 @@
       "reserved_at": "2026-12-01T13:03:59.437Z",
       "run_id": "342f04c5-6044-832e-8f1a-60c2a65a0412",
       "run_identity_ref": "automations.peek:6aca187128148191bc105970e7e1e7cf:in_progress:2026-12-01T13:00:00Z:started=2026-12-01T13:01:59.385541Z;chat_ref=null",
+      "save_by_at": "2026-12-01T13:12:24.861Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-2FEFB81DBDDBC6D4D0ED",
@@ -125,7 +135,8 @@
       "selection_seed": "c71ba3f2-67ac-48b1-a3d0-41fbf82e86af",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T13:04:24.861Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -424,5 +435,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T13:03:59.437Z"
+  "updated_at": "2026-12-01T13:04:24.861Z"
 }
