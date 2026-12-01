@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "a2763beb-e7e4-8324-9ed6-b14e2e1d46d8"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -325,9 +323,9 @@
       "started_slots": 1
     },
     "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 244.173,
+      "served_slots": 1,
       "started_slots": 1
     },
     "RSA_COLLISION_COLLAPSE_PRACTICE_20260827": {
@@ -339,7 +337,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 163,
+  "revision": 164,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2053,6 +2051,7 @@
     "a2763beb-e7e4-8324-9ed6-b14e2e1d46d8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T21:39:35.071Z",
+      "ended_at": "2026-12-01T21:33:39.244Z",
       "execution": {
         "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native research identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-PFSS-JUSTIFIED-NONDEGENERATE-NULL-MECHANISM/TP2-CED1A3712793223C0ABE.json",
@@ -2061,9 +2060,20 @@
         "scope": "Independent synthetic/invariance analysis only; no preserved holdout inputs or outcomes, no formal review; observed owner inventory INV-80d9f892d3e79ec6d57902668de5e533 as of 2026-12-01T21:24:44.123264Z no RUNNING, no native claim",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed derivation within allowed source scope, no task mutation or review authority"
       },
+      "finish_evidence": {
+        "boundary_note": "No native Task mutation, no new residual statistic, no preserved holdout access, Activity association pending. Owner inventory original request SUCCEEDED. No new science after save.",
+        "frontier_checkpoint_ref": "0081ff2aebf04b29d7e29bc7ff57729ce8de5a3e:research_notes/portable_direct/PFSS_INVARIANCE_ORBIT_OBSTRUCTION_AND_EXACT_SUPPORT_RANK_20261202_a2763beb.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_FINITE_CHECK / NOT_REVIEWED: named-design orbit obstruction and exact rank 60 rows / 206 channels for all full-support laws of the frozen fibre; scientific prime null OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable readback exact 15149 characters, blob 2dc3dc74ee3c3fc59fd92d3a658be4f45f95d6a1. 0081ff2aebf04b29d7e29bc7ff57729ce8de5a3e:research_notes/portable_direct/PFSS_INVARIANCE_ORBIT_OBSTRUCTION_AND_EXACT_SUPPORT_RANK_20261202_a2763beb.md; GK journal fb6f7680ee8859541f3e8bce49237f60d9477288 full readback verified.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-80d9f892d3e79ec6d57902668de5e533",
       "mother_problem_id": "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 244.173,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T21:29:23.551Z",
       "run_id": "a2763beb-e7e4-8324-9ed6-b14e2e1d46d8",
@@ -2080,7 +2090,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T21:29:35.071Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -3012,5 +3022,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T21:29:35.071Z"
+  "updated_at": "2026-12-01T21:33:39.244Z"
 }
