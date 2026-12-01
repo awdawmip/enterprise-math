@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "0ccac589-7bdc-832d-b706-4c02d2d24679"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -103,9 +101,9 @@
       "started_slots": 1
     },
     "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 249.903,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002": {
@@ -285,7 +283,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 136,
+  "revision": 137,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -392,6 +390,7 @@
     "0ccac589-7bdc-832d-b706-4c02d2d24679": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T20:07:57.761Z",
+      "ended_at": "2026-12-01T20:02:07.664Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 (own registration metadata verified)",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_tasks/A3_SHELL_PARTIAL_MOVE_SCALE_COHERENCE_REVISION_V2_20260828.md (blob d4eb9373ac8304f9310205e55918e88ff0ab5af3)",
@@ -400,9 +399,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting symbolic work only. Own recovery r6-0ccac589-recovery-own empty runs/uploads; owner r6-0ccac589-owner SUCCEEDED LEASED empty, as-of 19:55:45Z, source changed at completion by own reserve; exact task read pending; no formal Task execution or review.",
         "unit": "Independent support-aware shell-action coherence or obstruction lemma; preserve H1-H3, H4 regression and prior author; no native task CLAIM."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "c33d56845a21115055c6f3d30464d01bc7412663:research_notes/portable_direct/2026-12-02_r6_a3_sparse_probe_coherence.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_SPARSE_POPULATION_COUNT / MINIMAL_WITNESS / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof c33d56845a21115055c6f3d30464d01bc7412663 blob 6d7e443527a48ddedbfb4e9c6321ad52d8d3e66d; checker 10f54efc02e296ba45ea6c65d140b293e3393039 blob 8eefce2ea570fa8981e8eb4eb23cb3fcc470e12b; full exact immutable readbacks. Both native read requests SUCCEEDED, own session has no runs/uploads, no native CLAIM created, Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 249.903,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T19:57:06.529Z",
       "run_id": "0ccac589-7bdc-832d-b706-4c02d2d24679",
@@ -430,7 +439,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T19:57:57.761Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -2529,5 +2538,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T19:57:57.761Z"
+  "updated_at": "2026-12-01T20:02:07.664Z"
 }
