@@ -112,7 +112,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
       "inflight_slots": 0,
@@ -183,7 +183,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 85,
+  "revision": 86,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1521,6 +1521,14 @@
     },
     "fb7c7e73-bb94-8321-8f4e-aff5495e11d8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T16:45:28.162Z",
+      "execution": {
+        "author_ref": "portable ChatGPT research4; identity unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-CFD-SPARSE-FACE-RESIDUAL-20260929/TP2-82C34758CCE581473908.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
       "nominal_seconds": 600,
@@ -1528,6 +1536,7 @@
       "reserved_at": "2026-12-01T16:35:07.779Z",
       "run_id": "fb7c7e73-bb94-8321-8f4e-aff5495e11d8",
       "run_identity_ref": "automation peek; current scheduled run verified",
+      "save_by_at": "2026-12-01T16:43:28.162Z",
       "selection": {
         "author_ref": "portable ChatGPT research4; identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-CFD-SPARSE-FACE-RESIDUAL-20260929/TP2-82C34758CCE581473908.json",
@@ -1538,7 +1547,8 @@
       "selection_seed": "c384c0f04893fa2dfcf28963a76b7761",
       "service_score_before": 0,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-01T16:35:28.162Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -1590,5 +1600,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:35:07.779Z"
+  "updated_at": "2026-12-01T16:35:28.162Z"
 }
