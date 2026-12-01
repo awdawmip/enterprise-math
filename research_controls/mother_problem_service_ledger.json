@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "d411c88c-ff70-8327-b1ac-0ba67ae79b5a"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -133,9 +131,9 @@
       "started_slots": 1
     },
     "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 191.555,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
@@ -177,7 +175,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 83,
+  "revision": 84,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1259,6 +1257,7 @@
     "d411c88c-ff70-8327-b1ac-0ba67ae79b5a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T16:34:03.281Z",
+      "ended_at": "2026-12-01T16:27:14.836Z",
       "execution": {
         "author_ref": "ChatGPT portable informed researcher; worker 6aca19ad73b48191855f3936035e18f4; native identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/HXPI-20260916-01/TP2-8567245828F9BE60CCA8.json",
@@ -1267,9 +1266,19 @@
         "scope": "Independent portable informed derivation from immutable mapped source; no native claim or review, preserve original authors, owner read pending.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research only, no protected Task mutation"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "18a0f44ab9ce381afb97fe2ee50d476a8c103d82:research_notes/portable_direct/HXPI_BOUNDARY_VALUATION_AND_NORM_MULTIPLICITY_20261202_d411c88c.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_FINITE_CHECK / NOT_REVIEWED: all-scale exact boundary gcd and norm multiplicity laws; 174744 sites, 87372 residue identities, 364126 counted checks; no Task or parent closure",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full exact immutable readback 11821 chars blob ba5775f8316314bc3417d3613be4529564e53cb0. Owner original request equal-share-d411c88c-active-owner-read SUCCEEDED, INV-e3ffe6acf44215b26d917781e83f1ea1, RUNNING filter empty as of 2026-12-01T16:23:36.130528Z, total 552. No formal Task/CLAIM/run mutation; Activity association pending, native researcher identity unconfirmed.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 191.555,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T16:23:51.708Z",
       "run_id": "d411c88c-ff70-8327-b1ac-0ba67ae79b5a",
@@ -1286,7 +1295,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T16:24:03.281Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -1550,5 +1559,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:24:03.281Z"
+  "updated_at": "2026-12-01T16:27:14.836Z"
 }
