@@ -203,7 +203,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
       "inflight_slots": 0,
@@ -280,7 +280,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 131,
+  "revision": 132,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -795,6 +795,15 @@
     },
     "4ab354b0-71a8-832e-8895-a632d510fc56": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T19:39:06.078Z",
+      "execution": {
+        "author_ref": "ChatGPT portable researcher 6aca1a0cb1208191aec55f332c71ea1c 4ab354b0-71a8-832e-8895-a632d510fc56",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RH-BRC-CARRY-CLOSURE-20260909/TP2-13F4C1DFA1B7533E7F40.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RH-BRC-CARRY-CLOSURE-20260909",
+        "scope": "RH carry closure; native identity unconfirmed; owner query original pending; no CLAIM or shared Task mutation",
+        "source_permission_ref": "main blob 15c4b2a909baa5042adf95818751a99a4dca84bc docs/PORTABLE_RESEARCH_PROTOCOL.md; independent informed symbolic analysis, no protected writes"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-BRC-CARRY-CLOSURE-20260909",
       "nominal_seconds": 600,
@@ -802,6 +811,7 @@
       "reserved_at": "2026-12-01T19:28:32.302Z",
       "run_id": "4ab354b0-71a8-832e-8895-a632d510fc56",
       "run_identity_ref": "automations.peek verified matching in_progress started_at 2026-12-01T19:26:29.058946Z; chat_ref null",
+      "save_by_at": "2026-12-01T19:37:06.078Z",
       "selection": {
         "author_ref": "ChatGPT portable researcher 6aca1a0cb1208191aec55f332c71ea1c 4ab354b0-71a8-832e-8895-a632d510fc56",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RH-BRC-CARRY-CLOSURE-20260909/TP2-13F4C1DFA1B7533E7F40.json",
@@ -812,7 +822,8 @@
       "selection_seed": "5ae1e46377c3b0f7eabd31d5dedd0a94c6b2c2c5a9d74b3304aa0b23b379991c",
       "service_score_before": 0,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-01T19:29:06.078Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "TASK_RESEARCH"
     },
@@ -2444,5 +2455,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T19:28:54.140Z"
+  "updated_at": "2026-12-01T19:29:06.078Z"
 }
