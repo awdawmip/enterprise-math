@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "01fb0470-eb1c-8321-a617-261667fd962e"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -31,9 +29,9 @@
       "started_slots": 1
     },
     "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 338.218,
+      "served_slots": 1,
       "started_slots": 1
     },
     "EM-PI-POWER-SPECTRAL-SELECTOR": {
@@ -333,7 +331,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 160,
+  "revision": 161,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -440,6 +438,7 @@
     "01fb0470-eb1c-8321-a617-261667fd962e": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T21:25:37.028Z",
+      "ended_at": "2026-12-01T21:21:15.246Z",
       "execution": {
         "author_ref": "ChatGPT informed independent research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 01fb0470-eb1c-8321-a617-261667fd962e; native SID unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/de34d99f2e2d5339a45611c45e35f93185dbc37c/research_task_records/RS-R1160A-GREGORY-MACHIN-RATIONAL-ATOM-GENERATOR/TP2-5921B8980D65DE72B6E5.json",
@@ -447,9 +446,21 @@
         "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/de34d99f2e2d5339a45611c45e35f93185dbc37c/docs/PORTABLE_RESEARCH_PROTOCOL.md"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING/unconfirmed native researcher identity; original owner read r2-01fb0470-gm-owner-read SUCCEEDED HANDOFF_READY / NEEDS_DISPATCH no actor/claim in observed snapshot; no native mutation",
+        "boundary_note": "One portable scientific unit; cross-power linear-size and dominance proof, counts and independent-algorithm finite oracle saved. Final large-box ranking and winding remain OPEN. No new scientific unit after save.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/2b0567d947a66e94b15f18153e5211fc5601f9e9/research_notes/portable_direct/2026-12-02_r2_r1160a_cross_power_linear_pareto_filter_01fb0470.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/2b0567d947a66e94b15f18153e5211fc5601f9e9/research_notes/portable_direct/2026-12-02_r2_r1160a_cross_power_linear_pareto_filter_01fb0470.md blob afd2a28b80067fb8af2d8cbe41f37c1d938d3e75 immutable and main full exact readback; GK journal commit 01c1207ada9c7ea2f70e92e43b6afef2a8923af4 full exact readback",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 338.218,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T21:15:21.422Z",
       "run_id": "01fb0470-eb1c-8321-a617-261667fd962e",
@@ -466,7 +477,7 @@
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-01T21:15:37.028Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -2959,5 +2970,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T21:15:37.028Z"
+  "updated_at": "2026-12-01T21:21:15.246Z"
 }
