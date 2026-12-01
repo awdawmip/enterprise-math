@@ -71,7 +71,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "MP-OAI003-QUASI-RIEMANN": {
       "inflight_slots": 0,
@@ -358,7 +358,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 170,
+  "revision": 171,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1687,6 +1687,14 @@
     },
     "76213efa-da38-8328-b1fc-0af10af1ce31": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T22:10:22.567Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a / RA-629C868A22A736334628BEFA; recovery #7129",
+        "frontier_ref": "742d9c9137843b8aa6872134326f1683dbd3ae32:research_returns/P021_IDENTITY_MULTIPLICITY_PROVENANCE_TRANSPORT_RETURN_20260907.md#14-driver-recommendation",
+        "mode": "PORTABLE",
+        "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; distinct explicitly typed fine-witness carrier permitted by frozen predecessor section 14; no formal Task claim, no modification to prior Result, original read-only #7130 pending"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
       "nominal_seconds": 600,
@@ -1694,6 +1702,7 @@
       "reserved_at": "2026-12-01T21:58:50.938Z",
       "run_id": "76213efa-da38-8328-b1fc-0af10af1ce31",
       "run_identity_ref": "automations.peek:6adb18415ee4819092680958855e79c9:76213efa-da38-8328-b1fc-0af10af1ce31; scheduled_for=2026-12-01T22:00:01Z; in_progress",
+      "save_by_at": "2026-12-01T22:08:22.567Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-B1E5DDBA1F327733882C",
@@ -1715,7 +1724,8 @@
       "selection_seed": "af19bec63fc7aab43391b5d83deee0811a2c185b1fadef6b22d79219d1cd570c",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T22:00:22.567Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -3167,5 +3177,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T21:58:50.938Z"
+  "updated_at": "2026-12-01T22:00:22.567Z"
 }
