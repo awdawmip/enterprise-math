@@ -1,0 +1,36 @@
+# RSA collision-collapse: bounded prior-art equivalence audit
+
+Date: 2026-12-02 (UTC+8)
+Researcher: EM-DIRECT-0C386E / TASK_RESEARCH / PORTABLE
+Activity: RA-B82240E8488EF5A1DA5186C4
+Mother: RSA_COLLISION_COLLAPSE_PRACTICE_20260827
+Status: AUTHOR_SOURCE_CLASSIFICATION / NOT_REVIEWED / MOTHER_OPEN
+Scope: independent literature comparison only; no collision generation, new factor-extraction algorithm, attack implementation, native CLAIM or formal Result.
+
+## Frozen input and provenance
+
+Source pin 7a19cc17df741f4f41277b9b60484009dccc4dd3:
+- research_task_records/RS-RSA-EXPONENT-COLLISION-EXTERNAL-PRIOR-ART-DUPLICATION-AUDIT/TP2-0798C0D5D6CFA605184A.json (blob 25ebe247782da002545bf9bc0f8f571d6805ec95).
+- research_tasks/RSA_EXPONENT_COLLISION_EXTERNAL_PRIOR_ART_DUPLICATION_AUDIT_GEN2_20261012.md (blob b30896dbd8f4db229322b57dc2334a1b89c4b303).
+- research_result_records/RS-RSA-EXPONENT-COLLISION-CRT-COLLAPSE/RR-2D43CCB30B906AFB6E20.json.
+- research_returns/RSA_EXPONENT_COLLISION_CRT_COLLAPSE_RETURN_20260827.md (blob d7c1b19cb6240c3a23e0061272e49fcdc8aa15a1).
+All four read. Historical result provenance preserved; this audit does not change its review status.
+Permission: docs/PORTABLE_RESEARCH_PROTOCOL.md, independent non-overwriting literature study. Own recovery status returned no running native run or uploads; current global owner read is separate.
+
+## Classification
+
+1. EXACT_DUPLICATE (mathematical core): global known annihilator / order-multiple assumption overlaps classical Miller and standard RSA results. Gary L. Miller, Riemann's Hypothesis and Tests for Primality (1976), Lemma 5, printed p.310, https://www.cs.cmu.edu/~glmiller/Publications/Papers/Mi76.pdf ; its deterministic statement is conditional on ERH. Menezes, van Oorschot, Vanstone, Handbook of Applied Cryptography (1996/1997), section 8.2.2, Fact 8.6 and Note 8.5, p.287, https://cacr.uwaterloo.ca/hac/about/chap8.pdf ; classical randomized setting is distinct from Miller's ERH hypothesis. Relevant PDF pages visually checked. None supports a new collision-generation complexity claim.
+
+2. EXACT_DUPLICATE (depth criterion): Peter W. Shor, Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer, arXiv:quant-ph/9508027v2 (1996-01-25; journal 1997), section 5, printed p.16, https://arxiv.org/pdf/quant-ph/9508027 . PDF page visually checked. Shor explicitly characterizes the exceptional case by equality of the maximal powers of 2 in the local orders. This is the same equality/inequality proposition as the frozen single-local criterion. PARTIAL_ANTECEDENT for the literal transcript formulation: Shor starts with the exact order, whereas the frozen theorem starts with an arbitrary valid annihilating multiple. The input contracts differ; the underlying depth comparison does not.
+
+3. EXACT_DUPLICATE (mathematically equivalent counting law): Martin Ekera's public reference sfa, https://github.com/ekera/sfa/blob/main/sfa-success-probability.sage , inspected browser source lines 874-934 on 2026-12-02 (mutable main; no immutable code pin asserted). The implementation tabulates the exact order-depth distribution and sums the products for a common depth over all prime-power components. The README says scripts were originally written in 2020, but the current file's earliest-publication date has not been established. Under the conditional uniform-unit model and correct supplied order, its bad_elements/phi is exactly the frozen probability. For two distinct odd primes, put A=v2(p-1), B=v2(q-1), m=min(A,B). Each marginal distribution is 2^(-A) at depth zero and 2^(t-1-A) at depth t=1,...,A (and analogously for B). The overlap is 2^(-A-B) [1+sum_{t=1}^m 4^(t-1)] = (4^m+2)/(3*2^(A+B)). This is a direct algebraic specialization of the already published source computation, not a new theorem. The script's unconditional success probability includes nonunit inputs, so do not equate it to one minus this conditional failure probability without conditioning. No date-priority claim from mutable code alone.
+
+4. PARTIAL_ANTECEDENT: Monier (1980), Evaluation and comparison of two efficient probabilistic primality testing algorithms, DOI 10.1016/0304-3975(80)90007-9. HAC ch.4 printed p.166 confirms the exact liar-count antecedent; original full formula not independently verified in this run. The strong-liar model uses exponent n-1, not the entire uniform-unit model for arbitrary local order; a conditional ratio cannot simply be substituted without the sampling restriction. HAC ch.4 Example 4.31 p.141 also contains the same small-modulus strong-liar data from which the frozen numerical aggregation example is drawn. This supports classical non-closure context, not a claim that HAC explicitly states the full multi-certificate theorem. Both HAC pages visually checked. URL https://cacr.uwaterloo.ca/hac/about/chap4.pdf .
+
+5. EXACT_DUPLICATE (group-theoretic ingredient), PARTIAL_ANTECEDENT (application): Bauer, Sen, Zvengrowski, A Generalized Goursat Lemma, arXiv:1109.0024, Theorem 2.1, p.3, https://arxiv.org/pdf/1109.0024 . PDF visually checked. The Goursat correspondence gives the graph of an isomorphism when both coordinate kernels of a subdirect product are trivial. The frozen graph criterion is a direct instance for the projection images in cyclic 2-groups; the exact RSA collision-certificate interpretation and aggregate probability are not stated by this general lemma. No novelty is attributed to the subgroup graph result itself.
+
+6. NO_MATERIAL_MATCH_IN_BOUNDED_SEARCH: the exact multi-certificate aggregate probability with its original input assumptions, rather than independent-base failure or the general subgroup graph theorem. ADJACENT: Ekera, On completely factoring any integer efficiently in a single run of an order-finding algorithm, arXiv:2007.10044, journal 2021, https://arxiv.org/abs/2007.10044 ; distinct supplied-order problem and success analysis. Jaeschke (1993), On strong pseudoprimes to several bases, surfaced as a signature antecedent but original PDF fetch failed; not counted as direct verified evidence.
+
+## Verification limits and continuation
+
+Public literature search and exact source comparison, not exhaustive bibliographic review. Searches covered Miller known exponent multiple, HAC RSA and strong-liar count, Shor local order powers of two, Monier exact formula, Jaeschke signatures, Goursat subdirect product graphs, and Ekera exact success probability. Reproducible targeted queries include "Monier Rabin strong liars exact formula number strong probable prime bases gcd 1980 theorem" and "Ekera exact probability Shor factoring classical post processing equal 2-adic orders probability formula". The source URLs, printed pages and code line interval above allow direct rechecking. No experiments or independent formal review were performed in this literature-only unit. No BRC native experiment is claimed. A bounded no-match is not evidence of novelty. Next when allocated: obtain Monier primary full text and Jaeschke primary statement, pin the public code history, and look specifically for previously published joint subgroup sampling laws; do not repeat the established Shor/Goursat comparisons. Keep the mother open; do not relabel this as mathematical factoring progress.
