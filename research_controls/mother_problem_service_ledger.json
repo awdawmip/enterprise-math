@@ -197,7 +197,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "POINCARE-BRC-RECOGNITION-20260909": {
       "inflight_slots": 0,
@@ -208,7 +208,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 96,
+  "revision": 97,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -268,6 +268,14 @@
     },
     "01903507-5fc8-832f-904e-b369d7be4ab4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T17:18:22.967Z",
+      "execution": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 01903507-5fc8-832f-904e-b369d7be4ab4; no native SID asserted",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_task_records/RS-R11-ONE-TICK-DELAY-ATLAS-LOCAL-REPAIR-20260930/TP2-D90E968EA0178B9BD0DE.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
       "nominal_seconds": 600,
@@ -275,6 +283,7 @@
       "reserved_at": "2026-12-01T17:07:54.900Z",
       "run_id": "01903507-5fc8-832f-904e-b369d7be4ab4",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-01T17:10:00Z started 2026-12-01T17:06:07.256883Z; chat_ref=null; matches platform context",
+      "save_by_at": "2026-12-01T17:16:22.967Z",
       "selection": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 01903507-5fc8-832f-904e-b369d7be4ab4; no native SID asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_task_records/RS-R11-ONE-TICK-DELAY-ATLAS-LOCAL-REPAIR-20260930/TP2-D90E968EA0178B9BD0DE.json",
@@ -285,7 +294,8 @@
       "selection_seed": "ed853781ef24307dbf1e3c810f3a5fdf",
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T17:08:22.967Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -1816,5 +1826,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T17:07:54.900Z"
+  "updated_at": "2026-12-01T17:08:22.967Z"
 }
