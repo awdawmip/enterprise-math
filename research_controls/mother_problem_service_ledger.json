@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "f1fa6074-8244-8327-8825-c14efe56865b"
+    "6aca1ac514408191a3ac482c59f5b7c5": "f1fa6074-8244-8327-8825-c14efe56865b",
+    "6adb18415ee4819092680958855e79c9": "981e8679-ab64-8331-80fe-4fca065ca60d"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -83,11 +84,17 @@
       "observed_wall_elapsed_seconds": 446.241,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     }
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 38,
+  "revision": 39,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -442,6 +449,40 @@
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
+    "981e8679-ab64-8331-80fe-4fca065ca60d": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T13:58:59.347Z",
+      "run_id": "981e8679-ab64-8331-80fe-4fca065ca60d",
+      "run_identity_ref": "automations.peek: scheduled 2026-12-01T14:00:36Z, started 2026-12-01T13:57:21.004752Z, in_progress, chat_ref=null; recovery #7114 complete no pending or live runs",
+      "selection": {
+        "mode": "CANONICAL_TASK",
+        "publication_id": "TP2-A9A972EA6F62DDA7709E",
+        "selection": {
+          "canonical_claim_count_available": false,
+          "canonical_waiting_history_available": false,
+          "method": "SEEDED_PRIORITY_AND_WAITING_WITHIN_SELECTED_MOTHER",
+          "priority_weights": {
+            "P0": 0.4,
+            "P1": 0.3,
+            "P2": 0.2,
+            "P3": 0.1
+          },
+          "selected_task_weight": 1,
+          "waiting_days": 0
+        },
+        "task_id": "RS-POWER-COUPLED-FRUSTUM-COVERAGE-20261129"
+      },
+      "selection_seed": "onhour-981e8679-7lj225kq5me-kygzsnsltqk",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "RESEARCHER"
+    },
     "b45bf4ec-3050-8320-b293-f9fad1930911": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:19:37.615Z",
@@ -737,5 +778,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T13:56:16.576Z"
+  "updated_at": "2026-12-01T13:58:59.347Z"
 }
