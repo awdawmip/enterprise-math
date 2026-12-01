@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "3d1416da-bff0-832f-855f-863627106d12",
-    "6adb18415ee4819092680958855e79c9": "76213efa-da38-8328-b1fc-0af10af1ce31"
+    "6aca187128148191bc105970e7e1e7cf": "3d1416da-bff0-832f-855f-863627106d12"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -68,9 +67,9 @@
       "started_slots": 0
     },
     "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 325.299,
+      "served_slots": 1,
       "started_slots": 1
     },
     "MP-OAI003-QUASI-RIEMANN": {
@@ -364,7 +363,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 174,
+  "revision": 175,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1727,6 +1726,7 @@
     "76213efa-da38-8328-b1fc-0af10af1ce31": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T22:10:22.567Z",
+      "ended_at": "2026-12-01T22:05:47.866Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a / RA-629C868A22A736334628BEFA; recovery #7129",
         "frontier_ref": "742d9c9137843b8aa6872134326f1683dbd3ae32:research_returns/P021_IDENTITY_MULTIPLICITY_PROVENANCE_TRANSPORT_RETURN_20260907.md#14-driver-recommendation",
@@ -1734,9 +1734,19 @@
         "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; distinct explicitly typed fine-witness carrier permitted by frozen predecessor section 14; no formal Task claim, no modification to prior Result, original read-only #7130 pending"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "9718c7841065082e10ca147c14469ba90a7547a7:research_notes/portable_direct/P021_ONHOUR_FINE_WITNESS_COUPLING_GAP_20261202_76213efa.md",
+        "outcome": "PARTIAL mother; completed portable unit: sharp join gap and unrestricted fine-witness coupling extrema, independent review pending",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "9718c7841065082e10ca147c14469ba90a7547a7:research_notes/portable_direct/P021_ONHOUR_FINE_WITNESS_COUPLING_GAP_20261202_76213efa.md blob=b5577d06304985f8a4968c004953167171336faf; activity=86223131c390129f7a8ee071bc2206d720525db5; original continuation #7130 SUCCEEDED and no live claim",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 325.299,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T21:58:50.938Z",
       "run_id": "76213efa-da38-8328-b1fc-0af10af1ce31",
@@ -1764,7 +1774,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T22:00:22.567Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -3227,5 +3237,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T22:03:45.191Z"
+  "updated_at": "2026-12-01T22:05:47.866Z"
 }
