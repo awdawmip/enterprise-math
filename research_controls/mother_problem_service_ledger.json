@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "a9434666-f75c-8324-85d4-392d4741e394",
     "6adb18415ee4819092680958855e79c9": "594db0a2-91b4-832b-9576-b9feed3b6d07"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -8,9 +7,9 @@
   "execution_authorized": false,
   "groups": {
     "EM-1162-DISCRETE-ROTATION-SPECTRUM": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 471.833,
+      "served_slots": 1,
       "started_slots": 1
     },
     "EM-FREE-F6D046-RAMANUJAN-GEOMETRY": {
@@ -328,7 +327,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 156,
+  "revision": 157,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1985,6 +1984,7 @@
     "a9434666-f75c-8324-85d4-392d4741e394": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T21:11:46.830Z",
+      "ended_at": "2026-12-01T21:09:38.663Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-a9434666-own-recovery runs=[] uploads=[]",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-1162-UNEQUAL-SUBDIVISION-BETA2-FINITE-STATE-CLOSURE/TP2-8A1223C0653D2A94772D.json",
@@ -1993,9 +1993,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting proof on open frozen publication",
         "unit": "Independent external weighted-cycle Schur port beta2 residual and unequal subdivision; no formal task-state change"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "95a1b728b082333205a95e5190502b2447c638c0:research_notes/portable_direct/2026-12-02_r1_1162_six_port_and_hidden_split_a9434666.md",
+        "outcome": "AUTHOR_PROOF_SIX_COORDINATE_SERIAL_QUOTIENT_CONTEXTUAL_MINIMALITY_ADDRESSED_SPLIT_IDENTIFIABILITY; EXACT_RATIONAL_REGRESSION; NOT_REVIEWED; MOTHER_OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback proof 95a1b728b082333205a95e5190502b2447c638c0 blob cb612add6429423a72bbc8b2ab9fc26646f245b7 SHA256 3595ccc84d48154be183fb49519c2e6cdc3696c5d04d181f5f9b7933b7120d81; checker ed42fc1d5aa9e8b4fcc5d82d0ebb8f0e1ec7cf8d blob d0da908c4ac29371804784c74986d3e3a131fd4c SHA256 f6f48bf1003bf4059552cada01132c155db9a23161b00bb6b1046e780e0dce07 rerun 180 pair,180 triple,180 cycle,900 Gram,1032 split tests passed. Activity 68b38de467dd898860ea632b5ea38f7f9f0be2a1 and journal 88f2b338e759af08551c9a90163297bd4cff8658 full readback; strict Activity observation audit pending. Own recovery no runs/uploads. Global owner list SUCCEEDED counts 552 no LEASED; original continuation read RUNNING (not authority). No protected native execution.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-1162-DISCRETE-ROTATION-SPECTRUM",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 471.833,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T21:01:32.859Z",
       "run_id": "a9434666-f75c-8324-85d4-392d4741e394",
@@ -2012,7 +2022,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T21:01:46.830Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -2899,5 +2909,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T21:03:42.743Z"
+  "updated_at": "2026-12-01T21:09:38.663Z"
 }
