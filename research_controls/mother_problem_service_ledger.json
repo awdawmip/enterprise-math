@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1a0cb1208191aec55f332c71ea1c": "21a6ddee-f964-8328-a5d9-118e91abb87d"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -9,6 +11,12 @@
       "observed_wall_elapsed_seconds": 492.495,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "MP-OAI023-CUBIC-GAUSS": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": {
       "inflight_slots": 0,
@@ -73,7 +81,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 33,
+  "revision": 34,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -177,6 +185,29 @@
       "started_at": "2026-12-01T12:25:16.507Z",
       "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "RESEARCHER"
+    },
+    "21a6ddee-f964-8328-a5d9-118e91abb87d": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T13:28:52.680Z",
+      "run_id": "21a6ddee-f964-8328-a5d9-118e91abb87d",
+      "run_identity_ref": "automations.peek last_run in_progress; scheduled_for 2026-12-01T13:30:00Z, started_at 2026-12-01T13:26:51.074503Z, chat_ref=null; stable conversation 6b067368-78cc-83ec-801d-27b74df4f59f",
+      "selection": {
+        "author_ref": "ChatGPT portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c; platform run 21a6ddee-f964-8328-a5d9-118e91abb87d; native researcher identity unconfirmed",
+        "frontier_ref": "61e56a48e4d0653dfa7cafe31088ff7a844895a7:research_task_records/RS-OAI7-023-A-20261007-6F2A81/TP2-015DC762EF197B716138.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
+        "source_permission_ref": "61e56a48e4d0653dfa7cafe31088ff7a844895a7:docs/PORTABLE_RESEARCH_PROTOCOL.md; independent external derivation, no Task state writes"
+      },
+      "selection_seed": "e41ed60822e9dfafa93a1c19bf7c5c02",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
     "342f04c5-6044-832e-8f1a-60c2a65a0412": {
@@ -632,5 +663,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T13:24:14.919Z"
+  "updated_at": "2026-12-01T13:28:52.680Z"
 }
