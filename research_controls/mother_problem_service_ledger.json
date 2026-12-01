@@ -1,7 +1,8 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "342f04c5-6044-832e-8f1a-60c2a65a0412",
-    "6aca19ad73b48191855f3936035e18f4": "1163db4c-e830-8323-aa79-be2570ab79bd"
+    "6aca19ad73b48191855f3936035e18f4": "1163db4c-e830-8323-aa79-be2570ab79bd",
+    "6adb18415ee4819092680958855e79c9": "006956d4-5fac-8321-bf9e-ab6266321ce8"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -54,12 +55,52 @@
       "observed_wall_elapsed_seconds": 428.113,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     }
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 22,
+  "revision": 23,
   "runs": {
+    "006956d4-5fac-8321-bf9e-ab6266321ce8": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T13:07:30.634Z",
+      "run_id": "006956d4-5fac-8321-bf9e-ab6266321ce8",
+      "run_identity_ref": "automations.peek: 2026-12-01T13:00:31Z scheduled, started 13:05:22.932667Z, in_progress, chat_ref=null; own recovery #7112",
+      "selection": {
+        "mode": "CANONICAL_TASK",
+        "publication_id": "TP2-180399AE7989F096D40D",
+        "selection": {
+          "canonical_claim_count_available": false,
+          "canonical_waiting_history_available": false,
+          "method": "SEEDED_PRIORITY_AND_WAITING_WITHIN_SELECTED_MOTHER",
+          "priority_weights": {
+            "P0": 0.4,
+            "P1": 0.3,
+            "P2": 0.2,
+            "P3": 0.1
+          },
+          "selected_task_weight": 1,
+          "waiting_days": 0
+        },
+        "task_id": "RS-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS"
+      },
+      "selection_seed": "onhour-006956d4-a149yjbsb-vl37gf3xrf",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "RESEARCHER"
+    },
     "1163db4c-e830-8323-aa79-be2570ab79bd": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:35:16.507Z",
@@ -445,5 +486,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T13:04:27.373Z"
+  "updated_at": "2026-12-01T13:07:30.634Z"
 }
