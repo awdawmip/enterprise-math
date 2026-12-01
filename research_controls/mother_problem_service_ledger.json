@@ -22,7 +22,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "MP-OAI023-CUBIC-GAUSS": {
       "inflight_slots": 0,
@@ -117,7 +117,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 52,
+  "revision": 53,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -372,6 +372,15 @@
     },
     "587c8bce-2128-8333-af89-d121f7898ea8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T14:40:53.372Z",
+      "execution": {
+        "author_ref": "ChatGPT independent portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c; actual platform run 587c8bce-2128-8333-af89-d121f7898ea8; native Researcher-ID unconfirmed. Reservation selection author_ref accidentally used mother label in run field; corrected here, stable reservation ID unchanged.",
+        "frontier_ref": "fe914a301adc21584b87676f66564dfc725bf004:research_task_records/RS-OAI7-003-A-20261007-6F2A81/TP2-0CB17104C1E8768229DA.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
+        "scope": "Independent external arithmetic derivation from exact published frozen OAI003 sources; no Task/CLAIM/Result mutation; current owner read pending; no native BRC experiment.",
+        "source_permission_ref": "fe914a301adc21584b87676f66564dfc725bf004:docs/PORTABLE_RESEARCH_PROTOCOL.md (independent non-overwriting research from published exact sources; not native execution)"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
       "nominal_seconds": 600,
@@ -379,6 +388,7 @@
       "reserved_at": "2026-12-01T14:30:40.495Z",
       "run_id": "587c8bce-2128-8333-af89-d121f7898ea8",
       "run_identity_ref": "automations.peek verified in_progress scheduled_for 2026-12-01T14:30:00Z, started_at 2026-12-01T14:29:12.843735Z; chat_ref null",
+      "save_by_at": "2026-12-01T14:38:53.372Z",
       "selection": {
         "author_ref": "ChatGPT portable researcher; current real worker 6aca1a0cb1208191aec55f332c71ea1c; platform run MP-OAI003-QUASI-RIEMANN; native researcher identity unconfirmed",
         "frontier_ref": "fe914a301adc21584b87676f66564dfc725bf004:research_task_records/RS-OAI7-003-A-20261007-6F2A81/TP2-0CB17104C1E8768229DA.json",
@@ -389,7 +399,8 @@
       "selection_seed": "2cf4ac84bbf8799ed4f3e0c867f30e0d",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T14:30:53.372Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -993,5 +1004,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T14:30:40.495Z"
+  "updated_at": "2026-12-01T14:30:53.372Z"
 }
