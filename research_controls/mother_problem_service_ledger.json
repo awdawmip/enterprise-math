@@ -143,7 +143,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
       "inflight_slots": 0,
@@ -172,7 +172,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 78,
+  "revision": 79,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -437,6 +437,14 @@
     },
     "4c92f261-ab24-8324-b6b3-229b5243f588": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T16:18:22.143Z",
+      "execution": {
+        "author_ref": "ChatGPT informed independent researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 4c92f261-ab24-8324-b6b3-229b5243f588; no native SID asserted",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_task_records/RTASK-RF-FINITE-BUDGET-STABILITY-20260927/TP2-ACD65BE361CA5F7874E6.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
       "nominal_seconds": 600,
@@ -444,6 +452,7 @@
       "reserved_at": "2026-12-01T16:08:11.945Z",
       "run_id": "4c92f261-ab24-8324-b6b3-229b5243f588",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-01T16:10:00Z, started 2026-12-01T16:06:45.350404Z, chat_ref null; matching runtime",
+      "save_by_at": "2026-12-01T16:16:22.143Z",
       "selection": {
         "author_ref": "ChatGPT informed independent researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 4c92f261-ab24-8324-b6b3-229b5243f588; no native SID asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_task_records/RTASK-RF-FINITE-BUDGET-STABILITY-20260927/TP2-ACD65BE361CA5F7874E6.json",
@@ -454,7 +463,8 @@
       "selection_seed": "19a3494b52439311575a6fd08cda33f0",
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T16:08:22.143Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -1477,5 +1487,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:08:11.945Z"
+  "updated_at": "2026-12-01T16:08:22.143Z"
 }
