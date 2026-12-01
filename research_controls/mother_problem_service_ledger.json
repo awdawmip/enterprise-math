@@ -1,15 +1,13 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "b4720b00-5b2c-832a-97b0-2828abdeb18a"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
   "groups": {
     "EM-FREE-F6D046-RAMANUJAN-GEOMETRY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 511.148,
+      "served_slots": 1,
       "started_slots": 1
     },
     "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": {
@@ -303,7 +301,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 145,
+  "revision": 146,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1971,6 +1969,7 @@
     "b4720b00-5b2c-832a-97b0-2828abdeb18a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T20:20:28.340Z",
+      "ended_at": "2026-12-01T20:18:59.488Z",
       "execution": {
         "author_ref": "ChatGPT informed portable research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run b4720b00-5b2c-832a-97b0-2828abdeb18a; native identity unconfirmed; no native claim",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/10062c1f3adc422aa366a539c7a4af1cadd4dd51/research_task_records/RS-EMF6D046-R106-TWO-ADIC-HERMITIAN-UNITARY/TP2-402BA15B13CB1466DCBD.json",
@@ -1978,9 +1977,21 @@
         "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/10062c1f3adc422aa366a539c7a4af1cadd4dd51/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING/unconfirmed; original owner query SUCCEEDED HANDOFF_READY no active claim; no native mutation",
+        "boundary_note": "Local full group, finite reduction and global order-three criterion preserved. Global existence OPEN. No additional scientific unit.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/e4b56da8f0e2cc54b44b0173abdd0fc492593053/research_notes/portable_direct/2026-12-02_r2_p46_r106_local_unitary_global_order3_b4720b00.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/e4b56da8f0e2cc54b44b0173abdd0fc492593053/research_notes/portable_direct/2026-12-02_r2_p46_r106_local_unitary_global_order3_b4720b00.md blob 77c5e33d1e297485078812dfa49aa85364be4928; immutable and main complete exact readback; journal 25154d9c37938a654324339308ea1f6ff6525f99 exact readback",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 511.148,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T20:10:07.691Z",
       "run_id": "b4720b00-5b2c-832a-97b0-2828abdeb18a",
@@ -1997,7 +2008,7 @@
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-01T20:10:28.340Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -2691,5 +2702,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T20:11:20.025Z"
+  "updated_at": "2026-12-01T20:18:59.488Z"
 }
