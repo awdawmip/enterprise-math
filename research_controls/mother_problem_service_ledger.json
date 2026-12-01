@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "4c92f261-ab24-8324-b6b3-229b5243f588"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -139,9 +137,9 @@
       "started_slots": 1
     },
     "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 291.394,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
@@ -171,7 +169,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 80,
+  "revision": 81,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -437,6 +435,7 @@
     "4c92f261-ab24-8324-b6b3-229b5243f588": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T16:18:22.143Z",
+      "ended_at": "2026-12-01T16:13:13.537Z",
       "execution": {
         "author_ref": "ChatGPT informed independent researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 4c92f261-ab24-8324-b6b3-229b5243f588; no native SID asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_task_records/RTASK-RF-FINITE-BUDGET-STABILITY-20260927/TP2-ACD65BE361CA5F7874E6.json",
@@ -444,9 +443,21 @@
         "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING native identity/Activity; no native claim or mutation; exact owner read SUCCEEDED r2-4c92f261-owner-1; unrelated candidate read r2-4c92f261-owner-0 last RUNNING; preserve original read ID",
+        "boundary_note": "Five-state model exact optima for all T,B and three resource regimes proved; saved author checks. Mother remains OPEN. No new unit after save.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/909abbf561098c2900d1560200542a1fba4ebafe/research_notes/portable_direct/2026-12-02_r2_on_rf_five_state_exact_memory_repair_4c92f261.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/909abbf561098c2900d1560200542a1fba4ebafe/research_notes/portable_direct/2026-12-02_r2_on_rf_five_state_exact_memory_repair_4c92f261.md blob 742eadc647432fd98e35e843cd21f624b5bc97b4; full immutable and main blob readback verified; global journal 611d00a1495938c6ca79863b55583f7f22cfb1f8 full readback verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 291.394,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T16:08:11.945Z",
       "run_id": "4c92f261-ab24-8324-b6b3-229b5243f588",
@@ -463,7 +474,7 @@
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-01T16:08:22.143Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -1497,5 +1508,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:10:33.028Z"
+  "updated_at": "2026-12-01T16:13:13.537Z"
 }
