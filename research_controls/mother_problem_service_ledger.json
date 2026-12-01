@@ -29,7 +29,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": {
       "inflight_slots": 0,
@@ -100,7 +100,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 42,
+  "revision": 43,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -649,6 +649,15 @@
     },
     "d1c9a55f-29e8-8325-82f4-f38e4d44d5ad": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T14:12:14.111Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-d1c9a55f-own-recovery runs=[]",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-116-A-20261007-6F2A81/TP2-2F98D558CBBC7F200E7D.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting external-model research",
+        "unit": "Independent external noncommutative rational matrix hitting: exact finite observer and ordered-word fidelity; no formal task or review."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
       "nominal_seconds": 600,
@@ -656,6 +665,7 @@
       "reserved_at": "2026-12-01T14:01:59.600Z",
       "run_id": "d1c9a55f-29e8-8325-82f4-f38e4d44d5ad",
       "run_identity_ref": "automations.peek:6aca187128148191bc105970e7e1e7cf:in_progress:2026-12-01T14:00:00Z:started=2026-12-01T13:59:26.419722Z;chat_ref=null",
+      "save_by_at": "2026-12-01T14:10:14.111Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-d1c9a55f-own-recovery runs=[]",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-116-A-20261007-6F2A81/TP2-2F98D558CBBC7F200E7D.json",
@@ -666,7 +676,8 @@
       "selection_seed": "d2a8c7b9-8f13-4de6-a25b-6e941f9b0c72",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T14:02:14.111Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -829,5 +840,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T14:01:59.600Z"
+  "updated_at": "2026-12-01T14:02:14.111Z"
 }
