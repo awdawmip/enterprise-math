@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "2c0c5b72-f940-832c-a4e3-11a8e6d46dc1"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -193,9 +191,9 @@
       "started_slots": 1
     },
     "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 380.839,
+      "served_slots": 1,
       "started_slots": 1
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
@@ -213,7 +211,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 101,
+  "revision": 102,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -469,6 +467,7 @@
     "2c0c5b72-f940-832c-a4e3-11a8e6d46dc1": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T17:38:59.888Z",
+      "ended_at": "2026-12-01T17:35:20.727Z",
       "execution": {
         "author_ref": "ChatGPT portable researcher; actual worker 6aca1a0cb1208191aec55f332c71ea1c run 2c0c5b72-f940-832c-a4e3-11a8e6d46dc1; native identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-QFT-DIRECT-BOUNDED-READOUT-20261002/TP2-29D636ABF5A4CD1CC4A7.json",
@@ -477,9 +476,20 @@
         "scope": "Independent portable symbolic proof of explicit finite-word readout and conditional cost for the exact published QFT direct bounded readout task; no native computation, no native attribution, no CLAIM or protected task writes; owner query pending.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; frozen taskbook blob d326634e7b9adb85977a3a8ea49c4a938309dbb8 permits symbolic classical comparison; ACTUAL_TYPED_BRC_ONLY retained"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "05adc95816aba77464e9defd0e413a2e7c068918:research_notes/portable_direct/QFT_DYADIC_SUFFIX_AND_OVERLAP_SELECTIVE_READOUT_20261202_2c0c5b72.md",
+        "next_action": "On later allocated QFT slot compare current exact predecessor, construct typed public-annihilator certificate and bounded envelope/coordinate observer with actual BRC evidence; no protected run. Independent review and Activity association pending.",
+        "outcome": "PARTIAL_AUTHOR_SYMBOLIC_PROOF / CONDITIONAL_INTERFACE_THEOREM / NOT_REVIEWED / NOT_EXECUTED_NATIVE; fair dyadic suffix, exact overlap-selective sign observer and optimal Bernoulli bit cost; owner read succeeded as-of, task read SUCCEEDED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "05adc95816aba77464e9defd0e413a2e7c068918:research_notes/portable_direct/QFT_DYADIC_SUFFIX_AND_OVERLAP_SELECTIVE_READOUT_20261202_2c0c5b72.md blob c42571dc4d74d4bcf43c8e7844bca5fe2c84cf30 exact full byte readback; journal 91594714db2f39ea5a84c02f732215c8459edbcc:journal/enterprise-math/2026-12-02/20261202T013440+0800-r4-qft-dyadic-suffix-2c0c5b72.md verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 380.839,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T17:28:30.119Z",
       "run_id": "2c0c5b72-f940-832c-a4e3-11a8e6d46dc1",
@@ -496,7 +506,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T17:28:59.888Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -1889,5 +1899,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T17:28:59.888Z"
+  "updated_at": "2026-12-01T17:35:20.727Z"
 }
