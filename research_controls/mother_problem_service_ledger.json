@@ -125,7 +125,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-X6-CRAIG-PATH-REFINEMENT": {
       "inflight_slots": 1,
@@ -136,7 +136,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 60,
+  "revision": 61,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1135,6 +1135,14 @@
     },
     "fd11546f-8e14-832d-bfdc-612b46d97556": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T15:17:52.817Z",
+      "execution": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run fd11546f-8e14-832d-bfdc-612b46d97556; no native research SID or independent reviewer asserted",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/9d7c4c6eafc5479a6795a128fc0288fc893bed3c/research_notes/COMPOSITE_ROAD_RH_PURE_POSITIVE_ENERGY_20260906.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
       "nominal_seconds": 600,
@@ -1142,6 +1150,7 @@
       "reserved_at": "2026-12-01T15:07:36.476Z",
       "run_id": "fd11546f-8e14-832d-bfdc-612b46d97556",
       "run_identity_ref": "automations.peek in_progress; scheduled_for 2026-12-01T15:10:00Z; started_at 2026-12-01T15:05:49.892494Z; chat_ref null",
+      "save_by_at": "2026-12-01T15:15:52.817Z",
       "selection": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run fd11546f-8e14-832d-bfdc-612b46d97556; no native research SID or independent reviewer asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/9d7c4c6eafc5479a6795a128fc0288fc893bed3c/research_notes/COMPOSITE_ROAD_RH_PURE_POSITIVE_ENERGY_20260906.md",
@@ -1152,11 +1161,12 @@
       "selection_seed": "e289b8410a59ec416b7264a8d940fb8d",
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T15:07:52.817Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T15:07:36.476Z"
+  "updated_at": "2026-12-01T15:07:52.817Z"
 }
