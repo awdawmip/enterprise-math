@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "9b08c2ad-c5ac-8323-81cc-aee7cfa1dc1f"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -199,9 +197,9 @@
       "started_slots": 1
     },
     "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 405.072,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-X6-CRAIG-PATH-REFINEMENT": {
@@ -243,7 +241,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 115,
+  "revision": 116,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1461,6 +1459,7 @@
     "9b08c2ad-c5ac-8323-81cc-aee7cfa1dc1f": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T18:38:34.906Z",
+      "ended_at": "2026-12-01T18:35:19.978Z",
       "execution": {
         "author_ref": "ChatGPT portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c run 9b08c2ad-c5ac-8323-81cc-aee7cfa1dc1f",
         "frontier_ref": "874cfbf072a2c90c519a265fd59dac583e8f407d:research_tasks/RS-BRC-LOCAL-PREFIX-NET-VALUE-20261101.md (blob 52d6d1dd60b0cad44de352c3ceb8a11361b31fae; frozen source pins in TP2-A2DB6A0428DC8F6E2EE0; independent symbolic cost analysis, no Task CLAIM; current owner read SUCCEEDED r4-9b08c2ad-owner-read, exact task read pending)",
@@ -1468,9 +1467,19 @@
         "mother_problem_id": "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION",
         "source_permission_ref": "874cfbf072a2c90c519a265fd59dac583e8f407d:docs/PORTABLE_RESEARCH_PROTOCOL.md"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "0a4841483e6f6c480d19dc25d3dfc3eb321bb924:research_notes/portable_direct/brc_prefix_native100_20261202_9b08c2ad/REPORT.md",
+        "outcome": "PARTIAL_AUTHOR_PROVED_ORDER_ONLY_BOUND_AND_EXACT_FINITE_COUNTERS_NOT_REVIEWED_NATIVE_RUNTIME_PENDING",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "0a4841483e6f6c480d19dc25d3dfc3eb321bb924:research_notes/portable_direct/brc_prefix_native100_20261202_9b08c2ad/REPORT.md blob b63361af47f92903e3c56b0e36067166a2b9de13; code 7295e95921c6bc933b5c61cf6f1e913370e8db00; evidence b78ed595651a20d802caeafeae554bb8df58e7c7; readback and rerun verified; Activity association pending; portable/no native claim",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 405.072,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T18:28:07.158Z",
       "run_id": "9b08c2ad-c5ac-8323-81cc-aee7cfa1dc1f",
@@ -1487,7 +1496,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T18:28:34.906Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -2135,5 +2144,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T18:28:34.906Z"
+  "updated_at": "2026-12-01T18:35:19.978Z"
 }
