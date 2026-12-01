@@ -33,8 +33,7 @@ Research-Activity-ID：RA-D2F111EA1C0D4B1DBEFBC1B4
 0,&\text{其他},
 \end{cases}
 \qquad
-G(x)=\sum_{n\ge1}\Omega_x(n)-\sum_{p\ {
-m prime}}\Omega_x(p)\log p.
+G(x)=\sum_{n\ge1}\Omega_x(n)-\sum_{p\ \mathrm{prime}}\Omega_x(p)\log p.
 \tag{1}
 \]
 
