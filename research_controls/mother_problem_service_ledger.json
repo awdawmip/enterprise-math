@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6adb18415ee4819092680958855e79c9": "6d93143b-1a00-832a-b1d0-be4644cf330a"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -166,6 +168,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "OBJ-RH-APPLICATIONS-WEIGHTED-20261122": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 422.08,
@@ -217,7 +225,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 104,
+  "revision": 105,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -954,6 +962,29 @@
       "started_at": "2026-12-01T12:54:54.916Z",
       "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
+      "worker_role": "RESEARCHER"
+    },
+    "6d93143b-1a00-832a-b1d0-be4644cf330a": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T18:05:35.513Z",
+      "run_id": "6d93143b-1a00-832a-b1d0-be4644cf330a",
+      "run_identity_ref": "automations.peek: in_progress, scheduled_for 2026-12-01T18:00:33Z, started_at 2026-12-01T18:02:51.939368Z, chat_ref null",
+      "selection": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / existing TASK_RESEARCH lane, informed portable research, no native claim",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/f24cfd44456fa3319126194fc0993971329c9af8/research_tasks/RS-EC49-PRIME-DENOMINATOR-FAMILY-20261122.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/f24cfd44456fa3319126194fc0993971329c9af8/docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
+      "selection_seed": "eeb2a53ce0d50a0f9438bf0bbbe724f0",
+      "service_score_before": 0,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
     "7247c878-297c-8322-abc6-278c619e0316": {
@@ -1941,5 +1972,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T17:58:41.437Z"
+  "updated_at": "2026-12-01T18:05:35.513Z"
 }
