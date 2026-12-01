@@ -1,0 +1,129 @@
+{
+  "schema": "EM_FIXED_KERNEL_CONTINUATION_UNIFIED_REPLAY_V1",
+  "status": "PASS",
+  "dependencies_manifest_sha256": "e9cbc361d4af806ac65273f59bac0e886ee362e478522fea7094efb3c4719986",
+  "previous_root_label": "previous/riemann_finite_height_sign_exception_counts_20261130",
+  "frozen_dependencies": [
+    {
+      "path": "continuous_sign/quarter_power_grid_certificate.json",
+      "sha256": "0032cb6a288baf09fefa7c0580de2960bebef3c255ae462629edff058060dd02",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "finite_height/finite_height_certificate.json",
+      "sha256": "063d29cb31979cb2b717767310d5bce6b1b9f28ed6bb7deb8f990fec9ef415c7",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "finite_height/finite_height_inputs.json",
+      "sha256": "2b74b7d1317a93cbe3e2b138d69cf0593b7fc1c42591a8596736f290e673d27f",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "SPECTRAL_EXPONENT_AND_EXCEPTION_COUNTS.md",
+      "sha256": "1ba98a6d0bf04605ac0e051608a434bc8e4d4a3990994c2ce544ebb8cdf1b5d3",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "finite_height/FINITE_HEIGHT_SIGN_TRANSFER.md",
+      "sha256": "3b44ec0cacae371be442c8dbff74ac2889fde78c119ef6fc39d669bc2d3920b2",
+      "status": "VERIFIED"
+    }
+  ],
+  "new_certificate_replays": [
+    {
+      "generator": "sampling/certify_arbitrary_power_grids.py",
+      "generator_sha256": "0b871eb809c6fe1e67cc3250168f236d96b8ad1137bdde77fbdd07ff8fc79a09",
+      "certificate": "sampling/arbitrary_power_grid_certificate.json",
+      "certificate_sha256": "97077d9f4465844ea7dba77341d537de70fc8b05f283ee0eec5dfc90e1fa0b07",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "finite_tail/certify_reflected_tail.py",
+      "generator_sha256": "996fe56541c118e0a536736983e6f4799b8da8e58e3622a07783decf74026e59",
+      "certificate": "finite_tail/reflected_tail_certificate.json",
+      "certificate_sha256": "7af9cb7c68af99ae121f4aedfa5936d432e3afe50a271ed796a1ef85cca0a27c",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "exceptions/certify_density_tail.py",
+      "generator_sha256": "a2c7e0072499794076586c18ceedac5ffd943786b98798a30cfacde459f2b0a3",
+      "certificate": "exceptions/zero_density_tail_certificate.json",
+      "certificate_sha256": "8530865d1b673a7db37b39c8154a8dd8c59dfec744842616aaf07c3bd0033fb6",
+      "comparison": "BYTE_EXACT"
+    }
+  ],
+  "density_input_bindings": {
+    "H": "3000000000000",
+    "delta": "4399584348861669472754520642072901/20000000000000000000000000000000000",
+    "R_H_upper_used": "3/1000000000000",
+    "epsilon": "1/1280",
+    "sqrt_x_lower": "10000000",
+    "bindings": "MATCH_FROZEN_PREDECESSOR",
+    "cases": [
+      {
+        "name": "KLN_body_sigma_0.9",
+        "x_upper": "1000000000000000000000000",
+        "normalized_lower": "0.14759996050557787470307432397835898484",
+        "inherited_payments": "MATCH"
+      },
+      {
+        "name": "KLN_corrected_Ramare_1.5_twenty_layers",
+        "x_upper": "100000000000000000000000000",
+        "normalized_lower": "0.07850542090324951081317438262730012053",
+        "inherited_payments": "MATCH"
+      },
+      {
+        "name": "KLN_Table1_twenty_layers",
+        "x_upper": "100000000000000000000000000000",
+        "normalized_lower": "0.05084337549120360920844776084974271350",
+        "inherited_payments": "MATCH"
+      },
+      {
+        "name": "KLN_Table1_uniform_18_6",
+        "x_upper": "10000000000000000000000000000",
+        "normalized_lower": "0.10535384326418485556723846510922288104",
+        "inherited_payments": "MATCH"
+      }
+    ]
+  },
+  "sampling_exact_fraction_crosscheck": {
+    "exact_fraction_hat_enclosures": 80,
+    "closed_window_mass_identities": 24,
+    "first_moment_identities": 24,
+    "exact_fraction_energy_enclosures": 24,
+    "grids": [
+      {
+        "alpha": "1/8",
+        "windows": 12,
+        "node_appearances": 44,
+        "distinct_reused_G_centers": 33
+      },
+      {
+        "alpha": "1/16",
+        "windows": 12,
+        "node_appearances": 36,
+        "distinct_reused_G_centers": 25
+      }
+    ],
+    "status": "PASS"
+  },
+  "reflection_input_bindings": {
+    "H_and_published_height": "MATCH_FROZEN_PREDECESSOR",
+    "delta": "MATCH_FROZEN_PREDECESSOR",
+    "strict_normalized_lower": "0.02003860005942781206453794255660770303921721888854"
+  },
+  "execution_accounting": {
+    "new_certificate_generator_executions": 3,
+    "new_density_cases": 4,
+    "old_certificate_generator_executions": 0,
+    "old_finite_source_program_executions": 0,
+    "new_G_evaluations": 0,
+    "new_prime_sieves": 0,
+    "new_prime_logarithms": 0,
+    "new_zeta_zero_evaluations": 0,
+    "new_finite_constant_work": "Integer roots, rational tail payments, finite arctangent/exponential sums, and exact hat reweighting"
+  },
+  "scope": "Exact replay of three new finite certificates plus explicit inherited-constant bindings and independent Fraction hat calculations; written analytic proofs and external source theorems retain their stated scope",
+  "formal_status": "Author-team reproducible verification; not independent Review or formal Result"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "EM_REFLECTED_ZERO_TAIL_INPUTS_V1",
+  "date": "2026-12-01",
+  "prior_finite_height_certificate_sha256": "063d29cb31979cb2b717767310d5bce6b1b9f28ed6bb7deb8f990fec9ef415c7",
+  "verified_RH_height_used": 3000000000000,
+  "verified_RH_height_published": 3000175332800,
+  "delta_lower": "0.21997921744308347363772603210364505",
+  "sqrt2_upper": "1.4142135623731",
+  "pi_lower": "3.14159",
+  "log_height_upper": "28.73",
+  "log_two_pi_lower": "1.8378",
+  "arctangent_terms": 12,
+  "exponential_polynomial_degree": 100,
+  "new_interval": {
+    "x_lower": 1000000000000000000,
+    "x_upper": 125000000000000000000,
+    "sqrt_x_lower": 1000000000,
+    "sqrt_x_upper": 11180340000,
+    "log_sqrt_x_lower": "20",
+    "theta_eta": "1/5",
+    "theta_log_power": 2,
+    "theta_threshold_strict": 3594641,
+    "target_normalized_lower": "1/50"
+  },
+  "external_inputs": {
+    "finite_height": {"url": "https://arxiv.org/pdf/2004.09765", "clause": "Theorem 1"},
+    "zero_count": {"url": "https://www.cs.uleth.ca/~kadiri/articles/New-Bounds-for-Psi-Math-Comp-Faber-Sept2013.pdf", "clause": "Theorem 1.5"},
+    "theta": {"url": "https://arxiv.org/pdf/1002.0442", "clause": "Theorem 5.2, k=2, eta=0.2, threshold 3594641"}
+  }
+}
