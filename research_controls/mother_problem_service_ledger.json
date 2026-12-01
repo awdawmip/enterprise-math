@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "fd11546f-8e14-832d-bfdc-612b46d97556"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -121,9 +119,9 @@
       "started_slots": 1
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 422.08,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-X6-CRAIG-PATH-REFINEMENT": {
@@ -135,7 +133,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 62,
+  "revision": 63,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1146,6 +1144,7 @@
     "fd11546f-8e14-832d-bfdc-612b46d97556": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T15:17:52.817Z",
+      "ended_at": "2026-12-01T15:14:54.897Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run fd11546f-8e14-832d-bfdc-612b46d97556; no native research SID or independent reviewer asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/9d7c4c6eafc5479a6795a128fc0288fc893bed3c/research_notes/COMPOSITE_ROAD_RH_PURE_POSITIVE_ENERGY_20260906.md",
@@ -1153,9 +1152,21 @@
         "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING/unconfirmed; no native CLAIM or mutation. Original previous reads reconciled; exact owner read r2-fd11546f-road-owner-read SUCCEEDED no active claim in observed state.",
+        "boundary_note": "Scientific result and exact cross-check saved; fixed-a profile L1 and local L2 tails proved; uniform small-a bound remains OPEN. No new science after beginning save; no additional unit.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/0d50ecd53962a265bf15c3970c6b4c051f3e0d3c/research_notes/portable_direct/2026-12-01_r2_on_rh_road_half_integer_profile_fd11546f.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/0d50ecd53962a265bf15c3970c6b4c051f3e0d3c/research_notes/portable_direct/2026-12-01_r2_on_rh_road_half_integer_profile_fd11546f.md blob d2b91f0ce5ea3a8e4d5298a04507c52cb15b087d, full immutable and main readback verified; GK journal ad7335875aefa1d39402ce14c1d60ee657c28270 verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 422.08,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T15:07:36.476Z",
       "run_id": "fd11546f-8e14-832d-bfdc-612b46d97556",
@@ -1172,11 +1183,11 @@
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-01T15:07:52.817Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T15:12:49.124Z"
+  "updated_at": "2026-12-01T15:14:54.897Z"
 }
