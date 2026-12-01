@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "9372a351-20dc-8326-b823-764501a4e0bd"
+    "6aca187128148191bc105970e7e1e7cf": "9372a351-20dc-8326-b823-764501a4e0bd",
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "79413dcb-f5c8-8323-95fc-079708573df9"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -222,6 +223,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "OBJ-INVENTORY-RATIONALIZATION-20261123": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 252.94,
@@ -399,7 +406,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 193,
+  "revision": 194,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1914,6 +1921,29 @@
       "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
+    },
+    "79413dcb-f5c8-8323-95fc-079708573df9": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T23:11:32.766Z",
+      "run_id": "79413dcb-f5c8-8323-95fc-079708573df9",
+      "run_identity_ref": "automations.peek in_progress scheduled 2026-12-01T23:10:00Z started 2026-12-01T23:09:32.552505Z chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT informed portable research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 79413dcb-f5c8-8323-95fc-079708573df9; native SID unconfirmed",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_task_records/RS-BRC-ANISOTROPIC-ENVIRONMENT-GRAM-20261005/TP2-77DECF663D28B3569363.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
+      "selection_seed": "e5192856d01c77e51fba33555c833b43",
+      "service_score_before": 0,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
     },
     "7a61bb1a-d1b0-832c-8bee-7e5e9d99cb61": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3554,5 +3584,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T23:07:39.677Z"
+  "updated_at": "2026-12-01T23:11:32.766Z"
 }
