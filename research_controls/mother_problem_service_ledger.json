@@ -10,7 +10,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "EM-PI-POWER-SPECTRAL-SELECTOR": {
       "inflight_slots": 0,
@@ -123,7 +123,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 55,
+  "revision": 56,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -865,6 +865,14 @@
     },
     "e56cb7c7-4d84-8329-8346-186199219433": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T15:08:29.751Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a recovery receipt #7116; task source #7117 pending read-only",
+        "frontier_ref": "5c78f2b1eaf71f4bc362d5dce0b375942bf8286d:research_notes/WALLIS_SINE_POSTERIOR_CERTIFICATES_20260909.md#6-normalization-boundary-and-next-unresolved-unit",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/issues/1159 open free-research call; independent symbolic BRC typed observation/normalization subunit only, no protected Task mutation; docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
       "nominal_seconds": 600,
@@ -872,6 +880,7 @@
       "reserved_at": "2026-12-01T14:57:14.327Z",
       "run_id": "e56cb7c7-4d84-8329-8346-186199219433",
       "run_identity_ref": "automations.peek 6adb18415ee4819092680958855e79c9 last_run.id=e56cb7c7-4d84-8329-8346-186199219433 in_progress scheduled_for=2026-12-01T15:00:01Z started_at=2026-12-01T14:55:41.569825Z",
+      "save_by_at": "2026-12-01T15:06:29.751Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-93D3E62DA555016FCCAB",
@@ -893,7 +902,8 @@
       "selection_seed": "e56cb7c7-212ab1eb-455681a4",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T14:58:29.751Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -1056,5 +1066,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T14:57:14.327Z"
+  "updated_at": "2026-12-01T14:58:29.751Z"
 }
