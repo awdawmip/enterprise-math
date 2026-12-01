@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "84794acd-b940-8332-bbaf-b3d05bcd318a"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -187,15 +185,15 @@
       "started_slots": 1
     },
     "POINCARE-BRC-RECOGNITION-20260909": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 302.456,
+      "served_slots": 1,
       "started_slots": 1
     }
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 92,
+  "revision": 93,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -937,6 +935,7 @@
     "84794acd-b940-8332-bbaf-b3d05bcd318a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T17:09:32.536Z",
+      "ended_at": "2026-12-01T17:04:34.992Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-84794acd-own-recovery runs=[] uploads=[]",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/P3R-ALMOST-NORMAL-CERTIFICATE/TP2-67A0D169F01CFF865430.json; corrected handoff 3359de19ffb776ebfaa59bc7443b171b23d35f4d:research_notes/POINCARE_BRC_CORRECTED_FRONTIER_HANDOFF_20260909.md",
@@ -944,9 +943,19 @@
         "mother_problem_id": "POINCARE-BRC-RECOGNITION-20260909",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting proof only, no formal task or claim"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "2d50d8ce60dac850337a4ac76f7812a2a146361a:research_notes/portable_direct/2026-12-02_r1_p3r_integral_forest_gauge_affine_qo_84794acd.md",
+        "outcome": "AUTHOR_PROOF_AND_EXACT_FINITE_REGRESSION; NOT_REVIEWED; MOTHER_OPEN; REAL_TRIANGULATION_QO_TEST_PENDING",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable readback blob 594e07035aff5a5a4183eaea830d0f41690c8b97 SHA256 b8eb85194c46772d8cb855b762e3965defaf07e0bf500d77791f3aae43399e92; checker rerun agrees, 647 graphs, 2561 roots. Activity 62ba0e824df8fc0bc60a094e589c26d38d842f89 full readback (strict observation audit pending). GK journal 275227afda80da380aa8da9cb3e30a3dd0cf8fe6 full readback. Own recovery r1-84794acd-own-recovery runs=[] uploads=[] original requests succeeded; owner read SUCCEEDED as of 16:59:11Z 552 tasks no LEASED. Read-only continuation r1-84794acd-p3r-continuation last observed RUNNING, subsequent result retrieval BACKEND_IDENTITY_CHECK_UNAVAILABLE operation_sent=false; retain original request, no native protected execution or pending mutation.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "POINCARE-BRC-RECOGNITION-20260909",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 302.456,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T16:59:09.941Z",
       "run_id": "84794acd-b940-8332-bbaf-b3d05bcd318a",
@@ -974,7 +983,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T16:59:32.536Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -1724,5 +1733,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:59:32.536Z"
+  "updated_at": "2026-12-01T17:04:34.992Z"
 }
