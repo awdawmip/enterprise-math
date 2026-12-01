@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "9372a351-20dc-8326-b823-764501a4e0bd",
-    "6aca1a0cb1208191aec55f332c71ea1c": "c3457c42-8458-8320-9c7c-6ab5f73f17e3"
+    "6aca187128148191bc105970e7e1e7cf": "9372a351-20dc-8326-b823-764501a4e0bd"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -266,9 +265,9 @@
       "started_slots": 1
     },
     "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 291.025,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
@@ -418,7 +417,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 201,
+  "revision": 202,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3044,6 +3043,7 @@
     "c3457c42-8458-8320-9c7c-6ab5f73f17e3": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T23:44:14.618Z",
+      "ended_at": "2026-12-01T23:39:05.643Z",
       "execution": {
         "author_ref": "ChatGPT portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c platform run c3457c42-8458-8320-9c7c-6ab5f73f17e3; native identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-P11-CORE98-EXISTING-MAGMA-MIXED-BIT/TP2-6BF7197457B000A68E78.json",
@@ -3052,9 +3052,20 @@
         "scope": "Independent symbolic input-bridge/observer-certificate analysis using immutable published material, no formal Task execution, no Magma POST, no point search, no protected claim mutation.",
         "source_permission_ref": "f9b9dd965a3e03f97fe10887d1cdb0977c44f111:docs/PORTABLE_RESEARCH_PROTOCOL.md (independent informed research only)"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "a57a5c3b54b7b6ce80f1e10d059caebc18d167bd:research_notes/portable_direct/P11_CORE98_LABELLED_COVER_DECK_CERTIFICATES_20261202_c3457c42.md",
+        "next_action": "When next allocated, apply two square witnesses and deck involutions to genuine exported higher-cover maps; preserve all-place and CT support obligations; no one-shot remote invocation without exact Task authorization and audited bundle.",
+        "outcome": "AUTHOR_PROVED_LABELLED_COVER_AND_DECK_CERTIFICATE_LEMMAS_EXACT_FIXED_MODEL_CHECKS_NOT_REVIEWED_MIXED_BIT_UNKNOWN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "a57a5c3b54b7b6ce80f1e10d059caebc18d167bd:research_notes/portable_direct/P11_CORE98_LABELLED_COVER_DECK_CERTIFICATES_20261202_c3457c42.md blob ad294c3b273e29e94f5418fcb16a4a00bfc5b465 full exact readback and 48 coefficient checks rerun; owner and exact P11 original read receipts SUCCEEDED, 552 tasks LEASED empty, exact task NEEDS_DISPATCH owner unassigned no CLAIM; portable no protected execution; Activity association pending",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 291.025,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T23:33:54.251Z",
       "run_id": "c3457c42-8458-8320-9c7c-6ab5f73f17e3",
@@ -3071,7 +3082,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T23:34:14.618Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -3698,5 +3709,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T23:34:14.618Z"
+  "updated_at": "2026-12-01T23:39:05.643Z"
 }
