@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "5ed721c6-8a04-8327-9e5d-96c9d8eb1ea0",
-    "6adb18415ee4819092680958855e79c9": "cd3a672f-6a9c-832b-bdcf-02626694a1a0"
+    "6aca187128148191bc105970e7e1e7cf": "5ed721c6-8a04-8327-9e5d-96c9d8eb1ea0"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -56,9 +55,9 @@
       "started_slots": 1
     },
     "MP-OAI142-PRIME-FIELD-FACTORIZATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 314.117,
+      "served_slots": 1,
       "started_slots": 1
     },
     "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": {
@@ -166,7 +165,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 76,
+  "revision": 77,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1100,6 +1099,7 @@
     "cd3a672f-6a9c-832b-bdcf-02626694a1a0": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T16:11:53.695Z",
+      "ended_at": "2026-12-01T16:07:07.812Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a recovery #7118",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-142-A-20261007-6F2A81/TP2-09F4B82473C4DD17CDA3.json; frozen external source openai/math@adc7f1241b42e322a6451854ab7e4b4c146bf78a",
@@ -1108,9 +1108,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent external-model certificate/checking lemma, not execution of A-E or claim of review; current exact read #7119",
         "unit": "Independent certificate verification and explicit residue/information preservation for auxiliary-prime factorization; no protected task execution."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "5acee1184681e340120d809309d38859435e91ea:research_notes/portable_direct/OAI142_ONHOUR_CYCLOTOMIC_ORBIT_TABLE_20261202_cd3a672f.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED / AUTHOR_EXACT_FINITE_CHECK / UNREVIEWED / NOT_ADMITTED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback blob 9192545c8022803313547aac23c12d18f02c7e23 SHA256 92507212bce06d99fbece15130090f405fd0036ed0d0ba89d6943f57c52616b2; Activity RA-629C868A22A736334628BEFA commit f3fe6ca3fdd20389185e7d5b8b4b63843bf40fb3 verified event onhour-cd3a672f-oai142-cyclotomic-orbit-table; sidecar d3995013d75c48c5ca6a85759e01f0d854ec6b400160bf4b54bab3ccb2f2f632. Recovery #7118 no protected run/claim/pending mutation; #7119 is read-only original continuation.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 314.117,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T16:01:41.683Z",
       "run_id": "cd3a672f-6a9c-832b-bdcf-02626694a1a0",
@@ -1128,7 +1138,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T16:01:53.695Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -1437,5 +1447,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:06:11.135Z"
+  "updated_at": "2026-12-01T16:07:07.812Z"
 }
