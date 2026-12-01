@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "7a61bb1a-d1b0-832c-8bee-7e5e9d99cb61"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -141,6 +143,12 @@
       "observed_wall_elapsed_seconds": 3238.13,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION": {
       "inflight_slots": 0,
@@ -361,7 +369,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 176,
+  "revision": 177,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1786,6 +1794,29 @@
       "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
+    },
+    "7a61bb1a-d1b0-832c-8bee-7e5e9d99cb61": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T22:14:31.780Z",
+      "run_id": "7a61bb1a-d1b0-832c-8bee-7e5e9d99cb61",
+      "run_identity_ref": "Verified current run in_progress; scheduled 2026-12-01T22:10:00Z, started 2026-12-01T22:12:24.032557Z, chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT informed independent research, worker 6aca191dbd7c8191a2ba3714fcc5be7d, platform run 7a61bb1a-d1b0-832c-8bee-7e5e9d99cb61, native SID unconfirmed",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_task_records/RS-NATIVE-TRISECTOR-INVARIANT-READOUT-FOUNDATION-DERIVATION-INTEGRATION-AUDIT/TP2-40E602603558313A7D41.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
+      "selection_seed": "3536489ecc7a468dc63b66f44048d5ad",
+      "service_score_before": 0,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
     },
     "82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3246,5 +3277,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T22:08:11.080Z"
+  "updated_at": "2026-12-01T22:14:31.780Z"
 }
