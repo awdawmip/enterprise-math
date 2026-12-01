@@ -16,7 +16,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "MP-OAI023-CUBIC-GAUSS": {
       "inflight_slots": 0,
@@ -105,7 +105,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 46,
+  "revision": 47,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -416,6 +416,14 @@
     },
     "7247c878-297c-8322-abc6-278c619e0316": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T14:23:19.128Z",
+      "execution": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 7247c878-297c-8322-abc6-278c619e0316; no native SID or independent reviewer asserted",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/50b8420e03b8c281fe1238dde3182c6bee6ee0e2/research_notes/driver/2026-12-01_t6_p13_q24_complete_two_stage_crosscheck.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全 (independent informed derivation only)"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
       "nominal_seconds": 600,
@@ -423,6 +431,7 @@
       "reserved_at": "2026-12-01T14:13:10.080Z",
       "run_id": "7247c878-297c-8322-abc6-278c619e0316",
       "run_identity_ref": "automations.peek current in_progress 7247c878-297c-8322-abc6-278c619e0316 scheduled_for 2026-12-01T14:10:00Z; chat_ref null",
+      "save_by_at": "2026-12-01T14:21:19.128Z",
       "selection": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 7247c878-297c-8322-abc6-278c619e0316; no native SID or independent reviewer asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/50b8420e03b8c281fe1238dde3182c6bee6ee0e2/research_notes/driver/2026-12-01_t6_p13_q24_complete_two_stage_crosscheck.md",
@@ -433,7 +442,8 @@
       "selection_seed": "2df3d2ef5f5f0614fad457ff98c3b8a7",
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T14:13:19.128Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -890,5 +900,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T14:13:10.080Z"
+  "updated_at": "2026-12-01T14:13:19.128Z"
 }
