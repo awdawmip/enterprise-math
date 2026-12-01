@@ -136,7 +136,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-X6-CRAIG-PATH-REFINEMENT": {
       "inflight_slots": 0,
@@ -147,7 +147,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 67,
+  "revision": 68,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -640,6 +640,15 @@
     },
     "82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T15:40:46.724Z",
+      "execution": {
+        "author_ref": "ChatGPT independent portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c; current platform run 82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1; native identity unconfirmed",
+        "frontier_ref": "c814f9e2750cbf25a893beffbf4f825af6768113:research_task_records/RS-RIESEL-R4-FIFTEEN-OBSERVER-20261125/TP2-0AB0894B59F512ED281E.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
+        "scope": "Independent portable arithmetic proof of fixed R4 observer model, no native residual attribution, no Task/CLAIM/Result write; current owner queries read-only pending.",
+        "source_permission_ref": "c814f9e2750cbf25a893beffbf4f825af6768113:docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting proof from published exact references; no protected Task mutation"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
       "nominal_seconds": 600,
@@ -647,6 +656,7 @@
       "reserved_at": "2026-12-01T15:30:34.658Z",
       "run_id": "82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1",
       "run_identity_ref": "automations.peek in_progress; scheduled_for 2026-12-01T15:30:00Z, started_at 2026-12-01T15:28:23.435448Z, chat_ref=null; worker conversation 6b067368-78cc-83ec-801d-27b74df4f59f",
+      "save_by_at": "2026-12-01T15:38:46.724Z",
       "selection": {
         "author_ref": "ChatGPT independent portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c; current platform run 82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1; native identity unconfirmed",
         "frontier_ref": "c814f9e2750cbf25a893beffbf4f825af6768113:research_task_records/RS-RIESEL-R4-FIFTEEN-OBSERVER-20261125/TP2-0AB0894B59F512ED281E.json",
@@ -657,7 +667,8 @@
       "selection_seed": "4fc5589612391b558b76b463ae64802f",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T15:30:46.724Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -1271,5 +1282,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T15:30:34.658Z"
+  "updated_at": "2026-12-01T15:30:46.724Z"
 }
