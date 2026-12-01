@@ -238,7 +238,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
       "inflight_slots": 0,
@@ -387,7 +387,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 186,
+  "revision": 187,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2293,6 +2293,15 @@
     },
     "99d3b732-82c0-8328-a655-d65e01d1f0cb": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T23:04:41.796Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322; verified own historical registration and fresh recovery metadata; portable, not a formal task claim",
+        "frontier_ref": "71ad304593e50214c6283511a61f5484abfc0e68:research_result_records/RS-P000-PHILOSOPHY-FIRST-RETURN-PROFILE-ITERATED-REFINEMENT-FRONTIER/RR-8A1951FD6A09D5D232CD.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; own recovery r6-99d3b732-recovery no runs or unresolved requests; exact task r6-99d3b732-exact-task HANDOFF_READY, no actor/claim, research continuation allowed; owner r6-99d3b732-owner no LEASED; independent analysis within mother, preserve Q22 kill boundary and original authors",
+        "unit": "Independent structural analysis of the already returned Q22 stable refinement boundary, not a repetition or repair of Q22's killed route; characterize exact information retained and remaining obstruction."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
       "nominal_seconds": 600,
@@ -2300,6 +2309,7 @@
       "reserved_at": "2026-12-01T22:53:50.435Z",
       "run_id": "99d3b732-82c0-8328-a655-d65e01d1f0cb",
       "run_identity_ref": "automation peek in_progress scheduled 2026-12-01T22:50:00Z started 2026-12-01T22:49:23.651674Z chat_ref null",
+      "save_by_at": "2026-12-01T23:02:41.796Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-FB7F3C4C97CC74A3CA25",
@@ -2321,7 +2331,8 @@
       "selection_seed": "9e63fcc146a04ebec79e5a36a41c39b4",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T22:54:41.796Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -3443,5 +3454,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T22:53:50.435Z"
+  "updated_at": "2026-12-01T22:54:41.796Z"
 }
