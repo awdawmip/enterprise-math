@@ -112,7 +112,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910": {
       "inflight_slots": 0,
@@ -189,7 +189,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 88,
+  "revision": 89,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -454,6 +454,15 @@
     },
     "46605831-d510-8320-8afe-157a8d2c9d77": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T17:00:57.458Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322, own registration and session recovery metadata verified",
+        "frontier_ref": "d2984d1a0c5c8221ee103084dd3da68dd039dfaa:research_notes/CELL_SLICE_LEAN_VALIDATION_20260913_A8D47F21.md; exact task publication TP2-DF5D9E0B6458CA8EB0F9",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent source-exposed address transport analysis only; owner read r6-46605831-owner-read-corrected-limit SUCCEEDED no LEASED; own recovery r6-46605831-recovery no runs/unknown requests; no formal claim or legacy plane task intervention",
+        "unit": "Derive exact address-observer compatibility certificates and counterexamples from frozen three-region codec; scope selected downstream source dependencies; retain BRC path provenance, no native arithmetic experiment."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
       "nominal_seconds": 600,
@@ -461,6 +470,7 @@
       "reserved_at": "2026-12-01T16:50:16.947Z",
       "run_id": "46605831-d510-8320-8afe-157a8d2c9d77",
       "run_identity_ref": "automations.peek 2026-12-01T16:50Z scheduled, in_progress started 16:46:40.994107Z, chat_ref null",
+      "save_by_at": "2026-12-01T16:58:57.458Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-DF5D9E0B6458CA8EB0F9",
@@ -482,7 +492,8 @@
       "selection_seed": "18f76e20761554c24d640366f41d8bcedb8ff4fd00710c88a38f9b9a5d99b734",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T16:50:57.458Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -1652,5 +1663,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:50:16.947Z"
+  "updated_at": "2026-12-01T16:50:57.458Z"
 }
