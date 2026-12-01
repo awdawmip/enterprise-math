@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "7247c878-297c-8322-abc6-278c619e0316",
     "6aca19ad73b48191855f3936035e18f4": "4fa59d5e-24c4-8325-bd14-c75e78b30070"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -14,9 +13,9 @@
       "started_slots": 1
     },
     "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 546.654,
+      "served_slots": 1,
       "started_slots": 1
     },
     "MP-OAI023-CUBIC-GAUSS": {
@@ -112,7 +111,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 49,
+  "revision": 50,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -458,6 +457,7 @@
     "7247c878-297c-8322-abc6-278c619e0316": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T14:23:19.128Z",
+      "ended_at": "2026-12-01T14:22:25.782Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 7247c878-297c-8322-abc6-278c619e0316; no native SID or independent reviewer asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/50b8420e03b8c281fe1238dde3182c6bee6ee0e2/research_notes/driver/2026-12-01_t6_p13_q24_complete_two_stage_crosscheck.md",
@@ -465,9 +465,21 @@
         "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全 (independent informed derivation only)"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING; no native claim or mutation; read-only inventory r2-7247c878-inventory-read RUNNING and exact owner r2-7247c878-t6-owner-read QUEUED; preserve original read IDs",
+        "boundary_note": "Last science 14:19:40.975Z, save and journal only afterward. Q18(9,9) union support<=3 fully excluded, >=4 open; separate other-owner rank route unchanged.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/7af792a335500be82e884d49c45f9eb9c55b342c/research_notes/portable_direct/2026-12-01_r2_on_t6_p13_q18_three_residue_support_7247c878.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/7af792a335500be82e884d49c45f9eb9c55b342c/research_notes/portable_direct/2026-12-01_r2_on_t6_p13_q18_three_residue_support_7247c878.md blob 53910b175add7ad9cd1d0aeefdcddac95c82841f; full immutable and main readback matched; GK journal 1a50dfc1107ee575d8eeb1845db78597e1498cc3 verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 546.654,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T14:13:10.080Z",
       "run_id": "7247c878-297c-8322-abc6-278c619e0316",
@@ -484,7 +496,7 @@
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-01T14:13:19.128Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -941,5 +953,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T14:22:18.283Z"
+  "updated_at": "2026-12-01T14:22:25.782Z"
 }
