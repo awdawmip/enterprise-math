@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "01903507-5fc8-832f-904e-b369d7be4ab4"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -193,9 +191,9 @@
       "started_slots": 1
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 513.674,
+      "served_slots": 1,
       "started_slots": 1
     },
     "POINCARE-BRC-RECOGNITION-20260909": {
@@ -207,7 +205,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 98,
+  "revision": 99,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -268,6 +266,7 @@
     "01903507-5fc8-832f-904e-b369d7be4ab4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T17:18:22.967Z",
+      "ended_at": "2026-12-01T17:16:56.641Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 01903507-5fc8-832f-904e-b369d7be4ab4; no native SID asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_task_records/RS-R11-ONE-TICK-DELAY-ATLAS-LOCAL-REPAIR-20260930/TP2-D90E968EA0178B9BD0DE.json",
@@ -275,9 +274,21 @@
         "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
       },
+      "finish_evidence": {
+        "activity_status": "Native identity/Activity unconfirmed; original read r2-01903507-r11-owner QUEUED / EVENT_READ_CONTROL_BUSY; no native claim or mutation",
+        "boundary_note": "Portable conditional mathematical proof saved; no new science after save. Existing 144 atlas reused; no fresh native BRC trajectories. Next allocated unit verifies representatives and extended remaining times.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/56064794d962b806c856730b005eda9893385e51/research_notes/portable_direct/2026-12-02_r2_r11_two_tick_delay_phase_front_01903507.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Science commit 56064794d962b806c856730b005eda9893385e51 blob eba2e0e6f64ea0705b58162c549ffc18766b3156 full immutable readback and main blob verified; global journal commit 60af7afa07fc1cc8f2c02201febcb21cb24ad053 verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 513.674,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T17:07:54.900Z",
       "run_id": "01903507-5fc8-832f-904e-b369d7be4ab4",
@@ -294,7 +305,7 @@
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-01T17:08:22.967Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -1836,5 +1847,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T17:13:19.415Z"
+  "updated_at": "2026-12-01T17:16:56.641Z"
 }
