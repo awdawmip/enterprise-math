@@ -125,12 +125,12 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     }
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 57,
+  "revision": 58,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -680,6 +680,15 @@
     },
     "af070287-d26c-8330-a0e4-96429d36cb59": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T15:14:34.534Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; verified own recovery r1-af070287-own-recovery runs=[]",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_tasks/RS-X6-DELETION-FIXED-TABLE-PHASE-RANGE.md; frozen inputs 2565d7618b5062dbbc49174fc30f7ddae2c2483d",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-X6-CRAIG-PATH-REFINEMENT",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting external-model proof, no formal task authority; live continuation and owner reads pending",
+        "unit": "Fixed two-level deletion table: independent constructive bounds or exact finite certificate for phase width."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-X6-CRAIG-PATH-REFINEMENT",
       "nominal_seconds": 600,
@@ -687,6 +696,7 @@
       "reserved_at": "2026-12-01T15:03:53.435Z",
       "run_id": "af070287-d26c-8330-a0e4-96429d36cb59",
       "run_identity_ref": "automations.peek:6aca187128148191bc105970e7e1e7cf:in_progress:2026-12-01T15:00:00Z:started=2026-12-01T15:00:44.656911Z;chat_ref=null",
+      "save_by_at": "2026-12-01T15:12:34.534Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-D94CA0E6326E7518919F",
@@ -708,7 +718,8 @@
       "selection_seed": "1ee1423bbbaa5b777e94a292fee1291f",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T15:04:34.534Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -1107,5 +1118,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T15:03:53.435Z"
+  "updated_at": "2026-12-01T15:04:34.534Z"
 }
