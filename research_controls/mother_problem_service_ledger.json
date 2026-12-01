@@ -112,7 +112,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS": {
       "inflight_slots": 0,
@@ -141,7 +141,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 64,
+  "revision": 65,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -396,6 +396,15 @@
     },
     "534db1da-3440-8330-bc13-ed85ebb87ecf": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T15:28:24.536Z",
+      "execution": {
+        "author_ref": "ChatGPT portable researcher, actual worker 6aca19ad73b48191855f3936035e18f4 and platform run 534db1da-3440-8330-bc13-ed85ebb87ecf; native identity unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-C77-RATIONAL-POSITIVE-RATIO-20261123/TP2-7352AE047A4BE2383892.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-INVENTORY-RATIONALIZATION-20261123",
+        "scope": "Independent portable rational finite arithmetic derivation from frozen C77 task; no native Task/CLAIM mutation; owner read pending.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research only, no protected mutation"
+      },
       "inventory_snapshot_id": "portable-only; native owner read pending",
       "mother_problem_id": "OBJ-INVENTORY-RATIONALIZATION-20261123",
       "nominal_seconds": 600,
@@ -403,6 +412,7 @@
       "reserved_at": "2026-12-01T15:18:09.814Z",
       "run_id": "534db1da-3440-8330-bc13-ed85ebb87ecf",
       "run_identity_ref": "automations.peek last_run.id=534db1da-3440-8330-bc13-ed85ebb87ecf; scheduled_for=2026-12-01T15:20:00Z; started_at=2026-12-01T15:16:46.825553Z; in_progress; chat_ref=null",
+      "save_by_at": "2026-12-01T15:26:24.536Z",
       "selection": {
         "author_ref": "ChatGPT portable researcher, actual worker 6aca19ad73b48191855f3936035e18f4 and platform run 534db1da-3440-8330-bc13-ed85ebb87ecf; native identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-C77-RATIONAL-POSITIVE-RATIO-20261123/TP2-7352AE047A4BE2383892.json",
@@ -413,7 +423,8 @@
       "selection_seed": "iyq2rkwyuc873kjnooh8fqkw9zt3xyv4w3qmxz0t2yc",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T15:18:24.536Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -1220,5 +1231,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T15:18:09.814Z"
+  "updated_at": "2026-12-01T15:18:24.536Z"
 }
