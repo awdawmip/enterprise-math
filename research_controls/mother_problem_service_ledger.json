@@ -10,7 +10,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION": {
       "inflight_slots": 0,
@@ -291,7 +291,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 138,
+  "revision": 139,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1237,6 +1237,15 @@
     },
     "6d289bec-5cf0-8332-b2c8-6f1f967b9304": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T20:14:45.981Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a recovery #7125",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_tasks/EMW59A_JT2_UR_NORM_JET_GEN3_20260920.md; 969846f1d451b3e086f34a19b217e333c8a90c8d:research_returns/EMW59A_JT2_UR_SUN_PARITY_DEFECT_RETURN_EF9380_20260910.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; user expressly directs consumption of D24 UR acceptance; independent cross-line hypothesis/normalization comparison only, no RW59UR Task execution, mutation or independent review; exact continuation read #7126 queued",
+        "unit": "Determine whether the separately reviewed D24 first-digit result entails the frozen JT2-line norm-jet target, preserve exact scope and provenance; no new LIFT research."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE",
       "nominal_seconds": 600,
@@ -1244,6 +1253,7 @@
       "reserved_at": "2026-12-01T20:03:14.242Z",
       "run_id": "6d289bec-5cf0-8332-b2c8-6f1f967b9304",
       "run_identity_ref": "automations.peek verified current in_progress run scheduled 2026-12-01T20:00:41Z started 2026-12-01T20:01:39.138692Z chat_ref null",
+      "save_by_at": "2026-12-01T20:12:45.981Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-0BD864CD45E463BFD09C",
@@ -1265,7 +1275,8 @@
       "selection_seed": "82b142ebb61985a3a98676f2058613ad",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T20:04:45.981Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -2580,5 +2591,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T20:03:14.242Z"
+  "updated_at": "2026-12-01T20:04:45.981Z"
 }
