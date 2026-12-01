@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "21a6ddee-f964-8328-a5d9-118e91abb87d"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -13,9 +11,9 @@
       "started_slots": 1
     },
     "MP-OAI023-CUBIC-GAUSS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 334.259,
+      "served_slots": 1,
       "started_slots": 1
     },
     "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": {
@@ -81,7 +79,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 35,
+  "revision": 36,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -190,6 +188,7 @@
     "21a6ddee-f964-8328-a5d9-118e91abb87d": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T13:39:04.466Z",
+      "ended_at": "2026-12-01T13:34:38.725Z",
       "execution": {
         "author_ref": "ChatGPT portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c; platform run 21a6ddee-f964-8328-a5d9-118e91abb87d; native researcher identity unconfirmed",
         "frontier_ref": "61e56a48e4d0653dfa7cafe31088ff7a844895a7:research_task_records/RS-OAI7-023-A-20261007-6F2A81/TP2-015DC762EF197B716138.json",
@@ -198,9 +197,20 @@
         "scope": "Independent external cubic Gauss sum proof and exact arithmetic validation; published task input as scientific reference only, no Task/CLAIM/Result mutation; original prior owner read succeeded, new read pending.",
         "source_permission_ref": "61e56a48e4d0653dfa7cafe31088ff7a844895a7:docs/PORTABLE_RESEARCH_PROTOCOL.md; independent external derivation, no Task state writes"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "1bc31b2a31c10d83da8817f4d14a4b85277d5ec2:research_notes/portable_direct/OAI023_ORIENTED_CUBIC_GAUSS_EXACT_RESIDUAL_20261201.md",
+        "next_action": "On a later allocated slot, investigate corrected dispersion mixed term with labeled two-channel phase observer and uniform error propagation. Analytic first moment, native bridge and independent review open.",
+        "outcome": "AUTHOR_PROVED / EXACT_SUPPLEMENTARY_FINITE_CHECKS / NOT_REVIEWED; exact split-prime pairing, exact inert correction, oriented Jacobi cube, stable two-channel residual lift; 457893 finite assertions; no native run or BRC execution; Activity pending.",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "1bc31b2a31c10d83da8817f4d14a4b85277d5ec2:research_notes/portable_direct/OAI023_ORIENTED_CUBIC_GAUSS_EXACT_RESIDUAL_20261201.md blob 2876fa4481eb29cc7c7273df36a30f2232becc8a exact full byte readback and saved code rerun matched",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 334.259,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T13:28:52.680Z",
       "run_id": "21a6ddee-f964-8328-a5d9-118e91abb87d",
@@ -217,7 +227,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T13:29:04.466Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -674,5 +684,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T13:29:04.466Z"
+  "updated_at": "2026-12-01T13:34:38.725Z"
 }
