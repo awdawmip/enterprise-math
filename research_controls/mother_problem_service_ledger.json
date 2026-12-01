@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "534db1da-3440-8330-bc13-ed85ebb87ecf"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -109,9 +107,9 @@
       "started_slots": 1
     },
     "OBJ-INVENTORY-RATIONALIZATION-20261123": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 252.94,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS": {
@@ -141,7 +139,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 65,
+  "revision": 66,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -397,6 +395,7 @@
     "534db1da-3440-8330-bc13-ed85ebb87ecf": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T15:28:24.536Z",
+      "ended_at": "2026-12-01T15:22:37.476Z",
       "execution": {
         "author_ref": "ChatGPT portable researcher, actual worker 6aca19ad73b48191855f3936035e18f4 and platform run 534db1da-3440-8330-bc13-ed85ebb87ecf; native identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-C77-RATIONAL-POSITIVE-RATIO-20261123/TP2-7352AE047A4BE2383892.json",
@@ -405,9 +404,19 @@
         "scope": "Independent portable rational finite arithmetic derivation from frozen C77 task; no native Task/CLAIM mutation; owner read pending.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research only, no protected mutation"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "8067e4639c3f319d53d0f2f2b65cc50f0783552b:research_notes/portable_direct/C77_POSITIVE_RATIO_ALGEBRAIC_GRID_COLLISION_REPROOF_20261201_534db1da.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / NOT_REVIEWED; C77 positive-ratio sufficiency reproof and C78 full-range splice under frozen author lemmas; explicit critical window and effective finite constants open",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable exact text readback verified 16885 characters, blob 592cf44dc255f0a09a3d01f02d5cdb32a1abd1c4; original owner read equalshare-534db1da-owner-read SUCCEEDED, INV-01d454ddb92cf5f547bba126a9694f44, as of 2026-12-01T15:18:35.701580Z, RUNNING filter empty, 552 total; no protected Task/CLAIM/run mutation, native Activity pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "portable-only; native owner read pending",
       "mother_problem_id": "OBJ-INVENTORY-RATIONALIZATION-20261123",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 252.94,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T15:18:09.814Z",
       "run_id": "534db1da-3440-8330-bc13-ed85ebb87ecf",
@@ -424,7 +433,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T15:18:24.536Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -1231,5 +1240,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T15:18:24.536Z"
+  "updated_at": "2026-12-01T15:22:37.476Z"
 }
