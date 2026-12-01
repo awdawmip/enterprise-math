@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "961e17ac-0fac-8329-966e-327dfe1285ed",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "197b7492-5790-8326-b862-3b93e0dab74c"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -230,15 +229,15 @@
       "started_slots": 1
     },
     "RSA_COLLISION_COLLAPSE_PRACTICE_20260827": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 286.616,
+      "served_slots": 1,
       "started_slots": 1
     }
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 111,
+  "revision": 112,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1342,6 +1341,7 @@
     "961e17ac-0fac-8329-966e-327dfe1285ed": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T18:18:03.105Z",
+      "ended_at": "2026-12-01T18:12:49.721Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-961e17ac-own-recovery runs=[] uploads=[]",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-RSA-EXPONENT-COLLISION-EXTERNAL-PRIOR-ART-DUPLICATION-AUDIT/TP2-0798C0D5D6CFA605184A.json",
@@ -1350,9 +1350,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent source-backed literature classification only",
         "unit": "Independent prior-art classification of already accepted order-depth and subgroup theorem; no collision generation, no native task."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "dbe242097597d0495eef3ade2e155fc653ab07be:research_notes/portable_direct/2026-12-02_r1_rsa_prior_art_961e17ac.md",
+        "outcome": "BOUNDED_SOURCE_BACKED_PRIOR_ART_CLASSIFICATION; NOT_REVIEWED; MOTHER_OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable readback exact bytes; blob dbf681f67255e5eb43b5088e850c31f633ddf52c; sha256 799ca526a8dc67e1149ad17825357ca3be634715bef79ddb9a6ee9d224793ee0. Own Activity CAS 9603c7c4e9c4cf31a1b5bf5de71f1d3f5e1ab6f0 full readback, observation audit pending. GK journal e593fd7bb13cd401a4cfa3d6ba84745b3b3319e8 full readback. Own recovery r1-961e17ac-own-recovery no native runs/uploads. Owner read r1-961e17ac-owner-list SUCCEEDED counts 552, no LEASED in aggregate at 18:07:55Z. No native protected execution.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "RSA_COLLISION_COLLAPSE_PRACTICE_20260827",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 286.616,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T18:07:50.925Z",
       "run_id": "961e17ac-0fac-8329-966e-327dfe1285ed",
@@ -1369,7 +1379,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T18:08:03.105Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -2073,5 +2083,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T18:11:23.717Z"
+  "updated_at": "2026-12-01T18:12:49.721Z"
 }
