@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "1163db4c-e830-8323-aa79-be2570ab79bd"
+    "6aca19ad73b48191855f3936035e18f4": "1163db4c-e830-8323-aa79-be2570ab79bd",
+    "6aca1ac514408191a3ac482c59f5b7c5": "6639f9c1-3664-8330-aabb-d411d7be2b13"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -17,6 +18,12 @@
       "observed_wall_elapsed_seconds": 537.242,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "MP-R1-R284-INTEGER-NONZERO": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "MP-R3-X6-FIXED-MAP-BITS": {
       "inflight_slots": 0,
@@ -45,7 +52,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 17,
+  "revision": 18,
   "runs": {
     "1163db4c-e830-8323-aa79-be2570ab79bd": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -135,6 +142,29 @@
       "started_at": "2026-12-01T12:01:49.538Z",
       "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
+    "6639f9c1-3664-8330-aabb-d411d7be2b13": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-e31c2bdd5b22b6f37bdcd34f7211a145",
+      "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T12:54:43.980Z",
+      "run_id": "6639f9c1-3664-8330-aabb-d411d7be2b13",
+      "run_identity_ref": "automation peek 2026-12-01T12:50:00Z in_progress; verified own worker/run",
+      "selection": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 (verified own registration metadata; independent portable author, no native execution claim)",
+        "frontier_ref": "3c2f9c65f81125b421cbf4a2980b2ff129cc2f0b:research_notes/portable_direct/R284NH_INWARD_POLES_AND_QUARTIC_WITNESS_20261201.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting derivation; owner r6-6639f9c1-owner SUCCEEDED LEASED empty; own recovery exact runs=[]"
+      },
+      "selection_seed": "cebf624184c04589957d1a815516473a",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
     "8f4ef8ef-46c4-8331-9a65-01be7f9502d9": {
@@ -342,5 +372,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T12:38:32.875Z"
+  "updated_at": "2026-12-01T12:54:43.980Z"
 }
