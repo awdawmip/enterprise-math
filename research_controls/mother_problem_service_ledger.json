@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "1163db4c-e830-8323-aa79-be2570ab79bd",
-    "6aca1a0cb1208191aec55f332c71ea1c": "8f4ef8ef-46c4-8331-9a65-01be7f9502d9"
+    "6aca19ad73b48191855f3936035e18f4": "1163db4c-e830-8323-aa79-be2570ab79bd"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -26,9 +25,9 @@
       "started_slots": 1
     },
     "MP-R4-BRC-M14-RESIDUAL-FIDELITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 513.488,
+      "served_slots": 1,
       "started_slots": 1
     },
     "MP-R6-BFIXODD32": {
@@ -46,7 +45,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 16,
+  "revision": 17,
   "runs": {
     "1163db4c-e830-8323-aa79-be2570ab79bd": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -141,6 +140,7 @@
     "8f4ef8ef-46c4-8331-9a65-01be7f9502d9": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:39:59.387Z",
+      "ended_at": "2026-12-01T12:38:32.875Z",
       "execution": {
         "author_ref": "ChatGPT independent researcher; actual worker 6aca1a0cb1208191aec55f332c71ea1c, platform run 8f4ef8ef-46c4-8331-9a65-01be7f9502d9; native Researcher-ID unconfirmed; predecessor authors preserved",
         "frontier_ref": "e3467556413d64bb10bf4209ee96275e3d4cc7c7:research_notes/portable_direct/EC49_CONFLICT_COVER_SERIAL_QUOTIENT.md",
@@ -149,9 +149,20 @@
         "scope": "Independent external combinatorial cut/interval research from the frozen portable frontier; no Task/CLAIM/Result mutation; prior own read-only receipts succeeded; current global owner read pending.",
         "source_permission_ref": "32ec971920f1993cbfe711d3c0467da5b199f597:docs/PORTABLE_RESEARCH_PROTOCOL.md (informed independent derivation, no protected Task/CLAIM write)"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "909e1746a128116c0c55c5263738a231cedeb3aa:research_notes/portable_direct/EC49_TERMINAL_THREAD_INTERVAL_REPRESENTATIVES_20261201.md",
+        "next_action": "On a later allocated slot, investigate multi-boundary internal-terminal modules or combine full-thread preorder with interval coordinates. General deterministic classification/native bridge open.",
+        "outcome": "AUTHOR_PROVED / EXACT_SUPPLEMENTARY_FINITE_CHECKS / NOT_REVIEWED; ordered interval thread coordinate, exact clipped costs, coverage-promise W[1] classification, chain/cycle formula. Native owner read remains pending (read-only, no shared mutation). Activity association pending.",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "909e1746a128116c0c55c5263738a231cedeb3aa:research_notes/portable_direct/EC49_TERMINAL_THREAD_INTERVAL_REPRESENTATIVES_20261201.md blob 0d45c3725a6aab6b20826d285bef1e44f2285fe5 full byte readback confirmed",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R4-BRC-M14-RESIDUAL-FIDELITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 513.488,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T12:29:46.513Z",
       "run_id": "8f4ef8ef-46c4-8331-9a65-01be7f9502d9",
@@ -168,7 +179,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T12:29:59.387Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -331,5 +342,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T12:29:59.387Z"
+  "updated_at": "2026-12-01T12:38:32.875Z"
 }
