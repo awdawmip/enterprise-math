@@ -12,7 +12,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": {
       "inflight_slots": 1,
@@ -29,10 +29,19 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 4,
+  "revision": 5,
   "runs": {
     "5996629e-1e64-8323-bcb2-71d7a1f61ec6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T12:11:49.538Z",
+      "execution": {
+        "author_ref": "RA-B82240E8488EF5A1DA5186C4 / EM-DIRECT-0C386E",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_tasks/1195_RANK5_SELECTOR_GALOIS_CLASSFIELD_GEN2_20260909.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
+        "scope": "Independent portable lemma on CP19 arithmetic descent; not formal Task execution or submission. Canonical continuation read still pending; no prepare or CLAIM submitted. Owner inventory read r1-5996629e-owner-observation SUCCEEDED, no LEASED tasks as of 11:59:11 UTC.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-state-mutating research; TASK_RESEARCH informed scope"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
       "nominal_seconds": 600,
@@ -40,6 +49,7 @@
       "reserved_at": "2026-12-01T12:00:12.932Z",
       "run_id": "5996629e-1e64-8323-bcb2-71d7a1f61ec6",
       "run_identity_ref": "automations.peek:6aca187128148191bc105970e7e1e7cf:in_progress:2026-12-01T12:00:00Z:started=2026-12-01T11:57:14.904090Z",
+      "save_by_at": "2026-12-01T12:09:49.538Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-C107B5EB1A53099EECB1",
@@ -61,7 +71,8 @@
       "selection_seed": "cfc5a63a-f09b7847-21eea287-55d6954d",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T12:01:49.538Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -146,5 +157,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T12:01:34.368Z"
+  "updated_at": "2026-12-01T12:01:49.538Z"
 }
