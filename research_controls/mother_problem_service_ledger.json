@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "96c900a5-649c-832d-bcae-d381c151501c"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -268,6 +270,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "P022_OBSERVATION_HISTORY_IDENTIFIABILITY": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 493.726,
@@ -301,7 +309,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 146,
+  "revision": 147,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1719,6 +1727,30 @@
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
+    "96c900a5-649c-832d-bcae-d381c151501c": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-6040ba5d74753bbc13af3d643c82aaf2",
+      "mother_problem_id": "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T20:22:41.506Z",
+      "run_id": "96c900a5-649c-832d-bcae-d381c151501c",
+      "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-01T20:20:00Z, started 20:19:22.353336Z, chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native researcher identity unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/X6CM-LOCAL-BAD-SEED-DECAY-20260917/TP2-EDB5E5D91A3A79938443.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917",
+        "scope": "Independent local bad-seed geometry/conditioning research using frozen publication and dependencies; current owner projection INV-6040ba5d74753bbc13af3d643c82aaf2 no RUNNING as of 2026-12-01T20:20:54.560237Z; no native Task mutation.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed non-overwriting derivation, not Task or review execution"
+      },
+      "selection_seed": "96c900a5-pi5ggmes4co-e2txnuq7z7p",
+      "service_score_before": 0,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
+    },
     "981e8679-ab64-8331-80fe-4fca065ca60d": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T14:09:36.649Z",
@@ -2702,5 +2734,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T20:18:59.488Z"
+  "updated_at": "2026-12-01T20:22:41.506Z"
 }
