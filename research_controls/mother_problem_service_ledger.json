@@ -1,12 +1,19 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "7550bf70-a768-832d-85b0-341bef4b5456",
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "b4720b00-5b2c-832a-97b0-2828abdeb18a",
     "6adb18415ee4819092680958855e79c9": "6d289bec-5cf0-8332-b2c8-6f1f967b9304"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
   "groups": {
+    "EM-FREE-F6D046-RAMANUJAN-GEOMETRY": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": {
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
@@ -298,7 +305,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 141,
+  "revision": 142,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1941,6 +1948,29 @@
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
+    "b4720b00-5b2c-832a-97b0-2828abdeb18a": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T20:10:07.691Z",
+      "run_id": "b4720b00-5b2c-832a-97b0-2828abdeb18a",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-01T20:10:00Z started_at 2026-12-01T20:07:39.151405Z chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT informed portable research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run b4720b00-5b2c-832a-97b0-2828abdeb18a; native identity unconfirmed; no native claim",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/10062c1f3adc422aa366a539c7a4af1cadd4dd51/research_task_records/RS-EMF6D046-R106-TWO-ADIC-HERMITIAN-UNITARY/TP2-402BA15B13CB1466DCBD.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/10062c1f3adc422aa366a539c7a4af1cadd4dd51/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
+      "selection_seed": "296c4151de16c9fd4bed104d58b658c3",
+      "service_score_before": 0,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
+    },
     "b6af414b-8204-8320-a919-f04baaaf9bd9": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T19:12:21.772Z",
@@ -2631,5 +2661,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T20:05:28.238Z"
+  "updated_at": "2026-12-01T20:10:07.691Z"
 }
