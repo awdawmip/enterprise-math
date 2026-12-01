@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "4ab354b0-71a8-832e-8895-a632d510fc56"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -199,9 +197,9 @@
       "started_slots": 1
     },
     "OBJ-RH-BRC-CARRY-CLOSURE-20260909": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 195.502,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
@@ -279,7 +277,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 133,
+  "revision": 134,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -795,6 +793,7 @@
     "4ab354b0-71a8-832e-8895-a632d510fc56": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T19:39:06.078Z",
+      "ended_at": "2026-12-01T19:32:21.580Z",
       "execution": {
         "author_ref": "ChatGPT portable researcher 6aca1a0cb1208191aec55f332c71ea1c 4ab354b0-71a8-832e-8895-a632d510fc56",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RH-BRC-CARRY-CLOSURE-20260909/TP2-13F4C1DFA1B7533E7F40.json",
@@ -803,9 +802,21 @@
         "scope": "RH carry closure; native identity unconfirmed; owner query original pending; no CLAIM or shared Task mutation",
         "source_permission_ref": "main blob 15c4b2a909baa5042adf95818751a99a4dca84bc docs/PORTABLE_RESEARCH_PROTOCOL.md; independent informed symbolic analysis, no protected writes"
       },
+      "finish_evidence": {
+        "activity_status": "NOT_ASSOCIATED; pending independent review and canonical integration",
+        "control_evidence": "r4-4ab354b0-owner-read SUCCEEDED, fixed snapshot INV-6f1ae7c83fd3de5899d22a2556a7469f, LEASED empty as of 2026-12-01T19:29:05.575324Z; exact task read r4-4ab354b0-rh-task-read still QUEUED; no protected execution or mutations",
+        "frontier_checkpoint_ref": "4f426dec52b765670d4c13b7871c776f0c64bf4c:research_notes/portable_direct/RH_CARRY_UPPER_SHELL_TRIANGULAR_OBSERVER_20261202_4ab354b0.md",
+        "outcome": "AUTHOR_PROVED: upper-shell nilpotent inverse and two-grid RH-equivalent barrier; exact supplementary finite checks, no RH proof; NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "4f426dec52b765670d4c13b7871c776f0c64bf4c blob 3634bd7b35e40d9cdc712fcba1b0976a36735fa8, full byte equality plus rerun verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-BRC-CARRY-CLOSURE-20260909",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 195.502,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T19:28:32.302Z",
       "run_id": "4ab354b0-71a8-832e-8895-a632d510fc56",
@@ -822,7 +833,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T19:29:06.078Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "TASK_RESEARCH"
     },
@@ -2465,5 +2476,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T19:31:50.091Z"
+  "updated_at": "2026-12-01T19:32:21.580Z"
 }
