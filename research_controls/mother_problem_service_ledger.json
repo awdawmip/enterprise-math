@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "3d1416da-bff0-832f-855f-863627106d12"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -175,9 +173,9 @@
       "started_slots": 1
     },
     "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 265.889,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-EARLY-BOTTLENECK-REVISIT-20260930": {
@@ -363,7 +361,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 175,
+  "revision": 176,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -971,6 +969,7 @@
     "3d1416da-bff0-832f-855f-863627106d12": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T22:13:45.191Z",
+      "ended_at": "2026-12-01T22:08:11.080Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4",
         "frontier_ref": "awdawmip/enterprise-math@7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-DISC-COMPAT-20261026-00/TP2-20EC0ABD05545665A8D3.json",
@@ -978,9 +977,19 @@
         "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc (independent informed research; no claim)"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "10e31e52a58df0d9cfeb6bdbcbad6daf6d56d987:research_notes/portable_direct/2026-12-02_r1_disc_compat_joint_observer_budget_3d1416da.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "10e31e52a58df0d9cfeb6bdbcbad6daf6d56d987:research_notes/portable_direct/2026-12-02_r1_disc_compat_joint_observer_budget_3d1416da.md#blob=a30d58a4c93e3422baf35dde77c209a9eae60db5; Activity=d15003b99cb5533208ea8abfa5c962df6ba6dda8; journal=2e34317c978827211c6bb467a753a40d32476c68",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 265.889,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T22:03:35.530Z",
       "run_id": "3d1416da-bff0-832f-855f-863627106d12",
@@ -997,7 +1006,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T22:03:45.191Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -3237,5 +3246,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T22:05:47.866Z"
+  "updated_at": "2026-12-01T22:08:11.080Z"
 }
