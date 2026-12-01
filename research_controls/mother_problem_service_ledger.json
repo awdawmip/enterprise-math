@@ -40,7 +40,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT": {
       "inflight_slots": 0,
@@ -315,7 +315,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 150,
+  "revision": 151,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1171,6 +1171,14 @@
     },
     "59e8a726-956c-8327-85bc-73269a4adc53": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T20:46:24.869Z",
+      "execution": {
+        "author_ref": "ChatGPT portable; actual worker 6aca1a0cb1208191aec55f332c71ea1c; native researcher ID unconfirmed",
+        "frontier_ref": "1d46c909e5a5304babd04f0f6bcb5a74345b4cc7:research_task_records/RS-ENTERPRISE-BRC-HALF-COUPLING-INERT-MINUS-FINITE-CLAUSEN-SWISHER-BRIDGE/TP2-4F101DF8AD14340C933C.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION",
+        "source_permission_ref": "1d46c909e5a5304babd04f0f6bcb5a74345b4cc7:docs/PORTABLE_RESEARCH_PROTOCOL.md (independent portable derivation under current user direction; no native claim)"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION",
       "nominal_seconds": 600,
@@ -1178,6 +1186,7 @@
       "reserved_at": "2026-12-01T20:36:09.034Z",
       "run_id": "59e8a726-956c-8327-85bc-73269a4adc53",
       "run_identity_ref": "automations.peek current in_progress; scheduled_for 2026-12-01T20:30:00Z; started_at 2026-12-01T20:32:45.926739Z; chat_ref null",
+      "save_by_at": "2026-12-01T20:44:24.869Z",
       "selection": {
         "author_ref": "ChatGPT portable; actual worker 6aca1a0cb1208191aec55f332c71ea1c; native researcher ID unconfirmed",
         "frontier_ref": "1d46c909e5a5304babd04f0f6bcb5a74345b4cc7:research_task_records/RS-ENTERPRISE-BRC-HALF-COUPLING-INERT-MINUS-FINITE-CLAUSEN-SWISHER-BRIDGE/TP2-4F101DF8AD14340C933C.json",
@@ -1188,7 +1197,8 @@
       "selection_seed": "06700787ec1bf4f3a96c13333eaa03b9",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T20:36:24.869Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "TASK_RESEARCH"
     },
@@ -2785,5 +2795,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T20:36:09.034Z"
+  "updated_at": "2026-12-01T20:36:24.869Z"
 }
