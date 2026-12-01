@@ -196,7 +196,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
       "inflight_slots": 0,
@@ -213,7 +213,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 100,
+  "revision": 101,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -468,6 +468,15 @@
     },
     "2c0c5b72-f940-832c-a4e3-11a8e6d46dc1": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T17:38:59.888Z",
+      "execution": {
+        "author_ref": "ChatGPT portable researcher; actual worker 6aca1a0cb1208191aec55f332c71ea1c run 2c0c5b72-f940-832c-a4e3-11a8e6d46dc1; native identity unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-QFT-DIRECT-BOUNDED-READOUT-20261002/TP2-29D636ABF5A4CD1CC4A7.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927",
+        "scope": "Independent portable symbolic proof of explicit finite-word readout and conditional cost for the exact published QFT direct bounded readout task; no native computation, no native attribution, no CLAIM or protected task writes; owner query pending.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; frozen taskbook blob d326634e7b9adb85977a3a8ea49c4a938309dbb8 permits symbolic classical comparison; ACTUAL_TYPED_BRC_ONLY retained"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927",
       "nominal_seconds": 600,
@@ -475,6 +484,7 @@
       "reserved_at": "2026-12-01T17:28:30.119Z",
       "run_id": "2c0c5b72-f940-832c-a4e3-11a8e6d46dc1",
       "run_identity_ref": "automations.peek in_progress; scheduled_for 2026-12-01T17:30:00Z; started_at 2026-12-01T17:27:11.909645Z; chat_ref=null",
+      "save_by_at": "2026-12-01T17:36:59.888Z",
       "selection": {
         "author_ref": "ChatGPT portable researcher; actual worker 6aca1a0cb1208191aec55f332c71ea1c run 2c0c5b72-f940-832c-a4e3-11a8e6d46dc1; native identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-QFT-DIRECT-BOUNDED-READOUT-20261002/TP2-29D636ABF5A4CD1CC4A7.json",
@@ -485,7 +495,8 @@
       "selection_seed": "fdd7068fbd24b710f7054518c1c6b26b",
       "service_score_before": 0,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-01T17:28:59.888Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -1878,5 +1889,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T17:28:30.119Z"
+  "updated_at": "2026-12-01T17:28:59.888Z"
 }
