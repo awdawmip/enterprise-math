@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "5ed721c6-8a04-8327-9e5d-96c9d8eb1ea0",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "4c92f261-ab24-8324-b6b3-229b5243f588"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -104,9 +103,9 @@
       "started_slots": 1
     },
     "OBJ-BRC-UINT64-RESIDUAL-SORTING": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 261.893,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
@@ -172,7 +171,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 79,
+  "revision": 80,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -663,6 +662,7 @@
     "5ed721c6-8a04-8327-9e5d-96c9d8eb1ea0": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T16:16:11.135Z",
+      "ended_at": "2026-12-01T16:10:33.028Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-BRC-SORT-SCALING-ROBUSTNESS-20261111/TP2-EA4165D1BAD15EE8DDC3.json",
@@ -671,9 +671,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc",
         "unit": "Independent portable proof of cost/false-selection boundary for sampling of uint64 multisets, no native task/claim or benchmark claim."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "d54b3a9ba932cfe63cb4345b6d79b99d3fca8fa9:research_notes/portable_direct/2026-12-02_r1_brc_sort_adjacent_gate_information_cost.md",
+        "outcome": "AUTHOR_PROOF_AND_EXACT_FINITE_REGRESSION; NOT_REVIEWED; MOTHER_OPEN; BENCHMARK_NOT_EXECUTED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback blob 6c12d5162ed2edcb650a1576169b0b6140a4f23f SHA256 1a85b84bdd28074fdd5c2f0e022a8723e9303d3940e5c8ba80f3aaebc33da4f5, saved checker rerun 6236 tuples; Activity 7548cbc69f9ccb14ba0d411b2d5885829d1c8b85 full readback (strict observation audit pending); GK journal 4db194db0356e6271f3e5f6acdd3490d0d3e648a readback. Own recovery r1-5ed721c6-own-recovery runs=[] uploads=[]; active owner original read SUCCEEDED as-of 16:05:23Z 552 tasks no LEASED; continuation SUCCEEDED (read-only). No native protected execution.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-BRC-UINT64-RESIDUAL-SORTING",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 261.893,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T16:06:00.017Z",
       "run_id": "5ed721c6-8a04-8327-9e5d-96c9d8eb1ea0",
@@ -690,7 +700,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T16:06:11.135Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -1487,5 +1497,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:08:22.143Z"
+  "updated_at": "2026-12-01T16:10:33.028Z"
 }
