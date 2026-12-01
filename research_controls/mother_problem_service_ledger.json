@@ -190,7 +190,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "POINCARE-BRC-RECOGNITION-20260909": {
       "inflight_slots": 0,
@@ -201,7 +201,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 94,
+  "revision": 95,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -997,6 +997,15 @@
     },
     "8d938b98-f2d4-8320-89f3-4490b554d5b4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T17:16:29.167Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163, recovery #7120; existing RA-629C868A22A736334628BEFA",
+        "frontier_ref": "84ccdcba0525155be29e8a0f89a4b05885e76686:research_notes/20260906T122500+0800-x6-layer-frobenius-multiresolution-progress.md (blob b5154af019d4f7d437341562e4b22b0b2d327304)",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-X6-FACTOR-LAYER-20260906",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc and docs/RESEARCH_CONSOLE_FALLBACK.md: independent non-overwriting derivation only; exact task current ownership still unconfirmed (#7121 queued); no protected task execution or formal audit return",
+        "unit": "Independent exact algebraic characterization of quotient-level observer information loss and its factoring implications beyond existing projection identity; not claiming official audit or its original finite experiments."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-X6-FACTOR-LAYER-20260906",
       "nominal_seconds": 600,
@@ -1004,6 +1013,7 @@
       "reserved_at": "2026-12-01T17:04:46.715Z",
       "run_id": "8d938b98-f2d4-8320-89f3-4490b554d5b4",
       "run_identity_ref": "automations.peek in_progress; scheduled 2026-12-01T17:00:14Z; started 17:02:56.998035Z; chat_ref=null; recovery #7120 SUCCEEDED no pending mutations or own runs",
+      "save_by_at": "2026-12-01T17:14:29.167Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-A791A4490CC57388583C",
@@ -1025,7 +1035,8 @@
       "selection_seed": "onhour-8d938b98-2oa3f9vs0uj-1xcl5qxnxgx",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T17:06:29.167Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -1775,5 +1786,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T17:04:46.715Z"
+  "updated_at": "2026-12-01T17:06:29.167Z"
 }
