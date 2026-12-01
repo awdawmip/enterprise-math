@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "202abd55-8edc-8332-ba90-1ce2f8fef9a2"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -253,9 +251,9 @@
       "started_slots": 1
     },
     "OBJ-RH-COMPOSITE-ROAD-20260905": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 459.069,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
@@ -345,7 +343,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 166,
+  "revision": 167,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -703,6 +701,7 @@
     "202abd55-8edc-8332-ba90-1ce2f8fef9a2": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T21:44:57.975Z",
+      "ended_at": "2026-12-01T21:42:37.044Z",
       "execution": {
         "author_ref": "ChatGPT portable; worker 6aca1a0cb1208191aec55f332c71ea1c; native researcher ID unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RH-ROAD-AUDIT-20260909/TP2-95E13123DE19F70DA2DB.json",
@@ -711,9 +710,20 @@
         "scope": "Independent informed source audit and mathematical derivation, no native CLAIM or shared Task/Review write; frozen publication verified",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed portable, subject to exact publication/source scope verification"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "ab6dd4fad3e05618cf3275e02f43900f08016234:research_notes/portable_direct/RH_COMPOSITE_ROAD_LOG_SCALE_LIMIT_20261202_202abd55.md",
+        "next_action": "Quantify compact-frequency and tail remainder or prove unconditional arithmetic inequality at exp(U/a) horizon; preserve RH hypothesis.",
+        "outcome": "PARTIAL_AUTHOR_PROVED_CONDITIONAL_LOG_HORIZON_DISTRIBUTION_AND_EXACT_PHASE_WITNESS",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "ab6dd4fad3e05618cf3275e02f43900f08016234 blob 876c52e4318cb29be4a756f821215794485640be exact full readback and embedded code re-execution matched; no native CLAIM or mutation; Activity and independent review pending",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-20260905",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 459.069,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T21:34:40.680Z",
       "run_id": "202abd55-8edc-8332-ba90-1ce2f8fef9a2",
@@ -730,7 +740,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T21:34:57.975Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "TASK_RESEARCH"
     },
@@ -3064,5 +3074,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T21:34:57.975Z"
+  "updated_at": "2026-12-01T21:42:37.044Z"
 }
