@@ -28,7 +28,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
       "inflight_slots": 0,
@@ -39,10 +39,19 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 13,
+  "revision": 14,
   "runs": {
     "1163db4c-e830-8323-aa79-be2570ab79bd": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T12:35:16.507Z",
+      "execution": {
+        "author_ref": "ChatGPT researcher, actual automation worker 6aca19ad73b48191855f3936035e18f4 / platform run 1163db4c-e830-8323-aa79-be2570ab79bd; native Researcher-ID unconfirmed",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/e65f2a009364bb218c9375f3b1807f9d7f3a4541/research_notes/portable_direct/2026-12-01_r6_prefix1228_radial_clearance.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R6-BFIXODD32",
+        "scope": "Independent portable research from mapped R6 frozen frontier; no native Task execution; historical own portable frontier has no CLAIM, current inventory read pending; no shared task mutation.",
+        "source_permission_ref": "05ff28ede6d47054e3fcf07eb0b35ca3d60a6a16:docs/RESEARCH_CONTINUATION_PROTOCOL.md; 15c4b2a909baa5042adf95818751a99a4dca84bc:docs/PORTABLE_RESEARCH_PROTOCOL.md (independent informed research, no Task mutation)"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R6-BFIXODD32",
       "nominal_seconds": 600,
@@ -50,6 +59,7 @@
       "reserved_at": "2026-12-01T12:25:06.021Z",
       "run_id": "1163db4c-e830-8323-aa79-be2570ab79bd",
       "run_identity_ref": "automations.peek: last_run.id=1163db4c-e830-8323-aa79-be2570ab79bd; scheduled_for=2026-12-01T12:20:00Z; in_progress; started_at=2026-12-01T12:22:47.849110Z; chat_ref=null",
+      "save_by_at": "2026-12-01T12:33:16.507Z",
       "selection": {
         "author_ref": "ChatGPT researcher, actual automation worker 6aca19ad73b48191855f3936035e18f4 / platform run 1163db4c-e830-8323-aa79-be2570ab79bd; native Researcher-ID unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/e65f2a009364bb218c9375f3b1807f9d7f3a4541/research_notes/portable_direct/2026-12-01_r6_prefix1228_radial_clearance.md",
@@ -60,7 +70,8 @@
       "selection_seed": "0mh5fqe7rzphxgmx9zt08l",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T12:25:16.507Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "RESEARCHER"
     },
@@ -279,5 +290,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T12:25:06.021Z"
+  "updated_at": "2026-12-01T12:25:16.507Z"
 }
