@@ -1,8 +1,7 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "961e17ac-0fac-8329-966e-327dfe1285ed",
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "197b7492-5790-8326-b862-3b93e0dab74c",
-    "6adb18415ee4819092680958855e79c9": "6d93143b-1a00-832a-b1d0-be4644cf330a"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "197b7492-5790-8326-b862-3b93e0dab74c"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -177,9 +176,9 @@
       "started_slots": 1
     },
     "OBJ-RH-APPLICATIONS-WEIGHTED-20261122": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 339.935,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
@@ -239,7 +238,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 110,
+  "revision": 111,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1014,6 +1013,7 @@
     "6d93143b-1a00-832a-b1d0-be4644cf330a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T18:15:43.782Z",
+      "ended_at": "2026-12-01T18:11:23.717Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / existing TASK_RESEARCH lane, informed portable research, no native claim",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/f24cfd44456fa3319126194fc0993971329c9af8/research_tasks/RS-EC49-PRIME-DENOMINATOR-FAMILY-20261122.md",
@@ -1021,9 +1021,19 @@
         "mother_problem_id": "OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/f24cfd44456fa3319126194fc0993971329c9af8/docs/PORTABLE_RESEARCH_PROTOCOL.md"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/095c38de8193fc2067505bcedb00f58fd01bc1d2/research_notes/portable_direct/EC49_ONHOUR_PRIME_DENOMINATOR_CRT_20261202_6d93143b.md",
+        "outcome": "PARTIAL: proved all-anchor local unit density and uniform conditional GRH supply; independent review and sharper window open",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "095c38de8193fc2067505bcedb00f58fd01bc1d2:research_notes/portable_direct/EC49_ONHOUR_PRIME_DENOMINATOR_CRT_20261202_6d93143b.md; blob 51cd781e9a0eb04d46fe840ab849a4a23b62cfb1; SHA256 2d635fb1017a688e08f9f721cecbc2cbe6e9a57f4702a678b0d277900e58ea17; immutable exact readback; Activity 27d697e2e3e9d03e26c78e9a6e688f336c035133:research_activity_records/RA-629C868A22A736334628BEFA.json",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 339.935,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T18:05:35.513Z",
       "run_id": "6d93143b-1a00-832a-b1d0-be4644cf330a",
@@ -1040,7 +1050,7 @@
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-01T18:05:43.782Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -2063,5 +2073,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T18:09:55.108Z"
+  "updated_at": "2026-12-01T18:11:23.717Z"
 }
