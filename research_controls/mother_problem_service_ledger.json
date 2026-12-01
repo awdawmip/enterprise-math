@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "b6af414b-8204-8320-a919-f04baaaf9bd9"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -169,9 +167,9 @@
       "started_slots": 1
     },
     "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 392.595,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE": {
@@ -261,7 +259,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 124,
+  "revision": 125,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1680,6 +1678,7 @@
     "b6af414b-8204-8320-a919-f04baaaf9bd9": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T19:12:21.772Z",
+      "ended_at": "2026-12-01T19:08:54.367Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-b6af414b-own-recovery runs=[] uploads=[]",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RTASK-POWER-HIGH-ERASURE-SPARSE-20260927/TP2-89CBBF51A73C72E8AC03.json",
@@ -1688,9 +1687,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting author proof on frozen accessible research publication; no formal claim",
         "unit": "Independent finite combinatorial study of robust sparse period identification under high erasure; no native Task mutation"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "3893bdcde1a1fc4a99add05a562e0556f723e284:research_notes/portable_direct/2026-12-02_r1_power_high_erasure_sparse_b6af414b.md",
+        "outcome": "AUTHOR_PROOF_TWO_UNBOUNDED_CONSTRUCTIONS_EXACT_TRANSITION_COUNT_AND_EXACT_REGRESSION; NOT_REVIEWED; MOTHER_OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable byte readback 3893bdcde1a1fc4a99add05a562e0556f723e284 blob 26dfd86c632744a685a029828e730b05926a5672 SHA256 6358aa961b6c456acc4876a7af9e9d68c1720d53f981713a2707af2c28ae8ca6. Saved checker rerun I=1891 II=812 III=58 labels=793589 errors=0. Activity 6b9b89ad6b80b489fdd1c2f5c3460494de1bc713 and journal 827e0b8cf11614692430d9e067602d7268a50ba6 full readback. Strict Activity observation audit pending. Own recovery r1-b6af414b-own-recovery no own runs/uploads, owner list SUCCEEDED 552 no LEASED, continuation r1-b6af414b-power-continuation SUCCEEDED NO_LIVE_CLAIM, same frozen publication. No native protected run.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 392.595,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T19:02:11.107Z",
       "run_id": "b6af414b-8204-8320-a919-f04baaaf9bd9",
@@ -1707,7 +1716,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T19:02:21.772Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -2310,5 +2319,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T19:07:53.489Z"
+  "updated_at": "2026-12-01T19:08:54.367Z"
 }
