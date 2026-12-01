@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "01fb0470-eb1c-8321-a617-261667fd962e"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -27,6 +29,12 @@
       "observed_wall_elapsed_seconds": 377.588,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "EM-PI-POWER-SPECTRAL-SELECTOR": {
       "inflight_slots": 0,
@@ -325,7 +333,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 158,
+  "revision": 159,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -426,6 +434,29 @@
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-01T17:08:22.967Z",
       "state": "YIELDED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
+    },
+    "01fb0470-eb1c-8321-a617-261667fd962e": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T21:15:21.422Z",
+      "run_id": "01fb0470-eb1c-8321-a617-261667fd962e",
+      "run_identity_ref": "automations.peek: in_progress scheduled_for 2026-12-01T21:10:00Z started_at 2026-12-01T21:13:02.473530Z chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT informed independent research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 01fb0470-eb1c-8321-a617-261667fd962e; native SID unconfirmed",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/de34d99f2e2d5339a45611c45e35f93185dbc37c/research_task_records/RS-R1160A-GREGORY-MACHIN-RATIONAL-ATOM-GENERATOR/TP2-5921B8980D65DE72B6E5.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/de34d99f2e2d5339a45611c45e35f93185dbc37c/docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
+      "selection_seed": "af36b6999c3e072418a164efea76aa1a",
+      "service_score_before": 0,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -2918,5 +2949,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T21:10:55.864Z"
+  "updated_at": "2026-12-01T21:15:21.422Z"
 }
