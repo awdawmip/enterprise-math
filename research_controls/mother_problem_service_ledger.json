@@ -78,7 +78,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT": {
       "inflight_slots": 0,
@@ -401,7 +401,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 190,
+  "revision": 191,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2193,6 +2193,14 @@
     },
     "9372a351-20dc-8326-b823-764501a4e0bd": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T23:07:59.812Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / own session recovery MCP-8cd6c4fa26b9459d923ff73ba0082220; independent portable, no CLAIM",
+        "frontier_ref": "GitHub blob c92aab2a0784814c9d74dfd0042d37c037aa5792 (H0M exact taskbook; literature and carrier gate)",
+        "mode": "PORTABLE",
+        "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
       "nominal_seconds": 600,
@@ -2200,6 +2208,7 @@
       "reserved_at": "2026-12-01T22:57:47.246Z",
       "run_id": "9372a351-20dc-8326-b823-764501a4e0bd",
       "run_identity_ref": "automations.peek in_progress; scheduled_for 2026-12-01T23:00:00Z; started_at 2026-12-01T22:55:55.068949Z; chat_ref null",
+      "save_by_at": "2026-12-01T23:05:59.812Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / own session recovery MCP-8cd6c4fa26b9459d923ff73ba0082220; independent portable, no CLAIM",
         "frontier_ref": "GitHub blob c92aab2a0784814c9d74dfd0042d37c037aa5792 (H0M exact taskbook; literature and carrier gate)",
@@ -2210,7 +2219,8 @@
       "selection_seed": "r1-d4c467d60e8dac8126cf96ac5b6d51e5",
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T22:57:59.812Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -3524,5 +3534,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T22:57:50.129Z"
+  "updated_at": "2026-12-01T22:57:59.812Z"
 }
