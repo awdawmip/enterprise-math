@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1ac514408191a3ac482c59f5b7c5": "0ccac589-7bdc-832d-b706-4c02d2d24679"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -99,6 +101,12 @@
       "observed_wall_elapsed_seconds": 3238.13,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002": {
       "inflight_slots": 0,
@@ -277,7 +285,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 134,
+  "revision": 135,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -379,6 +387,40 @@
       "started_at": "2026-12-01T17:08:22.967Z",
       "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
+    },
+    "0ccac589-7bdc-832d-b706-4c02d2d24679": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T19:57:06.529Z",
+      "run_id": "0ccac589-7bdc-832d-b706-4c02d2d24679",
+      "run_identity_ref": "automations.peek in_progress 2026-12-01T19:50:00Z started 19:54:21.867081Z chat_ref null",
+      "selection": {
+        "mode": "CANONICAL_TASK",
+        "publication_id": "TP2-D2D715EB36415B0CA0C5",
+        "selection": {
+          "canonical_claim_count_available": false,
+          "canonical_waiting_history_available": false,
+          "method": "SEEDED_PRIORITY_AND_WAITING_WITHIN_SELECTED_MOTHER",
+          "priority_weights": {
+            "P0": 0.4,
+            "P1": 0.3,
+            "P2": 0.2,
+            "P3": 0.1
+          },
+          "selected_task_weight": 1,
+          "waiting_days": 0
+        },
+        "task_id": "RS-A3-SHELL-PARTIAL-MOVE-SCALE-COHERENCE-REVISION"
+      },
+      "selection_seed": "60de878dbe6d9a572369be5cb7ad7afcc66cad80912787aa0ac81382d4aaba82",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
     "1163db4c-e830-8323-aa79-be2570ab79bd": {
@@ -2476,5 +2518,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T19:32:21.580Z"
+  "updated_at": "2026-12-01T19:57:06.529Z"
 }
