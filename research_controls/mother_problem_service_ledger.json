@@ -11,7 +11,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "COHERENT_BRC_WORKING_EXTENSION": {
       "inflight_slots": 0,
@@ -412,7 +412,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 197,
+  "revision": 198,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3129,6 +3129,15 @@
     },
     "cee30eb7-f98c-8326-b704-227569fcd3ab": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T23:33:18.426Z",
+      "execution": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH, worker 6aca19ad73b48191855f3936035e18f4; native researcher identity unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-BRC-BASELINE-RESIDUAL-20261002/TP2-20E37C57649A74D4E563.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "BRC-BASELINE-RESIDUAL-LAWS",
+        "scope": "Independent symbolic theorem for frozen BRC hidden residual carrier only; actual typed BRC, no substitute runtime; owner inventory INV-2ab2fa7d0a34156f090b9c506b3c0b35 aggregate no RUNNING; no protected native task or review.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed non-overwriting derivation; no formal Task, CLAIM, Result or review; preserve frozen dependencies"
+      },
       "inventory_snapshot_id": "INV-2ab2fa7d0a34156f090b9c506b3c0b35",
       "mother_problem_id": "BRC-BASELINE-RESIDUAL-LAWS",
       "nominal_seconds": 600,
@@ -3136,6 +3145,7 @@
       "reserved_at": "2026-12-01T23:23:04.219Z",
       "run_id": "cee30eb7-f98c-8326-b704-227569fcd3ab",
       "run_identity_ref": "automations.peek confirmed in_progress, scheduled_for 2026-12-01T23:20:00Z, started_at 2026-12-01T23:19:33.579654Z, chat_ref=null",
+      "save_by_at": "2026-12-01T23:31:18.426Z",
       "selection": {
         "author_ref": "ChatGPT portable TASK_RESEARCH, worker 6aca19ad73b48191855f3936035e18f4; native researcher identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-BRC-BASELINE-RESIDUAL-20261002/TP2-20E37C57649A74D4E563.json",
@@ -3146,7 +3156,8 @@
       "selection_seed": "ln4vejec9rfp4cjzmz9u28",
       "service_score_before": 0,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-01T23:23:18.426Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -3636,5 +3647,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T23:23:04.219Z"
+  "updated_at": "2026-12-01T23:23:18.426Z"
 }
