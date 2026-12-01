@@ -1,0 +1,43 @@
+{
+  "schema": "R6_PREFIX1223_EVIDENCE_MANIFEST",
+  "date": "2026-12-01",
+  "scope": "EXTERNAL_AUXILIARY_FINITE_CONDITIONAL_NOT_REVIEWED",
+  "parent_archive": {
+    "name": "PREFIX-1222-execution-evidence.zip",
+    "sha256": "5da4e48d865730dd4dba192d301175ae1608f8c1d199e14ed519f8639d46b38f",
+    "verified_entries": 257
+  },
+  "local_combined_archive": {
+    "name": "PREFIX-1223-execution-evidence.zip",
+    "sha256": "90821821d57762cc28566af4e49e3509ebff8395467570248fd971a88c8f32bb",
+    "bytes": 18586832,
+    "entries": 279,
+    "verified_entries": 278,
+    "remote_zip_upload": false
+  },
+  "paper": {
+    "commit": "d003d3205e23f0537ec788c854e1accbb2f00522",
+    "path": "research_notes/portable_direct/2026-12-01_r6_prefix1223_exact_chart_clearance.md",
+    "sha256": "58cb2c207ff6289519c4ef1d6ac99e52bf8b202f4f24313505ec834ca40f5993"
+  },
+  "verifier": {
+    "commit": "b3f88ae2d506d8ec45831cd6164df92a3bf3dfe2",
+    "path": "research_notes/portable_direct/2026-12-01_r6_prefix1223_verify.py",
+    "sha256": "65111591e555d15ac812d8c8c9b823ac3944da04ebb1ff9a453776167a4f6fc5"
+  },
+  "actual_logs": [
+    {
+      "name": "verify1223.log",
+      "sha256": "9a8bc83bd9a54bc35b863b4c1205fe585da9d7b99e6f563cebfcd44c0b5df537",
+      "content": "signed directions 248\nnormals 470 final candidate normals 4\nnormals 472 final candidate normals 1\nPASS 134 1000000000000000000000 box [(0, 0), (0, 5), (-6, 0)] visited 42 all 0 primitive 0\nPASS 135 245402349701990443620037 box [(0, 2), (-9, 0), (0, 0)] visited 30 all 0 primitive 0\nPASS 136 10000000000000000000000000 box [(0, 18), (-92, 0), (0, 3)] visited 7068 all 1 primitive 1\nPASS 136 16968412713719525416538493 box [(0, 18), (-92, 0), (0, 3)] visited 7068 all 0 primitive 0\n"
+    },
+    {
+      "name": "verify1223limit.log",
+      "sha256": "2511d4a2ebae259d5a0ef5c04a973ae34cfbc9967390f4fcb92de9cab23635c8",
+      "content": "signed directions 248\nnormals 470 final candidate normals 4\nnormals 472 final candidate normals 1\nPASS 136 0 box [(0, 18), (-92, 0), (0, 3)] visited 7068 all 0 primitive 0\n"
+    }
+  ],
+  "activity_commit": "b6351066fda2171ace8a4f93ce6ae6673fde551c",
+  "journal_commit": "969cb46eff4792135679e1072860e7d2a42a8a1c",
+  "next": "Q=10^137 reuse exact chart and 516 signed normals; no moment recomputation."
+}
