@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "46605831-d510-8320-8afe-157a8d2c9d77"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -109,9 +107,9 @@
       "started_slots": 1
     },
     "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 297.863,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910": {
@@ -189,7 +187,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 89,
+  "revision": 90,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -455,6 +453,7 @@
     "46605831-d510-8320-8afe-157a8d2c9d77": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T17:00:57.458Z",
+      "ended_at": "2026-12-01T16:55:55.321Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322, own registration and session recovery metadata verified",
         "frontier_ref": "d2984d1a0c5c8221ee103084dd3da68dd039dfaa:research_notes/CELL_SLICE_LEAN_VALIDATION_20260913_A8D47F21.md; exact task publication TP2-DF5D9E0B6458CA8EB0F9",
@@ -463,9 +462,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent source-exposed address transport analysis only; owner read r6-46605831-owner-read-corrected-limit SUCCEEDED no LEASED; own recovery r6-46605831-recovery no runs/unknown requests; no formal claim or legacy plane task intervention",
         "unit": "Derive exact address-observer compatibility certificates and counterexamples from frozen three-region codec; scope selected downstream source dependencies; retain BRC path provenance, no native arithmetic experiment."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "bbf15f08231e7eb7012dcba08b014f0bac779870:research_artifacts/COORD_RESEARCH_BRIDGE_AUDIT_20260916/2026-12-02_r6_address_delta_fiber.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / NOT_REVIEWED: exact delta-fiber classification, minimal binary residual, universal observer descent obstruction, unbounded squared-distance error, scoped statement audit",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "bbf15f08231e7eb7012dcba08b014f0bac779870:research_artifacts/COORD_RESEARCH_BRIDGE_AUDIT_20260916/2026-12-02_r6_address_delta_fiber.md blob a0cda73fd078b08765a981333a1841895b4ca434; immutable exact full text readback equal; independent portable no protected run; Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 297.863,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T16:50:16.947Z",
       "run_id": "46605831-d510-8320-8afe-157a8d2c9d77",
@@ -493,7 +502,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T16:50:57.458Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -1663,5 +1672,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:50:57.458Z"
+  "updated_at": "2026-12-01T16:55:55.321Z"
 }
