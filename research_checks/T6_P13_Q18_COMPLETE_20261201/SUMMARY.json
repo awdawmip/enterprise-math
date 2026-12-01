@@ -1,0 +1,326 @@
+{
+  "status": "AUTHOR_EXACT_COMPUTED / UNREVIEWED / NOT_ADMITTED",
+  "scope": "T6 p=13, highest valuation=1, per-side mass<=2331, total Q=18, after common-denominator cancellation",
+  "science_pin": "d84bd940cfb093cdc60e569f15cad58772a51dca",
+  "prior_source_observation_pin": "fb6294771c56509b0c75a1ef0016a0df10b3b8d7",
+  "conclusion": "No nonempty cancellation-normalized upper-valuation solution at total Q=18. Without cancellation the only possible equal-signature pairs are identical complete upper rosters in split (9,9).",
+  "mother_problem_status": "OPEN; no global T6 lower-bound proof or new full shape-moment collision",
+  "native_protected_run": false,
+  "formal_independent_admission": false,
+  "q18_splits": [
+    {
+      "split": [
+        13,
+        5
+      ],
+      "evidence": "reused immutable prior author report",
+      "left_base_rows": 8053,
+      "right_base_rows": 2893012529,
+      "candidates": 0,
+      "report": "t6_source/Q18_13_5_WEIGHTED_FRONTIER.md"
+    },
+    {
+      "split": [
+        12,
+        6
+      ],
+      "evidence": "reused immutable prior author report",
+      "left_base_rows": 1179995,
+      "right_base_rows": 3104677057,
+      "candidates": 0,
+      "report": "t6_source/Q18_12_6_WEIGHTED_FRONTIER.md"
+    },
+    {
+      "split": [
+        11,
+        7
+      ],
+      "evidence": "reused immutable prior author report",
+      "left_base_rows": 24739092,
+      "right_base_rows": 2591591024,
+      "candidates": 0,
+      "report": "t6_source/Q18_11_7_CYCLIC_RANGE_FRONTIER.md"
+    },
+    {
+      "split": [
+        10,
+        8
+      ],
+      "evidence": "audited saved prefix plus three newly executed suffix intervals",
+      "left_base_rows": 186722182,
+      "right_base_rows": 1615733203,
+      "candidates": 0,
+      "prior_prefix": [
+        0,
+        762100000
+      ],
+      "new_suffix": [
+        762100000,
+        1615733203
+      ],
+      "full_rectangular_pair_domain_decimal": "301693229194008946"
+    },
+    {
+      "split": [
+        9,
+        9
+      ],
+      "evidence": "entire branch executed and independently coverage-checked this turn",
+      "base_rows_per_side": 701567521,
+      "candidates": 0,
+      "unordered_distinct_base_pair_domain_decimal": "246098492910258960"
+    }
+  ],
+  "q9_runs": [
+    {
+      "right_rank_interval": [
+        0,
+        232500000
+      ],
+      "right_base_rows": 232500000,
+      "lifted_index_rows": 233556702,
+      "left_base_rows": 232499999,
+      "exact_key_hits": 3733934,
+      "budget_feasible_candidates": 0,
+      "stdout_path": "t6_compute/prefix_0_2325M.stdout",
+      "stdout_sha256": "5a3268be999c0762307c06add03a5bcc7c3126d7144d1878f7d50b1ee7298089",
+      "resources": {
+        "command": [
+          "/workspace/scratch/867f31b481a8/t6_compute/q18_9_9_tail",
+          "0",
+          "232500000",
+          "8"
+        ],
+        "started_at": "2026-12-01T08:11:44.854823+00:00",
+        "finished_at": "2026-12-01T08:13:22.799261+00:00",
+        "exit_code": 0,
+        "elapsed_seconds": 97.94446034199973,
+        "user_seconds": 148.873794,
+        "system_seconds": 5.000724,
+        "max_rss_kib": 3680384,
+        "range": [
+          0,
+          232500000
+        ],
+        "threads": 8
+      }
+    },
+    {
+      "right_rank_interval": [
+        232500000,
+        465000000
+      ],
+      "right_base_rows": 232500000,
+      "lifted_index_rows": 233565103,
+      "left_base_rows": 464999999,
+      "exact_key_hits": 9882986,
+      "budget_feasible_candidates": 0,
+      "stdout_path": "t6_compute/prefix_2325M_465M.stdout",
+      "stdout_sha256": "55c9c7927f7cba473c4c3e6cc269a9b729ecbc013ed2d67dd815c30ac60a7d2d",
+      "resources": {
+        "command": [
+          "/workspace/scratch/867f31b481a8/t6_compute/q18_9_9_tail",
+          "232500000",
+          "465000000",
+          "8"
+        ],
+        "started_at": "2026-12-01T08:14:02.078686+00:00",
+        "finished_at": "2026-12-01T08:15:34.007263+00:00",
+        "exit_code": 0,
+        "elapsed_seconds": 91.92859790400007,
+        "user_seconds": 255.777056,
+        "system_seconds": 2.290293,
+        "max_rss_kib": 3680512,
+        "range": [
+          232500000,
+          465000000
+        ],
+        "threads": 8
+      }
+    },
+    {
+      "right_rank_interval": [
+        465000000,
+        470000000
+      ],
+      "right_base_rows": 5000000,
+      "lifted_index_rows": 5022697,
+      "left_base_rows": 469999999,
+      "exact_key_hits": 297975,
+      "budget_feasible_candidates": 0,
+      "stdout_path": "t6_compute/tail_465M_470M.stdout",
+      "stdout_sha256": "f4185fff73ee2c3bd389d23d9c5e5d4c21818f5c95a74bd80741c2c12d633dff",
+      "resources": {
+        "command": [
+          "/workspace/scratch/867f31b481a8/t6_compute/q18_9_9_tail",
+          "465000000",
+          "470000000",
+          "8"
+        ],
+        "started_at": "2026-12-01T08:07:31.443907+00:00",
+        "finished_at": "2026-12-01T08:07:51.001086+00:00",
+        "exit_code": 0,
+        "elapsed_seconds": 19.557191139000224,
+        "user_seconds": 75.576687,
+        "system_seconds": 0.23394199999999998,
+        "max_rss_kib": 109824,
+        "range": [
+          465000000,
+          470000000
+        ],
+        "threads": 8
+      }
+    },
+    {
+      "right_rank_interval": [
+        470000000,
+        701567521
+      ],
+      "right_base_rows": 231567521,
+      "lifted_index_rows": 232648646,
+      "left_base_rows": 701567520,
+      "exact_key_hits": 16321382,
+      "budget_feasible_candidates": 0,
+      "stdout_path": "t6_compute/tail_470M_end.stdout",
+      "stdout_sha256": "e2de6123b1d4399183dc713dd969902304202567bb8edb788638ee7b65377acc",
+      "resources": {
+        "command": [
+          "/workspace/scratch/867f31b481a8/t6_compute/q18_9_9_tail",
+          "470000000",
+          "701567521",
+          "8"
+        ],
+        "started_at": "2026-12-01T08:08:08.662714+00:00",
+        "finished_at": "2026-12-01T08:09:58.403747+00:00",
+        "exit_code": 0,
+        "elapsed_seconds": 109.74103745500042,
+        "user_seconds": 400.845881,
+        "system_seconds": 9.537393999999999,
+        "max_rss_kib": 3667544,
+        "range": [
+          470000000,
+          701567521
+        ],
+        "threads": 8
+      }
+    }
+  ],
+  "q10_suffix_runs": [
+    {
+      "right_rank_interval": [
+        762100000,
+        1062100000
+      ],
+      "right_base_rows": 300000000,
+      "lifted_index_rows": 301142654,
+      "left_base_rows": 186722182,
+      "exact_key_hits": 4907773,
+      "budget_feasible_candidates": 0,
+      "stdout_path": "t6_compute_10_8/suffix_7621M_10621M.stdout",
+      "stdout_sha256": "a5f1d81c23cfa8d89303a3ba0e7c292f33aea50c2bbc78d6b4dbfca127deb399",
+      "resources": {
+        "command": [
+          "/workspace/scratch/867f31b481a8/t6_compute_10_8/q18_10_8_packed_right",
+          "762100000",
+          "1062100000"
+        ],
+        "started_at": "2026-12-01T08:20:09.909612+00:00",
+        "finished_at": "2026-12-01T08:21:28.734855+00:00",
+        "exit_code": 0,
+        "elapsed_seconds": 78.82526247499982,
+        "user_seconds": 142.144201,
+        "system_seconds": 7.626704,
+        "max_rss_kib": 4746512,
+        "range": [
+          762100000,
+          1062100000
+        ],
+        "threads": 4
+      }
+    },
+    {
+      "right_rank_interval": [
+        1062100000,
+        1362100000
+      ],
+      "right_base_rows": 300000000,
+      "lifted_index_rows": 301137551,
+      "left_base_rows": 186722182,
+      "exact_key_hits": 4348763,
+      "budget_feasible_candidates": 0,
+      "stdout_path": "t6_compute_10_8/suffix_10621M_13621M.stdout",
+      "stdout_sha256": "5bf6ef8e194bfdae94c549de5c75538dbf27d29ca4f6485238cfed2b2d2cd3ac",
+      "resources": {
+        "command": [
+          "/workspace/scratch/867f31b481a8/t6_compute_10_8/q18_10_8_packed_right",
+          "1062100000",
+          "1362100000"
+        ],
+        "started_at": "2026-12-01T08:21:44.320343+00:00",
+        "finished_at": "2026-12-01T08:22:57.939643+00:00",
+        "exit_code": 0,
+        "elapsed_seconds": 73.61932212500005,
+        "user_seconds": 135.503795,
+        "system_seconds": 6.250371,
+        "max_rss_kib": 4746504,
+        "range": [
+          1062100000,
+          1362100000
+        ],
+        "threads": 4
+      }
+    },
+    {
+      "right_rank_interval": [
+        1362100000,
+        1615733203
+      ],
+      "right_base_rows": 253633203,
+      "lifted_index_rows": 254615435,
+      "left_base_rows": 186722182,
+      "exact_key_hits": 4975009,
+      "budget_feasible_candidates": 0,
+      "stdout_path": "t6_compute_10_8/suffix_13621M_end.stdout",
+      "stdout_sha256": "f77b6c37804dcdbe03e18e46f585a7ceae988e33200b1fa1ade13f37c0bab38c",
+      "resources": {
+        "command": [
+          "/workspace/scratch/867f31b481a8/t6_compute_10_8/q18_10_8_packed_right",
+          "1362100000",
+          "1615733203"
+        ],
+        "started_at": "2026-12-01T08:23:37.737466+00:00",
+        "finished_at": "2026-12-01T08:24:37.574028+00:00",
+        "exit_code": 0,
+        "elapsed_seconds": 59.83662668399984,
+        "user_seconds": 122.253377,
+        "system_seconds": 2.853191,
+        "max_rss_kib": 4019648,
+        "range": [
+          1362100000,
+          1615733203
+        ],
+        "threads": 4
+      }
+    }
+  ],
+  "historical_q9_prefix_original_recovered": false,
+  "q9_prefix_evidence_repaired_by_current_recomputation": true,
+  "q9_prefix_recomputed_rows": 465000000,
+  "q9_new_tail_rows": 236567521,
+  "q10_new_suffix_rows": 853633203,
+  "this_turn_right_rows_executed": 1555200724,
+  "new_right_rows_beyond_preserved_frontiers": 1090200724,
+  "domain_pair_counts_are_not_individual_pair_visits": true,
+  "next_scientific_unit": {
+    "total_Q": 17,
+    "split": [
+      13,
+      4
+    ],
+    "left_base_rows": 8053,
+    "right_reduced_budget": 1655,
+    "action": "Obtain exact Q4 base cardinality and mass coefficients, then plan a complete exact join. This unit has not been executed in this bundle."
+  },
+  "current_live_researcher_identity": "UNCONFIRMED; no borrowed identity or task claim",
+  "provenance": "Prior author EM-DIRECT-D03BC9 attribution preserved in unmodified source reports; current calculations are source-tracked auxiliary research."
+}
