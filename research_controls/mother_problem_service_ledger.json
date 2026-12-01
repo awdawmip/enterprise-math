@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "5996629e-1e64-8323-bcb2-71d7a1f61ec6",
-    "6aca1ac514408191a3ac482c59f5b7c5": "e6a598b2-8ce0-8325-a90b-aa7c7b2b91f5",
     "6adb18415ee4819092680958855e79c9": "c1d4872d-b0a0-8332-a8ae-c17163506397"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -21,15 +20,15 @@
       "started_slots": 1
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 428.113,
+      "served_slots": 1,
       "started_slots": 1
     }
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 6,
+  "revision": 7,
   "runs": {
     "5996629e-1e64-8323-bcb2-71d7a1f61ec6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -124,6 +123,7 @@
     "e6a598b2-8ce0-8325-a90b-aa7c7b2b91f5": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:07:58.756Z",
+      "ended_at": "2026-12-01T12:05:06.869Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 (own registration and custody status verified; not a current native claim)",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-GEO8-BORSUK-R6-LASSAK-33-COMPRESSION-PRESSURE/TP2-75A6C3F81E2D094B67CF.json",
@@ -132,9 +132,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting derivation only; no formal Task revalidation, CLAIM, Result or Review; current owner query r6-e6a598b2-owner-read SUCCEEDED, LEASED empty; own recovery r6-e6a598b2-recovery runs=[], no unresolved request",
         "unit": "Independent external Euclidean restricted-template obstruction analysis within allocated Borsuk R6 mother; preserve Gen2 frozen source and original contributors"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "cd1f867368b042fe7e3490c4b349804369fe0b8b:research_notes/portable_direct/2026-12-01_borsuk_r6_shifted_halfball_cube_cone_obstruction.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_FINITE_SANITY_CHECK / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "GitHub immutable proof cd1f867368b042fe7e3490c4b349804369fe0b8b blob fdcbd2d06aa79ba92e2d36abf6e0c816e402a10d; checker 00b14bbc1c77581085c9145d30b9c70e4c1120f7 blob fe39ac7e482fef40111e88b8444f49f9e4a47868; full exact readback both; no native CLAIM or pending write; Activity association pending separately",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 428.113,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T11:56:38.884Z",
       "run_id": "e6a598b2-8ce0-8325-a90b-aa7c7b2b91f5",
@@ -162,11 +172,11 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T11:57:58.756Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T12:03:23.276Z"
+  "updated_at": "2026-12-01T12:05:06.869Z"
 }
