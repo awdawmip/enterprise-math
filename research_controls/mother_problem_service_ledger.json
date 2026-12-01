@@ -136,7 +136,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
       "inflight_slots": 0,
@@ -177,7 +177,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 82,
+  "revision": 83,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1258,6 +1258,15 @@
     },
     "d411c88c-ff70-8327-b1ac-0ba67ae79b5a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T16:34:03.281Z",
+      "execution": {
+        "author_ref": "ChatGPT portable informed researcher; worker 6aca19ad73b48191855f3936035e18f4; native identity unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/HXPI-20260916-01/TP2-8567245828F9BE60CCA8.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
+        "scope": "Independent portable informed derivation from immutable mapped source; no native claim or review, preserve original authors, owner read pending.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research only, no protected Task mutation"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
       "nominal_seconds": 600,
@@ -1265,6 +1274,7 @@
       "reserved_at": "2026-12-01T16:23:51.708Z",
       "run_id": "d411c88c-ff70-8327-b1ac-0ba67ae79b5a",
       "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-01T16:20:00Z started 16:22:16.148163Z; chat_ref null",
+      "save_by_at": "2026-12-01T16:32:03.281Z",
       "selection": {
         "author_ref": "ChatGPT portable informed researcher; worker 6aca19ad73b48191855f3936035e18f4; native identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/HXPI-20260916-01/TP2-8567245828F9BE60CCA8.json",
@@ -1275,7 +1285,8 @@
       "selection_seed": "d411c88c-hih9dihzv4-luzhwg4lu",
       "service_score_before": 0,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-01T16:24:03.281Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -1539,5 +1550,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:23:51.708Z"
+  "updated_at": "2026-12-01T16:24:03.281Z"
 }
