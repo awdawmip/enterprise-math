@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1a0cb1208191aec55f332c71ea1c": "587c8bce-2128-8333-af89-d121f7898ea8"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -15,6 +17,12 @@
       "observed_wall_elapsed_seconds": 546.654,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "MP-OAI003-QUASI-RIEMANN": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "MP-OAI023-CUBIC-GAUSS": {
       "inflight_slots": 0,
@@ -109,7 +117,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 51,
+  "revision": 52,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -361,6 +369,29 @@
       "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
+    },
+    "587c8bce-2128-8333-af89-d121f7898ea8": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T14:30:40.495Z",
+      "run_id": "587c8bce-2128-8333-af89-d121f7898ea8",
+      "run_identity_ref": "automations.peek verified in_progress scheduled_for 2026-12-01T14:30:00Z, started_at 2026-12-01T14:29:12.843735Z; chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT portable researcher; current real worker 6aca1a0cb1208191aec55f332c71ea1c; platform run MP-OAI003-QUASI-RIEMANN; native researcher identity unconfirmed",
+        "frontier_ref": "fe914a301adc21584b87676f66564dfc725bf004:research_task_records/RS-OAI7-003-A-20261007-6F2A81/TP2-0CB17104C1E8768229DA.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
+        "source_permission_ref": "fe914a301adc21584b87676f66564dfc725bf004:docs/PORTABLE_RESEARCH_PROTOCOL.md (independent non-overwriting research from published exact sources; not native execution)"
+      },
+      "selection_seed": "2cf4ac84bbf8799ed4f3e0c867f30e0d",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
+      "worker_role": "RESEARCHER"
     },
     "5996629e-1e64-8323-bcb2-71d7a1f61ec6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -962,5 +993,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T14:25:31.798Z"
+  "updated_at": "2026-12-01T14:30:40.495Z"
 }
