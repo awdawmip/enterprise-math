@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "c945d6bf-bd14-832b-ac0c-9862bbbffdf7"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "c945d6bf-bd14-832b-ac0c-9862bbbffdf7",
+    "6aca19ad73b48191855f3936035e18f4": "e5d6a589-451c-832e-9e9e-55da0a71dc36"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -60,6 +61,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 446.241,
@@ -69,7 +76,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 29,
+  "revision": 30,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -512,6 +519,29 @@
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
+    "e5d6a589-451c-832e-9e9e-55da0a71dc36": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T13:20:10.123Z",
+      "run_id": "e5d6a589-451c-832e-9e9e-55da0a71dc36",
+      "run_identity_ref": "automations.peek last_run.id=e5d6a589-451c-832e-9e9e-55da0a71dc36 scheduled_for=2026-12-01T13:20:00Z; in_progress; started_at=2026-12-01T13:17:19.428210Z; chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT portable informed researcher; actual worker 6aca19ad73b48191855f3936035e18f4, actual platform run e5d6a589-451c-832e-9e9e-55da0a71dc36; native RA unconfirmed; not a formal review or Task claimant",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/ad1f379061e82a96c21eef337b8145348c1e5f36/research_notes/portable_direct/GEO6_ONHOUR_EFFECTIVE_REVIEW_AUTHORITY_20261201.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting informed research; no protected Task/Review execution"
+      },
+      "selection_seed": "4511fr2d8p7s3lzq2zrq9k",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "RESEARCHER"
+    },
     "e6a598b2-8ce0-8325-a90b-aa7c7b2b91f5": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:07:58.756Z",
@@ -570,5 +600,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T13:19:14.637Z"
+  "updated_at": "2026-12-01T13:20:10.123Z"
 }
