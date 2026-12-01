@@ -1,16 +1,15 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "9372a351-20dc-8326-b823-764501a4e0bd",
-    "6adb18415ee4819092680958855e79c9": "4044253b-5048-8330-b3c0-bfc9a09f8629"
+    "6aca187128148191bc105970e7e1e7cf": "9372a351-20dc-8326-b823-764501a4e0bd"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
   "groups": {
     "COHERENT_BRC_WORKING_EXTENSION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 589.548,
+      "served_slots": 1,
       "started_slots": 1
     },
     "EM-1162-DISCRETE-ROTATION-SPECTRUM": {
@@ -400,7 +399,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 192,
+  "revision": 193,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1052,6 +1051,7 @@
     "4044253b-5048-8330-b3c0-bfc9a09f8629": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T23:07:50.129Z",
+      "ended_at": "2026-12-01T23:07:39.677Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a",
         "frontier_ref": "awdawmip/enterprise-math@7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-CBRC-F7-B31-HALF-ERROR-FEASIBILITY-20261124/TP2-6AAC1C5816D4A711AD26.json",
@@ -1059,9 +1059,19 @@
         "mother_problem_id": "COHERENT_BRC_WORKING_EXTENSION",
         "source_permission_ref": "awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/f1e825f958e294c0883a3e69bd8cbf794a3c9c89/research_notes/portable_direct/CBRC_F7_ONHOUR_B31_CUTTING_PLANE_20261202_4044253b.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "f1e825f958e294c0883a3e69bd8cbf794a3c9c89:research_notes/portable_direct/CBRC_F7_ONHOUR_B31_CUTTING_PLANE_20261202_4044253b.md#blob=b761c900ea4d2909e216f8e68763209a5eafd197",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "COHERENT_BRC_WORKING_EXTENSION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 589.548,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T22:57:07.701Z",
       "run_id": "4044253b-5048-8330-b3c0-bfc9a09f8629",
@@ -1078,7 +1088,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T22:57:50.129Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -3544,5 +3554,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T23:00:16.258Z"
+  "updated_at": "2026-12-01T23:07:39.677Z"
 }
