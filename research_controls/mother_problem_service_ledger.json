@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "5ed721c6-8a04-8327-9e5d-96c9d8eb1ea0"
+    "6aca187128148191bc105970e7e1e7cf": "5ed721c6-8a04-8327-9e5d-96c9d8eb1ea0",
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "4c92f261-ab24-8324-b6b3-229b5243f588"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -138,6 +139,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 422.08,
@@ -165,7 +172,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 77,
+  "revision": 78,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -426,6 +433,29 @@
       "started_at": "2026-12-01T13:04:24.861Z",
       "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
+    "4c92f261-ab24-8324-b6b3-229b5243f588": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T16:08:11.945Z",
+      "run_id": "4c92f261-ab24-8324-b6b3-229b5243f588",
+      "run_identity_ref": "automations.peek in_progress scheduled 2026-12-01T16:10:00Z, started 2026-12-01T16:06:45.350404Z, chat_ref null; matching runtime",
+      "selection": {
+        "author_ref": "ChatGPT informed independent researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 4c92f261-ab24-8324-b6b3-229b5243f588; no native SID asserted",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_task_records/RTASK-RF-FINITE-BUDGET-STABILITY-20260927/TP2-ACD65BE361CA5F7874E6.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
+      "selection_seed": "19a3494b52439311575a6fd08cda33f0",
+      "service_score_before": 0,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
     "4fa59d5e-24c4-8325-bd14-c75e78b30070": {
@@ -1447,5 +1477,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:07:07.812Z"
+  "updated_at": "2026-12-01T16:08:11.945Z"
 }
