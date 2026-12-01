@@ -1,0 +1,99 @@
+{
+  "schema": "EM_RH_DENSITY_QUARTIC_SPARSE_DEPENDENCIES_V1",
+  "identity": {
+    "researcher_id": "EM-DIRECT-D41A59",
+    "mode": "TASK_RESEARCH",
+    "session_id": "local-workspace-d41a59020e88-rh-20261201",
+    "session_id_kind": "LOCALLY_ASSIGNED_STABLE_KEY",
+    "activity_id": "RA-20261201-D41A59-RH-CONTINUATION",
+    "independent_review": "NOT_REVIEWED",
+    "formal_task": null,
+    "claim": false,
+    "science_predecessor": "6ae1850089e8bcc735d70884b6abe5a585872a2f",
+    "source_control_snapshot": "fb6294771c56509b0c75a1ef0016a0df10b3b8d7",
+    "global_read_snapshot": "0031ea6ac8e47ea2937ea88d41e404f53bc8c88b"
+  },
+  "scientific_dependencies": [
+    {
+      "repository": "awdawmip/enterprise-math",
+      "commit": "11b17f47212ecdbc90b65e8951e4f15ff5c897d8",
+      "path": "research_notes/portable_direct/rh_finite_height_sign_exception_counts_20261130_e7559a/finite_height/finite_height_certificate.json",
+      "local_copy": "dependencies/finite_height_certificate.json",
+      "immutable_url": "https://github.com/awdawmip/enterprise-math/blob/11b17f47212ecdbc90b65e8951e4f15ff5c897d8/research_notes/portable_direct/rh_finite_height_sign_exception_counts_20261130_e7559a/finite_height/finite_height_certificate.json",
+      "readback": "Full github_fetch_file at exact immutable ref; Git blob matches copied bytes",
+      "sha256": "063d29cb31979cb2b717767310d5bce6b1b9f28ed6bb7deb8f990fec9ef415c7",
+      "git_blob": "0983367473bab34f190a7483806aa3a24bc0b335",
+      "bytes": 11605
+    },
+    {
+      "repository": "awdawmip/enterprise-math",
+      "commit": "11b17f47212ecdbc90b65e8951e4f15ff5c897d8",
+      "path": "research_notes/portable_direct/rh_finite_height_sign_exception_counts_20261130_e7559a/finite_height/FINITE_HEIGHT_SIGN_TRANSFER.md",
+      "local_copy": "dependencies/FINITE_HEIGHT_SIGN_TRANSFER.md",
+      "immutable_url": "https://github.com/awdawmip/enterprise-math/blob/11b17f47212ecdbc90b65e8951e4f15ff5c897d8/research_notes/portable_direct/rh_finite_height_sign_exception_counts_20261130_e7559a/finite_height/FINITE_HEIGHT_SIGN_TRANSFER.md",
+      "readback": "Full github_fetch_file at exact immutable ref; Git blob matches copied bytes",
+      "sha256": "3b44ec0cacae371be442c8dbff74ac2889fde78c119ef6fc39d669bc2d3920b2",
+      "git_blob": "1d9e6ed040b3529ba20cb0599f3bb47c34a605a7",
+      "bytes": 14840
+    },
+    {
+      "repository": "awdawmip/enterprise-math",
+      "commit": "6ae1850089e8bcc735d70884b6abe5a585872a2f",
+      "path": "research_notes/portable_direct/rh_arbitrary_power_sampling_fourier_20261201_56ed42/arbitrary_power/ARBITRARY_POWER_SAMPLING.md",
+      "local_copy": "dependencies/ARBITRARY_POWER_SAMPLING.md",
+      "immutable_url": "https://github.com/awdawmip/enterprise-math/blob/6ae1850089e8bcc735d70884b6abe5a585872a2f/research_notes/portable_direct/rh_arbitrary_power_sampling_fourier_20261201_56ed42/arbitrary_power/ARBITRARY_POWER_SAMPLING.md",
+      "readback": "Full github_fetch_file at exact immutable ref; Git blob matches copied bytes",
+      "sha256": "1db93b1d1be87a47dda935bdc21890b1911c50cfe0b29ec19b69cbadf5950efa",
+      "git_blob": "5d6ce27a47ded32910e66ccb519ad54a90106cd4",
+      "bytes": 22584
+    }
+  ],
+  "external_theorem_inputs": [
+    {
+      "id": "KLN2018",
+      "title": "Explicit zero density for the Riemann zeta function",
+      "authors": "Kadiri, Lumley, Ng",
+      "version": "May 2018 author manuscript / JMAA 465 (2018), 22-46",
+      "url": "https://www.cs.uleth.ca/~kadiri/articles/Explicit-zero-density-for-the-Riemann-zeta-function-JMAA-May2018.pdf",
+      "locations": [
+        "Eq. (4.71)",
+        "Table 1, printed p. 23"
+      ],
+      "role": "Published theorem input for the separate 10^29 certificate"
+    },
+    {
+      "id": "CS2025v2",
+      "title": "An explicit form of Ingham's zero density estimate",
+      "authors": "Chourasiya, Simonic",
+      "version": "arXiv:2507.15184v2, 2025-09-30",
+      "url": "https://arxiv.org/pdf/2507.15184v2",
+      "locations": [
+        "Corollary 1, Eq. (3), Table 1, printed p. 2",
+        "Section 6, Eq. (119), Table 4, printed p. 31"
+      ],
+      "role": "Preprint theorem input for 10^33, 10^34 and the height transfer"
+    },
+    {
+      "id": "PT_HEIGHT",
+      "title": "The Riemann hypothesis is true up to 3*10^12",
+      "authors": "Platt, Trudgian",
+      "url": "https://arxiv.org/pdf/2004.09765",
+      "role": "Existing verified finite RH height; no new zero verification performed"
+    },
+    {
+      "id": "DUSART",
+      "authors": "Dusart",
+      "url": "https://arxiv.org/pdf/1002.0442",
+      "role": "Existing theta error for the prime-square contribution, as fixed in the R12 dependency"
+    }
+  ],
+  "review_status": "NOT_REVIEWED",
+  "author_checks": "Shared-context derivation, cross-checking, and exact-script replay; not an independent review",
+  "costs": {
+    "new_prime_sieves": 0,
+    "new_prime_logarithms": 0,
+    "new_zeta_zero_evaluations": 0,
+    "prior_certificate_generators_executed": 0
+  },
+  "unresolved": "Actual-prime unbounded negative budget; attained-edge hypothesis not removed; faster subpower mesh beyond the constructed class remains open"
+}
