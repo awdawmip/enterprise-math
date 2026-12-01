@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -133,9 +131,9 @@
       "started_slots": 1
     },
     "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 507.274,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-X6-CRAIG-PATH-REFINEMENT": {
@@ -147,7 +145,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 68,
+  "revision": 69,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -641,6 +639,7 @@
     "82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T15:40:46.724Z",
+      "ended_at": "2026-12-01T15:39:13.998Z",
       "execution": {
         "author_ref": "ChatGPT independent portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c; current platform run 82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1; native identity unconfirmed",
         "frontier_ref": "c814f9e2750cbf25a893beffbf4f825af6768113:research_task_records/RS-RIESEL-R4-FIFTEEN-OBSERVER-20261125/TP2-0AB0894B59F512ED281E.json",
@@ -649,9 +648,20 @@
         "scope": "Independent portable arithmetic proof of fixed R4 observer model, no native residual attribution, no Task/CLAIM/Result write; current owner queries read-only pending.",
         "source_permission_ref": "c814f9e2750cbf25a893beffbf4f825af6768113:docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting proof from published exact references; no protected Task mutation"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "e6f3df35355139572e408698eb01ca6d642b9917:research_notes/portable_direct/riesel_r4_fifteen_prefix_20261201_82e7b2c3/REPORT.md",
+        "next_action": "On next allocation tighten canonical eleven-tail bound by actual fixed-class inventory and exact phase-capacity screening; test 80640 boundary. Portable Activity and independent review pending.",
+        "outcome": "AUTHOR_PROVED_FORCED_PAIR_AND_SHARED_OBSERVER_BOUND; EXACT_SUPPLEMENTARY_FINITE_CHECKS; NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "GitHub full exact readback report blob 9021ea00073cf9ce84c2c4da05e350bf79371dc6; code 9cb9d16f0b61bb7c84baa45e1606ef4ad28a28c6 blob a406479a4dad1e4ef139c6bd5e3fc9902c1764db exact readback and rerun",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 507.274,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T15:30:34.658Z",
       "run_id": "82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1",
@@ -668,7 +678,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T15:30:46.724Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -1282,5 +1292,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T15:30:46.724Z"
+  "updated_at": "2026-12-01T15:39:13.998Z"
 }
