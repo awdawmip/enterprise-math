@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1a0cb1208191aec55f332c71ea1c": "2c0c5b72-f940-832c-a4e3-11a8e6d46dc1"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -190,6 +192,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "PO-X6-UPPER-STRUCTURE-20260906": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 513.674,
@@ -205,7 +213,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 99,
+  "revision": 100,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -455,6 +463,29 @@
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T13:29:04.466Z",
       "state": "YIELDED",
+      "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
+      "worker_role": "RESEARCHER"
+    },
+    "2c0c5b72-f940-832c-a4e3-11a8e6d46dc1": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T17:28:30.119Z",
+      "run_id": "2c0c5b72-f940-832c-a4e3-11a8e6d46dc1",
+      "run_identity_ref": "automations.peek in_progress; scheduled_for 2026-12-01T17:30:00Z; started_at 2026-12-01T17:27:11.909645Z; chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT portable researcher; actual worker 6aca1a0cb1208191aec55f332c71ea1c run 2c0c5b72-f940-832c-a4e3-11a8e6d46dc1; native identity unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-QFT-DIRECT-BOUNDED-READOUT-20261002/TP2-29D636ABF5A4CD1CC4A7.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; candidate published research source, independent derivation only, exact scope to verify after reservation"
+      },
+      "selection_seed": "fdd7068fbd24b710f7054518c1c6b26b",
+      "service_score_before": 0,
+      "source_role": null,
+      "state": "RESERVED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -1847,5 +1878,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T17:16:56.641Z"
+  "updated_at": "2026-12-01T17:28:30.119Z"
 }
