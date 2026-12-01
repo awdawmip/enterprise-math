@@ -202,7 +202,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-X6-CRAIG-PATH-REFINEMENT": {
       "inflight_slots": 0,
@@ -243,7 +243,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 114,
+  "revision": 115,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1460,6 +1460,14 @@
     },
     "9b08c2ad-c5ac-8323-81cc-aee7cfa1dc1f": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T18:38:34.906Z",
+      "execution": {
+        "author_ref": "ChatGPT portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c run 9b08c2ad-c5ac-8323-81cc-aee7cfa1dc1f",
+        "frontier_ref": "874cfbf072a2c90c519a265fd59dac583e8f407d:research_tasks/RS-BRC-LOCAL-PREFIX-NET-VALUE-20261101.md (blob 52d6d1dd60b0cad44de352c3ceb8a11361b31fae; frozen source pins in TP2-A2DB6A0428DC8F6E2EE0; independent symbolic cost analysis, no Task CLAIM; current owner read SUCCEEDED r4-9b08c2ad-owner-read, exact task read pending)",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION",
+        "source_permission_ref": "874cfbf072a2c90c519a265fd59dac583e8f407d:docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION",
       "nominal_seconds": 600,
@@ -1467,6 +1475,7 @@
       "reserved_at": "2026-12-01T18:28:07.158Z",
       "run_id": "9b08c2ad-c5ac-8323-81cc-aee7cfa1dc1f",
       "run_identity_ref": "automations.peek verified in_progress, scheduled 2026-12-01T18:30:00Z, started 18:25:13.738475Z, chat_ref null; run start matches runtime",
+      "save_by_at": "2026-12-01T18:36:34.906Z",
       "selection": {
         "author_ref": "ChatGPT portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c run 9b08c2ad-c5ac-8323-81cc-aee7cfa1dc1f",
         "frontier_ref": "874cfbf072a2c90c519a265fd59dac583e8f407d:research_task_records/RS-BRC-LOCAL-PREFIX-NET-VALUE-20261101/TP2-A2DB6A0428DC8F6E2EE0.json",
@@ -1477,7 +1486,8 @@
       "selection_seed": "5d7a324835866c7bf3a809b4f8fa7b3e",
       "service_score_before": 0,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-01T18:28:34.906Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -2125,5 +2135,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T18:28:07.158Z"
+  "updated_at": "2026-12-01T18:28:34.906Z"
 }
