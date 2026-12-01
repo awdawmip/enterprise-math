@@ -1,0 +1,52 @@
+{
+  "schema": "EM_BACKGROUND_INVERSE_CONSTANTS_V1",
+  "status": "PASS",
+  "arithmetic": "Python integers and fractions.Fraction",
+  "background": {
+    "derivative_total_variation_times_y": "6",
+    "variation_terms_times_y": [
+      "2",
+      "3/2",
+      "1/4",
+      "3/2",
+      "3/4"
+    ],
+    "periodic_B2_factor": "1/12",
+    "K_bound_times_y": "1/2",
+    "window_root_error_square_coefficient": "7/96"
+  },
+  "inverse_log6": {
+    "assumption": "log x >= 4000 and G(x) <= sqrt(x)/50",
+    "zero_height_upper": "200 x^(1/4) (log x)^(3/2)",
+    "logH_upper_slack_at_4000": "1883/6",
+    "slack_derivative_lower": "1991/24000",
+    "forward_range_over_x_lower": "729/625"
+  },
+  "inverse_VK": {
+    "assumption": "log x >= 5*10^24 and G(x) <= sqrt(x)/50",
+    "zero_height_upper": "x^(1/4) exp(-(log x/log log x)^(1/3)/200)",
+    "logH_over_logx_lower": "49/200",
+    "V_over_W_strict_lower": "1/2",
+    "no_actual_counterexample_claimed": true
+  },
+  "log_upper_proofs": [
+    {
+      "bound": 9,
+      "argument": 4000,
+      "positive_Taylor_degree": 40
+    },
+    {
+      "bound": 6,
+      "argument": 200,
+      "positive_Taylor_degree": 40
+    }
+  ],
+  "costs": {
+    "new_prime_sieves": 0,
+    "new_prime_queries": 0,
+    "new_zeta_zero_evaluations": 0,
+    "finite_Taylor_polynomials": 2
+  },
+  "script_sha256": "7007dd98b30fae2e1f6d8e3480d411b9646ddbe2a47578446113809ce870cdc2",
+  "status_boundary": "Finite constant verification; written proof supplies infinite-domain claims; no formal Result or independent Review"
+}

@@ -1,0 +1,283 @@
+{
+  "schema": "EM_POSITIVE_AVERAGE_ORIGINAL_WITNESS_CHECK_V1",
+  "status": "PASS",
+  "arithmetic": "Exact Fraction arithmetic with geometric-tail logarithm enclosures",
+  "script_sha256": "1c29e70cfe8e82dca5f3ca5171e811c7ba88267c2acd218bf5abe57bf5ad6ff0",
+  "L0_rational_upper": "48",
+  "witness_extraction": {
+    "input_kind": "SYNTHETIC_PIECEWISE_AFFINE_NOT_PRIME_G",
+    "function": "g(t)=abs(t-1087)-48",
+    "box_ratio": "9/8",
+    "root_interval": [
+      "1024",
+      "1152"
+    ],
+    "B": "12",
+    "L": "1",
+    "root_average": {
+      "rational_bounds": [
+        "-1149046456313633/71024076605952",
+        "-9013885499919753/568850243186560"
+      ],
+      "lower": "-16.1782667402864897839701700930781203230174",
+      "upper": "-15.8457970404058719970378575020361155131301"
+    },
+    "root_log_terms": 1,
+    "depth": 7,
+    "conditional_average_queries": 14,
+    "requested_absolute_width": "3/16",
+    "trace": [
+      {
+        "level": 1,
+        "parent_interval": [
+          "1024",
+          "1152"
+        ],
+        "left_average": {
+          "rational_bounds": [
+            "-923417716254976240171916792981/55421617704137107494992000000",
+            "-2954907884600068809194289089473/177349206580672884744886360000"
+          ],
+          "lower": "-16.6616882456328055695077483374772875555563",
+          "upper": "-16.6615230007016450027613297695083274686071"
+        },
+        "right_average": {
+          "rational_bounds": [
+            "-22954307/1499808",
+            "-114770400/7499041"
+          ],
+          "lower": "-15.3048303516183404809148904393095649576480",
+          "upper": "-15.3046769580270330566268406853623016596388"
+        },
+        "left_log_terms": 2,
+        "right_log_terms": 2,
+        "chosen": "left",
+        "propagated_average_upper": "-189/16"
+      },
+      {
+        "level": 2,
+        "parent_interval": [
+          "1024",
+          "1088"
+        ],
+        "left_average": {
+          "rational_bounds": [
+            "-1",
+            "-11633/12673"
+          ],
+          "lower": "-1.0000000000000000000000000000000000000000",
+          "upper": "-0.9179357689576264499329282727057523869644"
+        },
+        "right_average": {
+          "rational_bounds": [
+            "-436082298003191/13229734037760",
+            "-2393340441980077/72768941510800"
+          ],
+          "lower": "-32.9622875832979726466661047653632252968869",
+          "upper": "-32.8895871272893183285519600701026938978202"
+        },
+        "left_log_terms": 1,
+        "right_log_terms": 1,
+        "chosen": "right",
+        "propagated_average_upper": "-93/8"
+      },
+      {
+        "level": 3,
+        "parent_interval": [
+          "1056",
+          "1088"
+        ],
+        "left_average": {
+          "rational_bounds": [
+            "-25",
+            "-1325561/53065"
+          ],
+          "lower": "-25.0000000000000000000000000000000000000000",
+          "upper": "-24.9799491190049938754357862998209742768303"
+        },
+        "right_average": {
+          "rational_bounds": [
+            "-713199256791/17422888192",
+            "-35824529870901/875516145332"
+          ],
+          "lower": "-40.9346170928466921312606217062269258922190",
+          "upper": "-40.9181830191334315572760805261727540904578"
+        },
+        "left_log_terms": 1,
+        "right_log_terms": 1,
+        "chosen": "right",
+        "propagated_average_upper": "-183/16"
+      },
+      {
+        "level": 4,
+        "parent_interval": [
+          "1072",
+          "1088"
+        ],
+        "left_average": {
+          "rational_bounds": [
+            "-37",
+            "-8030921/217081"
+          ],
+          "lower": "-37.0000000000000000000000000000000000000000",
+          "upper": "-36.9950433248418792985106941648509081863451"
+        },
+        "right_average": {
+          "rational_bounds": [
+            "-600318007740107/13377897181440",
+            "-675309995700533/15050202639461"
+          ],
+          "lower": "-44.8738691588216129802319857049810230777112",
+          "upper": "-44.8704919048663516956289276623284051682373"
+        },
+        "left_log_terms": 1,
+        "right_log_terms": 1,
+        "chosen": "right",
+        "propagated_average_upper": "-45/4"
+      },
+      {
+        "level": 5,
+        "parent_interval": [
+          "1080",
+          "1088"
+        ],
+        "left_average": {
+          "rational_bounds": [
+            "-43",
+            "-37754681/878041"
+          ],
+          "lower": "-43.0000000000000000000000000000000000000000",
+          "upper": "-42.9987677113027751551465136593849262164295"
+        },
+        "right_average": {
+          "rational_bounds": [
+            "-208855724343301/4467530346240",
+            "-14149819085766036/302675523139925"
+          ],
+          "lower": "-46.7497046817107553848475680186541666695426",
+          "upper": "-46.7491356386445004862935952355003238457198"
+        },
+        "left_log_terms": 1,
+        "right_log_terms": 1,
+        "chosen": "right",
+        "propagated_average_upper": "-177/16"
+      },
+      {
+        "level": 6,
+        "parent_interval": [
+          "1084",
+          "1088"
+        ],
+        "left_average": {
+          "rational_bounds": [
+            "-46",
+            "-162455873/3531673"
+          ],
+          "lower": "-46.0000000000000000000000000000000000000000",
+          "upper": "-45.9996927801639619523098542815260642760527"
+        },
+        "right_average": {
+          "rational_bounds": [
+            "-586209958103/12341249280",
+            "-53051915589136/1116883374925"
+          ],
+          "lower": "-47.5000500194904093210245891735200409143669",
+          "upper": "-47.4999599601869774424872456429808917365464"
+        },
+        "left_log_terms": 1,
+        "right_log_terms": 1,
+        "chosen": "right",
+        "propagated_average_upper": "-87/8"
+      },
+      {
+        "level": 7,
+        "parent_interval": [
+          "1086",
+          "1088"
+        ],
+        "left_average": {
+          "rational_bounds": [
+            "-95/2",
+            "-672873701/14165785"
+          ],
+          "lower": "-47.5000000000000000000000000000000000000000",
+          "upper": "-47.4999233011089748997319950853411935872244"
+        },
+        "right_average": {
+          "rational_bounds": [
+            "-674115055/14191872",
+            "-674113920/14191873"
+          ],
+          "lower": "-47.5000799753549073723325576780850334614067",
+          "upper": "-47.4999966530140172477586291816450161300062"
+        },
+        "left_log_terms": 1,
+        "right_log_terms": 1,
+        "chosen": "right",
+        "propagated_average_upper": "-171/16"
+      }
+    ],
+    "final_interval": [
+      "1087",
+      "1088"
+    ],
+    "integer_witness": 1088,
+    "exact_g_at_witness": "-47",
+    "required_upper": "-6",
+    "status": "PASS"
+  },
+  "modulus_countermodel_checks": [
+    {
+      "input_kind": "SYNTHETIC_MODULUS_COUNTERMODEL_NOT_PRIME_G",
+      "k": 8,
+      "X": 256,
+      "tau": "3/4",
+      "M": 16,
+      "gap": 16,
+      "zero_observed_nodes": 17,
+      "positive_integer_energy": {
+        "lower": "0.0066432237850288672054746191245865124425",
+        "upper": "0.0066432237850288672054746191245865124426",
+        "rounding": "Exact Fraction endpoints rounded outward"
+      },
+      "negative_integer_energy": {
+        "lower": "0.0060499502420667809609501677110307503608",
+        "upper": "0.0060499502420667809609501677110307503609",
+        "rounding": "Exact Fraction endpoints rounded outward"
+      },
+      "proved_common_lower": "81/131072",
+      "proved_common_upper": "1/8",
+      "status": "PASS"
+    },
+    {
+      "input_kind": "SYNTHETIC_MODULUS_COUNTERMODEL_NOT_PRIME_G",
+      "k": 12,
+      "X": 4096,
+      "tau": "3/4",
+      "M": 16,
+      "gap": 256,
+      "zero_observed_nodes": 17,
+      "positive_integer_energy": {
+        "lower": "0.0265728634866883196694751971082021334889",
+        "upper": "0.0265728634866883196694751971082021334890",
+        "rounding": "Exact Fraction endpoints rounded outward"
+      },
+      "negative_integer_energy": {
+        "lower": "0.0241997721514153730962672117221915978083",
+        "upper": "0.0241997721514153730962672117221915978084",
+        "rounding": "Exact Fraction endpoints rounded outward"
+      },
+      "proved_common_lower": "81/32768",
+      "proved_common_upper": "1/2",
+      "status": "PASS"
+    }
+  ],
+  "cost": {
+    "actual_prime_G_queries": 0,
+    "old_certificate_generations": 0,
+    "prime_sieves": 0,
+    "zeta_zero_queries": 0,
+    "synthetic_inputs_only": true
+  },
+  "scope": "Checks the new extraction arithmetic and the explicit bounds-only countermodel; analytic unbounded claims are proved in the accompanying notes, and no actual negative prime-G value is claimed"
+}

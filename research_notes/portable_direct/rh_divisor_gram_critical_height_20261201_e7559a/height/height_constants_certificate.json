@@ -1,0 +1,113 @@
+{
+  "schema": "EM_HEIGHT_TRANSFER_CRITICAL_LOG6_AND_VK_V1",
+  "status": "PASS",
+  "scope": "Exact constant payments for analytic finite-height implications; no new RH height verification",
+  "scientific_predecessor": "enterprise-math@2e2f0d345bfe2f7c7c0f56835a6a9e6cbab82e59",
+  "arithmetic": "Python int and fractions.Fraction; outward decimal rounding",
+  "critical_log6": {
+    "assumption": "RH(H) and log H >= 1000",
+    "x_upper": "10^-12 H^4 / (log H)^6",
+    "global_strict_G_over_sqrt_x_lower": "1/50",
+    "high_segment_lower_endpoint": "10^14",
+    "high_segment_strict_lower": {
+      "rational": "248948746333472225078149607772507299/3980000000000000000000000000000000000",
+      "lower": "0.062549936264691513838731057229273190703517587939",
+      "upper": "0.062549936264691513838731057229273190703517587940"
+    },
+    "main_density_payment": {
+      "rational": "772/4975",
+      "lower": "0.155175879396984924623115577889447236180904522613",
+      "upper": "0.155175879396984924623115577889447236180904522614"
+    },
+    "second_density_payment": {
+      "rational": "103/62187500",
+      "lower": "0.000001656281407035175879396984924623115577889447",
+      "upper": "0.000001656281407035175879396984924623115577889448"
+    },
+    "baseline_payment": {
+      "rational": "9/1953125",
+      "lower": "0.000004608000000000000000000000000000000000000000",
+      "upper": "0.000004608000000000000000000000000000000000000000"
+    },
+    "low_spectrum_payment": {
+      "rational": "9/250000",
+      "lower": "0.000036000000000000000000000000000000000000000000",
+      "upper": "0.000036000000000000000000000000000000000000000000"
+    },
+    "square_payment": {
+      "rational": "283/128000",
+      "lower": "0.002210937500000000000000000000000000000000000000",
+      "upper": "0.002210937500000000000000000000000000000000000000"
+    },
+    "background_payment": {
+      "rational": "1/5000000",
+      "lower": "0.000000200000000000000000000000000000000000000000",
+      "upper": "0.000000200000000000000000000000000000000000000000"
+    },
+    "D_slack_at_L0": {
+      "rational": "139/3",
+      "lower": "46.333333333333333333333333333333333333333333333333",
+      "upper": "46.333333333333333333333333333333333333333333333334"
+    }
+  },
+  "continuous_majorant_asymptotic": {
+    "formula": "E_H(c H^4/(log H)^6) / sqrt(c H^4/(log H)^6) -> 69480 sqrt(c)",
+    "constant": "69480",
+    "certified_sufficient_c_limit": {
+      "rational": "1777408329295469397499917854759158202245834731074516309183355395089/214554240000000000000000000000000000000000000000000000000000000000000000000000",
+      "lower": "0.000000000008284191117805312994513265525580655978",
+      "upper": "0.000000000008284191117805312994513265525580655979"
+    },
+    "meaning": "Critical logarithmic exponent of this particular density majorant; not a lower bound on the actual zeta tail"
+  },
+  "vinogradov_korobov": {
+    "assumption": "RH(H) and log H >= 10^24",
+    "V_definition": "(log H / log log H)^(1/3)",
+    "x_upper": "H^4 exp(V/25)",
+    "auxiliary_height": "K = H exp(V/50); RH(K) not assumed",
+    "Ford_R": "2877/50",
+    "general_d_threshold": {
+      "rational": "400/8631",
+      "lower": "0.046344571892017147491600046344571892017147491600",
+      "upper": "0.046344571892017147491600046344571892017147491601"
+    },
+    "near_exponent_slack": {
+      "rational": "81/383600",
+      "lower": "0.000211157455683003128258602711157455683003128258",
+      "upper": "0.000211157455683003128258602711157455683003128259"
+    },
+    "coarse_spectral_upper": {
+      "rational": "59062500000000000000000000000000000000000243/31250000000000000000000000000000000000000000000",
+      "lower": "0.001890000000000000000000000000000000000000007776",
+      "upper": "0.001890000000000000000000000000000000000000007776"
+    },
+    "high_segment_lower_endpoint": "10^14",
+    "high_segment_strict_lower": {
+      "rational": "53969519985770868409431508025911262499999998047/250000000000000000000000000000000000000000000000",
+      "lower": "0.215878079943083473637726032103645049999999992188",
+      "upper": "0.215878079943083473637726032103645049999999992188"
+    },
+    "global_strict_G_over_sqrt_x_lower": "1/50"
+  },
+  "source_urls": [
+    "https://www.cs.uleth.ca/~kadiri/articles/Explicit-zero-density-for-the-Riemann-zeta-function-JMAA-May2018.pdf",
+    "https://www.ford126.web.illinois.edu/wwwpapers/zeros.pdf",
+    "https://www.ford126.web.illinois.edu/papers-ann.html"
+  ],
+  "ford_source_version": {
+    "revision_date": "2025-02-11",
+    "date_authority": "Author papers-ann.html item 19",
+    "theorem": "Theorem 5, PDF page 3",
+    "source_access_date": "2026-12-01"
+  },
+  "costs": {
+    "finite_positive_exp_polynomials": 4,
+    "degree_each": 40,
+    "single_exp_term_check_degree": 50,
+    "new_prime_sieves": 0,
+    "new_prime_queries": 0,
+    "new_zeta_zero_evaluations": 0
+  },
+  "script_sha256": "f033435713425d06eaa75e0ffc711f917455ea1b62c9bf95378b3a0e03fd96c8",
+  "formal_status": "Author mathematical proof with exact constant check; no independent Review or formal Result"
+}

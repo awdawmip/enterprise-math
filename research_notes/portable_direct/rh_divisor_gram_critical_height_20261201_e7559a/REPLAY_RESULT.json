@@ -1,0 +1,149 @@
+{
+  "schema": "EM_R15_UNIFIED_REPLAY_V1",
+  "status": "PASS",
+  "frozen_dependency_count": 11,
+  "frozen_dependencies": [
+    {
+      "path": "REPORT.md",
+      "sha256": "33b016603bc6390099e5bc79d57c288339e19a47ddcc2a83071eb29f73c6db35",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "exceptions/zero_density_tail_certificate.json",
+      "sha256": "8530865d1b673a7db37b39c8154a8dd8c59dfec744842616aaf07c3bd0033fb6",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "sampling/arbitrary_power_grid_certificate.json",
+      "sha256": "97077d9f4465844ea7dba77341d537de70fc8b05f283ee0eec5dfc90e1fa0b07",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "sampling/ORIGINAL_KERNEL_ARBITRARY_POWER_SAMPLING.md",
+      "sha256": "388a29c087a43587eb7422cf3286ba873c18b6ff6d1bb7c217c6bb9f707e554b",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "sampling/ATTAINED_EDGE_ALMOST_PERIODIC_APPENDIX.md",
+      "sha256": "08105cc95a6b7ea44d16c8e8c013cefda40eb39f1fdbdd39192cc5a1b9c63729",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "recovered_round13/FINITE_POSITIVE_SMOOTHING_RETURN.md",
+      "sha256": "03793aee0576dbbff1f8a41d3809514a7c9c5c699caaa351af5eaa18975e014b",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_finite_height_sign_exception_counts_20261130/finite_height/finite_height_inputs.json",
+      "sha256": "2b74b7d1317a93cbe3e2b138d69cf0593b7fc1c42591a8596736f290e673d27f",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_finite_height_sign_exception_counts_20261130/finite_height/finite_height_certificate.json",
+      "sha256": "063d29cb31979cb2b717767310d5bce6b1b9f28ed6bb7deb8f990fec9ef415c7",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_finite_height_sign_exception_counts_20261130/SPECTRAL_EXPONENT_AND_EXCEPTION_COUNTS.md",
+      "sha256": "1ba98a6d0bf04605ac0e051608a434bc8e4d4a3990994c2ce544ebb8cdf1b5d3",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_finite_height_sign_exception_counts_20261130/finite_height/FINITE_HEIGHT_SIGN_TRANSFER.md",
+      "sha256": "3b44ec0cacae371be442c8dbff74ac2889fde78c119ef6fc39d669bc2d3920b2",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_finite_height_sign_exception_counts_20261130/previous/riemann_single_kernel_bias_convex_fiber_20261130/previous/riemann_harmonic_bridges_sparse_anchors_20261129/previous/riemann_block_means_green_anchor_cost_20261128/previous/riemann_directed_dyadic_integer_return_20261128/previous/riemann_sparse_lengths_canonical_return_20261126/prior/riemann_coherent_tail_interval_spectrum_20261126/prior/riemann_three_thickness_green_macro_20261126/prior/riemann_calibrated_green_sparse_20261126/prior/riemann_signed_green_thickness_phase_20261124/prior/riemann_native_residual_growth_20261124/prior/riemann_matching_isotonic_anchors_20261124/prior/riemann_directed_local_20261124/prior/riemann_cumulative_haar_20261123/dependencies/certify_fast_harmonic_energy.py",
+      "sha256": "d1c3201cfe08d770d3b7de48548b7ab575860c984fa823ce9e9ba42765be1377",
+      "status": "VERIFIED"
+    }
+  ],
+  "certificate_count": 6,
+  "certificates": [
+    {
+      "generator": "gram/certify_gram_energy.py",
+      "generator_sha256": "7806f3cf25596b8e80ae7e7ef315f8d87764faec578a3ba91d160d5871cced5b",
+      "certificate": "gram/gram_energy_certificate.json",
+      "certificate_sha256": "4577e2b22a01317c35e03be47e588e7e55236d56548498fafa813d6610f25120",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "arithmetic/certify_divisor_projection.py",
+      "generator_sha256": "afe93077f54029db467e6d51f3309eeecc974503bfdb6fba023c1f710b0f3202",
+      "certificate": "arithmetic/divisor_projection_certificate.json",
+      "certificate_sha256": "50e5a5f2b2a8c4eb8c41ef1bd2a4ed60dee1fce3fa5e7d78f098f1c4f6df1c42",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "height/crosscheck_divisor_projection.py",
+      "generator_sha256": "30771bb4989c4b8e15e130b1118b53491eaf346700e1f8d90fd4c7b8eb03b2aa",
+      "certificate": "height/divisor_projection_crosscheck.json",
+      "certificate_sha256": "78c51c477df74a474349e102325d69cb8547f1dbe27ea8d6acbc8ebc887014e3",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "height/certify_height_constants.py",
+      "generator_sha256": "f033435713425d06eaa75e0ffc711f917455ea1b62c9bf95378b3a0e03fd96c8",
+      "certificate": "height/height_constants_certificate.json",
+      "certificate_sha256": "a53c04b7ac810881892251b487bc8f43c51843c4cb93844c2f1b606c891d49f4",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "sampling/certify_witness_extraction.py",
+      "generator_sha256": "1c29e70cfe8e82dca5f3ca5171e811c7ba88267c2acd218bf5abe57bf5ad6ff0",
+      "certificate": "sampling/witness_extraction_certificate.json",
+      "certificate_sha256": "d8918f6275c689f86a7ec7210b8b21ec86f582aba37536884350a3eda81331d5",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "certify_background_inverse_constants.py",
+      "generator_sha256": "7007dd98b30fae2e1f6d8e3480d411b9646ddbe2a47578446113809ce870cdc2",
+      "certificate": "background_inverse_certificate.json",
+      "certificate_sha256": "7c19bcba494f4be927200dc9a817d0daa70bb0115e84e855b254dede03619ac8",
+      "comparison": "BYTE_EXACT"
+    }
+  ],
+  "cross_branch_bindings": {
+    "height_delta": "BOUND_TO_R12_FROZEN_INPUT",
+    "square_epsilon": "1/1280",
+    "finite_grid_point_overlaps": 80,
+    "shared_independently_derived_divisor_cases": 8,
+    "background_window_root_error_square_coefficient": "7/96",
+    "forward_inverse_range_ratio": "729/625"
+  },
+  "this_replay_execution_cost": {
+    "new_original_G_source": {
+      "prime_sieves": 1,
+      "prime_sieve_upper": 32768,
+      "prime_logarithm_intervals": 3512,
+      "atanh_series_calls_including_import_log2": 3512,
+      "terms_per_atanh_series": 100,
+      "composite_logarithms": "Derived by exact prime factorization and interval addition; no extra logarithm series",
+      "affine_segments_integrated": 32760,
+      "source_diagonal_integrals": 57318,
+      "helper_initialization_harmonic_prefixes": [
+        256,
+        256
+      ],
+      "helper_initialization_Bernoulli_max_order": 48,
+      "archived_main_programs_executed": 0,
+      "zero_evaluations": 0,
+      "meaning": "This is new finite source recomputation and integration, not reuse-only zero-cost sampling"
+    },
+    "divisor_projection": {
+      "coefficient_sets": 9,
+      "direct_gram_ordered_pairs": 43708,
+      "direct_matrix_vector_components": 258,
+      "mu_phi_sieve_limit": 128,
+      "new_G_queries": 0,
+      "new_prime_logarithms": 0
+    },
+    "independent_divisor_trial_factorizations": 17,
+    "independent_divisor_normal_equations": 262,
+    "old_main_programs_executed": 0,
+    "new_zeta_zero_evaluations": 0,
+    "note": "This unified replay is an additional actual execution beyond each saved certificate's initial generation."
+  },
+  "scope": "Finite byte-exact replay and input bindings. Infinite-domain results rely on written proofs and cited theorems. Author-team checks are not an independent Review."
+}
