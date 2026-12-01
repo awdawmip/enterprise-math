@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "d1c9a55f-29e8-8325-82f4-f38e4d44d5ad",
-    "6adb18415ee4819092680958855e79c9": "981e8679-ab64-8331-80fe-4fca065ca60d"
+    "6aca187128148191bc105970e7e1e7cf": "d1c9a55f-29e8-8325-82f4-f38e4d44d5ad"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -92,15 +91,15 @@
       "started_slots": 1
     },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 368.132,
+      "served_slots": 1,
       "started_slots": 1
     }
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 43,
+  "revision": 44,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -458,6 +457,7 @@
     "981e8679-ab64-8331-80fe-4fca065ca60d": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T14:09:36.649Z",
+      "ended_at": "2026-12-01T14:05:44.781Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / own recovery #7114; original session MCP-de3e5bafb24f43f4a5e6285e7601676a",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_tasks/RS-POWER-COUPLED-FRUSTUM-COVERAGE-20261129_R85_AUDIT.md blob 03c0f1d2ffb9f3503950ad3aef8f60a2b2f38d87",
@@ -466,9 +466,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent unshared mathematical analysis of external integer geometry, no mutation of Task, no native execution/owner assertion; exact read #7115 pending",
         "unit": "Independent wheel refinement coverage/cost identities and determinant scaling bounds; preserve known R85 results, do not rerun or modify POWER implementation, no formal Result or review."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "b208271defd5af6f6bdf5188151c0c0d39b63030:research_notes/portable_direct/POWER_ONHOUR_WHEEL_COVERAGE_COST_20261201_981e8679.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED / EXACT_FINITE_CHECK / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "note immutable readback blob 559ac02159d07b3e87ba11291a42e533640ebaba; SHA256 97b7e34cf45ef187df14f7723e2a492ddbda71b4b314cfe695f77667c27cd936; Activity RA-629C868A22A736334628BEFA commit 30ee4ff573c996ffb1c452987939f11bdf966617 verified; sidecar dc10f1761b5646432acd3c0724e774cf0a590670. No protected native claim/run or unresolved mutation; #7115 original read-only resource wait.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 368.132,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T13:58:59.347Z",
       "run_id": "981e8679-ab64-8331-80fe-4fca065ca60d",
@@ -496,7 +506,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T13:59:36.649Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -840,5 +850,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T14:02:14.111Z"
+  "updated_at": "2026-12-01T14:05:44.781Z"
 }
