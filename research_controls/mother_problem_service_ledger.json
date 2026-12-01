@@ -1,8 +1,7 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "7550bf70-a768-832d-85b0-341bef4b5456",
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "b4720b00-5b2c-832a-97b0-2828abdeb18a",
-    "6adb18415ee4819092680958855e79c9": "6d289bec-5cf0-8332-b2c8-6f1f967b9304"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "b4720b00-5b2c-832a-97b0-2828abdeb18a"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -15,9 +14,9 @@
       "started_slots": 1
     },
     "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 370.528,
+      "served_slots": 1,
       "started_slots": 1
     },
     "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION": {
@@ -305,7 +304,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 143,
+  "revision": 144,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1252,6 +1251,7 @@
     "6d289bec-5cf0-8332-b2c8-6f1f967b9304": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T20:14:45.981Z",
+      "ended_at": "2026-12-01T20:10:56.509Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a recovery #7125",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_tasks/EMW59A_JT2_UR_NORM_JET_GEN3_20260920.md; 969846f1d451b3e086f34a19b217e333c8a90c8d:research_returns/EMW59A_JT2_UR_SUN_PARITY_DEFECT_RETURN_EF9380_20260910.md",
@@ -1260,9 +1260,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; user expressly directs consumption of D24 UR acceptance; independent cross-line hypothesis/normalization comparison only, no RW59UR Task execution, mutation or independent review; exact continuation read #7126 queued",
         "unit": "Determine whether the separately reviewed D24 first-digit result entails the frozen JT2-line norm-jet target, preserve exact scope and provenance; no new LIFT research."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "10062c1f3adc422aa366a539c7a4af1cadd4dd51:research_notes/portable_direct/JT2_ONHOUR_D24_UR_NORM_JET_TRANSFER_20261202_6d289bec.md",
+        "outcome": "PORTABLE_PROOF_TRANSFER_COMPLETED_UNREVIEWED; existing accepted D24 first-digit UR implies uniform W59A Gen3 norm-jet vanishing; two finite checks; no native task claim, no second-digit completion",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback blob 4a278ea2787aac0420598083e8d2f62d74bb20b9 SHA256 5f10123861c1905c9377433b75c78726e706ff5d6754708a9cb2a9bcee0291dc; Activity RA-629C868A22A736334628BEFA event onhour-6d289bec-jt2-d24-ur-norm-jet-transfer verified 6956a107f3db49d7e58a4ff952939bf914eba881; GK journal verified f4edc576f7df7b9854e67ab34c091b912a4b30c1; #7125 own recovery no protected run; #7126 original read SUCCEEDED comment 7324115609, exact publication TP2-0BD864CD45E463BFD09C NEEDS_DISPATCH NO_LIVE_CLAIM as observed, execution_authorized false; no native mutation or claim to release; next authorized Driver or lawful canonical Task intake, do not repeat proofs.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 370.528,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T20:03:14.242Z",
       "run_id": "6d289bec-5cf0-8332-b2c8-6f1f967b9304",
@@ -1290,7 +1300,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T20:04:45.981Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -2671,5 +2681,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T20:10:28.340Z"
+  "updated_at": "2026-12-01T20:10:56.509Z"
 }
