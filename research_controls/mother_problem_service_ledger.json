@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1a0cb1208191aec55f332c71ea1c": "6bb2320c-a484-8329-ab10-75cb50a96a25"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -15,6 +17,12 @@
       "observed_wall_elapsed_seconds": 511.148,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": {
       "inflight_slots": 0,
@@ -373,7 +381,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 182,
+  "revision": 183,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1552,6 +1560,29 @@
       "started_at": "2026-12-01T12:54:54.916Z",
       "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
+      "worker_role": "RESEARCHER"
+    },
+    "6bb2320c-a484-8329-ab10-75cb50a96a25": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T22:31:50.939Z",
+      "run_id": "6bb2320c-a484-8329-ab10-75cb50a96a25",
+      "run_identity_ref": "automations.peek current in_progress 2026-12-01T22:30:00Z; started_at 2026-12-01T22:29:53.431506Z; chat_ref null, conversation 6b067368-78cc-83ec-801d-27b74df4f59f",
+      "selection": {
+        "author_ref": "ChatGPT portable researcher, worker 6aca1a0cb1208191aec55f332c71ea1c, platform run 6bb2320c-a484-8329-ab10-75cb50a96a25; native identity unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-EMW59A-1159-HIGH-ORDER-PRECISION-RG/TP2-B5244FF8EFBA84FACCE4.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md (independent informed symbolic research; no protected task mutation)"
+      },
+      "selection_seed": "25bc963178aa3eb06bf0e6036afa7e7f",
+      "service_score_before": 0,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
     "6d289bec-5cf0-8332-b2c8-6f1f967b9304": {
@@ -3349,5 +3380,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T22:31:35.098Z"
+  "updated_at": "2026-12-01T22:31:50.939Z"
 }
