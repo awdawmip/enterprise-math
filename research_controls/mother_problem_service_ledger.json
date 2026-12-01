@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6adb18415ee4819092680958855e79c9": "c2941c0a-8088-8320-a548-658e675f0594"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -166,6 +168,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 291.394,
@@ -247,7 +255,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 119,
+  "revision": 120,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1719,6 +1727,40 @@
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
+    "c2941c0a-8088-8320-a548-658e675f0594": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T19:01:58.888Z",
+      "run_id": "c2941c0a-8088-8320-a548-658e675f0594",
+      "run_identity_ref": "automations.peek: scheduled 2026-12-01T19:00:52Z, started 19:00:09.041622Z, in_progress; chat_ref=null; recovery #7123",
+      "selection": {
+        "mode": "CANONICAL_TASK",
+        "publication_id": "TP2-7C31E9A4D5B6082F14CE",
+        "selection": {
+          "canonical_claim_count_available": false,
+          "canonical_waiting_history_available": false,
+          "method": "SEEDED_PRIORITY_AND_WAITING_WITHIN_SELECTED_MOTHER",
+          "priority_weights": {
+            "P0": 0.4,
+            "P1": 0.3,
+            "P2": 0.2,
+            "P3": 0.1
+          },
+          "selected_task_weight": 1,
+          "waiting_days": 0
+        },
+        "task_id": "RS-PRIME-FUSION-F2-LEAN-RECONSTRUCTION-DUAL-PRIME-FORMALIZATION"
+      },
+      "selection_seed": "onhour-c2941c0a-snulklm589-8zvawblckcd",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "RESEARCHER"
+    },
     "c945d6bf-bd14-832b-ac0c-9862bbbffdf7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T13:20:48.135Z",
@@ -2206,5 +2248,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T18:57:33.423Z"
+  "updated_at": "2026-12-01T19:01:58.888Z"
 }
