@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "1ea3aefa-64d0-8329-8247-e0dfa295ec0d",
     "6adb18415ee4819092680958855e79c9": "cd3a672f-6a9c-832b-bdcf-02626694a1a0"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -140,9 +139,9 @@
       "started_slots": 1
     },
     "OBJ-RH-METHOD-HARVEST-20261121": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 340.725,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125": {
@@ -160,7 +159,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 73,
+  "revision": 74,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -269,6 +268,7 @@
     "1ea3aefa-64d0-8329-8247-e0dfa295ec0d": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T16:08:49.479Z",
+      "ended_at": "2026-12-01T16:04:30.204Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 / own recovery metadata r6-1ea3aefa-recovery",
         "frontier_ref": "c3acb4d86c52f432a2697d8e035e4078ef2a4dab:research_notes/portable_direct/rh_method_harvest_20261121_b5750a/README.md (task-declared frozen source); independent fixed-origin integer-road energy lemma, not predecessor's formal Result",
@@ -276,9 +276,19 @@
         "mother_problem_id": "OBJ-RH-METHOD-HARVEST-20261121",
         "source_permission_ref": "15c4b2a909baa5042adf95818751a99a4dca84bc:docs/PORTABLE_RESEARCH_PROTOCOL.md; current shared inventory INV-a4e9cc01fa3faa94fec7915627a9a064 no LEASED; original freeze FAILED, no replay"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "24e003bd3a62c26e52e3976d80c79fc5e5fad1cf:research_notes/portable_direct/2026-12-02_r6_rh_anchored_halfgrid_gram.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "24e003bd3a62c26e52e3976d80c79fc5e5fad1cf:research_notes/portable_direct/2026-12-02_r6_rh_anchored_halfgrid_gram.md blob 1a35bbbc76c64b2743f132fb2ba9f34ec30d4713; 1aff7482e9ce519943005f6e829c0169dfb6fd36:research_notes/portable_direct/2026-12-02_r6_rh_halfgrid_gram_check.js blob 0a3894a99ecffa836dfeac532061a83a2948e054; both exact text readbacks verified; portable research, no protected native run, no outstanding own mutations; Activity association not claimed.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-a4e9cc01fa3faa94fec7915627a9a064",
       "mother_problem_id": "OBJ-RH-METHOD-HARVEST-20261121",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 340.725,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T15:58:22.519Z",
       "run_id": "1ea3aefa-64d0-8329-8247-e0dfa295ec0d",
@@ -306,7 +316,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T15:58:49.479Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -1386,5 +1396,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:01:53.695Z"
+  "updated_at": "2026-12-01T16:04:30.204Z"
 }
