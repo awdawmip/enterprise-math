@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "5996629e-1e64-8323-bcb2-71d7a1f61ec6",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "b45bf4ec-3050-8320-b293-f9fad1930911",
     "6adb18415ee4819092680958855e79c9": "c1d4872d-b0a0-8332-a8ae-c17163506397"
   },
@@ -9,9 +8,9 @@
   "execution_authorized": false,
   "groups": {
     "EM-PI-POWER-SPECTRAL-SELECTOR": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 492.495,
+      "served_slots": 1,
       "started_slots": 1
     },
     "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": {
@@ -35,11 +34,12 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 9,
+  "revision": 10,
   "runs": {
     "5996629e-1e64-8323-bcb2-71d7a1f61ec6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:11:49.538Z",
+      "ended_at": "2026-12-01T12:10:02.033Z",
       "execution": {
         "author_ref": "RA-B82240E8488EF5A1DA5186C4 / EM-DIRECT-0C386E",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_tasks/1195_RANK5_SELECTOR_GALOIS_CLASSFIELD_GEN2_20260909.md",
@@ -48,9 +48,19 @@
         "scope": "Independent portable lemma on CP19 arithmetic descent; not formal Task execution or submission. Canonical continuation read still pending; no prepare or CLAIM submitted. Owner inventory read r1-5996629e-owner-observation SUCCEEDED, no LEASED tasks as of 11:59:11 UTC.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-state-mutating research; TASK_RESEARCH informed scope"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "awdawmip/enterprise-math@023db57a25fa015ecc1b6770396e867f4c7df8c3:research_notes/portable_direct/2026-12-01_r1_1195_phase_corrected_selector_and_arithmetic_residual.md",
+        "outcome": "PARTIAL_PROVED_PHASE_CORRECTION_AND_RESIDUAL_CRITERION",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "GitHub immutable full readback verified note 023db57a25fa015ecc1b6770396e867f4c7df8c3 blob 7dc44728da0c582b6fa1f2b4e1c8d4414361fd2c; Activity b9281bfa27998dde17e8c42c1e89204f4f216cfc full readback; journal e660c956029aa44be4d51712279dcfe03a45598c",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 492.495,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T12:00:12.932Z",
       "run_id": "5996629e-1e64-8323-bcb2-71d7a1f61ec6",
@@ -78,7 +88,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T12:01:49.538Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -218,5 +228,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T12:09:37.615Z"
+  "updated_at": "2026-12-01T12:10:02.033Z"
 }
