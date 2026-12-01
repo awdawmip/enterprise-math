@@ -1,0 +1,568 @@
+{
+  "observed_at": "2026-12-01T07:59:51.977735+00:00",
+  "source_commit": "9c481e149efeca2ed03d97a90d1b4ef7d04da593",
+  "rows": [
+    {
+      "source": {
+        "task_id": "RS-POWER-CERTIFIED-RESIDUAL-LATTICE-20261124",
+        "publication_id": "TP2-3255B42C5DCC00A62CC7",
+        "publication_generation": 1,
+        "published_at": "2026-11-24T11:29:51.000606+00:00",
+        "taskbook_path": "research_tasks/RS-POWER-CERTIFIED-RESIDUAL-LATTICE-20261124.md",
+        "claimable": true,
+        "effective_priority": "P2",
+        "effective_leverage": "HIGH",
+        "owner": "taskbook/unassigned",
+        "frontier": "现有格原型存在尺度判定、保根与势函数语义缺口；特殊算术关系下的合法压缩、所需精度及完整认证成本尚无可靠结论。",
+        "next_action": "在完整保根关系或明确整数基上提出可检验的结构性精度/压缩问题，给出其正确性条件与全成本比较。",
+        "dependencies": [],
+        "identity_lane": "POWER_TRANSFER",
+        "evidence_status": "INFORMED_SOURCE_REVIEW; PROSPECTIVE_QUESTION; NO_NEW_MATHEMATICAL_ACCEPTANCE",
+        "successor_gate": null,
+        "parent_task_id": null,
+        "record_state": "ACTIVE",
+        "research_value": "将联合残差保真落到格编码和数值决策，区分合法算术压缩、可靠归约以及最终恢复的真实收益。"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "在完整保根关系或明确整数基上提出可检验的结构性精度/压缩问题，给出其正确性条件与全成本比较。",
+        "priority": "P2",
+        "publication_id": "TP2-3255B42C5DCC00A62CC7",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RS-POWER-CERTIFIED-RESIDUAL-LATTICE-20261124",
+        "title": "特殊算术残差格的保根构造与认证精度成本"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RS-POWER-COUPLED-FRUSTUM-COVERAGE-20261129",
+        "publication_id": "TP2-A9A972EA6F62DDA7709E",
+        "publication_generation": 3,
+        "published_at": "2026-11-30T10:48:11.296801+00:00",
+        "taskbook_path": "research_tasks/RS-POWER-COUPLED-FRUSTUM-COVERAGE-20261129_R85_AUDIT.md",
+        "claimable": true,
+        "effective_priority": "P2",
+        "effective_leverage": "MEDIUM",
+        "owner": "taskbook/unassigned",
+        "frontier": "R85 的 Möbius 区间收缩与轮模筛选已在实际路径降低候选；R86/R87 又加入 slab、cascade 和 dual-beta。尚缺计入全部剩余分支的总搜索量界，成功早停仍误填穷尽标记，实际带权格行列式的轮模增益归因需校正。",
+        "next_action": "从已验证 R85 固定实例和 R87 当前路径出发，建立含轮模分支、格约化、搜索与验收的可检验总成本界；同时使找到解、穷尽无解、预算未决证书与真实覆盖范围一致。",
+        "dependencies": [],
+        "identity_lane": "POWER_TRANSFER",
+        "evidence_status": "INFORMED_ROUND85_AUDIT_WITH_R87_SOURCE_DELTA; AUTHOR_CHECKED_REPRODUCTIONS; OPEN_REMAINING_QUESTION; NO_FORMAL_RESULT_ACCEPTANCE",
+        "successor_gate": null,
+        "parent_task_id": null,
+        "record_state": "ACTIVE",
+        "research_value": "形成含全部轮模分支的总搜索量结论并使证书与覆盖范围一致"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "从已验证 R85 固定实例和 R87 当前路径出发，建立含轮模分支、格约化、搜索与验收的可检验总成本界；同时使找到解、穷尽无解、预算未决证书与真实覆盖范围一致。",
+        "priority": "P2",
+        "publication_id": "TP2-A9A972EA6F62DDA7709E",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RS-POWER-COUPLED-FRUSTUM-COVERAGE-20261129",
+        "title": "共同尺度耦合可行域的完整覆盖与整数候选证书"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RS-POWER-CROSS-EMBEDDING-BRANCH-COVERAGE-20261129",
+        "publication_id": "TP2-99D9A6F733BEE27F1484",
+        "publication_generation": 3,
+        "published_at": "2026-11-30T10:48:11.296801+00:00",
+        "taskbook_path": "research_tasks/RS-POWER-CROSS-EMBEDDING-BRANCH-COVERAGE-20261129_R85_AUDIT.md",
+        "claimable": true,
+        "effective_priority": "P2",
+        "effective_leverage": "MEDIUM",
+        "owner": "taskbook/unassigned",
+        "frontier": "R81/R82已有局部管和模2指数128子格；新增作者成果已给出模4精确集、最小仿射包络及格基接口。尚需把这些代数约束与实际枚举结合，证明完整观测域的真分支包含，处理大盒、舍入和边界误差。",
+        "next_action": "复用已验证的代数子格与局部管，在明确非退化输入族上给出可计算的外向误差包络或精确区间枚举，证明允许真分支全部保留并记录预算未覆盖区域。",
+        "dependencies": [],
+        "identity_lane": "POWER_TRANSFER",
+        "evidence_status": "INFORMED_ROUND85_AUDIT_WITH_R87_SOURCE_DELTA; AUTHOR_CHECKED_REPRODUCTIONS; OPEN_REMAINING_QUESTION; NO_FORMAL_RESULT_ACCEPTANCE",
+        "successor_gate": null,
+        "parent_task_id": null,
+        "record_state": "ACTIVE",
+        "research_value": "把已有代数过滤和局部反演推进为全程保分支证书"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "复用已验证的代数子格与局部管，在明确非退化输入族上给出可计算的外向误差包络或精确区间枚举，证明允许真分支全部保留并记录预算未覆盖区域。",
+        "priority": "P2",
+        "publication_id": "TP2-99D9A6F733BEE27F1484",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RS-POWER-CROSS-EMBEDDING-BRANCH-COVERAGE-20261129",
+        "title": "部分S2观测下跨嵌入真实分支的保留条件"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RS-POWER-FROBENIUS-CONGRUENCE-LIFT-20261130",
+        "publication_id": "TP2-4DEAD138F2A79656F5B8",
+        "publication_generation": 1,
+        "published_at": "2026-11-30T10:48:11.296801+00:00",
+        "taskbook_path": "research_tasks/RS-POWER-FROBENIUS-CONGRUENCE-LIFT-20261130.md",
+        "claimable": true,
+        "effective_priority": "P2",
+        "effective_leverage": "MEDIUM",
+        "owner": "taskbook/unassigned",
+        "frontier": "R85指数128模2基线保留。EM main@46d88d7新作者包已完成模4精确集12/32、最小仿射包络32/64、格指数2048/1024、显式列基与成员接口，128单位全核；剩余是复用该接口做同输入受控接入和收益评估，以及模8及以上C_m的精确结构与提升。",
+        "next_action": "消费46d88d7的build_square_sum_filter及仿射/精确成员语义，接续块壳层枚举器的受控比较；按实际收益研究m>=3的精确C_m、提升纤维及表示成本，不重复模4首次分类或格基实现。",
+        "dependencies": [],
+        "identity_lane": "POWER_TRANSFER",
+        "evidence_status": "ROUND85_EXACT_MOD2_BASELINE_RETAINED; EM_46D88D7_AUTHOR_MOD4_HULL_PROOF_AND_128_UNIT_CHECKS_SOURCE_READ; NO_NEW_INDEPENDENT_REVIEW; CONTROLLED_INTEGRATION_AND_HIGHER_LIFT_OPEN; NO_FORMAL_RESULT_ACCEPTANCE",
+        "successor_gate": {
+          "new_information_gap": "模4精确集、最小仿射包络和接口现已由新作者包给出；尚缺与块壳层枚举器的同输入受控接入及实际成本收益，以及模8及以上C_m的结构、提升纤维和紧凑表示。",
+          "why_parent_result_does_not_close_it": "母任务仍研究完整观测盒的跨嵌入覆盖、误差和安全删片。新模4代数包提供可复用组件，但尚未集成POWER，也未给高阶C_m或枚举时间收益；不假定母任务已完成或新包已独立接纳。",
+          "discriminating_outcomes": "完成现有模4接口的正确接入并以相同输入/预算辨明代数候选量与总成本；或取得m>=3声明族的精确可行集、提升和新增压缩；也可证明需多余类/额外耦合，或某级提升没有新增收益并保存边界。",
+          "kill_condition": "对声明的接入或高阶输入族，若已证明过滤是既有条件的平凡重述，或可复算总成本抵消所声明收益，则结束该具体收益主张并保存证据；已完成模4分类和基接口直接复用，不将未获更高阶收益扩张为母任务终止。",
+          "alternative_route_or_free_exploration_considered": "可保留现有模2路径、使用新模4仿射格加精确叶筛，或按实际结构采用有限精确枚举、单位群/平方映射分析及其他等价表示。选择由证据决定，不预设高阶仍为单个仿射子格。",
+          "why_new_stage_or_task_is_better_than_same_task_or_closure": "精确C_m及其仿射外包/叶筛是可单独证明、测量和复用的有限环接口；母任务另承担连续误差和全根片覆盖。独立接续允许并行消费已完成模4成果而不要求母任务闭合；若接口已由活跃工作接入，复用并协调该工作，不重复派发。"
+        },
+        "parent_task_id": "RS-POWER-CROSS-EMBEDDING-BRANCH-COVERAGE-20261129",
+        "record_state": "ACTIVE",
+        "research_value": "复用模4精确接口并推进模8以上同余提升及可核验成本"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "消费46d88d7的build_square_sum_filter及仿射/精确成员语义，接续块壳层枚举器的受控比较；按实际收益研究m>=3的精确C_m、提升纤维及表示成本，不重复模4首次分类或格基实现。",
+        "priority": "P2",
+        "publication_id": "TP2-4DEAD138F2A79656F5B8",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RS-POWER-FROBENIUS-CONGRUENCE-LIFT-20261130",
+        "title": "模4平方和接口接续与高阶 Frobenius 同余提升"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RS-POWER-FROBENIUS-SECTION-SEPARATION-20261124",
+        "publication_id": "TP2-65B32E1AB172F45CF517",
+        "publication_generation": 1,
+        "published_at": "2026-11-24T11:29:51.000606+00:00",
+        "taskbook_path": "research_tasks/RS-POWER-FROBENIUS-SECTION-SEPARATION-20261124.md",
+        "claimable": true,
+        "effective_priority": "P2",
+        "effective_leverage": "MEDIUM",
+        "owner": "taskbook/unassigned",
+        "frontier": "单侧稀疏支撑不保证另一素数截面非零；尚缺明确数族的非平凡分离、环宽/种子界及可复算总成本。",
+        "next_action": "在明确数族、种子与循环环宽下给出双侧系数分离或失败分类命题，并界定其相对既有短有理脊线的增量。",
+        "dependencies": [],
+        "identity_lane": "POWER_TRANSFER",
+        "evidence_status": "INFORMED_SOURCE_REVIEW; PROSPECTIVE_QUESTION; NO_NEW_MATHEMATICAL_ACCEPTANCE",
+        "successor_gate": null,
+        "parent_task_id": null,
+        "record_state": "ACTIVE",
+        "research_value": "把已有精确系数探测推进到可复用的数族条件与失败机制，避免将概率描述或易样本等同于确定性分解优势。"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "在明确数族、种子与循环环宽下给出双侧系数分离或失败分类命题，并界定其相对既有短有理脊线的增量。",
+        "priority": "P2",
+        "publication_id": "TP2-65B32E1AB172F45CF517",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RS-POWER-FROBENIUS-SECTION-SEPARATION-20261124",
+        "title": "循环 Frobenius 细粗层的双素数截面分离条件"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RS-POWER-INCREMENTAL-FUTURE-QUOTIENT-20261124",
+        "publication_id": "TP2-DD8B3B7291FF9E6FD8C0",
+        "publication_generation": 1,
+        "published_at": "2026-11-24T11:29:51.000606+00:00",
+        "taskbook_path": "research_tasks/RS-POWER-INCREMENTAL-FUTURE-QUOTIENT-20261124.md",
+        "claimable": true,
+        "effective_priority": "P1",
+        "effective_leverage": "HIGH",
+        "owner": "taskbook/unassigned",
+        "frontier": "已有完整稳定商与补测前后比较；在转移、动作或观察变化后正确维护拆分和合并的增量机制及成本尚待研究。",
+        "next_action": "给出实际更新语义，构造可复用旧商的维护机制或刻画其必要传播范围，并与更新后完整商比较。",
+        "dependencies": [],
+        "identity_lane": "POWER_TRANSFER",
+        "evidence_status": "INFORMED_SOURCE_REVIEW; PROSPECTIVE_QUESTION; NO_NEW_MATHEMATICAL_ACCEPTANCE",
+        "successor_gate": null,
+        "parent_task_id": null,
+        "record_state": "ACTIVE",
+        "research_value": "保存知识补全和动作变化产生的真实状态差异，获得可复算的增量维护机制与适用边界。"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "给出实际更新语义，构造可复用旧商的维护机制或刻画其必要传播范围，并与更新后完整商比较。",
+        "priority": "P1",
+        "publication_id": "TP2-DD8B3B7291FF9E6FD8C0",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RS-POWER-INCREMENTAL-FUTURE-QUOTIENT-20261124",
+        "title": "变化证据、动作与观察下的增量未来安全商"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RS-POWER-LOW-CORANK-VERONESE-RECOVERY-20261129",
+        "publication_id": "TP2-8A4C2D65BCCB2973E119",
+        "publication_generation": 2,
+        "published_at": "2026-11-29T03:17:30.038429+00:00",
+        "taskbook_path": "research_tasks/RS-POWER-LOW-CORANK-VERONESE-RECOVERY-20261129_R79.md",
+        "claimable": true,
+        "effective_priority": "P2",
+        "effective_leverage": "MEDIUM",
+        "owner": "taskbook/unassigned",
+        "frontier": "Round73–75 已实现二变量二次低维核恢复及三变量10D例，Round79 扩展到三次10D。当前已精确复现：三对各有不同线因子的二次式可全部 pairwise resultant=0 而共同零集仅三点，原函数却判正维并返回空表；需要行表示无关的完整恢复与退化证书。",
+        "next_action": "以已复现的三二次式有限零集为起点，研究换基不变的低维核交恢复，在声明对象族内给出全部合法点或真实正维分量的可核验表示，覆盖退化投影和漏解情形。",
+        "dependencies": [],
+        "identity_lane": "POWER_TRANSFER",
+        "evidence_status": "INFORMED_SOURCE_REVIEW_ROUND79; OPEN_REMAINING_MATHEMATICAL_QUESTION; NO_FORMAL_RESULT_ACCEPTANCE",
+        "successor_gate": null,
+        "parent_task_id": null,
+        "record_state": "ACTIVE",
+        "research_value": "修复低维核交中联合代数关系的遗失，形成对等价行表示稳定的完整短表与退化判别。"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "PREPARE_TYPED_CONTINUATION_WITH_EXACT_PREDECESSOR_AND_FRONTIER",
+          "execution_authorized": false,
+          "preparation": {
+            "expected_previous_claim_id": "MCP-34b8d860692046373493f907",
+            "expected_previous_comment_id": 7278720600,
+            "operation": "continuation_prepare",
+            "ordinary_prepare_allowed": false,
+            "preparation_grants_claim": false,
+            "use_current_own_session": true,
+            "verified_frontier_required": true
+          },
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "Use POWER d49facb51533f2f3ad83e9a5b9644c04caf25149 and the preserved EM proofs for the Task's actual review/intake. Further mathematics must address its original remaining criteria, with input corank, supplied relations, integer coverage and geometric coverage stated explicitly.",
+        "priority": "P2",
+        "publication_id": "TP2-8A4C2D65BCCB2973E119",
+        "researcher_id": null,
+        "state": "HANDOFF_READY",
+        "task_id": "RS-POWER-LOW-CORANK-VERONESE-RECOVERY-20261129",
+        "title": "二维或三维线性核中的非线性一致性恢复"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RS-POWER-SOLVER-EVIDENCE-CORRECTNESS-20261130",
+        "publication_id": "TP2-892901BE4F72BBC335B8",
+        "publication_generation": 1,
+        "published_at": "2026-11-30T10:48:11.296801+00:00",
+        "taskbook_path": "research_tasks/RS-POWER-SOLVER-EVIDENCE-CORRECTNESS-20261130.md",
+        "claimable": true,
+        "effective_priority": "P2",
+        "effective_leverage": "MEDIUM",
+        "owner": "taskbook/unassigned",
+        "frontier": "R85 审阅确认裸 N 组合路线耗尽后跳过未执行旧路线、阶段归因和实验分母混用，以及 POWER 的 R892 声明映射与实际验算模型不对应；R87 新增路线仍沿用 cix_monotonic_refuted。截锥完整性和 Macaulay 次数问题由既有科学任务承接。",
+        "next_action": "先核当前主干及同项在途修复，复用固定反例，修复预算耗尽与数学排除的调度语义、真实获胜阶段归因和 POWER 来源模型对应，完成必要的定向回归。",
+        "dependencies": [],
+        "identity_lane": "POWER_TRANSFER",
+        "evidence_status": "INFORMED_ROUND85_AUDIT_AND_ROUND87_SOURCE_CHECK; OPEN_TOOL_AND_EVIDENCE_REPAIR; NO_FORMAL_RESULT_ACCEPTANCE",
+        "successor_gate": null,
+        "parent_task_id": null,
+        "record_state": "ACTIVE",
+        "research_value": "修复影响科研结论的路线调度、成果归因及来源模型对应"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "先核当前主干及同项在途修复，复用固定反例，修复预算耗尽与数学排除的调度语义、真实获胜阶段归因和 POWER 来源模型对应，完成必要的定向回归。",
+        "priority": "P2",
+        "publication_id": "TP2-892901BE4F72BBC335B8",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RS-POWER-SOLVER-EVIDENCE-CORRECTNESS-20261130",
+        "title": "POWER 求解器覆盖调度、成果归因与来源模型对应修复"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RS-POWER-TASK-PRECISION-COMPILER-20261124",
+        "publication_id": "TP2-D2EFEEFB3E6FCC346366",
+        "publication_generation": 1,
+        "published_at": "2026-11-24T11:29:51.000606+00:00",
+        "taskbook_path": "research_tasks/RS-POWER-TASK-PRECISION-COMPILER-20261124.md",
+        "claimable": true,
+        "effective_priority": "P1",
+        "effective_leverage": "HIGH",
+        "owner": "taskbook/unassigned",
+        "frontier": "已有精确未来商与专门计数可复用；给定资源预算时的近似状态编译、组合误差以及任务变化后的有成本升级仍缺明确构造。",
+        "next_action": "选择有实际信息缺口的结构化任务族，给出其资源输入、误差承诺和状态编译或升级命题。",
+        "dependencies": [],
+        "identity_lane": "POWER_TRANSFER",
+        "evidence_status": "INFORMED_SOURCE_REVIEW; PROSPECTIVE_QUESTION; NO_NEW_MATHEMATICAL_ACCEPTANCE",
+        "successor_gate": null,
+        "parent_task_id": null,
+        "record_state": "ACTIVE",
+        "research_value": "把任务相关精度推进到可生成、可更新且有资源与误差说明的状态表示，避免重复一般最小充分状态定理。"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "选择有实际信息缺口的结构化任务族，给出其资源输入、误差承诺和状态编译或升级命题。",
+        "priority": "P1",
+        "publication_id": "TP2-D2EFEEFB3E6FCC346366",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RS-POWER-TASK-PRECISION-COMPILER-20261124",
+        "title": "资源约束下的近似状态编译及任务变化后的可计算精度升级"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RTASK-POWER-HIGH-ERASURE-SPARSE-20260927",
+        "publication_id": "TP2-89CBBF51A73C72E8AC03",
+        "publication_generation": 1,
+        "published_at": "2026-09-27T04:13:20.155358+00:00",
+        "taskbook_path": "research_tasks/RTASK-POWER-HIGH-ERASURE-SPARSE-20260927.md",
+        "claimable": true,
+        "effective_priority": "P2",
+        "effective_leverage": "MEDIUM",
+        "owner": "taskbook/unassigned",
+        "frontier": "现有移位配对证明依赖d>e，只覆盖e<=H/3；更高预算虽有满区间解，尚缺同样跨度下有证明的位置节省。",
+        "next_action": "先处理floor(H/3)<e<=floor(H/2)：在A=H+e下找出旧构造中共享端点的最小配对链，计算其最小删除覆盖，再尝试替代布置。",
+        "dependencies": "<absent>",
+        "identity_lane": "<absent>",
+        "evidence_status": "<absent>",
+        "successor_gate": "<absent>",
+        "parent_task_id": "RTASK-POWER-ROBUST-INTAKE-20260927",
+        "record_state": "ACTIVE",
+        "research_value": "该任务直接扩展当前可靠性预算的适用边界。它区分跨度最优与位置节省，能够建立高损失情况下仍可执行的观察设计，或准确限定原移位构造为什么不能延伸。"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "先处理floor(H/3)<e<=floor(H/2)：在A=H+e下找出旧构造中共享端点的最小配对链，计算其最小删除覆盖，再尝试替代布置。",
+        "priority": "P2",
+        "publication_id": "TP2-89CBBF51A73C72E8AC03",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RTASK-POWER-HIGH-ERASURE-SPARSE-20260927",
+        "title": "POWER 高丢失预算下达到最小跨度的稀疏构造"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RTASK-POWER-PROTECTED-CORE-TRADEOFF-20260927",
+        "publication_id": "TP2-646D0B27DC35523DB51E",
+        "publication_generation": 1,
+        "published_at": "2026-09-27T04:13:20.155358+00:00",
+        "taskbook_path": "research_tasks/RTASK-POWER-PROTECTED-CORE-TRADEOFF-20260927.md",
+        "claimable": true,
+        "effective_priority": "P2",
+        "effective_leverage": "MEDIUM",
+        "owner": "taskbook/unassigned",
+        "frontier": "任意支持的保护细类可强制/阻断粗化，但给定保护核心时跨度、位置数、丢失预算的可计算权衡尚未建立。",
+        "next_action": "把P作为固定外部输入，先精确分析一个连续保护区间与双端保护条带两类核心，列出对每个r,p哪些细类被强制保留或使混淆不可能。",
+        "dependencies": "<absent>",
+        "identity_lane": "<absent>",
+        "evidence_status": "<absent>",
+        "successor_gate": "<absent>",
+        "parent_task_id": "RTASK-POWER-ROBUST-INTAKE-20260927",
+        "record_state": "ACTIVE",
+        "research_value": "这项研究把人为保护与增加冗余的代价放到同一模型比较，可回答应该增加跨度、增加可丢失位置，还是保护少量核心。即使只有受限核心族的精确解或反例，也能形成可复用的设计边界，而不与前两任务重复。"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "把P作为固定外部输入，先精确分析一个连续保护区间与双端保护条带两类核心，列出对每个r,p哪些细类被强制保留或使混淆不可能。",
+        "priority": "P2",
+        "publication_id": "TP2-646D0B27DC35523DB51E",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RTASK-POWER-PROTECTED-CORE-TRADEOFF-20260927",
+        "title": "POWER 明示保护核心与扩展跨度的资源权衡"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RTASK-POWER-ROBUST-INTAKE-20260927",
+        "publication_id": "TP2-28C83A92FAA12A5904B8",
+        "publication_generation": 1,
+        "published_at": "2026-09-27T04:13:20.155358+00:00",
+        "taskbook_path": "research_tasks/RTASK-POWER-ROBUST-INTAKE-20260927.md",
+        "claimable": true,
+        "effective_priority": "P2",
+        "effective_leverage": "MEDIUM",
+        "owner": "taskbook/unassigned",
+        "frontier": "十一段直接研究已有来源；尚无正式父任务。需纳入已有最小跨度及稀疏构造，确认可供三个续接问题使用的候选基线和差异清单。",
+        "next_action": "先核对固定REPORT的最小跨度命题、观察范围和三个反例，将假设/已证候选/未决点分开列出；不重跑已完整保存的研究作为新增成果。",
+        "dependencies": "<absent>",
+        "identity_lane": "<absent>",
+        "evidence_status": "<absent>",
+        "successor_gate": "<absent>",
+        "parent_task_id": null,
+        "record_state": "ACTIVE",
+        "research_value": "已有数学工作若仅保留在聊天和研究活动中，下一执行者容易重做已完成部分或误用候选。这个有限纳入单元将源文、假设、反例、未决目标绑定，允许三个有不同信息缺口的数学任务并行接续，也把原作者贡献与独立判断分开保留。"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "先核对固定REPORT的最小跨度命题、观察范围和三个反例，将假设/已证候选/未决点分开列出；不重跑已完整保存的研究作为新增成果。",
+        "priority": "P2",
+        "publication_id": "TP2-28C83A92FAA12A5904B8",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RTASK-POWER-ROBUST-INTAKE-20260927",
+        "title": "POWER 抗丢失稀疏周期研究：既有成果纳入与续接基线确认"
+      }
+    },
+    {
+      "source": {
+        "task_id": "RTASK-POWER-ROBUST-MARK-GAP-20260927",
+        "publication_id": "TP2-9951048284501AB36F70",
+        "publication_generation": 1,
+        "published_at": "2026-09-27T04:13:20.155358+00:00",
+        "taskbook_path": "research_tasks/RTASK-POWER-ROBUST-MARK-GAP-20260927.md",
+        "claimable": true,
+        "effective_priority": "P2",
+        "effective_leverage": "MEDIUM",
+        "owner": "taskbook/unassigned",
+        "frontier": "最小跨度已有公式；0<=e<=H/3的最少位置仍处于sqrt(2(e+1)H)必要下界与sqrt(8(e+1)H/3)构造上界之间。",
+        "next_action": "先在固定e=1和e=2、A=H+e的模型下，分析强制边界条带和跨中点配对是否给出比现有计数更强的限制；再选择一个可证明改进的参数族。",
+        "dependencies": "<absent>",
+        "identity_lane": "<absent>",
+        "evidence_status": "<absent>",
+        "successor_gate": "<absent>",
+        "parent_task_id": "RTASK-POWER-ROBUST-INTAKE-20260927",
+        "record_state": "ACTIVE",
+        "research_value": "该任务瞄准已明确的构造/必要界间隙，不再重新包装碰撞求阶。无论取得更紧下界、显式改进还是受限构造障碍，都能决定后续应优化组合结构还是改变设计族，并直接约束采样资源。"
+      },
+      "live": {
+        "claim_id": null,
+        "continuation": {
+          "action": "REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION",
+          "execution_authorized": false,
+          "required_role": "RESEARCHER",
+          "requires_current_role_authorization": true,
+          "requires_predecessor_contact": false
+        },
+        "dispatch_state": "NEEDS_DISPATCH",
+        "kind": "RESEARCH",
+        "lease_until": null,
+        "next_action": "先在固定e=1和e=2、A=H+e的模型下，分析强制边界条带和跨中点配对是否给出比现有计数更强的限制；再选择一个可证明改进的参数族。",
+        "priority": "P2",
+        "publication_id": "TP2-9951048284501AB36F70",
+        "researcher_id": null,
+        "state": "READY",
+        "task_id": "RTASK-POWER-ROBUST-MARK-GAP-20260927",
+        "title": "POWER 最小跨度下抗丢失位置数的上下界间隙"
+      }
+    }
+  ]
+}

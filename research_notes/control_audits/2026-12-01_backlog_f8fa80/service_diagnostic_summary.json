@@ -1,0 +1,195 @@
+{
+  "observed_at": "2026-12-01T07:57:43.000Z",
+  "service": "enterprise_math",
+  "version": "0.6.11",
+  "status": "CANONICAL_CONTROL_ADAPTER_TRIAL",
+  "control_quota": {
+    "scope": "AUTHENTICATED_SUBJECT_NATIVE_JOB_QUOTA_ONLY",
+    "read_scheduling": {
+      "collection_workers": 1,
+      "native_and_writer_workers": 1,
+      "verified_read_input_handoff": true,
+      "protected_writers_use_collection_worker": false,
+      "native_read_executors": 1,
+      "serial_control_executors": 1,
+      "canonical_execution_max_parallelism": 1,
+      "plain_publication_network_outside_canonical_lock": true,
+      "legacy_worker_count_means_canonical_execution_limit": true,
+      "control_writer_lock_protocol": "SERIAL_CONTROL_WRITERS_V1"
+    },
+    "total_jobs": 9621,
+    "active_jobs": 0,
+    "limits": {
+      "total_jobs": null,
+      "active_jobs": null
+    },
+    "limit_reached": {
+      "total_jobs": false,
+      "active_jobs": false
+    },
+    "new_job_allowed_by_quota": true,
+    "observed_at": 1796111863,
+    "snapshot_policy": "POINT_IN_TIME_NEW_STATUS_REQUEST_REFRESHES",
+    "existing_request_policy": "SAME_REQUEST_ID_AND_PAYLOAD_REUSE_ORIGINAL_ADMISSION"
+  },
+  "source_sync": {
+    "bundle_archive_reader": {
+      "protocol": "SOURCE_BUNDLE_ARCHIVE_READER_V1",
+      "resident_eviction_enabled": false,
+      "archive_present": false
+    },
+    "document_cache_maintenance": {
+      "protocol": "SOURCE_BUNDLE_GITHUB_READER_V1",
+      "enabled": true,
+      "resident_eviction_enabled": false,
+      "deferred": true,
+      "historical_snapshot_preserved": true,
+      "error": "ArchiveError"
+    },
+    "seed_snapshot_id": "d642bcc3143a143f5a72a69b1342324deca6a899b83d13b2b75bf8c079beac4b",
+    "generation_capacity": {
+      "state": "READY",
+      "generation_write_allowed": true,
+      "available_bytes": 12839874560,
+      "free_inodes": 1319208,
+      "reserve_bytes": 536870912,
+      "reserve_inodes": 65536,
+      "required_bytes": 1381417,
+      "required_inodes": 42,
+      "current_snapshot_preserved": true,
+      "historical_bytes_deleted": false
+    },
+    "snapshot_cache_maintenance": {
+      "enabled": true,
+      "policy": "github-on-demand-v1",
+      "removed": 0,
+      "retained": 154,
+      "skipped": 0,
+      "protected_resident": 154,
+      "recovery_proofs": [],
+      "proof_unavailable": []
+    },
+    "enabled": true,
+    "running": true,
+    "interval_seconds": 5,
+    "snapshot_id": "cd4e79d4a5861f857ae701978315950a0b9844c9157726886e0fe21ca5363eff",
+    "source_pins": {
+      "enterprise-math": "a5c8a9a95b9f994caa2bdb40758152afb348d761",
+      "global-knowledge": "7b33f8066e9993e7c941959a9d738ed405248eb8"
+    },
+    "repositories": {
+      "awdawmip/enterprise-math": {
+        "detected_sha": "a5c8a9a95b9f994caa2bdb40758152afb348d761",
+        "etag": "W/\"ec96b1b0036cdb0d50a490aa4e10ba253b371b9be887da9cc48938d6c87ae78e\"",
+        "checked_at": 1796111843.7347913,
+        "success_at": 1796111860.802208,
+        "error": null,
+        "head_checks": 879059,
+        "unchanged_checks": 862186,
+        "bundle_updates": 16345,
+        "blob_downloads": 38
+      }
+    },
+    "github_rate_limit": null,
+    "global_knowledge": {
+      "state": "STATIC_BUNDLE_SYNC_DISABLED_BY_POLICY",
+      "source_pin": "7b33f8066e9993e7c941959a9d738ed405248eb8"
+    },
+    "control": {
+      "source_sha": null,
+      "detected_sha": "a5c8a9a95b9f994caa2bdb40758152afb348d761",
+      "state": "CODE_UPGRADE_AVAILABLE",
+      "error": null,
+      "reviewed_code_gate_passed": true,
+      "full_snapshot_verified": false,
+      "code_checked_sha": "ce53f1afaaa14c3f7294d638f233f897207ac8c1",
+      "execution_code_sha": "377d036316e10ade56d6c555358cd394e73a6e90",
+      "code_upgrade_available": true,
+      "success_at": 1796110590.163114
+    },
+    "source_document_bytes_read": false,
+    "research_authority_granted": false
+  },
+  "control_version_follow": {
+    "schema": "EM_CONTROL_VERSION_FOLLOW_V1",
+    "runtime_revision": "b4e888db316cf3605d07e2499e696f2ee25c549cb41b63de127405efe0f787dd",
+    "current_control_source": "a5c8a9a95b9f994caa2bdb40758152afb348d761",
+    "reviewed_execution_code_source": "377d036316e10ade56d6c555358cd394e73a6e90",
+    "new_read_policy": "FOLLOW_CURRENT_CONTROL_READ_V1",
+    "cache_policy": "github-on-demand-v1",
+    "native_source_mode": "light-read",
+    "writer_source_mode": "bounded-isolated-plans",
+    "native_input_contract": {
+      "schema": "EM_BOUNDED_NATIVE_INPUT_CONTRACT_V1",
+      "inventory": "COMPLETE_BOUNDED_IMMUTABLE_GIT_METADATA",
+      "content": "SELECTED_ACTUAL_BYTES_WITH_SIZE_HASH_AND_OMISSION_GUARDS",
+      "operations": {
+        "authorize": "READ",
+        "claim_validate": "CANDIDATE_PREPARE",
+        "continuation": "READ",
+        "dispatch": "READ",
+        "driver_authorize": "READ",
+        "driver_flow_plan": "ISOLATED_FILE_PLAN",
+        "driver_flow_state": "READ",
+        "driver_prepare": "CANDIDATE_PREPARE",
+        "driver_record": "CANDIDATE_PREPARE",
+        "driver_runtime_observe": "READ",
+        "driver_status": "READ",
+        "freeze_plan": "ISOLATED_FILE_PLAN",
+        "historical_result_intake_plan": "ISOLATED_FILE_PLAN",
+        "historical_result_review_plan": "ISOLATED_FILE_PLAN",
+        "pre_final": "READ",
+        "prepare": "CANDIDATE_PREPARE",
+        "prepare_exact": "CANDIDATE_PREPARE",
+        "register": "READ",
+        "review_plan": "ISOLATED_FILE_PLAN",
+        "session_prepare": "CANDIDATE_PREPARE",
+        "takeover_prepare": "CANDIDATE_PREPARE",
+        "task": "READ",
+        "tasks": "READ"
+      },
+      "isolated_plans": [
+        "driver_flow_plan",
+        "freeze_plan",
+        "historical_result_intake_plan",
+        "historical_result_review_plan",
+        "review_plan"
+      ],
+      "global_result_audit_plans": [
+        "freeze_plan",
+        "review_plan"
+      ],
+      "global_audit_bounds_waived": false,
+      "full_snapshots": "EXPLICIT_LEGACY_OR_CACHE_MAINTENANCE_ONLY",
+      "authority_granted": false
+    },
+    "read_snapshot_policy": "LATEST_AT_ADMISSION_READ_V1",
+    "read_snapshot_contract": "Latest immutable Source at read admission; receipt records later drift. Writers reauthorize against current state.",
+    "discovery_operation": "em_status",
+    "same_request_receipt_operation": "em_control_result",
+    "pending_read_resume_operation": "em_control_reconcile",
+    "research_process_resume_operation": "em_execution_resume",
+    "research_resume_requires": [
+      "original_issued_session_capability",
+      "fresh_canonical_authorization",
+      "writer_generation_CAS"
+    ],
+    "preserves": [
+      "request_payload",
+      "request_id",
+      "checkpoint_frontier",
+      "frozen_evidence_source_and_bytes"
+    ],
+    "ambiguous_writes": "ORIGINAL_OWNER_REMOTE_READBACK_REQUIRED_NEVER_REPLAY",
+    "automatic_scientific_code_upgrade": false,
+    "automatic_research_role_grant": false
+  },
+  "not_enabled": [
+    "agent_launch",
+    "blind_execution",
+    "platform_session_attestation",
+    "automatic_history_scan",
+    "arbitrary_git_write",
+    "remote_mathematical_compute"
+  ]
+}

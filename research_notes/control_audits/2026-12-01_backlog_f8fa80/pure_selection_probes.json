@@ -1,0 +1,25 @@
+{
+  "source_commit": "ce53f1afaaa14c3f7294d638f233f897207ac8c1",
+  "scope": "synthetic pure-function and isolated wrapper-wiring probes; no live dispatch",
+  "singleton_directions": {
+    "seed_count": 128,
+    "winners_unchanged_when_B_claim_count_changes_0_to_100": true,
+    "reason": "Task-count and unclaimed weights only affect the within-direction draw, which has one candidate here."
+  },
+  "one_degraded_candidate_disables_all_credit_multipliers": {
+    "known_effective_weights": {
+      "P0": 10.0,
+      "P2": 80.0
+    },
+    "degraded_effective_weights": {
+      "P0": 40.0,
+      "P2": 20.0
+    }
+  },
+  "objective_gate_wiring": {
+    "direct_facade_reduce_definition": "PARENT_OBJECTIVE_CLOSED",
+    "core_defined_effective_states": "NEEDS_DISPATCH",
+    "public_and_core_reducer_identical": false,
+    "limitation": "Other deployment-specific rebinding is outside this isolated source wiring probe; verify against native runtime."
+  }
+}

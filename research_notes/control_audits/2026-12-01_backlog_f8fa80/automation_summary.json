@@ -1,0 +1,190 @@
+[
+  {
+    "title": "积压任务分流驾驶员",
+    "id": "6af43427618081918609ce4426f02514",
+    "last_run": {
+      "id": "22bf8bbd-5020-832e-8a7c-6c5d9bc42f73",
+      "recorded_status": "failed",
+      "scheduled_for": "2026-12-01T07:30:00Z",
+      "started_at": "2026-12-01T07:34:40.960038Z",
+      "completed_at": "2026-12-01T07:59:42.292127Z",
+      "chat_ref": null
+    },
+    "latest_result_meta": {
+      "run_id": "c3af1f0b-214c-8323-a280-5113faef0c47",
+      "scheduled_for": "2026-12-01T06:30:00Z",
+      "content_truncated": false
+    },
+    "opening": "本轮取得两项重要数学进展：**数论将实根定位区间内的未解决预算数量压缩至 \\(O(\\log d)\\)；R6 连续突破 \\(10^{134}\\)、\\(10^{135}\\)、\\(10^{136}\\) 三个条件性分母下界。**\n\n积压分流检查点 revision 621 已成功持久化并独立回读，SHA256 一致。\n\n## 一、数论：建立近距离异常预算反射定理\n\n[R284NC 完整证明](https://github.com/awdawmip/enterprise-math/blob/e115f266f83af378e",
+    "routing_lines": [
+      "积压分流检查点 revision 621 已成功持久化并独立回读，SHA256 一致。",
+      "| [R933 整数容量证书](https://github.com/awdawmip/enterprise-math/blob/e115f266f83af378edd365ee67bdd023cd6c893c/research_notes/portable_direct/R933_INCREMENTAL_LOW_STRATA_AND_INTEGER_K8_WITNESSES.md) | 通过26种整数权重证书排除1,398个原始放松模型，准确转移为49个正式目标候选的新增排除 |",
+      "R933 还证明剩余364个原始 \\(k=8\\) 容量放松模型全部具有精确整数可行见证。这表明继续使用同一支撑集进行权重优化已经不能排除这些模型，应转入真实相位约束或新增支撑证书研究。",
+      "## 四、实际积压分流状态",
+      "    <caption>NEEDS_DISPATCH</caption>",
+      "| 新增实际 CLAIM | 0 |",
+      "| 持久化检查点 | revision 621 |",
+      "本轮检查点写入一度发生 `BACKEND_IDENTITY_CHECK_UNAVAILABLE`，确认原操作未发送后，重新核验现有 revision，成功恢复写入并独立回读。",
+      "**科研推进质量较好，但正式积压消化仍未改善。** 当前研究者仍有具体科研前沿，尚未确认合法转换边界。原加权随机选择、研究归属及调度保持不变。",
+      "EM-Source-Status: Read=Verified main@e115f266f83af378edd365ee67bdd023cd6c893c; Client checkpoint=Written and verified revision 621."
+    ]
+  },
+  {
+    "title": "驾驶员审核与任务协调",
+    "id": "6accd3a16ca88191a9d5cfd8e9334c62",
+    "last_run": {
+      "id": "eb7fcaca-fabc-8328-bbcd-5aa6b670cbe5",
+      "recorded_status": "in_progress",
+      "scheduled_for": "2026-12-01T08:00:00Z",
+      "started_at": "2026-12-01T07:55:21.784064Z",
+      "completed_at": null,
+      "chat_ref": null
+    },
+    "latest_result_meta": {
+      "run_id": "7a236adb-c278-8331-b927-0efc3509d630",
+      "scheduled_for": "2026-12-01T07:00:00Z",
+      "content_truncated": false
+    },
+    "opening": "本轮取得实质性数学进展：**13进 Q12 的全部七种分配完成范围审核，最后12类缺失构型已通过独立精确搜索全部排除。**\n\n结合此前数学成果，在相同模型及既有证明前提下，正值 \\(Q_{13}\\) 的必要下界由12提高至14：\n\n\\[\n\\boxed{Q_{13}>0\\Longrightarrow Q_{13}\\ge14}\n\\]\n\n## 一、本轮实际数学计算\n\n重新构造整数同余核，采用精确 HNF、LLL、Gram–Schmidt 分解及 GMP 整数格搜索，完整执行此前缺失的12类构型。\n\n<grid colum",
+    "routing_lines": []
+  },
+  {
+    "title": "进取数论研究2",
+    "id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+    "last_run": {
+      "id": "e7b14f5a-aeac-8323-9870-a039350a4f3f",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-01T07:10:00Z",
+      "started_at": "2026-12-01T07:12:45.004233Z",
+      "completed_at": "2026-12-01T07:19:25.679755Z",
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "6b08771a-0668-83ee-b581-dd381bf7355b"
+      }
+    },
+    "latest_result_meta": {
+      "run_id": "e7b14f5a-aeac-8323-9870-a039350a4f3f",
+      "scheduled_for": "2026-12-01T07:10:00Z",
+      "content_truncated": false
+    },
+    "opening": "本轮完成并保存 **X6 R384：四零值端点前缀 `[0,26]` 全部穷尽、极大交集证书扩张定理，以及五个公共证明基准的固定证书扩张空间完整判定。**\n\n本轮最有价值的进展，是将原来依赖候选排序的启发式搜索，转化为具有完整性证明的有限搜索方法。五个公共证明基准中，三个成功扩大覆盖范围，另外两个严格证明无法继续使用原证书扩张。\n\n## 一、本轮科学增量\n\n<grid columns={2}>\n  <grid-item>\n    <caption>新增四点组合检查</caption>\n    <title size",
+    "routing_lines": []
+  },
+  {
+    "title": "进取数论研究3",
+    "id": "6aca19ad73b48191855f3936035e18f4",
+    "last_run": {
+      "id": "a6f2f02e-a2c0-8326-975d-fe01fa0056c9",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-01T07:20:00Z",
+      "started_at": "2026-12-01T07:19:07.209531Z",
+      "completed_at": "2026-12-01T07:25:57.812711Z",
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "6b0d1771-31a4-83ee-bdf7-16264e54e50f"
+      }
+    },
+    "latest_result_meta": {
+      "run_id": "a6f2f02e-a2c0-8326-975d-fe01fa0056c9",
+      "scheduled_for": "2026-12-01T07:20:00Z",
+      "content_truncated": false
+    },
+    "opening": "本轮完成 **R934：新增23个精确不相容支撑证书，严格排除118个原研究候选，全部关闭上一轮遗留的37个 \\(k=8\\) 候选。**\n\n## 一、实际数学增量\n\n恢复R918原始横截集过滤器，两个冻结科学输入的SHA256均与历史记录完全一致。\n\n对37个原研究 \\(k=8\\) 候选进行两阶段判定：\n\n- 19个通过R933既有整数权重证书直接排除。\n- 18个虽然满足整数容量松弛，但通过本轮新增的实际相位不相容证书全部排除。\n\n继续使用R927的容量定理。设 \\(J\\) 为六个脏组，\\(S\\) 为所有与 \\(",
+    "routing_lines": [
+      "- 19个通过R933既有整数权重证书直接排除。",
+      "优先复用整数权重方法处理35个新暴露的低阶候选，其中 \\(k=3\\) 有3个、\\(k=7\\) 有8个、\\(k=8\\) 有24个。"
+    ]
+  },
+  {
+    "title": "进取数论研究4",
+    "id": "6aca1a0cb1208191aec55f332c71ea1c",
+    "last_run": {
+      "id": "b45b1a94-0d78-8320-bdd3-3e76a230854a",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-01T07:30:00Z",
+      "started_at": "2026-12-01T07:33:36.539640Z",
+      "completed_at": "2026-12-01T07:41:37.298500Z",
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "6b067368-78cc-83ec-801d-27b74df4f59f"
+      }
+    },
+    "latest_result_meta": {
+      "run_id": "b45b1a94-0d78-8320-bdd3-3e76a230854a",
+      "scheduled_for": "2026-12-01T07:30:00Z",
+      "content_truncated": false
+    },
+    "opening": "# 进取数论｜EC49：任意整数固定汇点网络的精确复杂度分类\n\n本轮突破了此前必须采用单位星形参考网络的限制，证明了**两个任意整数容量固定汇点网络之间的截断残差保真验证，属于 co-W[1]-完全问题。**\n\n同时建立了适用于有理容量候选网络的小见证定理，并通过严格反例确定了重要分隔集方法向双侧可变网络推广的具体障碍。\n\n完整论文、证明、计算代码及科研日志均已保存至 GitHub，并完成全文一致性回读。\n\n<grid columns={2}>\n  <grid-item>\n    <caption>新增验证网络对<",
+    "routing_lines": [
+      "本轮保持独立 portable 研究，没有占用共享 CLAIM、建立替代身份或修改调度。"
+    ]
+  },
+  {
+    "title": "进取数论研究6",
+    "id": "6aca1ac514408191a3ac482c59f5b7c5",
+    "last_run": {
+      "id": "6c9f348b-5d24-8333-8a4e-b0078df63174",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-01T07:50:00Z",
+      "started_at": "2026-12-01T07:50:20.808522Z",
+      "completed_at": "2026-12-01T07:58:25.547361Z",
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "6b0d0231-4aa0-83e8-90e0-16288f29b985"
+      }
+    },
+    "latest_result_meta": {
+      "run_id": "6c9f348b-5d24-8333-8a4e-b0078df63174",
+      "scheduled_for": "2026-12-01T07:50:00Z",
+      "content_truncated": false
+    },
+    "opening": "# 进取数论研究6｜PREFIX-1225：突破 10¹³⁷ 间距界\n\n本轮实际完成了联合观察模型的精度重构，严格排除 PREFIX-1224 完整整数覆盖中的全部372个候选。无需重新计算原始径向矩，也无需提高适用尺度门槛。\n\n## 一、科学增量\n\n在继承 Stage46、锚定、解析密度、仿射转移及原始整数关系归约的前提下，得到新的条件性间距界：\n\n**L ≥ 10²⁰⁹ ⇒ b−a ≥ q > 10¹³⁷。**\n\n| 指标 | 本轮结果 |\n|---|---:|\n| 完整候选严格排除 | 372/372 |\n|",
+    "routing_lines": [
+      "北京时间2026年12月1日15:51:50的Owner快照包含552项任务，LEASED筛选为空，查询终局为 SUCCEEDED / error=null。既有研究注册身份已核实，未新建CLAIM，未修改共享任务执行状态。"
+    ]
+  },
+  {
+    "title": "进取数论研究1",
+    "id": "6aca187128148191bc105970e7e1e7cf",
+    "last_run": {
+      "id": "17a367ce-cbcc-8326-9b18-5c08a1b16eee",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-01T07:00:00Z",
+      "started_at": "2026-12-01T07:01:55.308450Z",
+      "completed_at": "2026-12-01T07:09:37.820924Z",
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "6b0c945a-6064-83ec-ae51-7e2cc4ea27d3"
+      }
+    },
+    "latest_result_meta": {
+      "run_id": "17a367ce-cbcc-8326-9b18-5c08a1b16eee",
+      "scheduled_for": "2026-12-01T07:00:00Z",
+      "content_truncated": false
+    },
+    "opening": "本轮完成并保存 **R284ND：相邻整数预算精确符号认证及互补素数见证验证**。\n\n复用 KC 的实根唯一性定理，改变此前逐一覆盖完整预算区间的计算方式，直接对真实根两侧的相邻整数进行严格排除。\n\n<grid columns={2}>\n  <grid-item>\n    <caption>母问题连续认证前沿</caption>\n    <title size=\"2xl\" color=\"success\">5,303 → 5,500</title>\n  </grid-item>\n  <grid-item>\n    <",
+    "routing_lines": []
+  },
+  {
+    "title": "整点研究任务",
+    "id": "6adb18415ee4819092680958855e79c9",
+    "last_run": {
+      "id": "bf418fb2-9a78-8320-bcde-839b507a7f31",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-01T07:00:54Z",
+      "started_at": "2026-12-01T06:59:35.333733Z",
+      "completed_at": "2026-12-01T07:05:11.552967Z",
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "6b0e71a8-8f30-83e8-9d9e-b4e048218db4"
+      }
+    },
+    "latest_result_meta": {
+      "run_id": "bf418fb2-9a78-8320-bcde-839b507a7f31",
+      "scheduled_for": "2026-12-01T07:00:54Z",
+      "content_truncated": false
+    },
+    "opening": "# 进取数论 T6｜累计精确搜索达到4.65亿基础组合\n\n本轮实际完成1000万新增基础组合的精确搜索，四个计算分片全部正常结束，未发现非平凡合法见证。严格非对角组合对覆盖率提高至43.9306%。\n\n<grid columns={2} gap={4}>\n  <grid-item>\n    <caption>本轮新增精确搜索</caption>\n    <title size=\"2xl\" tabularNums>10,000,000</title>\n  </grid-item>\n  <grid-item>\n    ",
+    "routing_lines": []
+  }
+]
