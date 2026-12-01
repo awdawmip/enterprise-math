@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "587c8bce-2128-8333-af89-d121f7898ea8"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -19,9 +17,9 @@
       "started_slots": 1
     },
     "MP-OAI003-QUASI-RIEMANN": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 516.409,
+      "served_slots": 1,
       "started_slots": 1
     },
     "MP-OAI023-CUBIC-GAUSS": {
@@ -117,7 +115,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 53,
+  "revision": 54,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -373,6 +371,7 @@
     "587c8bce-2128-8333-af89-d121f7898ea8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T14:40:53.372Z",
+      "ended_at": "2026-12-01T14:39:29.781Z",
       "execution": {
         "author_ref": "ChatGPT independent portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c; actual platform run 587c8bce-2128-8333-af89-d121f7898ea8; native Researcher-ID unconfirmed. Reservation selection author_ref accidentally used mother label in run field; corrected here, stable reservation ID unchanged.",
         "frontier_ref": "fe914a301adc21584b87676f66564dfc725bf004:research_task_records/RS-OAI7-003-A-20261007-6F2A81/TP2-0CB17104C1E8768229DA.json",
@@ -381,9 +380,20 @@
         "scope": "Independent external arithmetic derivation from exact published frozen OAI003 sources; no Task/CLAIM/Result mutation; current owner read pending; no native BRC experiment.",
         "source_permission_ref": "fe914a301adc21584b87676f66564dfc725bf004:docs/PORTABLE_RESEARCH_PROTOCOL.md (independent non-overwriting research from published exact sources; not native execution)"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "dbfeb2587e7d4b496b3913870cd47ce274a3facd:research_notes/portable_direct/OAI003_PRINCIPAL_RESIDUAL_EULER_COORDINATES_20261201_587c8bce.md",
+        "next_action": "When allocated again, derive weighted principal-slot phase sum and compatible low-side estimate; test off-residue correction before enhancing exponent claim. Activity and independent review outstanding.",
+        "outcome": "PARTIAL_AUTHOR_PROVED_CONDITIONAL_ALGEBRA_AND_EXACT_FINITE_CHECKS_NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "dbfeb2587e7d4b496b3913870cd47ce274a3facd:research_notes/portable_direct/OAI003_PRINCIPAL_RESIDUAL_EULER_COORDINATES_20261201_587c8bce.md blob 56ae03b771f01e10bd2a4024d7cc411f6ee034f5 full byte readback; code blob 0adbc514a6fc721c25c02545ff032ef91926dc25 verified, earlier exact reread rerun identical; no protected native run",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 516.409,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T14:30:40.495Z",
       "run_id": "587c8bce-2128-8333-af89-d121f7898ea8",
@@ -400,7 +410,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T14:30:53.372Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -1004,5 +1014,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T14:30:53.372Z"
+  "updated_at": "2026-12-01T14:39:29.781Z"
 }
