@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "85356034-f4b0-832b-ac31-4ea517f99a62"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -25,7 +23,7 @@
       "started_slots": 1
     },
     "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT": {
-      "inflight_slots": 1,
+      "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
       "started_slots": 0
@@ -219,7 +217,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 103,
+  "revision": 104,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1107,6 +1105,8 @@
     },
     "85356034-f4b0-832b-ac31-4ea517f99a62": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "cancellation_reason": "UNSERVED_ROLE_MISMATCH_FROZEN_RETURN: sole mapped task RS-A3-A4-GENERATED-SUPPORT TP2-A60A8F985112CCF96B3B is frozen awaiting Driver review, expressly forbids fresh research claim; current inventory returns FROZEN_RETURN + NEEDS_DISPATCH + REGISTER_NEW_SESSION_AND_CLAIM_CURRENT_PUBLICATION, inconsistent with taskbook. No separate authorized research successor or independent portable unit in this mother. No science started or native mutation.",
+      "ended_at": "2026-12-01T17:58:41.437Z",
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
       "nominal_seconds": 600,
@@ -1135,7 +1135,7 @@
       "selection_seed": "e7344bac2adde5a614f0ae6b94bd0c9fb59cc3ff50b9648299f67269145a4fb0",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "state": "CANCELLED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -1941,5 +1941,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T17:57:50.382Z"
+  "updated_at": "2026-12-01T17:58:41.437Z"
 }
