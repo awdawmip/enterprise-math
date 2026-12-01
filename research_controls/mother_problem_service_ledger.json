@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "e7a076f9-1854-832f-8d6a-5493c4c2860a"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -337,9 +335,9 @@
       "started_slots": 1
     },
     "PO-HBW-WEIGHTED-REPAIR-20260927": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 311.8,
+      "served_slots": 1,
       "started_slots": 1
     },
     "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927": {
@@ -375,7 +373,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 181,
+  "revision": 182,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3160,6 +3158,7 @@
     "e7a076f9-1854-832f-8d6a-5493c4c2860a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T22:36:23.298Z",
+      "ended_at": "2026-12-01T22:31:35.098Z",
       "execution": {
         "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native researcher identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-HBW-FIRST-HIT-PRECISION-GAP-20260927/TP2-3CEE2F75878373DF70CD.json",
@@ -3168,9 +3167,19 @@
         "scope": "Independent symbolic derivation only, using frozen WL first-hit observer and typed source constraints; no native experiment, formal Task, CLAIM or Review; original owner projection SUCCEEDED. No prior own native run identified; no adoption of foreign ownership.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed derivation only, no formal Task/CLAIM/Review; current owner read pending"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "bcd65cef56b3af492fcefb3d932aaf49969f8895:research_notes/portable_direct/HBW_ALL_K_FIRST_HIT_PRECISION_GAP_20261202_e7a076f9.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / NOT_REVIEWED / NATIVE_RUNTIME_NOT_RERUN: exact all-k WL first-hit threshold gap, first difference mass/time, reachable graph certificate",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback matched 15103 characters, blob 44f91ef302ddf1889e6e96a6589538d69ee96302; global journal 77576b5cbd1ec92a519c13bcd29e810bcf6f11a1 full readback matched; owner snapshot INV-ee62e602a47d0ea208d9a1b36ab3de3e no RUNNING entries in returned filter; portable scope, no native CLAIM or mutation, Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-HBW-WEIGHTED-REPAIR-20260927",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 311.8,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T22:26:05.571Z",
       "run_id": "e7a076f9-1854-832f-8d6a-5493c4c2860a",
@@ -3187,7 +3196,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T22:26:23.298Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -3340,5 +3349,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T22:26:23.298Z"
+  "updated_at": "2026-12-01T22:31:35.098Z"
 }
