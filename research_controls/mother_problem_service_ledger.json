@@ -24,7 +24,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
       "inflight_slots": 0,
@@ -35,7 +35,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 8,
+  "revision": 9,
   "runs": {
     "5996629e-1e64-8323-bcb2-71d7a1f61ec6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -84,6 +84,14 @@
     },
     "b45bf4ec-3050-8320-b293-f9fad1930911": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T12:19:37.615Z",
+      "execution": {
+        "author_ref": "ChatGPT informed independent research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run b45bf4ec-3050-8320-b293-f9fad1930911; no native SID asserted",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/e3956347a66f818f33f05fa9ca9d8c56ed9f2b4b/research_notes/portable_direct/R937_COVERAGE_GUIDED_SUPPORT_DISCOVERY_CLOSES_T11_SIX_DIRTY_DOMAIN.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
       "nominal_seconds": 600,
@@ -91,6 +99,7 @@
       "reserved_at": "2026-12-01T12:09:23.586Z",
       "run_id": "b45bf4ec-3050-8320-b293-f9fad1930911",
       "run_identity_ref": "automations.peek: in_progress scheduled 2026-12-01T12:10:00Z started 2026-12-01T12:07:18.109751Z; chat_ref=null; automation conversation 6b08771a-0668-83ee-b581-dd381bf7355b",
+      "save_by_at": "2026-12-01T12:17:37.615Z",
       "selection": {
         "author_ref": "ChatGPT informed independent research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run b45bf4ec-3050-8320-b293-f9fad1930911; no native SID asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/e3956347a66f818f33f05fa9ca9d8c56ed9f2b4b/research_notes/portable_direct/R937_COVERAGE_GUIDED_SUPPORT_DISCOVERY_CLOSES_T11_SIX_DIRTY_DOMAIN.md",
@@ -101,7 +110,8 @@
       "selection_seed": "890dfae6f536c7b60364bdb431516b59",
       "service_score_before": 0,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-01T12:09:37.615Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -208,5 +218,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T12:09:23.586Z"
+  "updated_at": "2026-12-01T12:09:37.615Z"
 }
