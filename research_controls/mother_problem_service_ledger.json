@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "9372a351-20dc-8326-b823-764501a4e0bd",
-    "6aca1ac514408191a3ac482c59f5b7c5": "99d3b732-82c0-8328-a655-d65e01d1f0cb",
     "6adb18415ee4819092680958855e79c9": "4044253b-5048-8330-b3c0-bfc9a09f8629"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -249,9 +248,9 @@
       "started_slots": 1
     },
     "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 334.462,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
@@ -401,7 +400,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 191,
+  "revision": 192,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2374,6 +2373,7 @@
     "99d3b732-82c0-8328-a655-d65e01d1f0cb": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T23:04:41.796Z",
+      "ended_at": "2026-12-01T23:00:16.258Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322; verified own historical registration and fresh recovery metadata; portable, not a formal task claim",
         "frontier_ref": "71ad304593e50214c6283511a61f5484abfc0e68:research_result_records/RS-P000-PHILOSOPHY-FIRST-RETURN-PROFILE-ITERATED-REFINEMENT-FRONTIER/RR-8A1951FD6A09D5D232CD.json",
@@ -2382,9 +2382,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; own recovery r6-99d3b732-recovery no runs or unresolved requests; exact task r6-99d3b732-exact-task HANDOFF_READY, no actor/claim, research continuation allowed; owner r6-99d3b732-owner no LEASED; independent analysis within mother, preserve Q22 kill boundary and original authors",
         "unit": "Independent structural analysis of the already returned Q22 stable refinement boundary, not a repetition or repair of Q22's killed route; characterize exact information retained and remaining obstruction."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "d7cb47086625ca5edb233979f117faeb37d13ac0:research_notes/portable_direct/2026-12-02_r6_q30_return_profile_cube_matching_collision_99d3b732.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_CONSTRUCTIVE_COUNTEREXAMPLE / PARTIAL / NOT_REVIEWED: infinite frozen-observer collision family n=20+4L, L>=3; explicit n=32 upper bound; exact 4096 masks / 144 orbits / 141 packets; first collision remains unresolved",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof d7cb47086625ca5edb233979f117faeb37d13ac0 blob b85bf747b447a1fee11cf77e1580c75611a78895; checker a5be755ac00ff7a37159848d0b7f94c448189fab blob 7eec96a16129a976d3a379c51f1a204b1294ac8e; full immutable exact readbacks both verified; portable, no protected native run, Activity association pending",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 334.462,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T22:53:50.435Z",
       "run_id": "99d3b732-82c0-8328-a655-d65e01d1f0cb",
@@ -2412,7 +2422,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T22:54:41.796Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -3534,5 +3544,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T22:57:59.812Z"
+  "updated_at": "2026-12-01T23:00:16.258Z"
 }
