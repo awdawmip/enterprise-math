@@ -136,7 +136,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125": {
       "inflight_slots": 0,
@@ -153,7 +153,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 70,
+  "revision": 71,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -261,6 +261,14 @@
     },
     "1ea3aefa-64d0-8329-8247-e0dfa295ec0d": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T16:08:49.479Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 / own recovery metadata r6-1ea3aefa-recovery",
+        "frontier_ref": "c3acb4d86c52f432a2697d8e035e4078ef2a4dab:research_notes/portable_direct/rh_method_harvest_20261121_b5750a/README.md (task-declared frozen source); independent fixed-origin integer-road energy lemma, not predecessor's formal Result",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RH-METHOD-HARVEST-20261121",
+        "source_permission_ref": "15c4b2a909baa5042adf95818751a99a4dca84bc:docs/PORTABLE_RESEARCH_PROTOCOL.md; current shared inventory INV-a4e9cc01fa3faa94fec7915627a9a064 no LEASED; original freeze FAILED, no replay"
+      },
       "inventory_snapshot_id": "INV-a4e9cc01fa3faa94fec7915627a9a064",
       "mother_problem_id": "OBJ-RH-METHOD-HARVEST-20261121",
       "nominal_seconds": 600,
@@ -268,6 +276,7 @@
       "reserved_at": "2026-12-01T15:58:22.519Z",
       "run_id": "1ea3aefa-64d0-8329-8247-e0dfa295ec0d",
       "run_identity_ref": "automations.peek 2026-12-01T15:50Z scheduled, in_progress 15:54:16.831215Z, chat_ref null",
+      "save_by_at": "2026-12-01T16:06:49.479Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-677F61D1BCF81D4E4FE3",
@@ -289,7 +298,8 @@
       "selection_seed": "8599c0efe34bb086d4d1b70015e9ab59a467301680ab493ecf8b3bb0b03106df",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T15:58:49.479Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -1334,5 +1344,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T15:58:22.519Z"
+  "updated_at": "2026-12-01T15:58:49.479Z"
 }
