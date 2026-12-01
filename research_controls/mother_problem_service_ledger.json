@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "d1c9a55f-29e8-8325-82f4-f38e4d44d5ad"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -25,9 +23,9 @@
       "started_slots": 1
     },
     "MP-OAI116-NONCOMMUTATIVE-HITTING": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 379.441,
+      "served_slots": 1,
       "started_slots": 1
     },
     "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": {
@@ -99,7 +97,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 44,
+  "revision": 45,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -660,6 +658,7 @@
     "d1c9a55f-29e8-8325-82f4-f38e4d44d5ad": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T14:12:14.111Z",
+      "ended_at": "2026-12-01T14:08:33.552Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-d1c9a55f-own-recovery runs=[]",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-116-A-20261007-6F2A81/TP2-2F98D558CBBC7F200E7D.json",
@@ -668,9 +667,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting external-model research",
         "unit": "Independent external noncommutative rational matrix hitting: exact finite observer and ordered-word fidelity; no formal task or review."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "e094453018dd97e6f1f04bdd608e4ba68c859c3c:research_notes/portable_direct/2026-12-01_r1_oai116_diagonal_jets_and_ordered_residual.md",
+        "outcome": "AUTHOR_PROOF_AND_EXACT_FINITE_REGRESSION; NOT_REVIEWED; MOTHER_OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback e094453018dd97e6f1f04bdd608e4ba68c859c3c blob 7085f5a4d22c12a40227ec6116c1c48c605fb3bd SHA256 61453e7e4a245f90faac18b81043146e71fb2bc1fa842b7beafda092e840fb92; Activity 676796df5c129e3f7e03cafc417b691f578d1a94 readback (strict observation audit pending); GK journal eb660a903517bf4478e38b5b9cf399a92c7474c4 readback. Own recovery no run or unknown writes. Global owner read status WAITING_RESOURCE; independent portable no protected run.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 379.441,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T14:01:59.600Z",
       "run_id": "d1c9a55f-29e8-8325-82f4-f38e4d44d5ad",
@@ -687,7 +696,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T14:02:14.111Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -850,5 +859,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T14:05:44.781Z"
+  "updated_at": "2026-12-01T14:08:33.552Z"
 }
