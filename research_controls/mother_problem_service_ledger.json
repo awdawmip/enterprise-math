@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "a2763beb-e7e4-8324-9ed6-b14e2e1d46d8"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -322,6 +324,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "RSA_COLLISION_COLLAPSE_PRACTICE_20260827": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 286.616,
@@ -331,7 +339,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 161,
+  "revision": 162,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2042,6 +2050,29 @@
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
+    "a2763beb-e7e4-8324-9ed6-b14e2e1d46d8": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-80d9f892d3e79ec6d57902668de5e533",
+      "mother_problem_id": "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T21:29:23.551Z",
+      "run_id": "a2763beb-e7e4-8324-9ed6-b14e2e1d46d8",
+      "run_identity_ref": "automations.peek in_progress scheduled 2026-12-01T21:20:00Z started 21:27:50.944200Z chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native research identity unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-PFSS-JUSTIFIED-NONDEGENERATE-NULL-MECHANISM/TP2-CED1A3712793223C0ABE.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed derivation within allowed source scope, no task mutation or review authority"
+      },
+      "selection_seed": "5lw7ckdocof-odwinm6zmil-omiotqgodtl-0kteqib7nf2o",
+      "service_score_before": 0,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
+    },
     "a9434666-f75c-8324-85d4-392d4741e394": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T21:11:46.830Z",
@@ -2970,5 +3001,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T21:21:15.246Z"
+  "updated_at": "2026-12-01T21:29:23.551Z"
 }
