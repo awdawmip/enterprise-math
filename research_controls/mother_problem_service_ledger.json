@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "5ed721c6-8a04-8327-9e5d-96c9d8eb1ea0",
     "6adb18415ee4819092680958855e79c9": "cd3a672f-6a9c-832b-bdcf-02626694a1a0"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -102,6 +103,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "OBJ-BRC-UINT64-RESIDUAL-SORTING": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 428.113,
@@ -159,7 +166,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 74,
+  "revision": 75,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -611,6 +618,29 @@
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T12:01:49.538Z",
       "state": "YIELDED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
+    "5ed721c6-8a04-8327-9e5d-96c9d8eb1ea0": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-BRC-UINT64-RESIDUAL-SORTING",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T16:06:00.017Z",
+      "run_id": "5ed721c6-8a04-8327-9e5d-96c9d8eb1ea0",
+      "run_identity_ref": "automations.peek in_progress scheduled 2026-12-01T16:00:00Z started 2026-12-01T16:02:59.459018Z chat_ref=null",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-BRC-SORT-SCALING-ROBUSTNESS-20261111/TP2-EA4165D1BAD15EE8DDC3.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-BRC-UINT64-RESIDUAL-SORTING",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
+      },
+      "selection_seed": "9acdffe6f7bddbff8044bb4e888d3c7c",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -1396,5 +1426,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:04:30.204Z"
+  "updated_at": "2026-12-01T16:06:00.017Z"
 }
