@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "1ea3aefa-64d0-8329-8247-e0dfa295ec0d"
+    "6aca1ac514408191a3ac482c59f5b7c5": "1ea3aefa-64d0-8329-8247-e0dfa295ec0d",
+    "6adb18415ee4819092680958855e79c9": "cd3a672f-6a9c-832b-bdcf-02626694a1a0"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -53,6 +54,12 @@
       "observed_wall_elapsed_seconds": 379.441,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "MP-OAI142-PRIME-FIELD-FACTORIZATION": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": {
       "inflight_slots": 0,
@@ -153,7 +160,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 71,
+  "revision": 72,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1039,6 +1046,30 @@
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
+    "cd3a672f-6a9c-832b-bdcf-02626694a1a0": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T16:01:41.683Z",
+      "run_id": "cd3a672f-6a9c-832b-bdcf-02626694a1a0",
+      "run_identity_ref": "automations.peek: current in_progress run, started 2026-12-01T15:59:56.058657Z, scheduled_for 2026-12-01T16:00:48Z, chat_ref null",
+      "selection": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a recovery #7118",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-142-A-20261007-6F2A81/TP2-09F4B82473C4DD17CDA3.json; frozen external source openai/math@adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent external-model certificate/checking lemma, not execution of A-E or claim of review; current exact read #7119",
+        "unit": "Independent certificate verification and explicit residue/information preservation for auxiliary-prime factorization; no protected task execution."
+      },
+      "selection_seed": "6003056af40c80c1feb77017aa3776a2",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "TASK_RESEARCH"
+    },
     "d1c9a55f-29e8-8325-82f4-f38e4d44d5ad": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T14:12:14.111Z",
@@ -1344,5 +1375,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T15:58:49.479Z"
+  "updated_at": "2026-12-01T16:01:41.683Z"
 }
