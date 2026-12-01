@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6adb18415ee4819092680958855e79c9": "594db0a2-91b4-832b-9576-b9feed3b6d07"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -37,9 +35,9 @@
       "started_slots": 1
     },
     "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 433.121,
+      "served_slots": 1,
       "started_slots": 1
     },
     "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD": {
@@ -327,7 +325,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 157,
+  "revision": 158,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1128,6 +1126,7 @@
     "594db0a2-91b4-832b-9576-b9feed3b6d07": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T21:13:42.743Z",
+      "ended_at": "2026-12-01T21:10:55.864Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a recovery #7127",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_tasks/RH_WEIL_L5_SCHUR_CERT_20260909.md; handoff research_notes/RH_WEIL_SCHUR_L5_HANDOFF_20260909.md",
@@ -1136,9 +1135,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md current main; informed TASK_RESEARCH independent unshared derivation and faithful portable preservation, DIRECT_USER_DIRECTION public mathematical Weil form; not formal Task execution/claim or review. #7128 original read pending.",
         "unit": "Independently derive a rigorous common-domain and complement/residual bound for the genuine compact-window Weil form, consuming frozen handoff; no repeated Schur algebra or synthetic substitution."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "f3ce6b1963ebdf41e507b03d7609c5600d08d031:research_notes/portable_direct/RH_WEIL_ONHOUR_SHARED_CARRIER_LEGENDRE_TAIL_20261202_594db0a2.md",
+        "outcome": "PORTABLE_PARTIAL_PROOF_COMMON_CARRIER_AND_EXACT_TAIL; finite endpoint head sign and independent review outstanding",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable readback blob 2c1fcce9206e83eb7de47855e1cb339e55c00d83 sha256 d7ac50721946b621c9316d925774f00a77d7c54369e2692a0611cbfcec0ad788; Activity CAS readback d3a582f8eb7f45c4246f81fa3e3335588b00cce4; GK journal 059972ef7d13bfe5e05a10220c9986b395507954; original recovery #7127 successful no protected execution; #7128 original read-only QUEUED preserved, no mutation or native CLAIM to release",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 433.121,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T21:03:13.414Z",
       "run_id": "594db0a2-91b4-832b-9576-b9feed3b6d07",
@@ -1166,7 +1175,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T21:03:42.743Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -2909,5 +2918,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T21:09:38.663Z"
+  "updated_at": "2026-12-01T21:10:55.864Z"
 }
