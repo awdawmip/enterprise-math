@@ -179,7 +179,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS": {
       "inflight_slots": 0,
@@ -262,7 +262,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 122,
+  "revision": 123,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1770,6 +1770,15 @@
     },
     "c2941c0a-8088-8320-a548-658e675f0594": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T19:15:36.523Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / session MCP-de3e5bafb24f43f4a5e6285e7601676a / own recovery #7123",
+        "frontier_ref": "72e8c6adc0a9887ddfda9c0bd763f76ff08ba2a3:research_result_records/RS-PRIME-FUSION-F2-LEAN-RECONSTRUCTION-DUAL-PRIME-FORMALIZATION/RR-80665B86477BADFB81AD.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; non-overwriting source-grounded compatibility evidence for existing frozen formalization; no theorem discovery, formal Task execution, code modification or Driver review",
+        "unit": "Compare tested F2 proof dependency bytes with present integration environment and isolate exact accepted-domain/interface obligations; preserve frozen result and author."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
       "nominal_seconds": 600,
@@ -1777,6 +1786,7 @@
       "reserved_at": "2026-12-01T19:01:58.888Z",
       "run_id": "c2941c0a-8088-8320-a548-658e675f0594",
       "run_identity_ref": "automations.peek: scheduled 2026-12-01T19:00:52Z, started 19:00:09.041622Z, in_progress; chat_ref=null; recovery #7123",
+      "save_by_at": "2026-12-01T19:13:36.523Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-7C31E9A4D5B6082F14CE",
@@ -1798,7 +1808,8 @@
       "selection_seed": "onhour-c2941c0a-snulklm589-8zvawblckcd",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T19:05:36.523Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -2289,5 +2300,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T19:02:21.772Z"
+  "updated_at": "2026-12-01T19:05:36.523Z"
 }
