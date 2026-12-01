@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "b6af414b-8204-8320-a919-f04baaaf9bd9",
-    "6adb18415ee4819092680958855e79c9": "c2941c0a-8088-8320-a548-658e675f0594"
+    "6aca187128148191bc105970e7e1e7cf": "b6af414b-8204-8320-a919-f04baaaf9bd9"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -176,9 +175,9 @@
       "started_slots": 1
     },
     "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 136.966,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS": {
@@ -262,7 +261,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 123,
+  "revision": 124,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1771,6 +1770,7 @@
     "c2941c0a-8088-8320-a548-658e675f0594": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T19:15:36.523Z",
+      "ended_at": "2026-12-01T19:07:53.489Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / session MCP-de3e5bafb24f43f4a5e6285e7601676a / own recovery #7123",
         "frontier_ref": "72e8c6adc0a9887ddfda9c0bd763f76ff08ba2a3:research_result_records/RS-PRIME-FUSION-F2-LEAN-RECONSTRUCTION-DUAL-PRIME-FORMALIZATION/RR-80665B86477BADFB81AD.json",
@@ -1779,9 +1779,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; non-overwriting source-grounded compatibility evidence for existing frozen formalization; no theorem discovery, formal Task execution, code modification or Driver review",
         "unit": "Compare tested F2 proof dependency bytes with present integration environment and isolate exact accepted-domain/interface obligations; preserve frozen result and author."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "3edc25909eb3bddaff4f5bd20c026cd6a49dfa92:research_notes/portable_direct/PRIME_FUSION_F2_ONHOUR_INTERFACE_COMPATIBILITY_20261202_c2941c0a.md",
+        "outcome": "PARTIAL_SOURCE_GROUNDED_FORMALIZATION_COMPATIBILITY_NO_NEW_LEAN_BUILD_NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "3edc25909eb3bddaff4f5bd20c026cd6a49dfa92:research_notes/portable_direct/PRIME_FUSION_F2_ONHOUR_INTERFACE_COMPATIBILITY_20261202_c2941c0a.md blob 662cee7ba64d65a6821677ee0a85f2dbeec0669b verified full bytes",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 136.966,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T19:01:58.888Z",
       "run_id": "c2941c0a-8088-8320-a548-658e675f0594",
@@ -1809,7 +1819,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T19:05:36.523Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -2300,5 +2310,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T19:05:36.523Z"
+  "updated_at": "2026-12-01T19:07:53.489Z"
 }
