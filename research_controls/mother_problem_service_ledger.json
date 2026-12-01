@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "afbb5a48-4a0c-8320-8b68-6ad8eacab582",
     "6aca1a0cb1208191aec55f332c71ea1c": "4ab354b0-71a8-832e-8895-a632d510fc56"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -125,6 +126,12 @@
       "observed_wall_elapsed_seconds": 260.571,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "OBJ-EARLY-BOTTLENECK-REVISIT-20260930": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
       "inflight_slots": 0,
@@ -273,7 +280,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 129,
+  "revision": 130,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1667,6 +1674,30 @@
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
+    "afbb5a48-4a0c-8320-8b68-6ad8eacab582": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-f39a7ce9d92a5931b3cf1cfc77b3e365",
+      "mother_problem_id": "OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T19:28:44.556Z",
+      "run_id": "afbb5a48-4a0c-8320-8b68-6ad8eacab582",
+      "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-01T19:20:00Z, started 19:24:31.000380Z, chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native researcher identity unconfirmed",
+        "frontier_ref": "2f4fbc7f7ff52b64c4e573ce45d1a03ed2c183b5:research_notes/early_bottleneck_revisit/20260930_EM_DIRECT_B74C91.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
+        "scope": "R004 future restriction sufficiency of p-primary module profiles, independent author analysis; owner inventory INV-f39a7ce9d92a5931b3cf1cfc77b3e365 RUNNING empty as of 19:27:04 UTC",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed non-overwriting mathematical note; no formal claim"
+      },
+      "selection_seed": "afbb5a48-tb9tyzcnbon",
+      "service_score_before": 0,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
+    },
     "b45bf4ec-3050-8320-b293-f9fad1930911": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:19:37.615Z",
@@ -2402,5 +2433,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T19:28:32.302Z"
+  "updated_at": "2026-12-01T19:28:44.556Z"
 }
