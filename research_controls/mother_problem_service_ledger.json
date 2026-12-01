@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "01903507-5fc8-832f-904e-b369d7be4ab4",
-    "6adb18415ee4819092680958855e79c9": "8d938b98-f2d4-8320-89f3-4490b554d5b4"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "01903507-5fc8-832f-904e-b369d7be4ab4"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -188,9 +187,9 @@
       "started_slots": 1
     },
     "OBJ-X6-FACTOR-LAYER-20260906": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 410.248,
+      "served_slots": 1,
       "started_slots": 1
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
@@ -208,7 +207,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 97,
+  "revision": 98,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1038,6 +1037,7 @@
     "8d938b98-f2d4-8320-89f3-4490b554d5b4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T17:16:29.167Z",
+      "ended_at": "2026-12-01T17:13:19.415Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163, recovery #7120; existing RA-629C868A22A736334628BEFA",
         "frontier_ref": "84ccdcba0525155be29e8a0f89a4b05885e76686:research_notes/20260906T122500+0800-x6-layer-frobenius-multiresolution-progress.md (blob b5154af019d4f7d437341562e4b22b0b2d327304)",
@@ -1046,9 +1046,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc and docs/RESEARCH_CONSOLE_FALLBACK.md: independent non-overwriting derivation only; exact task current ownership still unconfirmed (#7121 queued); no protected task execution or formal audit return",
         "unit": "Independent exact algebraic characterization of quotient-level observer information loss and its factoring implications beyond existing projection identity; not claiming official audit or its original finite experiments."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "337c56e97d6a6f449c5e9ee2f65cb0c5ffdffc6e:research_notes/portable_direct/X6FAC_ONHOUR_PROJECTIVE_OBSERVER_NULL_20261202_8d938b98.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED / EXACT_FINITE_CHECKS / UNREVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable exact full-byte readback d0759ebf6957d6f01b53fce793ccfaabc850471e; no protected native run; Activity association separate bookkeeping pending",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-X6-FACTOR-LAYER-20260906",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 410.248,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T17:04:46.715Z",
       "run_id": "8d938b98-f2d4-8320-89f3-4490b554d5b4",
@@ -1076,7 +1086,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T17:06:29.167Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -1826,5 +1836,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T17:08:22.967Z"
+  "updated_at": "2026-12-01T17:13:19.415Z"
 }
