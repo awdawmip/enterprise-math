@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "9372a351-20dc-8326-b823-764501a4e0bd"
+    "6aca187128148191bc105970e7e1e7cf": "9372a351-20dc-8326-b823-764501a4e0bd",
+    "6aca1a0cb1208191aec55f332c71ea1c": "c3457c42-8458-8320-9c7c-6ab5f73f17e3"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -264,6 +265,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 368.132,
@@ -411,7 +418,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 199,
+  "revision": 200,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3034,6 +3041,29 @@
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
+    "c3457c42-8458-8320-9c7c-6ab5f73f17e3": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T23:33:54.251Z",
+      "run_id": "c3457c42-8458-8320-9c7c-6ab5f73f17e3",
+      "run_identity_ref": "automations.peek: current in_progress 2026-12-01T23:30:00Z, started 23:31:59.655523Z, chat_ref null, matches current invocation",
+      "selection": {
+        "author_ref": "ChatGPT portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c platform run c3457c42-8458-8320-9c7c-6ab5f73f17e3; native identity unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-P11-CORE98-EXISTING-MAGMA-MIXED-BIT/TP2-6BF7197457B000A68E78.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
+        "source_permission_ref": "f9b9dd965a3e03f97fe10887d1cdb0977c44f111:docs/PORTABLE_RESEARCH_PROTOCOL.md (independent informed research only)"
+      },
+      "selection_seed": "11d973b2e03767c0b4c10370f44400f5",
+      "service_score_before": 0,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
+      "worker_role": "RESEARCHER"
+    },
     "c945d6bf-bd14-832b-ac0c-9862bbbffdf7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T13:20:48.135Z",
@@ -3657,5 +3687,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T23:27:44.634Z"
+  "updated_at": "2026-12-01T23:33:54.251Z"
 }
