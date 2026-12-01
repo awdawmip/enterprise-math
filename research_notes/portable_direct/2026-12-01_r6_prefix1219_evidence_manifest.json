@@ -1,0 +1,58 @@
+{
+  "stage": "PREFIX-1219",
+  "status": "AUTHOR_ANALYTIC_PROOF / EXACT_RATIONAL_AUXILIARY_COMPUTATION / COMPLETE_FINITE_PRIMAL_DUAL_CLASSIFICATION / NOT_REVIEWED",
+  "parent": {
+    "commit": "0655c68c8a6a2f47712301009c5cac267e2e5645",
+    "archive_sha256": "3d40fd578bc3f060a5a4eae6972a7b9d8c5e7ea5504fd95ae457e0a303caf576",
+    "grid_sha256": "e5c18320185788492521640f0d85f1550ea4735be285b4382e37e04d125cd578",
+    "cover_sha256": "f7b3b474da7bdae88ab5111e98fb4750e66ad90d8460f57617d080cfc8943294"
+  },
+  "source": [
+    {
+      "file": "PREFIX-1219-proof.md",
+      "commit": "aecc04233c4f8454abb1d9412159af5ddb07e5b2",
+      "path": "research_notes/portable_direct/2026-12-01_r6_prefix1219_complete_permanent_classification.md",
+      "sha256": "66599ed985c3d26e495552668dba40bd3a0ce3b51833f377afb36d9dc6183256",
+      "git_blob": "3a5c7df81e8fa688326154bee48ac7bd0b136545"
+    },
+    {
+      "file": "diagnose1219.py",
+      "commit": "f63011ccc1f46590239295623fb746d185576e33",
+      "path": "research_notes/portable_direct/2026-12-01_r6_prefix1219_diagnose.py",
+      "sha256": "3da9f031ffec9be8f7f553c26907aa7a412911bb641783a699595cb516da959c",
+      "git_blob": "cce16b8c3aaa925c3ecd844265a045a0939ea738"
+    },
+    {
+      "file": "check1219.py",
+      "commit": "10cb60ceadff9e4b46d676c0133571883eb8c14d",
+      "path": "research_notes/portable_direct/2026-12-01_r6_prefix1219_check.py",
+      "sha256": "530dd6a4dd375a93437323da009271e7b578da08b4145202be47adc59610cbc5",
+      "git_blob": "8e5ee351b2ed9037dde79936dce523f8ed94618e"
+    }
+  ],
+  "archive": {
+    "name": "PREFIX-1219-execution-evidence.zip",
+    "drive_file_id": "1PVmaKDxLe7N9N6ayhdf4KyOWV_b1-dzt",
+    "drive_folder_id": "19dd_3frjJu-MeL-eD-UKuNYdCo5cTZXP",
+    "bytes": 12475264,
+    "files": 210,
+    "manifest_entries": 209,
+    "sha256": "6bd907aab227c9e204a0972b012be55a8d0ed2fe8e4830b08b5c2239d6a06586",
+    "readback": "Remote raw materialization matches local archive byte for byte. All 209 internal hashes checked; check1219.py replay output identical. Drive metadata shared=false; owner-only permission."
+  },
+  "computed": {
+    "Q": "10^133",
+    "limit_outer_primitives": 2017,
+    "strict_permanent": 1953,
+    "limit_only_excluded": 64,
+    "finite_only_excluded": 78,
+    "combined_excluded": 142,
+    "sufficient_integer_t": "20151933540671784002223",
+    "certificate_sha256": "5e5a36ac717e59b4a43ba89e87f17dbce82ae7f61650ae13c9291244496e60a7",
+    "new_unique_dual_directions": 7,
+    "all_unique_dual_directions": 12,
+    "limit_outer_unclassified": 0,
+    "log_sha256": "4f23f60658c30e719dadb3329f78c23d5cd640490ef5bf750a4b3c14feb4f185"
+  },
+  "review": "Independent review, inherited bridges, native X6 transfer and unbounded separation open."
+}
