@@ -227,12 +227,12 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     }
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 107,
+  "revision": 108,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1291,6 +1291,15 @@
     },
     "961e17ac-0fac-8329-966e-327dfe1285ed": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T18:18:03.105Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-961e17ac-own-recovery runs=[] uploads=[]",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-RSA-EXPONENT-COLLISION-EXTERNAL-PRIOR-ART-DUPLICATION-AUDIT/TP2-0798C0D5D6CFA605184A.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "RSA_COLLISION_COLLAPSE_PRACTICE_20260827",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent source-backed literature classification only",
+        "unit": "Independent prior-art classification of already accepted order-depth and subgroup theorem; no collision generation, no native task."
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "RSA_COLLISION_COLLAPSE_PRACTICE_20260827",
       "nominal_seconds": 600,
@@ -1298,6 +1307,7 @@
       "reserved_at": "2026-12-01T18:07:50.925Z",
       "run_id": "961e17ac-0fac-8329-966e-327dfe1285ed",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-01T18:00:00Z started 2026-12-01T18:05:01.239347Z chat_ref=null",
+      "save_by_at": "2026-12-01T18:16:03.105Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-961e17ac-own-recovery runs=[] uploads=[]",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-RSA-EXPONENT-COLLISION-EXTERNAL-PRIOR-ART-DUPLICATION-AUDIT/TP2-0798C0D5D6CFA605184A.json",
@@ -1308,7 +1318,8 @@
       "selection_seed": "901fb930f6b5c045e0fad8ae05be9194",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T18:08:03.105Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -2012,5 +2023,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T18:07:50.925Z"
+  "updated_at": "2026-12-01T18:08:03.105Z"
 }
