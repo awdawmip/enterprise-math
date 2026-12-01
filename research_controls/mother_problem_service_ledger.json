@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "6bb2320c-a484-8329-ab10-75cb50a96a25"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -19,9 +17,9 @@
       "started_slots": 1
     },
     "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 368.661,
+      "served_slots": 1,
       "started_slots": 1
     },
     "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": {
@@ -381,7 +379,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 184,
+  "revision": 185,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1565,6 +1563,7 @@
     "6bb2320c-a484-8329-ab10-75cb50a96a25": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T22:42:01.078Z",
+      "ended_at": "2026-12-01T22:38:09.739Z",
       "execution": {
         "author_ref": "ChatGPT portable researcher, worker 6aca1a0cb1208191aec55f332c71ea1c, platform run 6bb2320c-a484-8329-ab10-75cb50a96a25; native identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-EMW59A-1159-HIGH-ORDER-PRECISION-RG/TP2-B5244FF8EFBA84FACCE4.json",
@@ -1573,9 +1572,20 @@
         "scope": "Independent symbolic all-order precision-RG proof; no new numerical native execution or protected Task mutation.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md (independent informed symbolic research; no protected task mutation)"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "b7338e1519e9abd573162fd05cd3ac33c399a351:research_notes/portable_direct/W59A_SPECTRAL_ALL_ORDER_CERTIFICATE_20261202_6bb2320c.md",
+        "next_action": "Directed finite radical interval evaluation with input rounding; full cost comparison of same-node sharpening vs single-scale correction; independent review",
+        "outcome": "AUTHOR_PROVED_ALL_ORDER_FILTER_SIGN_NESTING_AND_CERTIFIED_SHARPENING_RG_REMAINDER; EXACT_SUPPLEMENTARY_CHECKS; NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "GitHub commit b7338e1519e9abd573162fd05cd3ac33c399a351 blob 6efb5dc521846253ef33631a08fbe87585b82d82 full exact readback and 769 exact rational checks rerun identical; no protected native execution; Activity association pending",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 368.661,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T22:31:50.939Z",
       "run_id": "6bb2320c-a484-8329-ab10-75cb50a96a25",
@@ -1592,7 +1602,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T22:32:01.078Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -3391,5 +3401,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T22:32:01.078Z"
+  "updated_at": "2026-12-01T22:38:09.739Z"
 }
