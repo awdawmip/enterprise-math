@@ -120,3 +120,11 @@ Exact execution output:
   ]
 }
 ```
+
+## Closeout comparison with later frozen same-task return (not a new scientific unit)
+
+The original exact-task query r4-59e8a726-task-read completed SUCCEEDED. It identifies the unreviewed frozen same-publication return RR-D082EB0CD630968536FB, Draft PR #814, at immutable branch head fcde513e7e6305545c8fd646c8dc0afb39d52e16. The main path is absent, but the branch record and exact return bytes were fetched: research_returns/ENTERPRISE_BRC_HALF_COUPLING_INERT_MINUS_FINITE_CLAUSEN_SWISHER_BRIDGE_RETURN_20260829.md, blob 667f05f5af432be32a442463613ae354efe69023. Preserve author EM-EBP6M-0FFBAD and its strict-reduction status (not reviewed). It reduces the original bridge to a unique singular recurrence at s=(p-3)/2, with a shorter unknown companion core through (p-5)/2. It is not the Euler-square transfer above.
+
+For direct compatibility, denote that older singular certificate by B_S=108s*a_s+R_s-p*T_(s+1), and the present short Euler correction by B_E. The predecessor's exact recurrence and backward target give a_p-T_p=P*(a_(s+1)-T_(s+1)) mod p^2, P=product_{n=s+1}^{p-1}(108n)/(2n+3), a p-unit. Its identity W=pD a_p, D=(2p+1)binom(2p,p)216^(1-p), and target D*T_p=-1 mod p^2 then imply W+p=D*P*B_S mod p^3. Our finite Euler transfer gives Q(z0)L+p-p^2 B_E equal to the same D*P*B_S mod p^3. This is an exact compatibility map under the predecessor equations, so either observer detects precisely the same failure. The present result does NOT establish a shorter unknown support than the predecessor's singular-step route; it supplies an alternative explicit mod-p boundary and unit-slope observer. No overall strict improvement or terminal proof is asserted. Future allocated work should compare these two certificates and attack the singular boundary or the equivalent scalar lift without redoing the existing reductions.
+
+Owner inventory read r4-59e8a726-owner-read SUCCEEDED: snapshot INV-d6d17e3b654b10bdf8b5314b7a9607cd, observed 2026-12-01T20:35:59.695671Z, LEASED list empty; read-only authority. Exact task query reports no active actor or claim, state FROZEN_RETURN, review_status NOT_REVIEWED, dispatch_state NEEDS_DISPATCH. Neither read grants execution permission. No native mutation was attempted.
