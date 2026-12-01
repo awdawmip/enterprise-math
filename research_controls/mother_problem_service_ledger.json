@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "c945d6bf-bd14-832b-ac0c-9862bbbffdf7",
     "6aca19ad73b48191855f3936035e18f4": "e5d6a589-451c-832e-9e9e-55da0a71dc36"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -32,9 +31,9 @@
       "started_slots": 1
     },
     "MP-R2-X6-K6": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 637.803,
+      "served_slots": 1,
       "started_slots": 1
     },
     "MP-R3-X6-FIXED-MAP-BITS": {
@@ -76,7 +75,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 31,
+  "revision": 32,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -489,6 +488,7 @@
     "c945d6bf-bd14-832b-ac0c-9862bbbffdf7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T13:20:48.135Z",
+      "ended_at": "2026-12-01T13:21:25.938Z",
       "execution": {
         "author_ref": "ChatGPT informed independent research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run c945d6bf-bd14-832b-ac0c-9862bbbffdf7; no native SID asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_notes/portable_direct/2026-12-01_r2_x6_r388_prefix30_closed_recursive_width2_frontier.md",
@@ -496,9 +496,21 @@
         "mother_problem_id": "MP-R2-X6-K6",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING/unconfirmed, no native Task/CLAIM or unresolved mutation",
+        "boundary_note": "Width-four last-two-base batch timed out; no results consumed. Save began after timeout, no new science after timeout; actual overrun recorded.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/07b4912310e647bb01cee76dbadc3e5fcf06f7ca/research_notes/portable_direct/2026-12-01_r2_x6_r389_prefix31_large_base_width_barriers_c945d6bf.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/07b4912310e647bb01cee76dbadc3e5fcf06f7ca/research_notes/portable_direct/2026-12-01_r2_x6_r389_prefix31_large_base_width_barriers_c945d6bf.md blob 5a3e8b1e2b860ff412eae40c5e33ea8a170b2230; immutable and main readback matched; global journal 49cb09f87dabc04ca8878139a6f978d3598e01d8",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R2-X6-K6",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 637.803,
+      "overrun_wall_seconds": 37.803,
       "recovery_required": false,
       "reserved_at": "2026-12-01T13:10:37.798Z",
       "run_id": "c945d6bf-bd14-832b-ac0c-9862bbbffdf7",
@@ -515,7 +527,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T13:10:48.135Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -611,5 +623,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T13:20:22.268Z"
+  "updated_at": "2026-12-01T13:21:25.938Z"
 }
