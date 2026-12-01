@@ -59,7 +59,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": {
       "inflight_slots": 0,
@@ -160,7 +160,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 72,
+  "revision": 73,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1048,6 +1048,15 @@
     },
     "cd3a672f-6a9c-832b-bdcf-02626694a1a0": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T16:11:53.695Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a recovery #7118",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-142-A-20261007-6F2A81/TP2-09F4B82473C4DD17CDA3.json; frozen external source openai/math@adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent external-model certificate/checking lemma, not execution of A-E or claim of review; current exact read #7119",
+        "unit": "Independent certificate verification and explicit residue/information preservation for auxiliary-prime factorization; no protected task execution."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
       "nominal_seconds": 600,
@@ -1055,6 +1064,7 @@
       "reserved_at": "2026-12-01T16:01:41.683Z",
       "run_id": "cd3a672f-6a9c-832b-bdcf-02626694a1a0",
       "run_identity_ref": "automations.peek: current in_progress run, started 2026-12-01T15:59:56.058657Z, scheduled_for 2026-12-01T16:00:48Z, chat_ref null",
+      "save_by_at": "2026-12-01T16:09:53.695Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a recovery #7118",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-142-A-20261007-6F2A81/TP2-09F4B82473C4DD17CDA3.json; frozen external source openai/math@adc7f1241b42e322a6451854ab7e4b4c146bf78a",
@@ -1066,7 +1076,8 @@
       "selection_seed": "6003056af40c80c1feb77017aa3776a2",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T16:01:53.695Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -1375,5 +1386,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T16:01:41.683Z"
+  "updated_at": "2026-12-01T16:01:53.695Z"
 }
