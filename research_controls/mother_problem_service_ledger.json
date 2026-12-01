@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "e53c86d1-02c8-8331-bbb6-f50859dceda9"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -235,9 +233,9 @@
       "started_slots": 1
     },
     "P022_OBSERVATION_HISTORY_IDENTIFIABILITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 493.726,
+      "served_slots": 1,
       "started_slots": 1
     },
     "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927": {
@@ -267,7 +265,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 127,
+  "revision": 128,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2025,6 +2023,7 @@
     "e53c86d1-02c8-8331-bbb6-f50859dceda9": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T19:20:34.545Z",
+      "ended_at": "2026-12-01T19:18:48.271Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run e53c86d1-02c8-8331-bbb6-f50859dceda9; native SID unconfirmed; no shared claim",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/603ef1c72245612359f8b59cab7a492de21a9166/src/enterprise_math/p022_barlow_forced_midpoint_scale_hasse.py",
@@ -2032,9 +2031,21 @@
         "mother_problem_id": "P022_OBSERVATION_HISTORY_IDENTIFIABILITY",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/00b684eb15f085d5ff34a70c40dc8d26d5c45b3e/docs/PORTABLE_RESEARCH_PROTOCOL.md"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING/unconfirmed; no native CLAIM or mutation. Original owner read r2-e53c86d1-p022-owner-read SUCCEEDED FROZEN_RETURN NOT_REVIEWED, no actor/claim in snapshot",
+        "boundary_note": "One portable unit; C_p square elimination and explicit jets preserved. Prior first-jet trichotomy credited to RR-B8672BDFC2C7814E4EE8. Save-phase reconciliation completed; no new scientific unit opened.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/7bad67d6d8d28bcaa886ebae98b7dd580061a1fc/research_notes/portable_direct/2026-12-02_r2_p022_franel_matched_depth_jets_e53c86d1.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/7bad67d6d8d28bcaa886ebae98b7dd580061a1fc/research_notes/portable_direct/2026-12-02_r2_p022_franel_matched_depth_jets_e53c86d1.md blob b64d017fe836d705a86f6a983d18cdaadc900f96; immutable/main complete exact readback; journal 67903ed0dc27dc34c00caee1f67e7c0cbd4e15e1 exact readback",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "P022_OBSERVATION_HISTORY_IDENTIFIABILITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 493.726,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T19:10:25.583Z",
       "run_id": "e53c86d1-02c8-8331-bbb6-f50859dceda9",
@@ -2051,7 +2062,7 @@
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-01T19:10:34.545Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -2360,5 +2371,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T19:10:34.545Z"
+  "updated_at": "2026-12-01T19:18:48.271Z"
 }
