@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "a9434666-f75c-8324-85d4-392d4741e394"
+    "6aca187128148191bc105970e7e1e7cf": "a9434666-f75c-8324-85d4-392d4741e394",
+    "6adb18415ee4819092680958855e79c9": "594db0a2-91b4-832b-9576-b9feed3b6d07"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -35,6 +36,12 @@
       "observed_wall_elapsed_seconds": 492.495,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD": {
       "inflight_slots": 0,
@@ -321,7 +328,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 154,
+  "revision": 155,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1118,6 +1125,40 @@
       "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
+    },
+    "594db0a2-91b4-832b-9576-b9feed3b6d07": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T21:03:13.414Z",
+      "run_id": "594db0a2-91b4-832b-9576-b9feed3b6d07",
+      "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-01T21:00:03Z started 2026-12-01T21:01:30.864790Z chat_ref null; recovery #7127 SUCCEEDED pending/runs/unopened_claims empty, old terminal release preserved",
+      "selection": {
+        "mode": "CANONICAL_TASK",
+        "publication_id": "TP2-836A025740E28C349B4D",
+        "selection": {
+          "canonical_claim_count_available": false,
+          "canonical_waiting_history_available": false,
+          "method": "SEEDED_PRIORITY_AND_WAITING_WITHIN_SELECTED_MOTHER",
+          "priority_weights": {
+            "P0": 0.4,
+            "P1": 0.3,
+            "P2": 0.2,
+            "P3": 0.1
+          },
+          "selected_task_weight": 1,
+          "waiting_days": 0
+        },
+        "task_id": "RS-RH-WEIL-L5-SCHUR-CERT"
+      },
+      "selection_seed": "8de8e660b93a254ca6680e80f15d57fe",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "TASK_RESEARCH"
     },
     "5996629e-1e64-8323-bcb2-71d7a1f61ec6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2847,5 +2888,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T21:01:46.830Z"
+  "updated_at": "2026-12-01T21:03:13.414Z"
 }
