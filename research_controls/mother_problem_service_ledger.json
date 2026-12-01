@@ -1,16 +1,15 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "af070287-d26c-8330-a0e4-96429d36cb59",
-    "6adb18415ee4819092680958855e79c9": "e56cb7c7-4d84-8329-8346-186199219433"
+    "6aca187128148191bc105970e7e1e7cf": "af070287-d26c-8330-a0e4-96429d36cb59"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
   "groups": {
     "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 377.588,
+      "served_slots": 1,
       "started_slots": 1
     },
     "EM-PI-POWER-SPECTRAL-SELECTOR": {
@@ -130,7 +129,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 58,
+  "revision": 59,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -918,6 +917,7 @@
     "e56cb7c7-4d84-8329-8346-186199219433": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T15:08:29.751Z",
+      "ended_at": "2026-12-01T15:04:47.339Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a recovery receipt #7116; task source #7117 pending read-only",
         "frontier_ref": "5c78f2b1eaf71f4bc362d5dce0b375942bf8286d:research_notes/WALLIS_SINE_POSTERIOR_CERTIFICATES_20260909.md#6-normalization-boundary-and-next-unresolved-unit",
@@ -925,9 +925,19 @@
         "mother_problem_id": "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/issues/1159 open free-research call; independent symbolic BRC typed observation/normalization subunit only, no protected Task mutation; docs/PORTABLE_RESEARCH_PROTOCOL.md"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "9f0185074f311a732ab2eac4f4ab396446b497ae:research_notes/portable_direct/W59A_ONHOUR_BRC_DIRICHLET_GAUGE_20261201_e56cb7c7.md",
+        "outcome": "PARTIAL: AUTHOR_PROVED symbolic weighted Dirichlet diagonal-similarity fibre, directional observation and absolute loop discriminator; native triadic event/Port bridge remains open; no independent review",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable complete bytes readback blob 86beed4e43d4f0a4d18e5c0fab281fc4e632a5c0 SHA256 6f476d21b880bfbe1922b92e498934127cd459fcaf8229ba8d0ad38ac8b4c8e0; Activity RA-629C868A22A736334628BEFA event onhour-e56cb7c7-w59a-dirichlet-fibre main readback ed6b660b0714537ce078d5ee06bfe31f0606606b, sidecar 01486bf3d5dc1d1f697e791b3b6f8205693a099dd4ba60adde2a5fcc37845b7b; read timeout reconciled by actual Activity readback; no protected claim/run acquired; #7116 own recovery and #7117 successful read-only continuation",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 377.588,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T14:57:14.327Z",
       "run_id": "e56cb7c7-4d84-8329-8346-186199219433",
@@ -955,7 +965,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T14:58:29.751Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -1118,5 +1128,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T15:04:34.534Z"
+  "updated_at": "2026-12-01T15:04:47.339Z"
 }
