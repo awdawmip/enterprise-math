@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "7247c878-297c-8322-abc6-278c619e0316"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -9,6 +11,12 @@
       "observed_wall_elapsed_seconds": 492.495,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "MP-OAI023-CUBIC-GAUSS": {
       "inflight_slots": 0,
@@ -97,7 +105,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 45,
+  "revision": 46,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -404,6 +412,29 @@
       "started_at": "2026-12-01T12:54:54.916Z",
       "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
+      "worker_role": "RESEARCHER"
+    },
+    "7247c878-297c-8322-abc6-278c619e0316": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T14:13:10.080Z",
+      "run_id": "7247c878-297c-8322-abc6-278c619e0316",
+      "run_identity_ref": "automations.peek current in_progress 7247c878-297c-8322-abc6-278c619e0316 scheduled_for 2026-12-01T14:10:00Z; chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 7247c878-297c-8322-abc6-278c619e0316; no native SID or independent reviewer asserted",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/50b8420e03b8c281fe1238dde3182c6bee6ee0e2/research_notes/driver/2026-12-01_t6_p13_q24_complete_two_stage_crosscheck.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全 (independent informed derivation only)"
+      },
+      "selection_seed": "2df3d2ef5f5f0614fad457ff98c3b8a7",
+      "service_score_before": 0,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
     "8f4ef8ef-46c4-8331-9a65-01be7f9502d9": {
@@ -859,5 +890,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T14:08:33.552Z"
+  "updated_at": "2026-12-01T14:13:10.080Z"
 }
