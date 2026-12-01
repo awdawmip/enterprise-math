@@ -64,7 +64,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
       "inflight_slots": 0,
@@ -87,7 +87,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 37,
+  "revision": 38,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -692,6 +692,15 @@
     },
     "f1fa6074-8244-8327-8825-c14efe56865b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T14:06:16.576Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 (verified registration and own session metadata; independent portable author, not canonical task execution)",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-BRC-SHOR-PROJECTED-ALLOCATION-CERTIFICATE-20261002/TP2-61935F6466C4DE64B801.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md (independent non-overwriting research); original owner read r6-f1fa6074-owner SUCCEEDED, no LEASED; own session recovery r6-f1fa6074-recovery runs=[]; BRC-only constraint applies",
+        "unit": "Independent symbolic extension-certificate proof for the two pinned allocation and effect branches; no native numerical arithmetic, CLAIM or formal task state mutation"
+      },
       "inventory_snapshot_id": "INV-2029a098b5d1ddb2787b8e3eb4bd243a",
       "mother_problem_id": "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002",
       "nominal_seconds": 600,
@@ -699,6 +708,7 @@
       "reserved_at": "2026-12-01T13:55:48.318Z",
       "run_id": "f1fa6074-8244-8327-8825-c14efe56865b",
       "run_identity_ref": "automation peek: in_progress scheduled 2026-12-01T13:50:00Z started 2026-12-01T13:50:40.496359Z; chat_ref null",
+      "save_by_at": "2026-12-01T14:04:16.576Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-61935F6466C4DE64B801",
@@ -720,11 +730,12 @@
       "selection_seed": "07ee3bb1e762eac1fad932c469d4a484",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T13:56:16.576Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T13:55:48.318Z"
+  "updated_at": "2026-12-01T13:56:16.576Z"
 }
