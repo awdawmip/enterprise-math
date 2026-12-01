@@ -156,7 +156,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916": {
       "inflight_slots": 0,
@@ -239,7 +239,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 109,
+  "revision": 110,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -393,6 +393,14 @@
     },
     "197b7492-5790-8326-b862-3b93e0dab74c": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T18:19:55.108Z",
+      "execution": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 197b7492-5790-8326-b862-3b93e0dab74c; no native SID asserted",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/1059c2d890791769bea972aa537132b80a9a976b/research_tasks/RR133_COVERAGE_PROSPECTIVE_GEN2.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/1059c2d890791769bea972aa537132b80a9a976b/docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
       "nominal_seconds": 600,
@@ -400,6 +408,7 @@
       "reserved_at": "2026-12-01T18:09:40.221Z",
       "run_id": "197b7492-5790-8326-b862-3b93e0dab74c",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-01T18:10:00Z started_at 2026-12-01T18:08:04.386833Z chat_ref=null",
+      "save_by_at": "2026-12-01T18:17:55.108Z",
       "selection": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 197b7492-5790-8326-b862-3b93e0dab74c; no native SID asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/1059c2d890791769bea972aa537132b80a9a976b/research_tasks/RR133_COVERAGE_PROSPECTIVE_GEN2.md",
@@ -410,7 +419,8 @@
       "selection_seed": "ea58e068fae27d47fdeebc2467016841",
       "service_score_before": 0,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-01T18:09:55.108Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -2053,5 +2063,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T18:09:40.221Z"
+  "updated_at": "2026-12-01T18:09:55.108Z"
 }
