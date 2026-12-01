@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "b45bf4ec-3050-8320-b293-f9fad1930911"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -19,9 +17,9 @@
       "started_slots": 1
     },
     "MP-R3-X6-FIXED-MAP-BITS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 397.397,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
@@ -33,7 +31,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 11,
+  "revision": 12,
   "runs": {
     "5996629e-1e64-8323-bcb2-71d7a1f61ec6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -94,6 +92,7 @@
     "b45bf4ec-3050-8320-b293-f9fad1930911": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:19:37.615Z",
+      "ended_at": "2026-12-01T12:16:15.012Z",
       "execution": {
         "author_ref": "ChatGPT informed independent research; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run b45bf4ec-3050-8320-b293-f9fad1930911; no native SID asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/e3956347a66f818f33f05fa9ca9d8c56ed9f2b4b/research_notes/portable_direct/R937_COVERAGE_GUIDED_SUPPORT_DISCOVERY_CLOSES_T11_SIX_DIRTY_DOMAIN.md",
@@ -101,9 +100,20 @@
         "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING/unconfirmed, no native task/claim or unresolved mutation",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/80227bd4b9f25cc6be5e1adfe329baf583c85024/research_notes/portable_direct/2026-12-01_r2_on_r3_t16_direct_cover_b45bf4ec.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/80227bd4b9f25cc6be5e1adfe329baf583c85024/research_notes/portable_direct/2026-12-01_r2_on_r3_t16_direct_cover_b45bf4ec.md blob 92449ab0016e57cca700af8502774ac117e4737a; full immutable and main readback equal; journal b15f7f65e2f0869db02a10b4c35b99756249a5bc",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 397.397,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T12:09:23.586Z",
       "run_id": "b45bf4ec-3050-8320-b293-f9fad1930911",
@@ -120,7 +130,7 @@
       "service_score_before": 0,
       "source_role": null,
       "started_at": "2026-12-01T12:09:37.615Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -238,5 +248,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T12:12:20.518Z"
+  "updated_at": "2026-12-01T12:16:15.012Z"
 }
