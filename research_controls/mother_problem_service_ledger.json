@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1ac514408191a3ac482c59f5b7c5": "2d7d770b-fb9c-8322-8bf4-9b6bb7ce013c"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -196,6 +198,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 405.072,
@@ -241,7 +249,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 116,
+  "revision": 117,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -584,6 +592,40 @@
       "started_at": "2026-12-01T17:28:59.888Z",
       "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
+      "worker_role": "RESEARCHER"
+    },
+    "2d7d770b-fb9c-8322-8bf4-9b6bb7ce013c": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T18:50:39.879Z",
+      "run_id": "2d7d770b-fb9c-8322-8bf4-9b6bb7ce013c",
+      "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-01T18:50:00Z started 18:47:43.139625Z chat_ref null",
+      "selection": {
+        "mode": "CANONICAL_TASK",
+        "publication_id": "TP2-7A1C9E54B2306D8F41AA",
+        "selection": {
+          "canonical_claim_count_available": false,
+          "canonical_waiting_history_available": false,
+          "method": "SEEDED_PRIORITY_AND_WAITING_WITHIN_SELECTED_MOTHER",
+          "priority_weights": {
+            "P0": 0.4,
+            "P1": 0.3,
+            "P2": 0.2,
+            "P3": 0.1
+          },
+          "selected_task_weight": 1,
+          "waiting_days": 0
+        },
+        "task_id": "RS-PERFECT-PRIME-AP-CHRISTOFFEL-J-TRANSVERSALITY-DEFORMATION"
+      },
+      "selection_seed": "8518fbab8f9b3231d618920edde1768600f7df28ddf81f5d88c8342cda0b19c0",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
     "342f04c5-6044-832e-8f1a-60c2a65a0412": {
@@ -2144,5 +2186,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T18:35:19.978Z"
+  "updated_at": "2026-12-01T18:50:39.879Z"
 }
