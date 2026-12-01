@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "59e8a726-956c-8327-85bc-73269a4adc53"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -37,9 +35,9 @@
       "started_slots": 1
     },
     "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 480.483,
+      "served_slots": 1,
       "started_slots": 1
     },
     "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT": {
@@ -315,7 +313,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 151,
+  "revision": 152,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1172,6 +1170,7 @@
     "59e8a726-956c-8327-85bc-73269a4adc53": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T20:46:24.869Z",
+      "ended_at": "2026-12-01T20:44:25.352Z",
       "execution": {
         "author_ref": "ChatGPT portable; actual worker 6aca1a0cb1208191aec55f332c71ea1c; native researcher ID unconfirmed",
         "frontier_ref": "1d46c909e5a5304babd04f0f6bcb5a74345b4cc7:research_task_records/RS-ENTERPRISE-BRC-HALF-COUPLING-INERT-MINUS-FINITE-CLAUSEN-SWISHER-BRIDGE/TP2-4F101DF8AD14340C933C.json",
@@ -1179,9 +1178,20 @@
         "mother_problem_id": "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION",
         "source_permission_ref": "1d46c909e5a5304babd04f0f6bcb5a74345b4cc7:docs/PORTABLE_RESEARCH_PROTOCOL.md (independent portable derivation under current user direction; no native claim)"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "9617894d8215f25bcf5c2b7a321648416f4f1d3b:research_notes/portable_direct/CLAUSEN_SWISHER_EULER_SHORT_BOUNDARY_20261202_59e8a726.md",
+        "next_action": "On next allocation compare equivalent singular-step and unit-slope certificates; prove the scalar lift modulo p^2 or the older singular boundary; preserve all frozen reviewed and unreviewed results.",
+        "outcome": "PARTIAL_AUTHOR_PROVED_EULER_FINITE_BOUNDARY_UNIT_SLOPE_LIFT_AND_FROZEN_PREDECESSOR_COMPATIBILITY_NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "9617894d8215f25bcf5c2b7a321648416f4f1d3b:research_notes/portable_direct/CLAUSEN_SWISHER_EULER_SHORT_BOUNDARY_20261202_59e8a726.md blob fcce02022ffba7a2c51f3a9c4a5c188551d52a51 exact byte readback; embedded exact code rerun matched; Activity association pending; portable/no protected native execution",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 480.483,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T20:36:09.034Z",
       "run_id": "59e8a726-956c-8327-85bc-73269a4adc53",
@@ -1198,7 +1208,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T20:36:24.869Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "TASK_RESEARCH"
     },
@@ -2795,5 +2805,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T20:36:24.869Z"
+  "updated_at": "2026-12-01T20:44:25.352Z"
 }
