@@ -23,7 +23,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "MP-R3-X6-FIXED-MAP-BITS": {
       "inflight_slots": 0,
@@ -52,7 +52,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 18,
+  "revision": 19,
   "runs": {
     "1163db4c-e830-8323-aa79-be2570ab79bd": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -146,6 +146,15 @@
     },
     "6639f9c1-3664-8330-aabb-d411d7be2b13": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-01T13:04:54.916Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 (verified own registration metadata; independent portable author, no native execution claim)",
+        "frontier_ref": "3c2f9c65f81125b421cbf4a2980b2ff129cc2f0b:research_notes/portable_direct/R284NH_INWARD_POLES_AND_QUARTIC_WITNESS_20261201.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting derivation; owner r6-6639f9c1-owner SUCCEEDED LEASED empty; own recovery exact runs=[]",
+        "unit": "Independent analytic continuation of frozen R284NH joint residual: refine the denominator/pole and integer-root obstruction using the verified parent proof; no formal task or author overwrite"
+      },
       "inventory_snapshot_id": "INV-e31c2bdd5b22b6f37bdcd34f7211a145",
       "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
       "nominal_seconds": 600,
@@ -153,6 +162,7 @@
       "reserved_at": "2026-12-01T12:54:43.980Z",
       "run_id": "6639f9c1-3664-8330-aabb-d411d7be2b13",
       "run_identity_ref": "automation peek 2026-12-01T12:50:00Z in_progress; verified own worker/run",
+      "save_by_at": "2026-12-01T13:02:54.916Z",
       "selection": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 (verified own registration metadata; independent portable author, no native execution claim)",
         "frontier_ref": "3c2f9c65f81125b421cbf4a2980b2ff129cc2f0b:research_notes/portable_direct/R284NH_INWARD_POLES_AND_QUARTIC_WITNESS_20261201.md",
@@ -163,7 +173,8 @@
       "selection_seed": "cebf624184c04589957d1a815516473a",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-01T12:54:54.916Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -372,5 +383,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T12:54:43.980Z"
+  "updated_at": "2026-12-01T12:54:54.916Z"
 }
