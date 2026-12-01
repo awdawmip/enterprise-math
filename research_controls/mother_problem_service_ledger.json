@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1ac514408191a3ac482c59f5b7c5": "1ea3aefa-64d0-8329-8247-e0dfa295ec0d"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -130,6 +132,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "OBJ-RH-METHOD-HARVEST-20261121": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 507.274,
@@ -145,7 +153,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 69,
+  "revision": 70,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -249,6 +257,40 @@
       "started_at": "2026-12-01T12:25:16.507Z",
       "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "RESEARCHER"
+    },
+    "1ea3aefa-64d0-8329-8247-e0dfa295ec0d": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-a4e9cc01fa3faa94fec7915627a9a064",
+      "mother_problem_id": "OBJ-RH-METHOD-HARVEST-20261121",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T15:58:22.519Z",
+      "run_id": "1ea3aefa-64d0-8329-8247-e0dfa295ec0d",
+      "run_identity_ref": "automations.peek 2026-12-01T15:50Z scheduled, in_progress 15:54:16.831215Z, chat_ref null",
+      "selection": {
+        "mode": "CANONICAL_TASK",
+        "publication_id": "TP2-677F61D1BCF81D4E4FE3",
+        "selection": {
+          "canonical_claim_count_available": false,
+          "canonical_waiting_history_available": false,
+          "method": "SEEDED_PRIORITY_AND_WAITING_WITHIN_SELECTED_MOTHER",
+          "priority_weights": {
+            "P0": 0.4,
+            "P1": 0.3,
+            "P2": 0.2,
+            "P3": 0.1
+          },
+          "selected_task_weight": 1,
+          "waiting_days": 0
+        },
+        "task_id": "RS-RH-METHOD-TRANSFER-20261121"
+      },
+      "selection_seed": "8599c0efe34bb086d4d1b70015e9ab59a467301680ab493ecf8b3bb0b03106df",
+      "service_score_before": 0,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
     "21a6ddee-f964-8328-a5d9-118e91abb87d": {
@@ -1292,5 +1334,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T15:39:13.998Z"
+  "updated_at": "2026-12-01T15:58:22.519Z"
 }
