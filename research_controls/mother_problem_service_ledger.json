@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "961e17ac-0fac-8329-966e-327dfe1285ed",
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "197b7492-5790-8326-b862-3b93e0dab74c",
     "6adb18415ee4819092680958855e79c9": "6d93143b-1a00-832a-b1d0-be4644cf330a"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -151,6 +152,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 191.555,
@@ -232,7 +239,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 108,
+  "revision": 109,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -382,6 +389,29 @@
       "started_at": "2026-12-01T12:25:16.507Z",
       "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "RESEARCHER"
+    },
+    "197b7492-5790-8326-b862-3b93e0dab74c": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-01T18:09:40.221Z",
+      "run_id": "197b7492-5790-8326-b862-3b93e0dab74c",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-01T18:10:00Z started_at 2026-12-01T18:08:04.386833Z chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 197b7492-5790-8326-b862-3b93e0dab74c; no native SID asserted",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/1059c2d890791769bea972aa537132b80a9a976b/research_tasks/RR133_COVERAGE_PROSPECTIVE_GEN2.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/1059c2d890791769bea972aa537132b80a9a976b/docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
+      "selection_seed": "ea58e068fae27d47fdeebc2467016841",
+      "service_score_before": 0,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
     "1ea3aefa-64d0-8329-8247-e0dfa295ec0d": {
@@ -2023,5 +2053,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T18:08:03.105Z"
+  "updated_at": "2026-12-01T18:09:40.221Z"
 }
