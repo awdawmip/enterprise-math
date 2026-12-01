@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "b45bf4ec-3050-8320-b293-f9fad1930911",
-    "6adb18415ee4819092680958855e79c9": "c1d4872d-b0a0-8332-a8ae-c17163506397"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "b45bf4ec-3050-8320-b293-f9fad1930911"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -14,9 +13,9 @@
       "started_slots": 1
     },
     "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 537.242,
+      "served_slots": 1,
       "started_slots": 1
     },
     "MP-R3-X6-FIXED-MAP-BITS": {
@@ -34,7 +33,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 10,
+  "revision": 11,
   "runs": {
     "5996629e-1e64-8323-bcb2-71d7a1f61ec6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -128,6 +127,7 @@
     "c1d4872d-b0a0-8332-a8ae-c17163506397": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:13:23.276Z",
+      "ended_at": "2026-12-01T12:12:20.518Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / RA-629C868A22A736334628BEFA; recovery #7110 active own session MCP-de3e5bafb24f43f4a5e6285e7601676a, no pending mutations, own runs or unopened claims",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-090-B-20261007-6F2A81/TP2-B34AF27EC1417A21FCCD.json; five OAI090 publication frontiers A-E at same Source",
@@ -136,9 +136,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent external-model derivation, no protected Task execution or review; fixed map inventory INV-3184faea89d7947d4f2a0f813b7c0007 NEEDS_DISPATCH as of 11:20; fresh exact task read #7111 queued, no assertion of live owner state",
         "unit": "Independent external triangular-lattice reference theta truncation with exact rational uniform tail bound and preserved integer shell multiplicities; not the A certificate run, B auxiliary function completion, C general-potential transfer, D three-body factorization or E dynamics task."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "c5f57fcc93416b58e96ddfd845b1d72488835795:research_notes/portable_direct/OAI090_ONHOUR_HEX_SHELL_THETA_TAIL_20261201.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "c5f57fcc93416b58e96ddfd845b1d72488835795:research_notes/portable_direct/OAI090_ONHOUR_HEX_SHELL_THETA_TAIL_20261201.md blob 85d95197ce727f4b34bc1adfb95faf806fcf098a, exact content readback verified; independent portable unit complete, formal task and mother open; Activity association pending; own recovery #7110 no live run, original task read #7111 is read only",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 537.242,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-01T12:01:34.368Z",
       "run_id": "c1d4872d-b0a0-8332-a8ae-c17163506397",
@@ -166,7 +176,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-01T12:03:23.276Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -228,5 +238,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-01T12:10:02.033Z"
+  "updated_at": "2026-12-01T12:12:20.518Z"
 }
