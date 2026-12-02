@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1ac514408191a3ac482c59f5b7c5": "875c45a8-0df4-832d-9de7-17dcaa99eb97"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -53,7 +55,7 @@
       "started_slots": 2
     },
     "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 738.314,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 471,
+  "revision": 472,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3892,6 +3894,29 @@
       "state": "YIELDED",
       "worker_id": "6accca87abc0819189aac26849424a40",
       "worker_role": "PUBLIC_MATH_INTAKE"
+    },
+    "875c45a8-0df4-832d-9de7-17dcaa99eb97": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T13:48:37.817Z",
+      "run_id": "875c45a8-0df4-832d-9de7-17dcaa99eb97",
+      "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-02T13:50:00Z started 2026-12-02T13:46:24.182825Z; chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322; own verified recovery r6-875c45a8-recovery",
+        "frontier_ref": "ab9277b781b8dc20af37ea2775b2f083e3a7242f:research_notes/portable_direct/NS_A3_SHARP_SHIFT_AND_SHELL_CAUSAL_BOUND_20261202_c75de63b.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting work on durable scientific note, not formal Task"
+      },
+      "selection_seed": "310b15d3872f0d745c4839da9ba56d2a",
+      "service_score_before": 2,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
+      "worker_role": "RESEARCHER"
     },
     "8967bcdc-1538-8324-8fa3-46672f678cf8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7925,5 +7950,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T13:35:32.388Z"
+  "updated_at": "2026-12-02T13:48:37.817Z"
 }
