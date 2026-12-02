@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "b688278f-7d7c-8327-8315-452dc8506deb"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "b688278f-7d7c-8327-8315-452dc8506deb",
+    "6aca19ad73b48191855f3936035e18f4": "ac655333-9cb8-832a-9850-f2a28c0cdbf5"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -343,7 +344,7 @@
       "started_slots": 2
     },
     "OBJ-RH-COMPOSITE-ROAD-20260905": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 459.069,
       "served_slots": 1,
       "started_slots": 1
@@ -453,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 299,
+  "revision": 300,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3461,6 +3462,32 @@
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
+    "ac655333-9cb8-832a-9850-f2a28c0cdbf5": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-20260905",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T05:16:52.866Z",
+      "run_id": "ac655333-9cb8-832a-9850-f2a28c0cdbf5",
+      "run_identity_ref": "automations.peek in_progress; scheduled_for=2026-12-02T05:20:00Z; started_at=2026-12-02T05:15:28.028236Z; chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT independent informed TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "ab6dd4fad3e05618cf3275e02f43900f08016234:research_notes/portable_direct/RH_COMPOSITE_ROAD_LOG_SCALE_LIMIT_20261202_202abd55.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-20260905",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
+      },
+      "selection_seed": "f72e94a81cdd46b9b2451",
+      "service_score_before": 1,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
+    },
     "adb3107a-aea8-8321-8a95-69de3ab46f89": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T00:19:13.451Z",
@@ -5299,5 +5326,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:13:38.942Z"
+  "updated_at": "2026-12-02T05:16:52.866Z"
 }
