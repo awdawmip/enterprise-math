@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "e3fac649-8824-8331-aa6e-13d6054688de",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "e96375c9-6a44-832e-a01a-da3ba8f10756",
     "6accd3a16ca88191a9d5cfd8e9334c62": "b6e012fe-8438-8328-a10f-c2c22137c0bc",
     "6adb18415ee4819092680958855e79c9": "10999c0e-2ab4-832c-86c9-5fc122e64e94"
@@ -442,9 +441,9 @@
       "started_slots": 1
     },
     "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 244.173,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 466.122,
+      "served_slots": 2,
       "started_slots": 2
     },
     "RSA_COLLISION_COLLAPSE_PRACTICE_20260827": {
@@ -456,7 +455,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 235,
+  "revision": 236,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3787,6 +3786,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T02:09:47.641Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e3fac649-own-recovery, runs=[], uploads=[], no pending mutation",
         "frontier_ref": "0081ff2aebf04b29d7e29bc7ff57729ce8de5a3e:research_notes/portable_direct/PFSS_INVARIANCE_ORBIT_OBSTRUCTION_AND_EXACT_SUPPORT_RANK_20261202_a2763beb.md",
@@ -3794,9 +3794,19 @@
         "mother_problem_id": "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting use of prior durable portable research, no formal task authority"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "3315496ce07c5a4f9815559fb58984777d1e9226:research_notes/portable_direct/2026-12-02_r1_pfss_overlap_projectivity_e3fac649.md",
+        "outcome": "AUTHOR_PROOF_OVERLAP_COMPATIBILITY_AND_SHARP_COUPLING; PRIOR_RANK_REPLAY; 218536 EXACT_PAIR_CHECKS; NEGATIVE_BOUNDARY_LOCAL; MOTHER_OPEN; NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable byte readback blob 1758bcda03f992b81bc43ecb3f6e72a22100aba5 SHA256 2ebd089adcf47d954d0d431e3649e9d084cd4702600d3e546355ae58b9edbc22; saved JS rerun 218536 pairs errors=0. Activity dfc96a74f7d8e895d3ec3c7a54d770b43b969000 blob 41804a568267d52af07ded22731fb01c1baff17f event r1-pfss-overlap-e3fac649 and journal ef5a4a968d85f878a5aa4dd96976792132fc96da blob 150aa84962df00eb0916283101059f4239074f34 verified complete readback. Strict Activity observation audit remains VERIFY_EM_PUBLICATION. Own recovery r1-e3fac649-own-recovery runs=[] uploads=[] no pending mutation. Owner read r1-e3fac649-owner SUCCEEDED INV-fe6e4ff90c15f3da7f6836c37a9532be as_of 2026-12-02T02:05:39.994993Z, total=552 LEASED filter tasks=[], no native protected execution or formal mutation. Deferred X6 foundation retained.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 221.949,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T02:05:56.470Z",
       "run_id": "e3fac649-8824-8331-aa6e-13d6054688de",
@@ -3813,7 +3823,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T02:06:05.692Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -4285,5 +4295,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:09:37.606Z"
+  "updated_at": "2026-12-02T02:09:47.641Z"
 }
