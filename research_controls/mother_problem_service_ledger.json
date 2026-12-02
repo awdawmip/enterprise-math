@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "0868d456-1c5c-832b-9541-1cd359589f42"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -187,9 +185,9 @@
       "started_slots": 2
     },
     "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 344.173,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 633.327,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 434,
+  "revision": 435,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -749,6 +747,7 @@
     "0868d456-1c5c-832b-9541-1cd359589f42": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T12:02:39.382Z",
+      "ended_at": "2026-12-02T11:57:28.536Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322; own recovery r6-0868d456-recovery",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/eac090c760ece344b7319be6cca097b997a3be4b/research_notes/portable_direct/2026-12-02_r2_trisector_residue_fibre_gap_7a61bb1a.md",
@@ -757,9 +756,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting work, no formal CLAIM",
         "unit": "Independent symbolic residue-fibre proof and verification under frozen trisector definitions; no native calculation or canonical claim"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "f3b3cd6799d759b1ab988c262cbe17586bbe130f:research_notes/portable_direct/2026-12-02_r6_trisector_sparse_sensor_exact_cost_0868d456.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / EXACT_ABSTRACT_GRAPH_AUTHOR_CHECK / NOT_REVIEWED; one- and two-hit sharp query costs; native stepping realization unresolved",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable GitHub readback verified blob b4aaf6c83d7130070746ccc1610cd7680b2a44cd SHA256 178e626967ddf05bbb49a699d667141fe00e007462198be2f4234c7b6592c9bb; Activity 920a096a5baf0ca92ba4af8530752aa0c5fab075 full readback VERIFY_EM_PUBLICATION (observation sidecar pending); GK fde0e395e35450f800c4f3c09d76cdebd93aa50f full readback; own recovery no runs/uploads/pending mutation, LEASED snapshot empty, no canonical CLAIM",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 289.154,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T11:52:26.122Z",
       "run_id": "0868d456-1c5c-832b-9541-1cd359589f42",
@@ -776,7 +785,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T11:52:39.382Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -7372,5 +7381,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T11:52:39.382Z"
+  "updated_at": "2026-12-02T11:57:28.536Z"
 }
