@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "3f38023f-5084-8333-9bb5-028227298f74"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -233,7 +235,7 @@
       "started_slots": 1
     },
     "OBJ-EARLY-BOTTLENECK-REVISIT-20260930": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 175.951,
       "served_slots": 1,
       "started_slots": 1
@@ -451,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 279,
+  "revision": 280,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1251,6 +1253,32 @@
       "started_at": "2026-12-01T22:03:45.191Z",
       "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
+    "3f38023f-5084-8333-9bb5-028227298f74": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T04:17:17.400Z",
+      "run_id": "3f38023f-5084-8333-9bb5-028227298f74",
+      "run_identity_ref": "automations.peek verified in_progress 3f38023f-5084-8333-9bb5-028227298f74 scheduled 2026-12-02T04:20:00Z started 04:15:43.436404Z chat_ref null; previous own portable slot YIELDED and original owner read SUCCEEDED; current read pending, no protected native task mutation",
+      "selection": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native SID unconfirmed",
+        "frontier_ref": "cf23bd466389017c860a283132e0f87764a699e1:research_notes/portable_direct/R004_MARKED_QUOTIENT_TWO_STEP_NO_GO_20261202_afbb5a48.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; MOTHER_PROBLEM_EQUAL_SHARE.md blob 84c549947d2f3d832a92509481be8d28c32481ed; independently recheck a durable informed portable frontier without formal task mutation, preserve all source and scope restrictions"
+      },
+      "selection_seed": "b700a7fbbfee236c0b3e055c7683da7d",
+      "service_score_before": 1,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "RESEARCHER"
     },
     "4044253b-5048-8330-b3c0-bfc9a09f8629": {
@@ -4971,5 +4999,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T04:13:05.268Z"
+  "updated_at": "2026-12-02T04:17:17.400Z"
 }
