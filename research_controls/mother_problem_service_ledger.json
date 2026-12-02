@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "7a6d2585-3fe0-832d-a1c8-50e3cb1dd96c",
     "6accd3a16ca88191a9d5cfd8e9334c62": "3f7551c2-01c8-8324-93aa-479854f92fd7",
     "6adb18415ee4819092680958855e79c9": "6fbb4b2d-4410-8323-b2bb-098f60d749c1"
   },
@@ -110,7 +111,7 @@
       "started_slots": 2
     },
     "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 610.634,
       "served_slots": 2,
       "started_slots": 2
@@ -460,7 +461,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 520,
+  "revision": 521,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3999,6 +4000,29 @@
       "started_at": "2026-12-01T22:14:51.796Z",
       "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
+    },
+    "7a6d2585-3fe0-832d-a1c8-50e3cb1dd96c": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T16:01:57.656Z",
+      "run_id": "7a6d2585-3fe0-832d-a1c8-50e3cb1dd96c",
+      "run_identity_ref": "automations.peek in_progress 2026-12-02T16:00:00Z started 2026-12-02T16:00:00.086272Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; r1-7a6d2585-recovery-read",
+        "frontier_ref": "20d0debf674ff5a24171ad15912a1dff36bb5fc9:research_notes/portable_direct/2026-12-02_r6_p021_constrained_transport_cycle_lattice_53978b38.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md independent study of permitted frozen source; no formal claim or review"
+      },
+      "selection_seed": "b1856fad833afa46e2477f2982303db8",
+      "service_score_before": 2,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
     "7b47094a-ff24-8330-a625-8e50f75b9a61": {
@@ -8672,5 +8696,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T16:01:22.654Z"
+  "updated_at": "2026-12-02T16:01:57.656Z"
 }
