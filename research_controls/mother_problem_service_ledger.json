@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "b688278f-7d7c-8327-8315-452dc8506deb",
     "6aca19ad73b48191855f3936035e18f4": "ac655333-9cb8-832a-9850-f2a28c0cdbf5"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -224,9 +223,9 @@
       "started_slots": 2
     },
     "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 260.571,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 544.289,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026": {
@@ -454,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 301,
+  "revision": 302,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3799,6 +3798,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T05:18:22.660Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; native research identity unconfirmed; no formal CLAIM",
         "frontier_ref": "9d121d2ea51c466062dd45b0017864e6bf041a9e:research_notes/portable_direct/cfd_block_discharge_20261202_fb7c7e73/REPORT.md",
@@ -3806,9 +3806,19 @@
         "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; current user independent continuation; existing durable portable scientific note (read exact selected source before research)"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "0563a34bd00e55dfb5e002591bdec522bec8016e:research_notes/portable_direct/2026-12-02_r2_cfd_fullfield_rms_residual_b688278f.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED / EXACT_FINITE_CHECKS / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "immutable full readback blob 148a536b6827cf517125b2655d8a95a3cd91c190; saved BigInt checker reexecuted with identical results; global journal 84dead4b1e67100c0eb35e72e80aace6e15df17c verified; native Activity pending; no protected native run",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 283.718,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T05:13:28.843Z",
       "run_id": "b688278f-7d7c-8327-8315-452dc8506deb",
@@ -3825,7 +3835,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T05:13:38.942Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -5337,5 +5347,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:17:04.745Z"
+  "updated_at": "2026-12-02T05:18:22.660Z"
 }
