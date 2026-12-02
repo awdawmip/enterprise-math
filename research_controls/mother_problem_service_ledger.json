@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "727ab1e5-cc74-8326-8181-fe08e7f26e4c",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "ab7e7966-5180-8331-a2e0-bae32edf8620",
     "6adb18415ee4819092680958855e79c9": "932b50b8-2ac0-8333-964e-fbe5467a96be"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -123,9 +122,9 @@
       "started_slots": 3
     },
     "MP-OAI023-CUBIC-GAUSS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 706.453,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 959.577,
+      "served_slots": 3,
       "started_slots": 3
     },
     "MP-OAI028-GAUSSIAN-PRIME-WALKS": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 585,
+  "revision": 586,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6358,6 +6357,7 @@
     "ab7e7966-5180-8331-a2e0-bae32edf8620": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T19:12:45.175Z",
+      "ended_at": "2026-12-02T19:06:58.299Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c / RA-F4BCAF5C06964965C91555CF",
         "frontier_ref": "b096bfa1489623c32c4e55d27b072eb1aac0c6f4:research_notes/portable_direct/2026-12-02_r6_oai023_smooth_calibration_dispersion_c396895b.md",
@@ -6365,9 +6365,20 @@
         "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; MOTHER_PROBLEM_EQUAL_SHARE.md; independent bounded derivation or recheck of existing non-withheld scientific note, no formal claim, no reserved task"
       },
+      "finish_evidence": {
+        "boundary_note": "No formal native mutation or claim; prior queue read SUCCEEDED; latest dvr-queue-ab7e7966 read pending, not a write. No new science opened.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/43448e3bc54d6ed0308a93a964965cd91e750725/research_notes/driver/2026-12-03_oai023_factorized_residual_energy_ab7e7966.md",
+        "outcome": "AUTHOR_PROVED factorized residual energy and radial conditional projection; hybrid analytic bound conditional on frozen estimates; exact 80 checks; dense arbitrary orientation loss unresolved; not reviewed",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/43448e3bc54d6ed0308a93a964965cd91e750725/research_notes/driver/2026-12-03_oai023_factorized_residual_energy_ab7e7966.md blob e53675a546c9db51ea99b5f75aa941a464a8b5d6 SHA256 de42944fe10478e13497d156f635e3a5ebdb74ac62ec784b98dea64537d8abb4; verified exact bytes; saved JS replay 27990 tuples, 80 checks, 0 failures; own Activity dvr-oai023-factorized-energy-ab7e7966 readback at 960d97bc933064ee806b9e13ca6afdc3857e887b (VERIFY_EM_PUBLICATION sidecar pending)",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-13847f665e1b26e8c2ad79d82b73a9c6",
       "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 253.124,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T19:02:31.494Z",
       "run_id": "ab7e7966-5180-8331-a2e0-bae32edf8620",
@@ -6384,7 +6395,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T19:02:45.175Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -9651,5 +9662,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T19:03:31.847Z"
+  "updated_at": "2026-12-02T19:06:58.299Z"
 }
