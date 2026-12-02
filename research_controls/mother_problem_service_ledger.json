@@ -406,7 +406,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 311.8,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927": {
       "inflight_slots": 0,
@@ -453,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 259,
+  "revision": 260,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3905,9 +3905,17 @@
     },
     "d2af979e-5254-8325-912a-510fc657f430": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T03:23:12.256Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run d2af979e-5254-8325-912a-510fc657f430; native SID unconfirmed; no shared CLAIM",
+        "frontier_ref": "bcd65cef56b3af492fcefb3d932aaf49969f8895:research_notes/portable_direct/HBW_ALL_K_FIRST_HIT_PRECISION_GAP_20261202_e7a076f9.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-HBW-WEIGHTED-REPAIR-20260927",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "PO-HBW-WEIGHTED-REPAIR-20260927",
       "nominal_seconds": 600,
@@ -3915,6 +3923,7 @@
       "reserved_at": "2026-12-02T03:12:52.524Z",
       "run_id": "d2af979e-5254-8325-912a-510fc657f430",
       "run_identity_ref": "automations.peek: verified in_progress 2026-12-02T03:10:00Z; chat_ref null",
+      "save_by_at": "2026-12-02T03:21:12.256Z",
       "selection": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run d2af979e-5254-8325-912a-510fc657f430; native SID unconfirmed; no shared CLAIM",
         "frontier_ref": "bcd65cef56b3af492fcefb3d932aaf49969f8895:research_notes/portable_direct/HBW_ALL_K_FIRST_HIT_PRECISION_GAP_20261202_e7a076f9.md",
@@ -3925,7 +3934,8 @@
       "selection_seed": "r2-d2af979e-e7414db92d54b08f52f785295de6acdd",
       "service_score_before": 1,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T03:13:12.256Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "TASK_RESEARCH"
     },
@@ -4658,5 +4668,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T03:12:52.524Z"
+  "updated_at": "2026-12-02T03:13:12.256Z"
 }
