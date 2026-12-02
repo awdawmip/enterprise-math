@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6accd3a16ca88191a9d5cfd8e9334c62": "3f7551c2-01c8-8324-93aa-479854f92fd7",
     "6adb18415ee4819092680958855e79c9": "6fbb4b2d-4410-8323-b2bb-098f60d749c1"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -235,7 +236,7 @@
       "started_slots": 2
     },
     "OBJ-EARLY-BOTTLENECK-REVISIT-20260930": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 391.387,
       "served_slots": 2,
       "started_slots": 2
@@ -459,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 518,
+  "revision": 519,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1947,6 +1948,29 @@
       "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "RESEARCHER"
+    },
+    "3f7551c2-01c8-8324-93aa-479854f92fd7": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T16:01:08.897Z",
+      "run_id": "3f7551c2-01c8-8324-93aa-479854f92fd7",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T16:00:00Z started_at 2026-12-02T15:57:57.824290Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DVR-DEBB5E; own informed Driver lane; prior authors retained; independent portable reproduction, not decisive review",
+        "frontier_ref": "c2d560c9b23b1c9d2486f9ef77fe796802808e00:research_notes/portable_direct/R004_SEPARATOR_RELATION_DYNAMIC_DEFECT_20261202_3f38023f.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; current informed Driver and user-authorized independent non-overwriting reproduction; no reserved formal Task access"
+      },
+      "selection_seed": "36f1d326ebb086d649e3de64df46378fe39c204bcb9be1b8399ef6208a0cdbc7",
+      "service_score_before": 2,
+      "source_role": "RESEARCH_DRIVER",
+      "state": "RESERVED",
+      "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
+      "worker_role": "RESEARCH_DRIVER"
     },
     "4044253b-5048-8330-b3c0-bfc9a09f8629": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -8638,5 +8662,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:59:24.485Z"
+  "updated_at": "2026-12-02T16:01:08.897Z"
 }
