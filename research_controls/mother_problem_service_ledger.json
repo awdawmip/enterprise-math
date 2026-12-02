@@ -412,7 +412,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 380.839,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "PO-QFT-NATIVE-APPROX-SAMPLING-20260927": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 406,
+  "revision": 407,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2059,6 +2059,15 @@
     },
     "5523a1d1-4730-8327-a265-8c7e45923266": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T10:30:27.411Z",
+      "execution": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH; worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "05adc95816aba77464e9defd0e413a2e7c068918:research_notes/portable_direct/QFT_DYADIC_SUFFIX_AND_OVERLAP_SELECTIVE_READOUT_20261202_2c0c5b72.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927",
+        "scope": "Independent analytic or exact finite reproduction of the prior portable QFT low-precision observer frontier; no native simulation or formal claim",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting continuation from prior durable portable record; exact source to be checked before start"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927",
       "nominal_seconds": 600,
@@ -2066,6 +2075,7 @@
       "reserved_at": "2026-12-02T10:20:16.929Z",
       "run_id": "5523a1d1-4730-8327-a265-8c7e45923266",
       "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-02T10:20:00Z started 10:18:47.717916Z chat_ref=null; previous own slot YIELDED and no protected mutation; new owner read in progress",
+      "save_by_at": "2026-12-02T10:28:27.411Z",
       "selection": {
         "author_ref": "ChatGPT portable TASK_RESEARCH; worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "05adc95816aba77464e9defd0e413a2e7c068918:research_notes/portable_direct/QFT_DYADIC_SUFFIX_AND_OVERLAP_SELECTIVE_READOUT_20261202_2c0c5b72.md",
@@ -2076,7 +2086,8 @@
       "selection_seed": "5523a1d1-ut6y0oundfg-29j6m9ik8ln",
       "service_score_before": 1,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T10:20:27.411Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -6952,5 +6963,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T10:20:16.929Z"
+  "updated_at": "2026-12-02T10:20:27.411Z"
 }
