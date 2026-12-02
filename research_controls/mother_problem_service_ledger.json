@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "542b2a26-d7e0-8331-ac91-5bcfd0c0d9e6",
     "6accd3a16ca88191a9d5cfd8e9334c62": "ab58719a-a0dc-8326-a03c-8a751fb55e26"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -140,9 +139,9 @@
       "started_slots": 3
     },
     "MP-OAI116-NONCOMMUTATIVE-HITTING": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 626.9549999999999,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1108.417,
+      "served_slots": 3,
       "started_slots": 3
     },
     "MP-OAI142-PRIME-FIELD-FACTORIZATION": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 558,
+  "revision": 559,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2828,6 +2827,7 @@
     "542b2a26-d7e0-8331-ac91-5bcfd0c0d9e6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T17:59:53.428Z",
+      "ended_at": "2026-12-02T17:57:54.890Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/bba6551b4f0a9039bf7fbfd8f5c58a888a7c9920/research_notes/driver/2026-12-02_oai116_recursive_swap_all_order_detection.md",
@@ -2835,9 +2835,19 @@
         "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; informed independent study, no formal Task right"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "063f692ef89b0fc4019fff1e03bbaf64c8291376:research_notes/portable_direct/2026-12-03_r6_oai116_polynomial_growth_collision_bound_542b2a26.md",
+        "outcome": "PARTIAL_AUTHOR_ANALYTIC_PROOF_EXACT_CHECK_NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "GitHub commit 063f692ef89b0fc4019fff1e03bbaf64c8291376 blob 5e0cf931f14c83f84dd8fba8eb3b360c01f61b08 full immutable bytes verified; SHA256 b852df08123118db024b59da5d4fc9ba4909e32c20729fdc71c50505342a285b; Activity c79e67b0ce2f28cab81fd2775bebb6e63e96bd0e readback verified; global journal 7d27e88475fe0b3ac1d64286ab69f8da8a97f5a5 readback verified; no protected native run or native mutations; owner inventory INV-f00ada344ca45c79e257c80c063e398a zero LEASED",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-f00ada344ca45c79e257c80c063e398a",
       "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 481.462,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T17:49:38.377Z",
       "run_id": "542b2a26-d7e0-8331-ac91-5bcfd0c0d9e6",
@@ -2854,7 +2864,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T17:49:53.428Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -9244,5 +9254,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T17:57:44.112Z"
+  "updated_at": "2026-12-02T17:57:54.890Z"
 }
