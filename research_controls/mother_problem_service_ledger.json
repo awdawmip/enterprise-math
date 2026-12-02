@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6accd3a16ca88191a9d5cfd8e9334c62": "ab7e7966-5180-8331-a2e0-bae32edf8620",
     "6adb18415ee4819092680958855e79c9": "932b50b8-2ac0-8333-964e-fbe5467a96be"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -121,7 +122,7 @@
       "started_slots": 3
     },
     "MP-OAI023-CUBIC-GAUSS": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 706.453,
       "served_slots": 2,
       "started_slots": 2
@@ -459,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 581,
+  "revision": 582,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6319,6 +6320,29 @@
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
+    "ab7e7966-5180-8331-a2e0-bae32edf8620": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-13847f665e1b26e8c2ad79d82b73a9c6",
+      "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T19:02:31.494Z",
+      "run_id": "ab7e7966-5180-8331-a2e0-bae32edf8620",
+      "run_identity_ref": "automations.peek current in_progress scheduled_for 2026-12-02T19:00:00Z started 19:00:15.221412Z; chat_ref null",
+      "selection": {
+        "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c / RA-F4BCAF5C06964965C91555CF",
+        "frontier_ref": "b096bfa1489623c32c4e55d27b072eb1aac0c6f4:research_notes/portable_direct/2026-12-02_r6_oai023_smooth_calibration_dispersion_c396895b.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; MOTHER_PROBLEM_EQUAL_SHARE.md; independent bounded derivation or recheck of existing non-withheld scientific note, no formal claim, no reserved task"
+      },
+      "selection_seed": "dvr-ab7e7966-hg9650gurf58oz4492jup",
+      "service_score_before": 2,
+      "source_role": "RESEARCH_DRIVER",
+      "state": "RESERVED",
+      "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
+      "worker_role": "RESEARCH_DRIVER"
+    },
     "ac655333-9cb8-832a-9850-f2a28c0cdbf5": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T05:27:04.745Z",
@@ -9582,5 +9606,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T19:00:55.724Z"
+  "updated_at": "2026-12-02T19:02:31.494Z"
 }
