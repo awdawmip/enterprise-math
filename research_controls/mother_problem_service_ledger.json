@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "7b47094a-ff24-8330-a625-8e50f75b9a61"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -319,9 +317,9 @@
       "started_slots": 2
     },
     "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 991.1480000000001,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1207.3650000000002,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 512,
+  "revision": 513,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3892,6 +3890,7 @@
     "7b47094a-ff24-8330-a625-8e50f75b9a61": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T15:40:45.169Z",
+      "ended_at": "2026-12-02T15:34:21.386Z",
       "execution": {
         "author_ref": "ChatGPT portable worker 6aca1a0cb1208191aec55f332c71ea1c run 7b47094a-ff24-8330-a625-8e50f75b9a61; native identity unconfirmed",
         "frontier_ref": "0b38f95c9c857be60a7a2b29e5ff3f754b4e6af7:research_notes/portable_direct/2026-12-02_r2_r5_f8_full256_exact8335_695bbd77.md",
@@ -3900,9 +3899,20 @@
         "scope": "Independent symbolic fixed-noise F8 cost/observation analysis from saved frontier; no formal claim or native execution.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent derivation from permitted saved science; no protected task or native CLAIM"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "bbfb120cf24bf351d5d9ab9c1e9751bb3deb6862:research_notes/portable_direct/2026-12-02_r4_r5_f8_linear_credit_policy_7b47094a.md",
+        "next_action": "On reallocation derive compact analytic lower bound or verify inherited H17 lower dependency; investigate weighted-price splits; do not repeat upper DAG.",
+        "outcome": "AUTHOR_PROVED_SYMBOLIC_UPPER_BOUND_AND_GENERAL_ERROR_EXTENSION / EXACT_PARTITION_RECHECK / NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Science blob a636944dcfd87034e34fe2a3efa555e2d46ad760 verified full content and embedded checker replay identical; global journal 445d42315d24c026d2a01747185c0c16804e857b blob 1b49cf3d9dab3fdb7425c4a37f087205e8a9f29e verified; owner original read SUCCEEDED, no native execution or mutation; Activity pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 216.217,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T15:30:34.217Z",
       "run_id": "7b47094a-ff24-8330-a625-8e50f75b9a61",
@@ -3919,7 +3929,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T15:30:45.169Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -8548,5 +8558,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:30:45.169Z"
+  "updated_at": "2026-12-02T15:34:21.386Z"
 }
