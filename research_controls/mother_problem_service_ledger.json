@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "9449fdde-9f08-832e-a024-51f8622a8bf7"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -113,7 +115,7 @@
       "started_slots": 2
     },
     "MP-OAI003-QUASI-RIEMANN": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 516.409,
       "served_slots": 1,
       "started_slots": 1
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 372,
+  "revision": 373,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3592,6 +3594,29 @@
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
+    "9449fdde-9f08-832e-a024-51f8622a8bf7": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T08:58:08.894Z",
+      "run_id": "9449fdde-9f08-832e-a024-51f8622a8bf7",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T09:00:00Z started 08:56:40.212992Z chat_ref null; matches runtime",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-9449fdde-own-recovery",
+        "frontier_ref": "dbfeb2587e7d4b496b3913870cd47ce274a3facd:research_notes/portable_direct/OAI003_PRINCIPAL_RESIDUAL_EULER_COORDINATES_20261201_587c8bce.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting mathematical continuation/reproduction of durable portable frontier"
+      },
+      "selection_seed": "9449fdde-f59cztxd1coyp6l6o7nxps",
+      "service_score_before": 1,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
     "961e17ac-0fac-8329-966e-327dfe1285ed": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T18:18:03.105Z",
@@ -6425,5 +6450,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T08:54:34.825Z"
+  "updated_at": "2026-12-02T08:58:08.894Z"
 }
