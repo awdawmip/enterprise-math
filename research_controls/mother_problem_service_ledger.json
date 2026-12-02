@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "c396895b-6dd4-8320-b9a0-2a00c700fbb6",
     "6accd3a16ca88191a9d5cfd8e9334c62": "bee6ecf6-2fa8-8329-9ead-6fe6d822d2df",
     "6adb18415ee4819092680958855e79c9": "4f42c810-e278-8325-940b-a6c5c15bcc44"
   },
@@ -123,9 +122,9 @@
       "started_slots": 2
     },
     "MP-OAI023-CUBIC-GAUSS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 334.259,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 706.453,
+      "served_slots": 2,
       "started_slots": 2
     },
     "MP-OAI028-GAUSSIAN-PRIME-WALKS": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 419,
+  "revision": 420,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5376,6 +5375,7 @@
     "c396895b-6dd4-8320-b9a0-2a00c700fbb6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T11:05:11.648Z",
+      "ended_at": "2026-12-02T11:01:23.842Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 (own session recovery verified)",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-OAI7-023-A-20261007-6F2A81/TP2-015DC762EF197B716138.json",
@@ -5384,9 +5384,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independently derive or reproduce authorized science, no native ownership or review authority",
         "unit": "Independent exact cubic Gauss sum research; no native CLAIM or review"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "b096bfa1489623c32c4e55d27b072eb1aac0c6f4:research_notes/portable_direct/2026-12-02_r6_oai023_smooth_calibration_dispersion_c396895b.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / CONDITIONAL_ON_FROZEN_EXTERNAL_ESTIMATES / EXACT_FINITE_AUTHOR_CHECK / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "GitHub full immutable readback b096bfa1489623c32c4e55d27b072eb1aac0c6f4 blob 23ecc82505d77ee66f434a1ed3bfc8a3a8d20445; Activity 0919861b0e6478b4bf9bb4dac4ac713fd99ac86b full readback, observation sidecar pending; global journal 5b6471b8fabb1e99a9d1fbf072192d9ebcb0d853 full readback; own native recovery no live run; no pending write",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 372.194,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T10:55:00.857Z",
       "run_id": "c396895b-6dd4-8320-b9a0-2a00c700fbb6",
@@ -5403,7 +5413,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T10:55:11.648Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -7158,5 +7168,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T11:01:19.445Z"
+  "updated_at": "2026-12-02T11:01:23.842Z"
 }
