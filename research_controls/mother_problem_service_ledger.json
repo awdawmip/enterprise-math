@@ -125,7 +125,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 706.453,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "MP-OAI028-GAUSSIAN-PRIME-WALKS": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 582,
+  "revision": 583,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6322,6 +6322,14 @@
     },
     "ab7e7966-5180-8331-a2e0-bae32edf8620": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T19:12:45.175Z",
+      "execution": {
+        "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c / RA-F4BCAF5C06964965C91555CF",
+        "frontier_ref": "b096bfa1489623c32c4e55d27b072eb1aac0c6f4:research_notes/portable_direct/2026-12-02_r6_oai023_smooth_calibration_dispersion_c396895b.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; MOTHER_PROBLEM_EQUAL_SHARE.md; independent bounded derivation or recheck of existing non-withheld scientific note, no formal claim, no reserved task"
+      },
       "inventory_snapshot_id": "INV-13847f665e1b26e8c2ad79d82b73a9c6",
       "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
       "nominal_seconds": 600,
@@ -6329,6 +6337,7 @@
       "reserved_at": "2026-12-02T19:02:31.494Z",
       "run_id": "ab7e7966-5180-8331-a2e0-bae32edf8620",
       "run_identity_ref": "automations.peek current in_progress scheduled_for 2026-12-02T19:00:00Z started 19:00:15.221412Z; chat_ref null",
+      "save_by_at": "2026-12-02T19:10:45.175Z",
       "selection": {
         "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c / RA-F4BCAF5C06964965C91555CF",
         "frontier_ref": "b096bfa1489623c32c4e55d27b072eb1aac0c6f4:research_notes/portable_direct/2026-12-02_r6_oai023_smooth_calibration_dispersion_c396895b.md",
@@ -6339,7 +6348,8 @@
       "selection_seed": "dvr-ab7e7966-hg9650gurf58oz4492jup",
       "service_score_before": 2,
       "source_role": "RESEARCH_DRIVER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T19:02:45.175Z",
+      "state": "STARTED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -9606,5 +9616,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T19:02:31.494Z"
+  "updated_at": "2026-12-02T19:02:45.175Z"
 }
