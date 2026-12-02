@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "f3b99a06-30d0-8320-b5f7-d7213a21cba5"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -127,9 +125,9 @@
       "started_slots": 1
     },
     "MP-OAI028-GAUSSIAN-PRIME-WALKS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 193.515,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 665.0409999999999,
+      "served_slots": 2,
       "started_slots": 2
     },
     "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 362,
+  "revision": 363,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5916,6 +5914,7 @@
     "f3b99a06-30d0-8320-b5f7-d7213a21cba5": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T08:18:03.547Z",
+      "ended_at": "2026-12-02T08:15:55.073Z",
       "execution": {
         "author_ref": "ChatGPT independent informed portable researcher, worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run f3b99a06-30d0-8320-b5f7-d7213a21cba5; native identity unconfirmed",
         "frontier_ref": "584c6fbb724eadcf049ac2d25e0595df51a81c73:research_notes/portable_direct/OAI028_VOLTAGE_LIFT_EXACT_GAUSSIAN_COMPONENT_100_20261201_4fa59d5e.md",
@@ -5923,9 +5922,20 @@
         "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
         "source_permission_ref": "Current user instruction; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent permitted work, no protected task or owner adopted"
       },
+      "finish_evidence": {
+        "boundary_note": "Portable independent external Gaussian arithmetic only; no protected run, no unknown write. Owner read r2-f3b99a06-owner-read SUCCEEDED, LEASED filter empty. Activity association and independent review pending.",
+        "frontier_checkpoint_ref": "0cff90d40d0b72b493b183f0e9af3affea3f298e:research_notes/portable_direct/2026-12-02_r2_oai028_d2_dual_strip_f3b99a06.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED / EXACT_FINITE_CHECK / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable proof d173a056bc7819acb162898f7a5f4fc0fe89f75a, C++ checker 282a90e320d3d3edb497f60793d6379a3e528185, executed immutable JS replay 2369484a64cedc9b56f3a4ac43a0ca7c19349903; verified journal bcd69758b7800262a2485ddea8d168427cac41e5",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 471.526,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T08:07:51.242Z",
       "run_id": "f3b99a06-30d0-8320-b5f7-d7213a21cba5",
@@ -5942,7 +5952,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T08:08:03.547Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -6279,5 +6289,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T08:12:28.847Z"
+  "updated_at": "2026-12-02T08:15:55.073Z"
 }
