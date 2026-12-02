@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "b96ab499-0e7c-8332-bf2d-42189fe17e49"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -79,9 +77,9 @@
       "started_slots": 1
     },
     "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 546.654,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1068.0059999999999,
+      "served_slots": 2,
       "started_slots": 2
     },
     "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 428,
+  "revision": 429,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5148,6 +5146,7 @@
     "b96ab499-0e7c-8332-bf2d-42189fe17e49": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T11:30:01.439Z",
+      "ended_at": "2026-12-02T11:28:42.791Z",
       "execution": {
         "author_ref": "ChatGPT portable TASK_RESEARCH; worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "be82b008e0cf73d8eae070d3c1cf545e1c3cbe4f:research_notes/driver/2026-12-02_portfolio_e37119_rotation4/t6.md",
@@ -5156,9 +5155,19 @@
         "scope": "Independent exact p=13 local necessary-model analysis; frozen prior inputs; no native Task, CLAIM or review.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research on lawful frozen materials only, no formal review, claim or foundation admission"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "b7a89405a6fd2a7b81c7b95124b71395648ba4c9:research_notes/portable_direct/T6_P13_Q18_EQUAL_FULL_LIFT_JOIN_20261202_b96ab499.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_REDUCTION / AUTHOR_EXACT_FINITE_CHECK / NOT_REVIEWED: full p13 Q18(9,9) local exclusion; 8311 signed nonzero lifts, 556324765 exact-join source probes, zero exact signature matches; d=0 excluded by 1669720-profile injectivity. Other splits and global T6 open.",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof complete immutable byte-identical readback 9898 chars blob 46e9d7721f4d12ff798fb650c89e340d59054ecb; actual executed verifier bf27880723336fe569a7f798b042eff7297a0056:research_notes/portable_direct/T6_P13_Q18_EQUAL_FULL_LIFT_JOIN_20261202_b96ab499.js blob 1b6b1a1d1ce2acd6bb0a616452e13338b886b99d read back identical, execution 187769ms. Original owner read r3-b96ab499-owner-inventory SUCCEEDED INV-aff4aedf22ac69b16e18ed728e336328, 552 tasks RUNNING filter empty. No native protected run/mutation. Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 521.352,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T11:19:47.043Z",
       "run_id": "b96ab499-0e7c-8332-bf2d-42189fe17e49",
@@ -5175,7 +5184,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T11:20:01.439Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -7281,5 +7290,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T11:20:01.439Z"
+  "updated_at": "2026-12-02T11:28:42.791Z"
 }
