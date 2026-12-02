@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "bde5c353-bcd8-8323-a862-950994731d76"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -217,9 +215,9 @@
       "started_slots": 3
     },
     "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 490.781,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 770.578,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 638,
+  "revision": 639,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7779,6 +7777,7 @@
     "bde5c353-bcd8-8323-a862-950994731d76": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T21:59:15.337Z",
+      "ended_at": "2026-12-02T21:53:55.134Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "da322adb7a2bf4892441a1000c69bef77b9eac65:research_notes/portable_direct/CELL_ADDRESS_ONHOUR_WHOLE_TRACE_FIBER_AND_PRIMITIVE_ALPHABET_20261202_f71b86b2.md",
@@ -7786,9 +7785,19 @@
         "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; own recovery r6-bde5c353-recovery-read: no own runs or unresolved writes; independent analysis of published frozen frontier, no formal claim or review"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "119374df454f22e42d1ec15f21bb7ec8d33291de:research_notes/portable_direct/2026-12-03_r6_cell_address_composable_anchor_summary_bde5c353.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / EXACT_FINITE_AUTHOR_CHECK / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable readback exact; blob 93b43bfed39901522921dc522c17a0804eea41dd SHA256 344596eb56fbc8dac8004ccce59f7fb2b69e5906bf265a2263dbfeedee639b0c; Activity 67c48f37faa6a539688003e22f46e3977eaa021f and journal 9433ea029d531d45e565bc07b3fdf2f25eee59fb exact readbacks; Activity observation sidecar pending. Own recovery r6-bde5c353-recovery-read no native runs or unresolved writes; owner read r6-bde5c353-owner-read SUCCEEDED, INV-40fc0acfcb5f06456bf0c5a8f754d711 LEASED filter empty; no protected mutation.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 279.797,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T21:49:02.771Z",
       "run_id": "bde5c353-bcd8-8323-a862-950994731d76",
@@ -7805,7 +7814,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T21:49:15.337Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10442,5 +10451,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T21:49:15.337Z"
+  "updated_at": "2026-12-02T21:53:55.134Z"
 }
