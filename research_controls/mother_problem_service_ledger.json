@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "353b0c7c-bdf0-8321-8dd0-2023a016f675"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -253,9 +251,9 @@
       "started_slots": 2
     },
     "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 306.318,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1487.901,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-INVENTORY-RATIONALIZATION-20261123": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 410,
+  "revision": 411,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1497,6 +1495,7 @@
     "353b0c7c-bdf0-8321-8dd0-2023a016f675": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T10:37:31.576Z",
+      "ended_at": "2026-12-02T10:47:13.159Z",
       "execution": {
         "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca1a0cb1208191aec55f332c71ea1c run 353b0c7c-bdf0-8321-8dd0-2023a016f675; native identity unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/a1417ef053d80fa5e9fd022099c17a733a766ea2/research_notes/portable_direct/2026-12-02_r2_p14_environment_return_gram_minimax_79413dcb.md",
@@ -1505,9 +1504,20 @@
         "scope": "Independent symbolic and exact arithmetic continuation of published P14 environment return Gram minimax note, with no native CLAIM or protected state mutation.",
         "source_permission_ref": "main:docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent continuation of prior portable work only"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "31be51c01dfc71835a7bab85db6cc9df8bc963b9:research_notes/portable_direct/P14_RETURN_GRAM_SHARP_EVENT_AND_JOINT_EXIT_FEASIBILITY_20261202_353b0c7c.md",
+        "next_action": "When allocated, retrieve original frozen private v05-v09 evidence through authorized route, map actual returning operator to joint Gram certificate and check rank constraints; no native attribution yet.",
+        "outcome": "PARTIAL_AUTHOR_SYMBOLIC_SHARP_EVENT_AND_JOINT_EXIT_GRAM_FEASIBILITY_NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "31be51c01dfc71835a7bab85db6cc9df8bc963b9:research_notes/portable_direct/P14_RETURN_GRAM_SHARP_EVENT_AND_JOINT_EXIT_FEASIBILITY_20261202_353b0c7c.md blob 99894686b9a233178894643b5502add97ccbe8a8 complete exact byte readback. Author symbolic proofs; owner list and exact task read both SUCCEEDED, no native CLAIM or write. Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 1181.583,
+      "overrun_wall_seconds": 581.5830000000001,
       "recovery_required": false,
       "reserved_at": "2026-12-02T10:27:17.255Z",
       "run_id": "353b0c7c-bdf0-8321-8dd0-2023a016f675",
@@ -1524,7 +1534,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T10:27:31.576Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -7008,5 +7018,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T10:27:31.576Z"
+  "updated_at": "2026-12-02T10:47:13.159Z"
 }
