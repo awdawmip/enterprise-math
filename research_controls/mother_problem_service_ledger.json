@@ -161,7 +161,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 986.3910000000001,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "MP-R2-X6-K6": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 612,
+  "revision": 613,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2903,6 +2903,15 @@
     },
     "52bafc53-cbfc-8333-b54b-1cdb23de972a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T20:35:47.769Z",
+      "execution": {
+        "author_ref": "ChatGPT TASK_RESEARCH portable worker 6aca19ad73b48191855f3936035e18f4; native researcher ID unconfirmed",
+        "frontier_ref": "9ae738864baa89896bc0b5ca3971e001447a5843:research_notes/portable_direct/2026-12-02_r2_r284_prime_power_lift_afb9d2f9.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
+        "scope": "Independent symbolic arithmetic research from frozen portable frontier; no formal CLAIM, no native mutation, no protected owner adoption; previous own slot YIELDED, owner projection read requested on original ID.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting informed research only"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
       "nominal_seconds": 600,
@@ -2910,6 +2919,7 @@
       "reserved_at": "2026-12-02T20:25:32.462Z",
       "run_id": "52bafc53-cbfc-8333-b54b-1cdb23de972a",
       "run_identity_ref": "automations.peek confirmed current in_progress 2026-12-02T20:20:00Z, started 20:23:35.651285Z, chat_ref=null",
+      "save_by_at": "2026-12-02T20:33:47.769Z",
       "selection": {
         "author_ref": "ChatGPT TASK_RESEARCH portable worker 6aca19ad73b48191855f3936035e18f4; native researcher ID unconfirmed",
         "frontier_ref": "9ae738864baa89896bc0b5ca3971e001447a5843:research_notes/portable_direct/2026-12-02_r2_r284_prime_power_lift_afb9d2f9.md",
@@ -2920,7 +2930,8 @@
       "selection_seed": "kwrvmtddin-78j1y9z8myl-3wpb20bk9en-bgs28wfr9qu",
       "service_score_before": 2,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T20:25:47.769Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10053,5 +10064,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T20:25:32.462Z"
+  "updated_at": "2026-12-02T20:25:47.769Z"
 }
