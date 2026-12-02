@@ -346,7 +346,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 724.038,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 493,
+  "revision": 494,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3620,6 +3620,15 @@
     },
     "76da98b6-3f50-8324-a417-93dd3b4f23dc": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T15:05:16.942Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
+        "frontier_ref": "f9565b2befb37faf352387aedf7c95dd013bdc7d:research_notes/portable_direct/2026-12-02_onhour_rh_composite_road_all_subcritical_tilts_a2dc0fc1.md; e04b6ec3f661afee13bd62ba431d28d41d939bb5:research_notes/portable_direct/RH_COMPOSITE_ROAD_HALF_SHIFT_ALL_PASS_TAIL_20261202_ac655333.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-20260905",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; own recovery r6-76da98b6-recovery empty runs/uploads, foreign owner query pending read-only; independent research only",
+        "unit": "Independent analytic continuation of composite-road all-subcritical tilt and half-shift bounds; retain exact frozen road and assumptions."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-20260905",
       "nominal_seconds": 600,
@@ -3627,6 +3636,7 @@
       "reserved_at": "2026-12-02T14:54:57.598Z",
       "run_id": "76da98b6-3f50-8324-a417-93dd3b4f23dc",
       "run_identity_ref": "automation peek in_progress scheduled 2026-12-02T14:50:00Z started 2026-12-02T14:52:19.817312Z chat_ref null",
+      "save_by_at": "2026-12-02T15:03:16.942Z",
       "selection": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "research_task_records/RH-ROAD-AUDIT-20260909/TP2-95E13123DE19F70DA2DB.json",
@@ -3637,7 +3647,8 @@
       "selection_seed": "3171e671914f92b686a19d4f5bc59e3b",
       "service_score_before": 2,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T14:55:16.942Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -8267,5 +8278,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:54:57.598Z"
+  "updated_at": "2026-12-02T14:55:16.942Z"
 }
