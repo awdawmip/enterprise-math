@@ -53,7 +53,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 377.588,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 399,
+  "revision": 400,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2644,6 +2644,15 @@
     },
     "68cc9258-f8d4-8321-ad5b-ebbac3a7c978": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T10:19:22.045Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; own recovery #7157",
+        "frontier_ref": "9f0185074f311a732ab2eac4f4ab396446b497ae:research_notes/portable_direct/W59A_ONHOUR_BRC_DIRICHLET_GAUGE_20261201_e56cb7c7.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed proof/reproduction from already published frontier; no formal claim or review",
+        "unit": "Independent symbolic continuation of W59A weighted Dirichlet gauge/normalization and native triadic bridge obstruction; no native computation substitution"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
       "nominal_seconds": 600,
@@ -2651,6 +2660,7 @@
       "reserved_at": "2026-12-02T10:08:06.886Z",
       "run_id": "68cc9258-f8d4-8321-ad5b-ebbac3a7c978",
       "run_identity_ref": "Automations.peek 2026-12-02 scheduled 10:00:54Z started 10:04:50.119125Z IN_PROGRESS; chat_ref null, own existing_chat conversation confirmed by prior result and schedule",
+      "save_by_at": "2026-12-02T10:17:22.045Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; own recovery #7157",
         "frontier_ref": "9f0185074f311a732ab2eac4f4ab396446b497ae:research_notes/portable_direct/W59A_ONHOUR_BRC_DIRICHLET_GAUGE_20261201_e56cb7c7.md",
@@ -2661,7 +2671,8 @@
       "selection_seed": "28c73e21ad3533d095a5630ad06d0195",
       "service_score_before": 1,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T10:09:22.045Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -6850,5 +6861,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T10:09:00.074Z"
+  "updated_at": "2026-12-02T10:09:22.045Z"
 }
