@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "e96375c9-6a44-832e-a01a-da3ba8f10756",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "b6e012fe-8438-8328-a10f-c2c22137c0bc"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "e96375c9-6a44-832e-a01a-da3ba8f10756"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -104,9 +103,9 @@
       "started_slots": 1
     },
     "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 321.492,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 609.219,
+      "served_slots": 2,
       "started_slots": 2
     },
     "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION": {
@@ -454,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 238,
+  "revision": 239,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3320,6 +3319,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T02:11:58.174Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E, original managed Driver lane; portable author-side computation",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/684754b69d1767a4c38b6c56af3fa2d0a43cc62c/research_returns/A3_A4_GENERATED_SUPPORT_QUOTIENT_INTERPOLATION_RETURN_20260830.md",
@@ -3327,9 +3327,21 @@
         "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc and user current portable scope; independent, non-overwriting, not a formal review or fresh claim"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING / separate Activity association for this portable unit not established; original Driver identity preserved",
+        "boundary_note": "Portable scope only, no protected research run opened, no formal CLAIM, Result, Review or other native mutation; exact proof and V8 finite verification saved and read back, no new science unit begun; deferred X6 mother retains its share.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/e630130753a803d1070ecc443c06fbccab588502/research_notes/driver/2026-12-02_a3a4_nonuniform_integer_joint_support_radius.md",
+        "outcome": "SCOPED_NONUNIFORM_INTEGER_RADIUS_THEOREM_AND_FRACTIONAL_COUNTEREXAMPLE_PROVED_UNREVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/e630130753a803d1070ecc443c06fbccab588502/research_notes/driver/2026-12-02_a3a4_nonuniform_integer_joint_support_radius.md blob 58769e7c202246661a658328971ab832e97943f2; complete immutable text matched",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 287.727,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T02:06:59.029Z",
       "run_id": "b6e012fe-8438-8328-a10f-c2c22137c0bc",
@@ -3346,7 +3358,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T02:07:10.447Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -4315,5 +4327,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:11:32.604Z"
+  "updated_at": "2026-12-02T02:11:58.174Z"
 }
