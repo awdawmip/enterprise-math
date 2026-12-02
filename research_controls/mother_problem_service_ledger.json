@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "e8228a15-cf00-8327-951a-e3481579699c"
+    "6aca187128148191bc105970e7e1e7cf": "e8228a15-cf00-8327-951a-e3481579699c",
+    "6accd3a16ca88191a9d5cfd8e9334c62": "eaaef6c9-35c0-8332-bec6-8c94da83c2ac"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -229,7 +230,7 @@
       "started_slots": 2
     },
     "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 265.889,
       "served_slots": 1,
       "started_slots": 1
@@ -459,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 395,
+  "revision": 396,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6203,6 +6204,29 @@
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
+    "eaaef6c9-35c0-8332-bec6-8c94da83c2ac": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T10:05:25.361Z",
+      "run_id": "eaaef6c9-35c0-8332-bec6-8c94da83c2ac",
+      "run_identity_ref": "automations.peek current in_progress scheduled_for 2026-12-02T10:00:00Z started_at 2026-12-02T10:03:17.981656Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DVR-DEBB5E (own informed Driver lane; source authors retained; independent portable reproduction/extension, not independent decisive review)",
+        "frontier_ref": "10e31e52a58df0d9cfeb6bdbcbad6daf6d56d987:research_notes/portable_direct/2026-12-02_r1_disc_compat_joint_observer_budget_3d1416da.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; user-authorized independent non-overwriting science, no reserved task claim"
+      },
+      "selection_seed": "69091cac3c8a9557055fdf370ca5eab76ab73788c99a984d1962e49c6cda51f3",
+      "service_score_before": 1,
+      "source_role": "RESEARCH_DRIVER",
+      "state": "RESERVED",
+      "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
+      "worker_role": "RESEARCH_DRIVER"
+    },
     "ef609641-7658-8332-84b0-951466354566": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T04:16:02.832Z",
@@ -6780,5 +6804,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T10:01:26.853Z"
+  "updated_at": "2026-12-02T10:05:25.361Z"
 }
