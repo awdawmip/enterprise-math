@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "c33c1b2e-0480-832c-b5b5-7199df967a19"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -25,9 +23,9 @@
       "started_slots": 2
     },
     "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 287.707,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 593.514,
+      "served_slots": 2,
       "started_slots": 2
     },
     "EM-FREE-F6D046-RAMANUJAN-GEOMETRY": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 431,
+  "revision": 432,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5453,6 +5451,7 @@
     "c33c1b2e-0480-832c-b5b5-7199df967a19": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T11:45:09.337Z",
+      "ended_at": "2026-12-02T11:40:15.144Z",
       "execution": {
         "author_ref": "ChatGPT portable researcher 6aca1a0cb1208191aec55f332c71ea1c run c33c1b2e-0480-832c-b5b5-7199df967a19; native identity unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/1884cf18f3d400dd2751f48cd6193d507bc9a978/research_notes/portable_direct/2026-12-02_r2_x6_native_cycle_jet_exact_collision_552daa35.md",
@@ -5461,9 +5460,20 @@
         "scope": "Independent continuation of prior durable portable native-cycle jet proof; no native CLAIM, no protected task mutation, no new native BRC numerical experiment.",
         "source_permission_ref": "main:docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; prior durable portable science, independent continuation only"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "e6e41af3a375674f85372a983b4bbef72f1e5132:research_notes/portable_direct/2026-12-02_r4_x6_fixed_cycle_jet_sqrt_upper_c33c1b2e.md",
+        "next_action": "When reallocated, compare named Path-Jet Cyclicity Threshold family at exact source; study multi-U constraints or efficient bounded-coefficient decoding at square-root sufficient order. Preserve original fixed cycle and no-fixed-order collision; no duplicate census.",
+        "outcome": "PARTIAL / AUTHOR_SYMBOLIC_PROOF / SUBLINEAR_SUFFICIENT_SIGNED_PATH_JET_ORDER / SMALL_GRADES_EXACT / NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "e6e41af3a375674f85372a983b4bbef72f1e5132:research_notes/portable_direct/2026-12-02_r4_x6_fixed_cycle_jet_sqrt_upper_c33c1b2e.md blob bb923f09ae8ff9a4c5a70d884621ffde5278cb88 full exact immutable byte readback; GK journal dfdfcf2b752341310c5d69e0900fbb460326bccb blob d99530bd2b86b273daa2f4cfbcfa334f318279dc verified; original owner query r4-c33c1b2e-active-owners SUCCEEDED and exact task r4-c33c1b2e-jet-exact SUCCEEDED HANDOFF_READY / NEEDS_DISPATCH, owner taskbook/unassigned, no claim/lease. No native mutation or protected run. Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 305.807,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T11:34:59.135Z",
       "run_id": "c33c1b2e-0480-832c-b5b5-7199df967a19",
@@ -5480,7 +5490,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T11:35:09.337Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -7326,5 +7336,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T11:35:09.337Z"
+  "updated_at": "2026-12-02T11:40:15.144Z"
 }
