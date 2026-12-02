@@ -365,7 +365,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 1033.2649999999999,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 486,
+  "revision": 487,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6949,6 +6949,14 @@
     },
     "e3c10bcd-d20c-832b-b66b-994a04c338ad": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T14:31:00.110Z",
+      "execution": {
+        "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "d886b08051041aadb89bb7c1def330ecf6dece51:research_notes/portable_direct/riesel_r4_fifteen_bound_20261202_6b35cdd4/REPORT.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting continuation of published PORTABLE frontier, no formal task acquisition"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
       "nominal_seconds": 600,
@@ -6956,6 +6964,7 @@
       "reserved_at": "2026-12-02T14:20:45.039Z",
       "run_id": "e3c10bcd-d20c-832b-b66b-994a04c338ad",
       "run_identity_ref": "automations.peek verified in_progress; scheduled 2026-12-02T14:20:00Z; started 14:19:00.011824Z; chat_ref=null; previous own ledger YIELDED; no known own native mutation; current owner query pending",
+      "save_by_at": "2026-12-02T14:29:00.110Z",
       "selection": {
         "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "d886b08051041aadb89bb7c1def330ecf6dece51:research_notes/portable_direct/riesel_r4_fifteen_bound_20261202_6b35cdd4/REPORT.md",
@@ -6966,7 +6975,8 @@
       "selection_seed": "u6z57skj49e-g9puy32fff-dowhuyfvy35-1ljhpcaam7t",
       "service_score_before": 2,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T14:21:00.110Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -8165,5 +8175,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:20:45.039Z"
+  "updated_at": "2026-12-02T14:21:00.110Z"
 }
