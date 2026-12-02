@@ -401,7 +401,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
       "inflight_slots": 0,
@@ -430,7 +430,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 207,
+  "revision": 208,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2326,6 +2326,14 @@
     },
     "93d33aa1-b36c-832f-9817-67cc429768ce": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T00:14:49.304Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-93d33aa1-own-recovery; independent portable proof only, no CLAIM or review authority",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-SLOWSTRUCT-RETURN-DEFECT-AUDIT-20260930/TP2-F010A0E21830942C176B.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
       "nominal_seconds": 600,
@@ -2333,6 +2341,7 @@
       "reserved_at": "2026-12-02T00:04:46.430Z",
       "run_id": "93d33aa1-b36c-832f-9817-67cc429768ce",
       "run_identity_ref": "automations.peek: in_progress; scheduled_for 2026-12-02T00:00:00Z; started_at 2026-12-02T00:00:12.625333Z; chat_ref null",
+      "save_by_at": "2026-12-02T00:12:49.304Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-93d33aa1-own-recovery; independent portable proof only, no CLAIM or review authority",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-SLOWSTRUCT-RETURN-DEFECT-AUDIT-20260930/TP2-F010A0E21830942C176B.json",
@@ -2343,7 +2352,8 @@
       "selection_seed": "r1-0e4c71d5c4a286819ad2baec17d32ced",
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T00:04:49.304Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -3803,5 +3813,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T00:04:46.430Z"
+  "updated_at": "2026-12-02T00:04:49.304Z"
 }
