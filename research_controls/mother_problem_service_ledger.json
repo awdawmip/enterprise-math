@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6accd3a16ca88191a9d5cfd8e9334c62": "2a93202e-8150-832f-b89a-5552f72afa4b"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -301,9 +299,9 @@
       "started_slots": 2
     },
     "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 865.175,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1087.9389999999999,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 539,
+  "revision": 540,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1565,6 +1563,7 @@
     "2a93202e-8150-832f-b89a-5552f72afa4b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T17:12:09.604Z",
+      "ended_at": "2026-12-02T17:05:52.368Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c / RA-F4BCAF5C06964965C91555CF",
         "frontier_ref": "e5617f3692e6d852769068093411d96c739dfda8:research_notes/portable_direct/2026-12-02_r2_power_exact_transition_4592c062.md",
@@ -1573,9 +1572,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; MOTHER_PROBLEM_EQUAL_SHARE.md; independent source-pinned rederivation or scoped correction of saved portable work only, no claim or adoption of reserved tasks",
         "unit": "Independent mathematical continuation or recheck of latest saved exact-transition Power sparse-period identification result; no formal claim or acceptance."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "604edc40204651b14dde982c6e0456c2e9a3c42f:research_notes/driver/2026-12-03_power_exact_transition_offsets_9_11_2a93202e.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED / EXACT_FINITE_CHECKS / NOT_REVIEWED; exact optimal hole counts for offsets +9,+10,+11",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "immutable full readback blob 4259fb2042023609a45762925c4cd61271db8fb3 SHA256 f0f10309f8efcfba738f21cfc6fd77f383754984ab748a6745cc5f0340cc8519; Activity event dvr-power-transition-2a93202e verified at 4436469508321b8042d2ea50122bc18a75115804 (VERIFY_EM_PUBLICATION sidecar pending); saved exact checker replayed",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 222.764,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T17:01:55.869Z",
       "run_id": "2a93202e-8150-832f-b89a-5552f72afa4b",
@@ -1592,7 +1601,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T17:02:09.604Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -8952,5 +8961,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T17:02:09.604Z"
+  "updated_at": "2026-12-02T17:05:52.368Z"
 }
