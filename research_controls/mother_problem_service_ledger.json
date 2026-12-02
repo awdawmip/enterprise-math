@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "2919596c-c3d0-832f-9463-a4192ecbceb4"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -355,9 +353,9 @@
       "started_slots": 1
     },
     "OBJ-RH-METHOD-HARVEST-20261121": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 340.725,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 718.518,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 425,
+  "revision": 426,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1384,6 +1382,7 @@
     "2919596c-c3d0-832f-9463-a4192ecbceb4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T11:20:42.840Z",
+      "ended_at": "2026-12-02T11:17:00.633Z",
       "execution": {
         "author_ref": "ChatGPT informed independent portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 2919596c-c3d0-832f-9463-a4192ecbceb4; native identity unconfirmed",
         "frontier_ref": "24e003bd3a62c26e52e3976d80c79fc5e5fad1cf:research_notes/portable_direct/2026-12-02_r6_rh_anchored_halfgrid_gram.md",
@@ -1391,9 +1390,21 @@
         "mother_problem_id": "OBJ-RH-METHOD-HARVEST-20261121",
         "source_permission_ref": "Current explicit user instruction and https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全; separate independent derivation only, no protected claim, review, or legacy reconciliation"
       },
+      "finish_evidence": {
+        "activity_status": "Native researcher identity and Activity association pending; original owner query r2-2919596c-owner-read SUCCEEDED (552 tasks, LEASED filter empty as of 11:10:53Z). No native protected run or mutation.",
+        "boundary_note": "Absolute L1 compensated limit, exact L1 Fourier identity and uniform exterior energy bound established. RH-equivalent inner endpoint estimate remains OPEN. No new science after save.",
+        "frontier_checkpoint_ref": "c765a9497a55fb365a6b75b47e72d58db3275564:research_notes/portable_direct/2026-12-02_r2_rh_compensated_mobius_sawtooth_endpoint_2919596c.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / EXACT_FINITE_AUXILIARY_CHECK / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback blob 3bac0cbe9a704476146e4405bfbdf6c72cca69fd; embedded exact check rerun 262143+131838+1536 zero failures; GK journal f3ef44b736a6070b0151f9d8c86d7c0dd938a780 blob 36eab153ffaf0aee2cefdd391d51d8b66b4e29dd exact readback",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-METHOD-HARVEST-20261121",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 377.793,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T11:10:33.217Z",
       "run_id": "2919596c-c3d0-832f-9463-a4192ecbceb4",
@@ -1410,7 +1421,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T11:10:42.840Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -7234,5 +7245,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T11:10:42.840Z"
+  "updated_at": "2026-12-02T11:17:00.633Z"
 }
