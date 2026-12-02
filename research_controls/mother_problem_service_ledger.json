@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "07c2eeca-c0c0-8330-9ed9-a668e2b570b0",
     "6aca19ad73b48191855f3936035e18f4": "52bafc53-cbfc-8333-b54b-1cdb23de972a"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -296,9 +295,9 @@
       "started_slots": 3
     },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 676.251,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 4314.021,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 625,
+  "revision": 626,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -750,6 +749,7 @@
     "07c2eeca-c0c0-8330-9ed9-a668e2b570b0": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T20:18:22.606Z",
+      "ended_at": "2026-12-02T21:09:00.376Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 07c2eeca-c0c0-8330-9ed9-a668e2b570b0; native SID unconfirmed",
         "frontier_ref": "d3896d56d8e9d99c845f19522f88d1b3067bc304:research_notes/portable_direct/power_hub_fiber_floor_sum_20261202_58823bea/REPORT.md",
@@ -757,9 +757,20 @@
         "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
         "source_permission_ref": "Current user independent research instruction; docs/PORTABLE_RESEARCH_PROTOCOL.md; no formal claim or review authority"
       },
+      "finish_evidence": {
+        "boundary_note": "Recovered original started portable unit only, no new scientific unit. Prior report no native CLAIM or mutation; new owner query r2-342b16af-owner-read QUEUED (read-only). Activity and independent review pending. Recovery run 342b16af-6118-8327-b230-757f5ed1f1b5; elapsed includes interruption, not compute.",
+        "frontier_checkpoint_ref": "330c0355dc8f6504cc56b9c4f34304a44f5b3a14:research_notes/portable_direct/power_hub_lag_runs_20261203_07c2eeca/REPORT.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED / EXACT_FINITE_CHECK / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof blob a9d5a2ce9bbeb7d162e829bf01317f178a8524df immutable exact readback; checker dd1c3f9203b5cdfa6b3b51ed086d0f70678f82b6 blob 790674850fc01f95693aa52ce5b8eba8e7e142cb rerun zero failures; global journal 21dfb0e686e206d4255289e7f233c373ce1c2da2 exact readback",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 3637.77,
+      "overrun_wall_seconds": 3037.77,
       "recovery_required": false,
       "reserved_at": "2026-12-02T20:08:10.473Z",
       "run_id": "07c2eeca-c0c0-8330-9ed9-a668e2b570b0",
@@ -776,7 +787,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T20:08:22.606Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -10248,5 +10259,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T21:05:38.662Z"
+  "updated_at": "2026-12-02T21:09:00.376Z"
 }
