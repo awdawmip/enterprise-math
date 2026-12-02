@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "7fe0431f-64a0-8333-89bc-8f809ece6efb",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "07c2eeca-c0c0-8330-9ed9-a668e2b570b0",
     "6adb18415ee4819092680958855e79c9": "e141f7f4-7894-8329-9fb5-b46f128bde24"
   },
@@ -27,9 +26,9 @@
       "started_slots": 3
     },
     "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 593.514,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 905.345,
+      "served_slots": 3,
       "started_slots": 3
     },
     "EM-FREE-F6D046-RAMANUJAN-GEOMETRY": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 609,
+  "revision": 610,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4828,6 +4827,7 @@
     "7fe0431f-64a0-8333-89bc-8f809ece6efb": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T20:16:34.665Z",
+      "ended_at": "2026-12-02T20:11:46.496Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-7fe0431f-own-recovery",
         "frontier_ref": "e6e41af3a375674f85372a983b4bbef72f1e5132:research_notes/portable_direct/2026-12-02_r4_x6_fixed_cycle_jet_sqrt_upper_c33c1b2e.md",
@@ -4836,9 +4836,19 @@
         "scope": "Independent symbolic proof for frozen signed path tensor observer; no native trajectory or non-BRC scientific calculation, no formal CLAIM/Result.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting study of lawful saved science only; exact scope to verify before start"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "eacfce86c6a3604e06278c87ba16cca454ae8968:research_notes/portable_direct/2026-12-03_r1_x6_seven_cycle_sharp_sparse_7fe0431f.md",
+        "outcome": "AUTHOR_SYMBOLIC_PROOF; exact full jet thresholds N=6,7; exact sparse threshold, weighted word criterion, uniform collision and moment composition; NOT_REVIEWED; no new native BRC engine run; mother OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable proof readback matched exact body; blob 57bffa4ed58f72a327ace44e9cac1a7ce3c66149 SHA256 b322db5f1b70c13d424af0677aed0f96fdfbbfdf80244ad41bbc6230121bbce6. Journal c5ce695714c1691357b9c304dca95aaa30ccdc18 and Activity 9e8b56d73de64b70277c5969c7fcb0da5fff987f full readbacks matched. Strict Activity observation audit remains VERIFY_EM_PUBLICATION. Own recovery r1-7fe0431f-own-recovery no runs/uploads/pending mutation. Owner query r1-7fe0431f-active-owner-read SUCCEEDED INV-bf002af5cb5b301e28a43d81e6ed6893, as of 2026-12-02T20:05:25.640354Z, no LEASED rows among 552 tasks. No protected run was opened.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 311.831,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T20:06:05.669Z",
       "run_id": "7fe0431f-64a0-8333-89bc-8f809ece6efb",
@@ -4855,7 +4865,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T20:06:34.665Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10009,5 +10019,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T20:08:22.606Z"
+  "updated_at": "2026-12-02T20:11:46.496Z"
 }
