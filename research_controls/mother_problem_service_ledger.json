@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "e9bf8a74-4e94-8333-a89c-b19ad22e87b7"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -425,7 +427,7 @@
       "started_slots": 1
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 513.674,
       "served_slots": 1,
       "started_slots": 1
@@ -451,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 270,
+  "revision": 271,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4533,6 +4535,32 @@
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
+    "e9bf8a74-4e94-8333-a89c-b19ad22e87b7": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T04:00:41.571Z",
+      "run_id": "e9bf8a74-4e94-8333-a89c-b19ad22e87b7",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T04:00:00Z started_at 2026-12-02T03:58:39.922374Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e9bf8a74-own-recovery no runs/uploads/unknown mutations",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/56064794d962b806c856730b005eda9893385e51/research_notes/portable_direct/2026-12-02_r2_r11_two_tick_delay_phase_front_01903507.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting study of saved lawful evidence, exact scope checked before start"
+      },
+      "selection_seed": "72b8f20c9d41e9ab35ce8645f07a1b62",
+      "service_score_before": 1,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
     "f1fa6074-8244-8327-8825-c14efe56865b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T14:06:16.576Z",
@@ -4826,5 +4854,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T03:55:10.633Z"
+  "updated_at": "2026-12-02T04:00:41.571Z"
 }
