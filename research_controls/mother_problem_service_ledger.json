@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "b0fa5347-59f8-8332-9bd8-02a0f79b3dbd"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -415,9 +413,9 @@
       "started_slots": 2
     },
     "PO-QFT-NATIVE-APPROX-SAMPLING-20260927": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 542.369,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 814.817,
+      "served_slots": 3,
       "started_slots": 3
     },
     "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 650,
+  "revision": 651,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7300,6 +7298,7 @@
     "b0fa5347-59f8-8332-9bd8-02a0f79b3dbd": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T22:21:41.510Z",
+      "ended_at": "2026-12-02T22:16:13.958Z",
       "execution": {
         "author_ref": "ChatGPT informed PORTABLE researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run b0fa5347-59f8-8332-9bd8-02a0f79b3dbd; native SID unconfirmed",
         "frontier_ref": "research_notes/driver/2026-12-02_portfolio_e37119_rotation3/qft.md",
@@ -7307,9 +7306,20 @@
         "mother_problem_id": "PO-QFT-NATIVE-APPROX-SAMPLING-20260927",
         "source_permission_ref": "Current user independent research authorization; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; no protected publication/CLAIM or review authority"
       },
+      "finish_evidence": {
+        "boundary_note": "Energy-independent Gram necessary test, sharp triangle minimax and weighted repair in auxiliary rank-free model, ordered feedback holonomy criterion; no native BRC computation or independent review. Current owner read r2-b0fa5347-owner-read SUCCEEDED, 552 total, zero LEASED as of 2026-12-02T22:11:53.876682Z. Previous read recovered SUCCEEDED. No protected run or mutations; Activity association pending.",
+        "frontier_checkpoint_ref": "c0d0bb91b58a102dcdc0e8287397d0d7df083e6e:research_notes/portable_direct/2026-12-03_r2_qft_gram_triangle_holonomy_b0fa5347.md",
+        "outcome": "PARTIAL / SYMBOLIC AUTHOR PROOF / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof blob 7b61fe2ba481953fecb3a9359f2ed418cbc9b95e exact immutable readback; journal 36fb42c7d15c861bf3236bf38c2da441c227a599 exact immutable readback, blob 89e61ec7b60a9a9f4b1bb169c8b8e06d62115520",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-QFT-NATIVE-APPROX-SAMPLING-20260927",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 272.448,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T22:11:29.364Z",
       "run_id": "b0fa5347-59f8-8332-9bd8-02a0f79b3dbd",
@@ -7326,7 +7336,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T22:11:41.510Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -10621,5 +10631,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T22:12:04.432Z"
+  "updated_at": "2026-12-02T22:16:13.958Z"
 }
