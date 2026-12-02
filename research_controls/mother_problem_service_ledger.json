@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "09978c76-d660-8324-8a33-c2973513ab48",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "a6da97b5-5ea8-8321-a958-78f1081ac44c",
     "6adb18415ee4819092680958855e79c9": "1375ff39-40e0-8333-927b-3d63fcaf98a2"
   },
@@ -393,9 +392,9 @@
       "started_slots": 2
     },
     "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 823.69,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1163.1870000000001,
+      "served_slots": 3,
       "started_slots": 3
     },
     "P022_OBSERVATION_HISTORY_IDENTIFIABILITY": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 546,
+  "revision": 547,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -796,6 +795,7 @@
     "09978c76-d660-8324-8a33-c2973513ab48": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T17:17:25.322Z",
+      "ended_at": "2026-12-02T17:13:04.819Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4",
         "frontier_ref": "07272502d6aa153dd734f73f20448d4432c8810c:research_notes/portable_direct/X6CM_PRIMITIVE_BALL_OCCUPANCY_20261202_9ee1626d.md",
@@ -803,9 +803,19 @@
         "mother_problem_id": "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting research only"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "84d5f07f51a3a334a5b094029aca23937cb40296:research_notes/portable_direct/2026-12-03_r1_x6cm_exact_second_moment_09978c76.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF_EXACT_PRIMITIVE_SECOND_MOMENT_WITH_POWER_SAVING_AND_RADIUS_REGIMES; 15438 finite assertions and immutable replay; NOT_REVIEWED; external lattice only; mother OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full science readback matched exact text, blob 142e30fc108e4581c928d795ad56b6310a7899f4 SHA256 c03f5f1b16ff174d8e8a455267566817f3f2a287d19813448a02cd1441db1a73; checker ceb84a76f1837c3788c816380676300907d68ee8 full immutable replay identical (15438 assertions, 16544 rectangle cases). Activity b1a32ae07e84a258caa5f50ac77195f4c90cca90 full readback matched, strict observation audit VERIFY_EM_PUBLICATION; account journal 76d3caaeb7b6dee6ea491b25d399c654ed5052da full readback matched. Own recovery r1-09978c76-recovery-read no protected runs/uploads, all listed requests SUCCEEDED. Owner read r1-09978c76-owner-inventory SUCCEEDED INV-d86cca9fa4b15a687ff075ac5ac319bb LEASED filter empty, 552 tasks as of 17:06:25.714868Z. No formal task mutations.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 339.497,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T17:07:10.763Z",
       "run_id": "09978c76-d660-8324-8a33-c2973513ab48",
@@ -822,7 +832,7 @@
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T17:07:25.322Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -9064,5 +9074,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T17:12:24.566Z"
+  "updated_at": "2026-12-02T17:13:04.819Z"
 }
