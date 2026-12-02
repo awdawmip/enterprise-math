@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "a6da97b5-5ea8-8321-a958-78f1081ac44c",
-    "6adb18415ee4819092680958855e79c9": "1375ff39-40e0-8333-927b-3d63fcaf98a2"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "a6da97b5-5ea8-8321-a958-78f1081ac44c"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -278,9 +277,9 @@
       "started_slots": 3
     },
     "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 481.157,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 794.333,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 547,
+  "revision": 548,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1131,6 +1130,7 @@
     "1375ff39-40e0-8333-927b-3d63fcaf98a2": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T17:18:14.671Z",
+      "ended_at": "2026-12-02T17:13:27.847Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; independent portable continuation; no CLAIM or review",
         "frontier_ref": "473de6192e2788e252510b59c90997a419303fda:research_notes/portable_direct/HXPI_PRIME_NORM_UNIFORM_SIEVE_AND_LABEL_RESIDUAL_20261202_02992226.md",
@@ -1138,9 +1138,20 @@
         "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#每次定时研究的闭环"
       },
+      "finish_evidence": {
+        "boundary_note": "Portable unit only, no new native mutations or claim. Prior release #6801 and recovery #7166 verified. Fresh read-only #7167 no reply yet; not unknown mutation. Activity associated, observation audit VERIFY_EM_PUBLICATION. Fixed-D mixing and primality still open.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/6e88a7a2edf11d4a48471772532477e8303ebd7f/research_notes/portable_direct/HXPI_BOUNDARY_LABEL_CARRY_AUTOMATON_20261203_1375ff39.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED / EXACT_FINITE_CHECK / UNREVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/6e88a7a2edf11d4a48471772532477e8303ebd7f/research_notes/portable_direct/HXPI_BOUNDARY_LABEL_CARRY_AUTOMATON_20261203_1375ff39.md blob f21a4cfc8e1804daa31580d31479f21cd06ca3fe SHA256 83156cc6e1c0c143bffafc3e502ad30f1c3d72dc04249db4dfdc4df755a85ce6 immutable readback and checker rerun; Activity 5b50d3652fed6e0c0797f08702900537c686df71 and journal 5156f23de73d9d54dd308ef88eab7f504f39d926 read back",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 313.176,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T17:08:02.385Z",
       "run_id": "1375ff39-40e0-8333-927b-3d63fcaf98a2",
@@ -1157,7 +1168,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T17:08:14.671Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -9074,5 +9085,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T17:13:04.819Z"
+  "updated_at": "2026-12-02T17:13:27.847Z"
 }
