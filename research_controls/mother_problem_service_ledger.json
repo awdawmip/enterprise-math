@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "07c2eeca-c0c0-8330-9ed9-a668e2b570b0"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "07c2eeca-c0c0-8330-9ed9-a668e2b570b0",
+    "6aca19ad73b48191855f3936035e18f4": "52bafc53-cbfc-8333-b54b-1cdb23de972a"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -157,7 +158,7 @@
       "started_slots": 2
     },
     "MP-R1-R284-INTEGER-NONZERO": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 986.3910000000001,
       "served_slots": 2,
       "started_slots": 2
@@ -459,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 611,
+  "revision": 612,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2897,6 +2898,29 @@
       "source_role": null,
       "started_at": "2026-12-01T14:22:18.283Z",
       "state": "YIELDED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
+    },
+    "52bafc53-cbfc-8333-b54b-1cdb23de972a": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T20:25:32.462Z",
+      "run_id": "52bafc53-cbfc-8333-b54b-1cdb23de972a",
+      "run_identity_ref": "automations.peek confirmed current in_progress 2026-12-02T20:20:00Z, started 20:23:35.651285Z, chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT TASK_RESEARCH portable worker 6aca19ad73b48191855f3936035e18f4; native researcher ID unconfirmed",
+        "frontier_ref": "9ae738864baa89896bc0b5ca3971e001447a5843:research_notes/portable_direct/2026-12-02_r2_r284_prime_power_lift_afb9d2f9.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting informed research only"
+      },
+      "selection_seed": "kwrvmtddin-78j1y9z8myl-3wpb20bk9en-bgs28wfr9qu",
+      "service_score_before": 2,
+      "source_role": null,
+      "state": "RESERVED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10029,5 +10053,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T20:12:28.859Z"
+  "updated_at": "2026-12-02T20:25:32.462Z"
 }
