@@ -437,7 +437,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 302.456,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY": {
       "inflight_slots": 0,
@@ -454,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 291,
+  "revision": 292,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3847,9 +3847,17 @@
     },
     "bf026f7a-2bc8-8326-ac70-879765a09016": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T05:10:39.911Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; recovery #7144",
+        "frontier_ref": "2d50d8ce60dac850337a4ac76f7812a2a146361a:research_notes/portable_direct/2026-12-02_r1_p3r_integral_forest_gauge_affine_qo_84794acd.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "POINCARE-BRC-RECOGNITION-20260909",
+        "source_permission_ref": "Explicit user independent continuation; docs/PORTABLE_RESEARCH_PROTOCOL.md; pinned informed portable note verified at 2d50d8ce60dac850337a4ac76f7812a2a146361a; no formal Task or independent review claim."
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "POINCARE-BRC-RECOGNITION-20260909",
       "nominal_seconds": 600,
@@ -3857,6 +3865,7 @@
       "reserved_at": "2026-12-02T05:00:26.971Z",
       "run_id": "bf026f7a-2bc8-8326-ac70-879765a09016",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T05:00:44Z started_at 2026-12-02T04:58:55.674795Z chat_ref null; current invocation; recovery #7144",
+      "save_by_at": "2026-12-02T05:08:39.911Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; recovery #7144",
         "frontier_ref": "2d50d8ce60dac850337a4ac76f7812a2a146361a:research_notes/portable_direct/2026-12-02_r1_p3r_integral_forest_gauge_affine_qo_84794acd.md",
@@ -3867,7 +3876,8 @@
       "selection_seed": "649cc42f3f6294f5c2abdbb1fe76f447",
       "service_score_before": 1,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T05:00:39.911Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -5183,5 +5193,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:00:26.971Z"
+  "updated_at": "2026-12-02T05:00:39.911Z"
 }
