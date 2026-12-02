@@ -118,7 +118,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 516.409,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "MP-OAI023-CUBIC-GAUSS": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 373,
+  "revision": 374,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3596,6 +3596,14 @@
     },
     "9449fdde-9f08-832e-a024-51f8622a8bf7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T09:08:17.141Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-9449fdde-own-recovery",
+        "frontier_ref": "dbfeb2587e7d4b496b3913870cd47ce274a3facd:research_notes/portable_direct/OAI003_PRINCIPAL_RESIDUAL_EULER_COORDINATES_20261201_587c8bce.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting mathematical continuation/reproduction of durable portable frontier"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
       "nominal_seconds": 600,
@@ -3603,6 +3611,7 @@
       "reserved_at": "2026-12-02T08:58:08.894Z",
       "run_id": "9449fdde-9f08-832e-a024-51f8622a8bf7",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T09:00:00Z started 08:56:40.212992Z chat_ref null; matches runtime",
+      "save_by_at": "2026-12-02T09:06:17.141Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-9449fdde-own-recovery",
         "frontier_ref": "dbfeb2587e7d4b496b3913870cd47ce274a3facd:research_notes/portable_direct/OAI003_PRINCIPAL_RESIDUAL_EULER_COORDINATES_20261201_587c8bce.md",
@@ -3613,7 +3622,8 @@
       "selection_seed": "9449fdde-f59cztxd1coyp6l6o7nxps",
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T08:58:17.141Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -6450,5 +6460,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T08:58:08.894Z"
+  "updated_at": "2026-12-02T08:58:17.141Z"
 }
