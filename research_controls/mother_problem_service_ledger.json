@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "4279d6df-ffb4-8328-98e2-25209ff48bfc",
-    "6aca19ad73b48191855f3936035e18f4": "e3c10bcd-d20c-832b-b66b-994a04c338ad"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "4279d6df-ffb4-8328-98e2-25209ff48bfc"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -362,9 +361,9 @@
       "started_slots": 2
     },
     "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 1033.2649999999999,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1431.645,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 487,
+  "revision": 488,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6950,6 +6949,7 @@
     "e3c10bcd-d20c-832b-b66b-994a04c338ad": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T14:31:00.110Z",
+      "ended_at": "2026-12-02T14:27:38.490Z",
       "execution": {
         "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "d886b08051041aadb89bb7c1def330ecf6dece51:research_notes/portable_direct/riesel_r4_fifteen_bound_20261202_6b35cdd4/REPORT.md",
@@ -6957,9 +6957,20 @@
         "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting continuation of published PORTABLE frontier, no formal task acquisition"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "2792d5cec473b982fa5ac6457f4219d30ed494a0:research_notes/portable_direct/riesel_r4_fifteen_sharp_20261202_e3c10bcd.md",
+        "next_action": "Independently review inherited premises/CRT lower-bound certificate; budget 16 needs new forced-pair and shared-branch analysis.",
+        "outcome": "AUTHOR_EXACT_FINITE_CHECK / COMPOSITE_CONDITIONAL_ON_INHERITED_LEMMAS / NOT_REVIEWED: R4 15-slot sharp observer orders both 80640; complete 15 effective periods, 8663 exclusions per order; positive relaxed h=2240 control; no native run",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Exact immutable readback 9372 chars blob 547855444358ef1d6be1ecf3d8b7e670de8d1250; global journal c1dffd59581533ef613898e36c1f6d5068f8dc3d verified; owner read SUCCEEDED INV-155d21171855485c0c1eab61f4e817e0, no RUNNING entries; no native protected execution or mutations; Activity pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 398.38,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T14:20:45.039Z",
       "run_id": "e3c10bcd-d20c-832b-b66b-994a04c338ad",
@@ -6976,7 +6987,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T14:21:00.110Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -8175,5 +8186,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:21:00.110Z"
+  "updated_at": "2026-12-02T14:27:38.490Z"
 }
