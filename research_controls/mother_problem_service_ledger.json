@@ -157,7 +157,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 529.511,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "MP-R1-R284-INTEGER-NONZERO": {
       "inflight_slots": 1,
@@ -462,7 +462,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 622,
+  "revision": 623,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5397,6 +5397,15 @@
     },
     "8a959974-050c-832a-bedb-00e20886f720": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T21:11:44.247Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-8a959974-own-recovery clear",
+        "frontier_ref": "fbd9be65fb21532c2fc640012470b7747d27ca08:research_notes/portable_direct/2026-12-02_r4_oai155_equal_volume_packing_rigidity_0385f57c.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING",
+        "scope": "Independent external mathematical tiling proof using preserved frozen scientific frontier; no canonical Task, CLAIM or Result; no native BRC experiment.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent reproduction or non-overwriting derivation on permitted exact sources"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING",
       "nominal_seconds": 600,
@@ -5404,6 +5413,7 @@
       "reserved_at": "2026-12-02T21:01:33.146Z",
       "run_id": "8a959974-050c-832a-bedb-00e20886f720",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T21:00:00Z started_at 2026-12-02T20:59:47.284792Z chat_ref null",
+      "save_by_at": "2026-12-02T21:09:44.247Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-8a959974-own-recovery clear",
         "frontier_ref": "fbd9be65fb21532c2fc640012470b7747d27ca08:research_notes/portable_direct/2026-12-02_r4_oai155_equal_volume_packing_rigidity_0385f57c.md",
@@ -5414,7 +5424,8 @@
       "selection_seed": "43738214954d2330f80eb4e8baa9cced",
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T21:01:44.247Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -10214,5 +10225,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T21:01:33.146Z"
+  "updated_at": "2026-12-02T21:01:44.247Z"
 }
