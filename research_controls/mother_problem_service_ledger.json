@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "552daa35-2324-832c-a761-1059f48f7478"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -25,9 +23,9 @@
       "started_slots": 1
     },
     "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 287.707,
+      "served_slots": 1,
       "started_slots": 1
     },
     "EM-FREE-F6D046-RAMANUJAN-GEOMETRY": {
@@ -441,7 +439,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 215,
+  "revision": 216,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1376,6 +1374,7 @@
     "552daa35-2324-832c-a761-1059f48f7478": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T00:22:22.925Z",
+      "ended_at": "2026-12-02T00:17:10.632Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; native identity unconfirmed; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 552daa35-2324-832c-a761-1059f48f7478",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/e4bfb5178067531e1af19222af08ce4aec26c7be/research_artifacts/mcp/RS-EM7D3C9A-1255-GLOBAL-JET-COMPOSITION/MCP-6634360390c64e0788a1307fbc6d5fcb/f907c00ec4456d5ed62d/_checkpoint.json",
@@ -1383,9 +1382,21 @@
         "mother_problem_id": "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/ad642f8ce37bb526189f647aa5cc4458982f4a70/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING native identity and Activity association; no native mutation",
+        "boundary_note": "Exact signed-vector native-cycle collision theorem on source universal path carrier, graded order and information bounds. No native BRC numerical execution or physical-law claim. Both exact owner queries terminal SUCCEEDED. No protected native claim. No new unit after save.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/1884cf18f3d400dd2751f48cd6193d507bc9a978/research_notes/portable_direct/2026-12-02_r2_x6_native_cycle_jet_exact_collision_552daa35.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/1884cf18f3d400dd2751f48cd6193d507bc9a978/research_notes/portable_direct/2026-12-02_r2_x6_native_cycle_jet_exact_collision_552daa35.md blob 70b8add27c7a98ea869de8b200b6ae15432a572b immutable and main exact readback; GK journal 8b964061ccc2495e9164e176f88554feb5caacb1 verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 287.707,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T00:11:43.140Z",
       "run_id": "552daa35-2324-832c-a761-1059f48f7478",
@@ -1402,7 +1413,7 @@
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T00:12:22.925Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -3925,5 +3936,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T00:13:59.758Z"
+  "updated_at": "2026-12-02T00:17:10.632Z"
 }
