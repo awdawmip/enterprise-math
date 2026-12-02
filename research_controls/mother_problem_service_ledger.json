@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "68f51e00-8dec-8328-97ab-ec823396bed4"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -247,9 +245,9 @@
       "started_slots": 2
     },
     "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 232.651,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 383.266,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 389,
+  "revision": 390,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2644,6 +2642,7 @@
     "68f51e00-8dec-8328-97ab-ec823396bed4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T09:41:45.620Z",
+      "ended_at": "2026-12-02T09:34:16.235Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; native identity unconfirmed; run 68f51e00-8dec-8328-97ab-ec823396bed4",
         "frontier_ref": "bd31b4ca872b135b5a82893864bc9f7e2dcbba68:research_notes/portable_direct/GEO6_Q29_DUAL_DIGEST_AND_TYPED_FINITE_RECHECK_20261201_e5d6a589.md",
@@ -2652,9 +2651,20 @@
         "scope": "Independent research on previously saved GEO6 Q29 portable frontier, no protected task or claim; current owner read pending, no owner mutation.",
         "source_permission_ref": "main:docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "b80eb6cf8529d5936e357e98b231df787496ac51:research_notes/portable_direct/GEO6_DECORATED_CARRIER_DIRECT_GAUGE_ORBIT_RECHECK_20261202_68f51e00.md",
+        "next_action": "When allocated, verify effective decorated-carrier review authority and dual digests or classify another nonduplicate evidence delta; preserve frozen atlas, no successor, no duplicate Q29/orbit recheck.",
+        "outcome": "PARTIAL / AUTHOR_EXACT_DIRECT_GAUGE_ORBIT_REPRODUCTION / TYPED_SCOPE_RECHECK / NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "b80eb6cf8529d5936e357e98b231df787496ac51:research_notes/portable_direct/GEO6_DECORATED_CARRIER_DIRECT_GAUGE_ORBIT_RECHECK_20261202_68f51e00.md blob 8214a58bd9efce922a9b358968e0ea3c2c71e0bb complete exact readback and inline verifier rerun equal; native owner query SUCCEEDED, exact task read original r4-68f51e00-geo6-exact QUEUED (read only), no protected native run or mutation; Activity association pending",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 150.615,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T09:31:33.753Z",
       "run_id": "68f51e00-8dec-8328-97ab-ec823396bed4",
@@ -2671,7 +2681,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T09:31:45.620Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -6689,5 +6699,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T09:31:45.620Z"
+  "updated_at": "2026-12-02T09:34:16.235Z"
 }
