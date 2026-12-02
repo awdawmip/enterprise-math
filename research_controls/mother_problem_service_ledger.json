@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "f76291b0-6290-8321-8029-cefa0bbd5620",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "4592c062-0624-8332-b12b-f2927f17c414",
     "6adb18415ee4819092680958855e79c9": "474bae36-61a4-8320-8903-a8e83f0e8d84"
   },
@@ -38,7 +39,7 @@
       "started_slots": 2
     },
     "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 368.661,
       "served_slots": 1,
       "started_slots": 1
@@ -454,7 +455,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 316,
+  "revision": 317,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5439,6 +5440,32 @@
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
+    "f76291b0-6290-8321-8029-cefa0bbd5620": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T06:09:41.104Z",
+      "run_id": "f76291b0-6290-8321-8029-cefa0bbd5620",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T06:00:00Z started_at 2026-12-02T06:06:56.710249Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-f76291b0-recovery-read",
+        "frontier_ref": "b7338e1519e9abd573162fd05cd3ac33c399a351:research_notes/portable_direct/W59A_SPECTRAL_ALL_ORDER_CERTIFICATE_20261202_6bb2320c.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md — independent non-overwriting study of existing lawful research; no formal task authority"
+      },
+      "selection_seed": "e296064015d51879135c8a51e936beef",
+      "service_score_before": 1,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
     "fb7c7e73-bb94-8321-8f4e-aff5495e11d8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T16:45:28.162Z",
@@ -5578,5 +5605,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T06:08:49.537Z"
+  "updated_at": "2026-12-02T06:09:41.104Z"
 }
