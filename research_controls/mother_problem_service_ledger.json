@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "d6f491c3-1548-8331-960e-3bdb70f63208"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -287,7 +289,7 @@
       "started_slots": 1
     },
     "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 291.025,
       "served_slots": 1,
       "started_slots": 1
@@ -451,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 240,
+  "revision": 241,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3800,6 +3802,32 @@
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
+    "d6f491c3-1548-8331-960e-3bdb70f63208": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": "INV-c98c3d57c6c274594ee053db6ea9af50",
+      "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T02:21:02.595Z",
+      "run_id": "d6f491c3-1548-8331-960e-3bdb70f63208",
+      "run_identity_ref": "automations.peek current in_progress d6f491c3-1548-8331-960e-3bdb70f63208 scheduled 2026-12-02T02:20:00Z started 02:18:53.638469Z chat_ref=null; preceding own read receipt SUCCEEDED; no own formal run previously opened",
+      "selection": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native researcher identity unconfirmed",
+        "frontier_ref": "a57a5c3b54b7b6ce80f1e10d059caebc18d167bd:research_notes/portable_direct/P11_CORE98_LABELLED_COVER_DECK_CERTIFICATES_20261202_c3457c42.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; current MOTHER_PROBLEM_EQUAL_SHARE.md blob 84c549947d2f3d832a92509481be8d28c32481ed; independent non-overwriting continuation of durable informed research only; preserve frozen pins and any scientific restrictions"
+      },
+      "selection_seed": "r3-d6f491c3-tpjixwhmso-hh7jfo2l1yf",
+      "service_score_before": 1,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "RESEARCHER"
+    },
     "e3fac649-8824-8331-aa6e-13d6054688de": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T02:16:05.692Z",
@@ -4338,5 +4366,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:17:43.478Z"
+  "updated_at": "2026-12-02T02:21:02.595Z"
 }
