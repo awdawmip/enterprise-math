@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "a544ba41-ee5c-832c-b0c9-a7b29c26e642",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "03c4070e-cd60-8323-8c78-c190e5dcdf1d"
+    "6aca187128148191bc105970e7e1e7cf": "a544ba41-ee5c-832c-b0c9-a7b29c26e642"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -266,9 +265,9 @@
       "started_slots": 2
     },
     "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 446.241,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 688.052,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 337,
+  "revision": 338,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -613,6 +612,7 @@
     "03c4070e-cd60-8323-8c78-c190e5dcdf1d": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T07:15:47.702Z",
+      "ended_at": "2026-12-02T07:09:49.513Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E original Driver, portable analysis with prior exposure disclosed",
         "frontier_ref": "fb639c25d813321c6112aac610e30c9bdf01069a:research_notes/portable_direct/MNA1_ONHOUR_PREFIX_COMPATIBLE_SHELL_SPINE_20261201_006956d4.md",
@@ -620,9 +620,21 @@
         "mother_problem_id": "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting analysis of saved permitted portable scientific notes, not native Task or Review"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING separate Activity association",
+        "boundary_note": "Portable author-side proof saved and verified; no new protected run, Task claim, Result, formal review or native mutation; no further scientific unit opened.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/843336dc9075c3f2897b1b7fdbc0fa93924e2bb8/research_notes/driver/2026-12-02_mna1_prefix_optimal_colex_bandwidth.md",
+        "outcome": "AUTHOR_PROVED_SHARP_PREFIX_COMPATIBLE_M2_BANDWIDTH_AND_THREE_AXIS_HAMILTON_OPTIMUM / EXACT_BIGINT_CROSSCHECK / NOT_REVIEWED / MOTHER_OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/843336dc9075c3f2897b1b7fdbc0fa93924e2bb8/research_notes/driver/2026-12-02_mna1_prefix_optimal_colex_bandwidth.md blob ad98c0a0a1f7b53f6b5301561926c9ac425764ee; immutable complete text equality verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 241.811,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T07:05:34.436Z",
       "run_id": "03c4070e-cd60-8323-8c78-c190e5dcdf1d",
@@ -639,7 +651,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T07:05:47.702Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -5906,5 +5918,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T07:05:47.702Z"
+  "updated_at": "2026-12-02T07:09:49.513Z"
 }
