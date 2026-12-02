@@ -292,7 +292,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 716.693,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 514,
+  "revision": 515,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3089,6 +3089,15 @@
     },
     "64d4ed0b-b40c-832f-b3b9-279d5142dcd3": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T16:00:29.314Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
+        "frontier_ref": "3ff4a7f6e26f0a2c04f98db593cd1c78ed6c74a6:research_notes/portable_direct/P11_CORE98_RATIONAL_KUMMER_CHARACTER_CERTIFICATE_20261202_d6f491c3.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; existing separate durable scientific note; non-overwriting independent work only",
+        "unit": "Independent analytic continuation of frozen P11 Core98 Kummer character certificate; no native CLAIM, no replacement of BRC operations"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
       "nominal_seconds": 600,
@@ -3096,6 +3105,7 @@
       "reserved_at": "2026-12-02T15:50:16.639Z",
       "run_id": "64d4ed0b-b40c-832f-b3b9-279d5142dcd3",
       "run_identity_ref": "automations.peek in_progress 2026-12-02T15:50:00Z started 2026-12-02T15:48:26.873245Z chat_ref null",
+      "save_by_at": "2026-12-02T15:58:29.314Z",
       "selection": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "3ff4a7f6e26f0a2c04f98db593cd1c78ed6c74a6:research_notes/portable_direct/P11_CORE98_RATIONAL_KUMMER_CHARACTER_CERTIFICATE_20261202_d6f491c3.md",
@@ -3106,7 +3116,8 @@
       "selection_seed": "82ebd657441ad6fa0d363a074dac6255",
       "service_score_before": 2,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T15:50:29.314Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -8583,5 +8594,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:50:16.639Z"
+  "updated_at": "2026-12-02T15:50:29.314Z"
 }
