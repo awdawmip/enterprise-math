@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "1e8e51fc-7464-8333-b5a3-60549dc15029"
+    "6aca1ac514408191a3ac482c59f5b7c5": "1e8e51fc-7464-8333-b5a3-60549dc15029",
+    "6accd3a16ca88191a9d5cfd8e9334c62": "bdf70c9f-5324-832a-afbe-b542c8d3551b"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -307,7 +308,7 @@
       "started_slots": 3
     },
     "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 528.87,
       "served_slots": 2,
       "started_slots": 2
@@ -459,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 599,
+  "revision": 600,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7307,6 +7308,29 @@
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
+    "bdf70c9f-5324-832a-afbe-b542c8d3551b": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-d3037af1bc4db01ddd38d4824ae7ab27",
+      "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T20:00:58.642Z",
+      "run_id": "bdf70c9f-5324-832a-afbe-b542c8d3551b",
+      "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-02T20:00:00Z started 2026-12-02T19:58:37.949714Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c / RA-F4BCAF5C06964965C91555CF",
+        "frontier_ref": "99c160ec1af49b5ae886e2da4f302b0b359b12ac:research_notes/portable_direct/PRIME_FUSION_ONHOUR_NONPRIMITIVE_RESIDUAL_20261202_ef609641.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent bounded review/reproduction of prior durable non-withheld portable note, not formal task claim"
+      },
+      "selection_seed": "dvr-bdf70c9f-w8awm33b2enpo7ayxnwmmt",
+      "service_score_before": 2,
+      "source_role": "RESEARCH_DRIVER",
+      "state": "RESERVED",
+      "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
+      "worker_role": "RESEARCH_DRIVER"
+    },
     "be7c1cc0-61d0-8322-ab54-4c70e33f545b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T13:02:35.931Z",
@@ -9851,5 +9875,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T19:55:46.199Z"
+  "updated_at": "2026-12-02T20:00:58.642Z"
 }
