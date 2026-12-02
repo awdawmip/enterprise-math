@@ -426,7 +426,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 579.9780000000001,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905": {
       "inflight_slots": 0,
@@ -461,7 +461,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 500,
+  "revision": 501,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1612,6 +1612,14 @@
     },
     "322ff23d-4484-8331-bd7c-271f03a27e2a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T15:16:24.491Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; recovery #7165",
+        "frontier_ref": "721ee64af701f55d9a5d9dcdc467ca3d090870dc:research_notes/portable_direct/2026-12-02_r1_slowstruct_selected_defect_a63e0ca7.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; user-authorized independent reproduction of existing durable portable research; original source and firewall to be checked before start; no formal Task claim or review"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
       "nominal_seconds": 600,
@@ -1619,6 +1627,7 @@
       "reserved_at": "2026-12-02T15:06:06.506Z",
       "run_id": "322ff23d-4484-8331-bd7c-271f03a27e2a",
       "run_identity_ref": "Automations.peek current in_progress run scheduled 2026-12-02T15:00:35Z started 15:04:20.944590Z",
+      "save_by_at": "2026-12-02T15:14:24.491Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; recovery #7165",
         "frontier_ref": "721ee64af701f55d9a5d9dcdc467ca3d090870dc:research_notes/portable_direct/2026-12-02_r1_slowstruct_selected_defect_a63e0ca7.md",
@@ -1629,7 +1638,8 @@
       "selection_seed": "1795169e3424733cc3ec334e69b70588",
       "service_score_before": 2,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T15:06:24.491Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -8381,5 +8391,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:06:06.506Z"
+  "updated_at": "2026-12-02T15:06:24.491Z"
 }
