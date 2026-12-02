@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "552daa35-2324-832c-a761-1059f48f7478",
-    "6adb18415ee4819092680958855e79c9": "adb3107a-aea8-8321-8a95-69de3ab46f89"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "552daa35-2324-832c-a761-1059f48f7478"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -404,9 +403,9 @@
       "started_slots": 1
     },
     "PO-QFT-NATIVE-APPROX-SAMPLING-20260927": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 286.307,
+      "served_slots": 1,
       "started_slots": 1
     },
     "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93": {
@@ -442,7 +441,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 214,
+  "revision": 215,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2754,6 +2753,7 @@
     "adb3107a-aea8-8321-8a95-69de3ab46f89": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T00:19:13.451Z",
+      "ended_at": "2026-12-02T00:13:59.758Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/20dcc098d02176e2de472c0517e44acfc348d9ca/research_artifacts/mcp/RS-QFT-MASS-WEIGHTED-APPROX-CERT-20260927/MCP-c618a61189764f23846a391a08518a1a/1a06d4a9e1e42dcf7744/_checkpoint.json",
@@ -2761,9 +2761,21 @@
         "mother_problem_id": "PO-QFT-NATIVE-APPROX-SAMPLING-20260927",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#环境或控制故障的处理"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING",
+        "boundary_note": "Portable symbolic proof complete, native benchmark and independent admission pending; no native claim taken, exact continuation #7136 succeeded, previous native handoff not reopened; immutable readback verified. Activity association to follow as bookkeeping.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/3f96a994c136d05388eaade2d1eb9f5247e38614/research_notes/portable_direct/QFT_ONHOUR_EDGE_GAUGE_COHERENCE_CUT_20261202_adb3107a.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "3f96a994c136d05388eaade2d1eb9f5247e38614:research_notes/portable_direct/QFT_ONHOUR_EDGE_GAUGE_COHERENCE_CUT_20261202_adb3107a.md#blob=32661959055dd6cb96daf9d7c1b401b89ca5613a",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-QFT-NATIVE-APPROX-SAMPLING-20260927",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 286.307,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T00:05:14.951Z",
       "run_id": "adb3107a-aea8-8321-8a95-69de3ab46f89",
@@ -2780,7 +2792,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T00:09:13.451Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -3913,5 +3925,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T00:12:22.925Z"
+  "updated_at": "2026-12-02T00:13:59.758Z"
 }
