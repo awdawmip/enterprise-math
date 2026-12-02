@@ -2,7 +2,6 @@
   "active_run_by_worker": {
     "6aca191dbd7c8191a2ba3714fcc5be7d": "07c2eeca-c0c0-8330-9ed9-a668e2b570b0",
     "6aca19ad73b48191855f3936035e18f4": "52bafc53-cbfc-8333-b54b-1cdb23de972a",
-    "6aca1ac514408191a3ac482c59f5b7c5": "8a164be7-6870-832c-a6d0-73b8e9da493f",
     "6adb18415ee4819092680958855e79c9": "5745bffb-4e6c-8330-822f-b723b263045e"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -88,9 +87,9 @@
       "started_slots": 3
     },
     "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 893.4200000000001,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1165.9920000000002,
+      "served_slots": 3,
       "started_slots": 3
     },
     "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY": {
@@ -462,7 +461,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 620,
+  "revision": 621,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5307,6 +5306,7 @@
     "8a164be7-6870-832c-a6d0-73b8e9da493f": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T21:04:44.081Z",
+      "ended_at": "2026-12-02T20:59:16.653Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "d02249793a22f8524fc6a765df3f26b19fba458b:research_notes/portable_direct/CLAUSEN_SWISHER_FORCED_SYMMETRIC_SQUARE_20261202_f61fb1cb.md",
@@ -5315,9 +5315,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; own recovery r6-8a164be7-recovery no runs or unresolved requests; global owner read pending; independent non-overwriting published-science route",
         "unit": "Independent informed author proof/check of published Clausen–Swisher algebraic reduction; no blind validation, restricted input, native CLAIM or review"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "136dc07c9fbb8f569d931ed0c6f5c5e5c9111bd9:research_notes/portable_direct/2026-12-03_r6_clausen_swisher_rational_ansatz_obstruction_8a164be7.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_FINITE_AUTHOR_CHECK / PARTIAL / NOT_REVIEWED; rational interpolation degree obstruction",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable readback verified; blob 7ab2e5b11c2f04558dc7fb1de6e1ec4ddfca3102 SHA256 8bb50f1fce06ee69b52802611606d06bd00bf7886abc803f66396d69a1ed7cb2; Activity e5d399e27ec5f0e58d445322d1ec7204c762e452 and journal d4607b32e5e109403cfc10327a6aeea8b6c13677 exact readbacks; no native CLAIM; owner inventory INV-52b4d12c13173ae0ea88e4d54d41c7d6 LEASED empty as-of",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 272.572,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T20:54:27.853Z",
       "run_id": "8a164be7-6870-832c-a6d0-73b8e9da493f",
@@ -5334,7 +5344,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T20:54:44.081Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -10180,5 +10190,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T20:58:53.355Z"
+  "updated_at": "2026-12-02T20:59:16.653Z"
 }
