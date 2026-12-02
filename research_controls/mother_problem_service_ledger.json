@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "a63e0ca7-8774-832a-a2b4-7961f8cd3192"
+    "6aca187128148191bc105970e7e1e7cf": "a63e0ca7-8774-832a-a2b4-7961f8cd3192",
+    "6adb18415ee4819092680958855e79c9": "bf026f7a-2bc8-8326-ac70-879765a09016"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -433,7 +434,7 @@
       "started_slots": 2
     },
     "POINCARE-BRC-RECOGNITION-20260909": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 302.456,
       "served_slots": 1,
       "started_slots": 1
@@ -453,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 290,
+  "revision": 291,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3844,6 +3845,32 @@
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
+    "bf026f7a-2bc8-8326-ac70-879765a09016": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "POINCARE-BRC-RECOGNITION-20260909",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T05:00:26.971Z",
+      "run_id": "bf026f7a-2bc8-8326-ac70-879765a09016",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T05:00:44Z started_at 2026-12-02T04:58:55.674795Z chat_ref null; current invocation; recovery #7144",
+      "selection": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; recovery #7144",
+        "frontier_ref": "2d50d8ce60dac850337a4ac76f7812a2a146361a:research_notes/portable_direct/2026-12-02_r1_p3r_integral_forest_gauge_affine_qo_84794acd.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "POINCARE-BRC-RECOGNITION-20260909",
+        "source_permission_ref": "Current user independent research authorization; docs/PORTABLE_RESEARCH_PROTOCOL.md; already published informed portable frontier, no protected Task or review; exact source and scope checked before scientific start."
+      },
+      "selection_seed": "649cc42f3f6294f5c2abdbb1fe76f447",
+      "service_score_before": 1,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "TASK_RESEARCH"
+    },
     "c1d4872d-b0a0-8332-a8ae-c17163506397": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:13:23.276Z",
@@ -5156,5 +5183,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:00:08.070Z"
+  "updated_at": "2026-12-02T05:00:26.971Z"
 }
