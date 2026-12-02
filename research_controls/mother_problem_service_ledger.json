@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "64d4ed0b-b40c-832f-b3b9-279d5142dcd3"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -289,9 +287,9 @@
       "started_slots": 2
     },
     "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 716.693,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1026.936,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 515,
+  "revision": 516,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3090,6 +3088,7 @@
     "64d4ed0b-b40c-832f-b3b9-279d5142dcd3": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T16:00:29.314Z",
+      "ended_at": "2026-12-02T15:55:39.557Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "3ff4a7f6e26f0a2c04f98db593cd1c78ed6c74a6:research_notes/portable_direct/P11_CORE98_RATIONAL_KUMMER_CHARACTER_CERTIFICATE_20261202_d6f491c3.md",
@@ -3098,9 +3097,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; existing separate durable scientific note; non-overwriting independent work only",
         "unit": "Independent analytic continuation of frozen P11 Core98 Kummer character certificate; no native CLAIM, no replacement of BRC operations"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "c440061b80aa28ce7a4368aeb2dfe75d5f5402eb:research_notes/portable_direct/2026-12-02_r6_p11_core98_kummer_constant_support_64d4ed0b.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_ARITHMETIC_AUTHOR_CHECK / PARTIAL / NOT_REVIEWED; P11 fixed joint Kummer constant squareclass 2667 and sixteen necessary pairs under all-place local solubility; no actual lift, mixed bit, rank, native CLAIM or protected run",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable complete proof readback matched 9447 ASCII bytes; blob ea0df7a30831c093df4ca47363adbae97627b488; SHA256 a99dbe2e66e6c0e026dbcfd8069792e5570370682c3d629014439c78cff52fe7; Activity b4210eb4e8eb6c51fab8ff42a72c67654b45572b exact readback (VERIFY_EM_PUBLICATION, observation sidecar pending); journal 7070c7d443eae24dbcee411bfce56a03de5a3ac8 exact readback; no protected native run. Owner read SUCCEEDED no LEASED, own recovery no runs/uploads.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 310.243,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T15:50:16.639Z",
       "run_id": "64d4ed0b-b40c-832f-b3b9-279d5142dcd3",
@@ -3117,7 +3126,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T15:50:29.314Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -8594,5 +8603,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:50:29.314Z"
+  "updated_at": "2026-12-02T15:55:39.557Z"
 }
