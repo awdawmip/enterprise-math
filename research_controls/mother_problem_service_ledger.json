@@ -311,7 +311,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 136.966,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE": {
       "inflight_slots": 0,
@@ -454,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 273,
+  "revision": 274,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4575,9 +4575,18 @@
     },
     "ef609641-7658-8332-84b0-951466354566": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T04:16:02.832Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a",
+        "frontier_ref": "3edc25909eb3bddaff4f5bd20c026cd6a49dfa92:research_notes/portable_direct/PRIME_FUSION_F2_ONHOUR_INTERFACE_COMPATIBILITY_20261202_c2941c0a.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting research from durable scientific frontier; recovery #7143",
+        "unit": "Independent exact arithmetic residual for the labelled channel map outside coprime guard; consume frozen F1/F2, no formal Task or Driver review."
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
       "nominal_seconds": 600,
@@ -4585,6 +4594,7 @@
       "reserved_at": "2026-12-02T04:05:41.323Z",
       "run_id": "ef609641-7658-8332-84b0-951466354566",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T04:00:59Z started 2026-12-02T04:04:08.796725Z chat_ref null; recovery #7143",
+      "save_by_at": "2026-12-02T04:14:02.832Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a",
         "frontier_ref": "3edc25909eb3bddaff4f5bd20c026cd6a49dfa92:research_notes/portable_direct/PRIME_FUSION_F2_ONHOUR_INTERFACE_COMPATIBILITY_20261202_c2941c0a.md",
@@ -4595,7 +4605,8 @@
       "selection_seed": "onhour-ef609641-36e24ca5967bb8f6d7c3a852",
       "service_score_before": 1,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T04:06:02.832Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -4892,5 +4903,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T04:05:41.323Z"
+  "updated_at": "2026-12-02T04:06:02.832Z"
 }
