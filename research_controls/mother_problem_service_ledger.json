@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "0385f57c-08c0-8331-a53b-917da0054dff"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -151,9 +149,9 @@
       "started_slots": 2
     },
     "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 249.666,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 529.511,
+      "served_slots": 2,
       "started_slots": 2
     },
     "MP-R1-R284-INTEGER-NONZERO": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 368,
+  "revision": 369,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -657,6 +655,7 @@
     "0385f57c-08c0-8331-a53b-917da0054dff": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T08:40:23.832Z",
+      "ended_at": "2026-12-02T08:35:03.677Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher, native identity unconfirmed; worker 6aca1a0cb1208191aec55f332c71ea1c run 0385f57c-08c0-8331-a53b-917da0054dff",
         "frontier_ref": "52af8dc1544a65599fe7c0932f6871d644307c0a:research_notes/portable_direct/2026-12-01_r1_oai155_explicit_rigid_transversal_and_period_lift.md",
@@ -665,9 +664,20 @@
         "scope": "Independent portable proof continuation of prior published rigid-transversal certificate; no native task claim or other owner mutation.",
         "source_permission_ref": "main:docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "fbd9be65fb21532c2fc640012470b7747d27ca08:research_notes/portable_direct/2026-12-02_r4_oai155_equal_volume_packing_rigidity_0385f57c.md",
+        "next_action": "When allocated, independently review the grouped equal-volume convolution proof; investigate rank-one versus rank-two quotient periods or m=3 transversal; arbitrary ungrouped mixed assemblies open.",
+        "outcome": "AUTHOR_PROVED_UNCONDITIONAL_FINAL_SINGLE_TILE_GRID_RIGIDITY_AND_TYPED_MARKER_FLUX_NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "fbd9be65fb21532c2fc640012470b7747d27ca08:research_notes/portable_direct/2026-12-02_r4_oai155_equal_volume_packing_rigidity_0385f57c.md blob 6f9fa9c7828cca277af2eb4eab768fe39d20c3ec full exact readback; inline JS rerun matches 702 direction m4 and 316 direction m3 checks. No protected native execution or pending native mutation. Owner read SUCCEEDED; exact read original r4-0385f57c-tiling-d-exact receipt CONTROL_REQUEST_NOT_FOUND after UPSTREAM_OUTCOME_UNKNOWN, read-only, no repeat; Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 279.845,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T08:30:15.145Z",
       "run_id": "0385f57c-08c0-8331-a53b-917da0054dff",
@@ -684,7 +694,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T08:30:23.832Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -6370,5 +6380,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T08:30:23.832Z"
+  "updated_at": "2026-12-02T08:35:03.677Z"
 }
