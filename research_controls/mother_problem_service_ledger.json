@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "8967bcdc-1538-8324-8fa3-46672f678cf8",
-    "6adb18415ee4819092680958855e79c9": "68cc9258-f8d4-8321-ad5b-ebbac3a7c978"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "8967bcdc-1538-8324-8fa3-46672f678cf8"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -50,9 +49,9 @@
       "started_slots": 2
     },
     "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 377.588,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 692.608,
+      "served_slots": 2,
       "started_slots": 2
     },
     "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 403,
+  "revision": 404,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2645,6 +2644,7 @@
     "68cc9258-f8d4-8321-ad5b-ebbac3a7c978": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T10:19:22.045Z",
+      "ended_at": "2026-12-02T10:14:37.065Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; own recovery #7157",
         "frontier_ref": "9f0185074f311a732ab2eac4f4ab396446b497ae:research_notes/portable_direct/W59A_ONHOUR_BRC_DIRICHLET_GAUGE_20261201_e56cb7c7.md",
@@ -2653,9 +2653,20 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed proof/reproduction from already published frontier; no formal claim or review",
         "unit": "Independent symbolic continuation of W59A weighted Dirichlet gauge/normalization and native triadic bridge obstruction; no native computation substitution"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "2b1e5124075905b1dc451f799faa08c3f64ab45c:research_notes/portable_direct/W59A_ONHOUR_MARKED_PATH_SCALE_CHARACTER_20261202_68cc9258.md",
+        "next_action": "When next allocated, obtain admitted source triadic Port update and actual marked typed BRC transfer; test primitive-length observer classes, integer valuation kernel, baseline mass ratio and micro-to-macro c relation; support #3079 pending; preserve old precision and gauge results.",
+        "outcome": "PARTIAL / AUTHOR_PROVED_SYMBOLIC_BRC_MARKED_PATH_SCALE_CLASSIFICATION / UNREVIEWED / NATIVE_TRIADIC_PORT_BRIDGE_PENDING",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full source readback verified, blob 6df1c38c001f8388fad56dff7b50f5e04dc509e5 SHA256 d0e1f1fd456ab0424ac10f4434818efa3aef339eb86adfd984dbc5ed3e2aeadd; Activity association 335d5433f8e35fe39684a1d78eb79cf1ca4e396d full readback exact, observation sidecar audit VERIFY_EM_PUBLICATION; GK journal 24ffd6cd9c221ad4d07b99cac5fb08c66686ead3 verified. Own recovery #7157 SUCCEEDED; exact read #7160 SUCCEEDED at source 99c0833b05ea58d297d534ed2316645f64336c7d, HANDOFF_READY/NEEDS_DISPATCH/NO_LIVE_CLAIM, no blind firewall or restricted exposure indicated, transport truncated, relevant immutable artifacts verified separately; no native claim or mutation. Earlier malformed reads rejected. Support #3079 published; no assignee.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 315.02,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T10:08:06.886Z",
       "run_id": "68cc9258-f8d4-8321-ad5b-ebbac3a7c978",
@@ -2672,7 +2683,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T10:09:22.045Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -6905,5 +6916,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T10:10:56.365Z"
+  "updated_at": "2026-12-02T10:14:37.065Z"
 }
