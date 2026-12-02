@@ -64,7 +64,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 757.578,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "EM-PI-POWER-SPECTRAL-SELECTOR": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 643,
+  "revision": 644,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7867,6 +7867,14 @@
     },
     "be465c1e-d940-832c-b874-3cfab256cf5c": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T22:13:13.910Z",
+      "execution": {
+        "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/49c4cee4e4bb5f26121f89c3125a43e003fe1f7d/research_notes/driver/2026-12-02_portfolio_e37119_rotation2/winding.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
+        "source_permission_ref": "awdawmip/enterprise-math:docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc"
+      },
       "inventory_snapshot_id": "INV-48d7be2705a5ac1ea9f38a1a7419fba1",
       "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
       "nominal_seconds": 600,
@@ -7874,6 +7882,7 @@
       "reserved_at": "2026-12-02T22:02:51.921Z",
       "run_id": "be465c1e-d940-832c-b874-3cfab256cf5c",
       "run_identity_ref": "automations.peek 2026-12-02T22:00:00Z in_progress; chat_ref null; same worker",
+      "save_by_at": "2026-12-02T22:11:13.910Z",
       "selection": {
         "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c",
         "frontier_ref": "awdawmip/enterprise-math:research_notes/driver/2026-12-02_portfolio_e37119_rotation2/winding.md",
@@ -7884,7 +7893,8 @@
       "selection_seed": "be465c1e-zwn5jhf72mi-09zqk3vzci7l",
       "service_score_before": 2,
       "source_role": "RESEARCH_DRIVER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T22:03:13.910Z",
+      "state": "STARTED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -10522,5 +10532,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T22:02:51.921Z"
+  "updated_at": "2026-12-02T22:03:13.910Z"
 }
