@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "8d1d42ed-1904-8324-bc88-6c10acfd2e17"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -241,9 +239,9 @@
       "started_slots": 2
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 428.113,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 698.63,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 305,
+  "revision": 306,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2793,6 +2791,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T05:32:10.094Z",
       "execution": {
         "author_ref": "ChatGPT informed portable research4; native identity unconfirmed; run 8d1d42ed-1904-8324-bc88-6c10acfd2e17",
         "frontier_ref": "cd1f867368b042fe7e3490c4b349804369fe0b8b:research_notes/portable_direct/2026-12-01_borsuk_r6_shifted_halfball_cube_cone_obstruction.md",
@@ -2801,9 +2800,20 @@
         "scope": "Independent external Euclidean Borsuk R6 proof continuation; no native claim, no protected task or review mutation.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "ebe21287a4bbffdde1353986762038c7d3f32d53:research_notes/portable_direct/BORSUK_R6_AXIS_ASYMMETRIC_WITNESS_20261202_8d1d42ed.md",
+        "next_action": "Optimize unequal radii with actual ordered axial projections, quantify off-axis and truncation robustness via exact linear support, construct genuine escape candidate beyond the proved interval; do not repeat K33 or half-ball checker.",
+        "outcome": "AUTHOR_PROVED_AXIAL_OBSTRUCTION_EXTENSION_EXACT_RATIONAL_GUARDS_NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full exact content readback blob fe625b879d595e7bc7510271d35cf05d0dcf8b7b; exact verifier 1d1f0dd17e131e6f4c0fdd5217ad7f5ed52594c4 blob e0f0c10b8b8833260c325270781e8b014bfbc2e7 full readback and identical rerun, 16 guards; owner and exact task read SUCCEEDED; portable no protected run; Activity pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 270.517,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T05:27:26.922Z",
       "run_id": "8d1d42ed-1904-8324-bc88-6c10acfd2e17",
@@ -2820,7 +2830,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T05:27:39.577Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -5395,5 +5405,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:27:39.577Z"
+  "updated_at": "2026-12-02T05:32:10.094Z"
 }
