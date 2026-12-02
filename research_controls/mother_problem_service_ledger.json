@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "d2af979e-5254-8325-912a-510fc657f430"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -403,9 +401,9 @@
       "started_slots": 1
     },
     "PO-HBW-WEIGHTED-REPAIR-20260927": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 311.8,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 573.452,
+      "served_slots": 2,
       "started_slots": 2
     },
     "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 260,
+  "revision": 261,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3909,6 +3907,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T03:17:33.908Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run d2af979e-5254-8325-912a-510fc657f430; native SID unconfirmed; no shared CLAIM",
         "frontier_ref": "bcd65cef56b3af492fcefb3d932aaf49969f8895:research_notes/portable_direct/HBW_ALL_K_FIRST_HIT_PRECISION_GAP_20261202_e7a076f9.md",
@@ -3916,9 +3915,21 @@
         "mother_problem_id": "PO-HBW-WEIGHTED-REPAIR-20260927",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING/unconfirmed native researcher SID; no protected CLAIM/run. Exact owner read r2-d2af979e-hbw-owner-read SUCCEEDED READY/NEEDS_DISPATCH with actor and claim null at observed snapshot.",
+        "boundary_note": "All-threshold residue carrier, exact divergence and labelled minimality proof saved; no numerical BRC execution claimed; no new unit after save phase. Deferred lower group retained.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/05b25eb6ca033387dc860cf4cae969da6e13d823/research_notes/portable_direct/2026-12-02_r2_hbw_all_threshold_residue_first_hit_d2af979e.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/05b25eb6ca033387dc860cf4cae969da6e13d823/research_notes/portable_direct/2026-12-02_r2_hbw_all_threshold_residue_first_hit_d2af979e.md blob 44777eb6cae270b3bfc103d41a1f3fb79d70b270 exact immutable and main full readback; journal a706f697a895acee17ecfbca4a5f0d8747bb90e6 exact immutable readback",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "PO-HBW-WEIGHTED-REPAIR-20260927",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 261.652,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T03:12:52.524Z",
       "run_id": "d2af979e-5254-8325-912a-510fc657f430",
@@ -3935,7 +3946,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T03:13:12.256Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "TASK_RESEARCH"
     },
@@ -4668,5 +4679,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T03:13:12.256Z"
+  "updated_at": "2026-12-02T03:17:33.908Z"
 }
