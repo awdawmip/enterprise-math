@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1a0cb1208191aec55f332c71ea1c": "4583d090-e434-832f-803e-7cb9e37b00c8"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -424,6 +426,12 @@
       "served_slots": 2,
       "started_slots": 2
     },
+    "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "PO-X6-UPPER-STRUCTURE-20260906": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 847.717,
@@ -451,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 324,
+  "revision": 325,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1393,6 +1401,29 @@
       "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
+    },
+    "4583d090-e434-832f-803e-7cb9e37b00c8": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T06:33:27.102Z",
+      "run_id": "4583d090-e434-832f-803e-7cb9e37b00c8",
+      "run_identity_ref": "automation peek current in_progress 2026-12-02T06:30:00Z; started 06:30:40.678992Z; chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT informed independent portable research4, native identity unconfirmed; platform run 4583d090-e434-832f-803e-7cb9e37b00c8",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/4865ff715dd9a07762281aa1d59d9f483b0c2e78/research_notes/driver/2026-12-02_portfolio_e37119/x6.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
+      },
+      "selection_seed": "d4fd081827dbb64166347fe7d121746356b62b5218173cc647bc791c9af23d3d",
+      "service_score_before": 0,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
+      "worker_role": "RESEARCHER"
     },
     "4592c062-0624-8332-b12b-f2927f17c414": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5694,5 +5725,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T06:33:02.855Z"
+  "updated_at": "2026-12-02T06:33:27.102Z"
 }
