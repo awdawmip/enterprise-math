@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6adb18415ee4819092680958855e79c9": "e31d53a6-2b64-8320-a171-bbd1c7264ef0"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -383,7 +385,7 @@
       "started_slots": 1
     },
     "OBJ-X6-FACTOR-LAYER-20260906": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 410.248,
       "served_slots": 1,
       "started_slots": 1
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 330,
+  "revision": 331,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4914,6 +4916,29 @@
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
+    "e31d53a6-2b64-8320-a171-bbd1c7264ef0": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-X6-FACTOR-LAYER-20260906",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T07:00:05.233Z",
+      "run_id": "e31d53a6-2b64-8320-a171-bbd1c7264ef0",
+      "run_identity_ref": "automations.peek matched current started 2026-12-02T06:57:55.361460Z; scheduled 07:00:40Z; in_progress; chat_ref null; own recovery #7147 success, no pending/open/run",
+      "selection": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / own recovery #7147",
+        "frontier_ref": "337c56e97d6a6f449c5e9ee2f65cb0c5ffdffc6e:research_notes/portable_direct/X6FAC_ONHOUR_PROJECTIVE_OBSERVER_NULL_20261202_8d938b98.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-X6-FACTOR-LAYER-20260906",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent reproduction only from permitted previously served portable notes, not protected task ownership"
+      },
+      "selection_seed": "e31d53a6-0f8d0d6a9b26c725",
+      "service_score_before": 1,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "RESEARCHER"
+    },
     "e3fac649-8824-8331-aa6e-13d6054688de": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T02:16:05.692Z",
@@ -5791,5 +5816,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T06:56:20.272Z"
+  "updated_at": "2026-12-02T07:00:05.233Z"
 }
