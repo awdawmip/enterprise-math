@@ -221,7 +221,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 297.863,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910": {
       "inflight_slots": 0,
@@ -454,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 249,
+  "revision": 250,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4340,9 +4340,18 @@
     },
     "f71b86b2-840c-8328-87bf-e06cf246d0ee": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T03:08:40.174Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a, recovery #7140",
+        "frontier_ref": "bbf15f08231e7eb7012dcba08b014f0bac779870:research_artifacts/COORD_RESEARCH_BRIDGE_AUDIT_20260916/2026-12-02_r6_address_delta_fiber.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
+        "source_permission_ref": "Current explicit independent research permission; docs/PORTABLE_RESEARCH_PROTOCOL.md; durable published informed frontier, exact input and firewall check before start; no protected Task or formal review.",
+        "unit": "Independent reproduction or refinement of published scientific frontier; preserve authorship"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
       "nominal_seconds": 600,
@@ -4350,6 +4359,7 @@
       "reserved_at": "2026-12-02T02:57:55.372Z",
       "run_id": "f71b86b2-840c-8328-87bf-e06cf246d0ee",
       "run_identity_ref": "automations.peek in_progress; scheduled_for 2026-12-02T03:00:52Z started_at 2026-12-02T02:56:08.741850Z chat_ref null; matches current invocation",
+      "save_by_at": "2026-12-02T03:06:40.174Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a, recovery #7140",
         "frontier_ref": "bbf15f08231e7eb7012dcba08b014f0bac779870:research_artifacts/COORD_RESEARCH_BRIDGE_AUDIT_20260916/2026-12-02_r6_address_delta_fiber.md",
@@ -4361,7 +4371,8 @@
       "selection_seed": "b377e16b5c9f3b421a4ae9dc8a6092f1",
       "service_score_before": 1,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T02:58:40.174Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -4504,5 +4515,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:57:55.372Z"
+  "updated_at": "2026-12-02T02:58:40.174Z"
 }
