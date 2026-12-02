@@ -400,7 +400,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 493.726,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "PO-HBW-WEIGHTED-REPAIR-20260927": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 394,
+  "revision": 395,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6074,6 +6074,15 @@
     },
     "e8228a15-cf00-8327-951a-e3481579699c": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T10:11:26.853Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e8228a15-recovery-read",
+        "frontier_ref": "research_task_records/RS-P022-COMPOSITE-FRANEL-EQUAL-DEPTH-ESCAPE/TP2-E4537008BB8B0CCFF88F.json blob c117a854fe3377a361e2956677bf4d09e68c4411; pinned taskbook blob 9836721fcf415caf47f33957b416e9fd79fb7253",
+        "mode": "PORTABLE",
+        "mother_problem_id": "P022_OBSERVATION_HISTORY_IDENTIFIABILITY",
+        "scope": "Independent non-overwriting mathematical study, no formal Task/CLAIM; global owner read queued, original receipt temporarily unavailable; own session recovery has no runs/uploads/pending mutations.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting research on permitted source, no formal task authority"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "P022_OBSERVATION_HISTORY_IDENTIFIABILITY",
       "nominal_seconds": 600,
@@ -6081,6 +6090,7 @@
       "reserved_at": "2026-12-02T10:00:55.249Z",
       "run_id": "e8228a15-cf00-8327-951a-e3481579699c",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T10:00:00Z started_at 2026-12-02T09:59:41.889897Z chat_ref null",
+      "save_by_at": "2026-12-02T10:09:26.853Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e8228a15-recovery-read",
         "frontier_ref": "research_task_records/RS-P022-COMPOSITE-FRANEL-EQUAL-DEPTH-ESCAPE/TP2-E4537008BB8B0CCFF88F.json",
@@ -6091,7 +6101,8 @@
       "selection_seed": "e081e550e2c47a5977ac613309204a62",
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T10:01:26.853Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -6769,5 +6780,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T10:00:55.249Z"
+  "updated_at": "2026-12-02T10:01:26.853Z"
 }
