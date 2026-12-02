@@ -317,7 +317,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 351.787,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 438,
+  "revision": 439,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6609,6 +6609,15 @@
     },
     "e76b2fe2-b4d4-8329-8589-32a9bc807d16": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T12:14:30.091Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e76b2fe2-own-recovery verified no runs/uploads/unresolved requests",
+        "frontier_ref": "4ebb643bdbf619f02446a97fb9b5d505b29b8e75:research_activity_records/RA-B82240E8488EF5A1DA5186C4.json#r1-r043c6-link-7550bf70",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE",
+        "scope": "Independent non-overwriting symbolic continuation of R043 rooted local future sufficiency; no formal task, review or protected owner mutation; frozen scientific inputs preserved",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting study of mapped lawful scientific evidence; exact scope checked before start; no reserved formal task authority"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE",
       "nominal_seconds": 600,
@@ -6616,6 +6625,7 @@
       "reserved_at": "2026-12-02T12:04:19.015Z",
       "run_id": "e76b2fe2-b4d4-8329-8589-32a9bc807d16",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T12:00:00Z started_at 2026-12-02T12:02:16.531527Z chat_ref null",
+      "save_by_at": "2026-12-02T12:12:30.091Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e76b2fe2-own-recovery verified no runs/uploads/unresolved requests",
         "frontier_ref": "4ebb643bdbf619f02446a97fb9b5d505b29b8e75:research_activity_records/RA-B82240E8488EF5A1DA5186C4.json#r1-r043c6-link-7550bf70",
@@ -6626,7 +6636,8 @@
       "selection_seed": "d2ab9e3045313d1009381f7f3c04517c",
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T12:04:30.091Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -7440,5 +7451,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T12:04:19.015Z"
+  "updated_at": "2026-12-02T12:04:30.091Z"
 }
