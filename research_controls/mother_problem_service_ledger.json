@@ -353,7 +353,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 878.389,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-RH-METHOD-HARVEST-20261121": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 498,
+  "revision": 499,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1335,6 +1335,15 @@
     },
     "266dc278-01e8-8322-a957-4e13ca0945eb": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T15:14:14.253Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7fe2ca27c78d7e752df4a9fb013f85cd549a28c1/research_notes/portable_direct/2026-12-02_onhour_rh_composite_road_all_subcritical_tilts_a2dc0fc1.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
+        "scope": "Independent portable symbolic work on saved frontier; own session recovery verified empty runs/uploads and no unresolved mutation; owner inventory read in progress; no formal task/claim/review or foreign protected write.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent reproduction of preserved public project scientific note; exact source scope to check before start"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
       "nominal_seconds": 600,
@@ -1342,6 +1351,7 @@
       "reserved_at": "2026-12-02T15:03:54.422Z",
       "run_id": "266dc278-01e8-8322-a957-4e13ca0945eb",
       "run_identity_ref": "peek in_progress scheduled_for 2026-12-02T15:00:00Z started 15:01:04.384108Z chat_ref null",
+      "save_by_at": "2026-12-02T15:12:14.253Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7fe2ca27c78d7e752df4a9fb013f85cd549a28c1/research_notes/portable_direct/2026-12-02_onhour_rh_composite_road_all_subcritical_tilts_a2dc0fc1.md",
@@ -1352,7 +1362,8 @@
       "selection_seed": "a5f0c47ee182d936b8f76d1a30e509bc",
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T15:04:14.253Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -8346,5 +8357,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:03:54.422Z"
+  "updated_at": "2026-12-02T15:04:14.253Z"
 }
