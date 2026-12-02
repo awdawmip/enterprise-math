@@ -190,7 +190,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 344.173,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 433,
+  "revision": 434,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -748,6 +748,15 @@
     },
     "0868d456-1c5c-832b-9541-1cd359589f42": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T12:02:39.382Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322; own recovery r6-0868d456-recovery",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/eac090c760ece344b7319be6cca097b997a3be4b/research_notes/portable_direct/2026-12-02_r2_trisector_residue_fibre_gap_7a61bb1a.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting work, no formal CLAIM",
+        "unit": "Independent symbolic residue-fibre proof and verification under frozen trisector definitions; no native calculation or canonical claim"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY",
       "nominal_seconds": 600,
@@ -755,6 +764,7 @@
       "reserved_at": "2026-12-02T11:52:26.122Z",
       "run_id": "0868d456-1c5c-832b-9541-1cd359589f42",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T11:50:00Z started_at 2026-12-02T11:50:19.381351Z chat_ref=null",
+      "save_by_at": "2026-12-02T12:00:39.382Z",
       "selection": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322; own recovery r6-0868d456-recovery",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/eac090c760ece344b7319be6cca097b997a3be4b/research_notes/portable_direct/2026-12-02_r2_trisector_residue_fibre_gap_7a61bb1a.md",
@@ -765,7 +775,8 @@
       "selection_seed": "e5c85f9c31e982c461d70e9715ed4e82",
       "service_score_before": 1,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T11:52:39.382Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -7361,5 +7372,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T11:52:26.122Z"
+  "updated_at": "2026-12-02T11:52:39.382Z"
 }
