@@ -280,7 +280,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 191.555,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 364,
+  "revision": 365,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -611,6 +611,15 @@
     },
     "02992226-2e08-8323-b327-bd4ec675bd8b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T08:30:36.790Z",
+      "execution": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH; worker 6aca19ad73b48191855f3936035e18f4; platform run 02992226-2e08-8323-b327-bd4ec675bd8b; native RA unconfirmed",
+        "frontier_ref": "18a0f44ab9ce381afb97fe2ee50d476a8c103d82:research_notes/portable_direct/HXPI_BOUNDARY_VALUATION_AND_NORM_MULTIPLICITY_20261202_d411c88c.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
+        "scope": "Independent mathematical derivation from existing frozen HXPI portable source; no formal Task, CLAIM, native experiment or Review.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed non-overwriting science from durable source, no protected Task or Review authority"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
       "nominal_seconds": 600,
@@ -618,6 +627,7 @@
       "reserved_at": "2026-12-02T08:20:23.882Z",
       "run_id": "02992226-2e08-8323-b327-bd4ec675bd8b",
       "run_identity_ref": "automations.peek in_progress scheduled_for=2026-12-02T08:20:00Z started_at=2026-12-02T08:18:56.511071Z chat_ref=null",
+      "save_by_at": "2026-12-02T08:28:36.790Z",
       "selection": {
         "author_ref": "ChatGPT portable TASK_RESEARCH; worker 6aca19ad73b48191855f3936035e18f4; platform run 02992226-2e08-8323-b327-bd4ec675bd8b; native RA unconfirmed",
         "frontier_ref": "18a0f44ab9ce381afb97fe2ee50d476a8c103d82:research_notes/portable_direct/HXPI_BOUNDARY_VALUATION_AND_NORM_MULTIPLICITY_20261202_d411c88c.md",
@@ -628,7 +638,8 @@
       "selection_seed": "02992226-34p5fzba0hltqqct2mxox",
       "service_score_before": 1,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T08:20:36.790Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -6314,5 +6325,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T08:20:23.882Z"
+  "updated_at": "2026-12-02T08:20:36.790Z"
 }
