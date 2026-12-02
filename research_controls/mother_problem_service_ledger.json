@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "172e7edf-1644-8324-b139-51b32d5d009b",
     "6aca1a0cb1208191aec55f332c71ea1c": "3452da52-846c-8332-ad41-8d2181e0db33"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -44,9 +43,9 @@
       "started_slots": 2
     },
     "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 747.079,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1219.241,
+      "served_slots": 3,
       "started_slots": 3
     },
     "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 553,
+  "revision": 554,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1232,6 +1231,7 @@
     "172e7edf-1644-8324-b139-51b32d5d009b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T17:34:59.251Z",
+      "ended_at": "2026-12-02T17:32:51.413Z",
       "execution": {
         "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "d6605f19be7bac367058959e178f7c45f2ac17d3:research_notes/portable_direct/2026-12-02_r6_jt2_clausen_cubic_tail_64ef56bb.md",
@@ -1239,9 +1239,20 @@
         "mother_problem_id": "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent informed non-overwriting scientific unit from durable frontier, no formal Task/CLAIM/Review"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "b70811304212ecce5ec9a4a56a6ce6267051a018:research_notes/portable_direct/JT2_CLAUSEN_INHOMOGENEOUS_SQUARE_LINEAR_TAIL_20261202_172e7edf.md",
+        "next_action": "Prove uniform W2=0 or identify W2+T_p with frozen R_p; retain both signed residuals.",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_FINITE_CHECK / NOT_REVIEWED: inhomogeneous symmetric square gives exact cubic Clausen tail via linear suffix, 537 cases and 141803 coefficient comparisons, no mismatch",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable readback matched 11400 characters blob fa05471be7f9cd7eb82e9c1cc66273d419012aa4; owner read SUCCEEDED snapshot INV-915a71b0304e2eda50d097dd0605bef3, no formal protected execution acquired; journal commit 365d54028a5f319e021f480ea53da03f0adf47a2 verified; Activity association unconfirmed.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 472.162,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T17:24:45.703Z",
       "run_id": "172e7edf-1644-8324-b139-51b32d5d009b",
@@ -1258,7 +1269,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T17:24:59.251Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -9164,5 +9175,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T17:30:44.958Z"
+  "updated_at": "2026-12-02T17:32:51.413Z"
 }
