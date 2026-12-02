@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "07c2eeca-c0c0-8330-9ed9-a668e2b570b0",
-    "6adb18415ee4819092680958855e79c9": "e141f7f4-7894-8329-9fb5-b46f128bde24"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "07c2eeca-c0c0-8330-9ed9-a668e2b570b0"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -266,9 +265,9 @@
       "started_slots": 3
     },
     "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 688.052,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1230.604,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 610,
+  "revision": 611,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -8565,6 +8564,7 @@
     "e141f7f4-7894-8329-9fb5-b46f128bde24": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T20:13:26.307Z",
+      "ended_at": "2026-12-02T20:12:28.859Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/843336dc9075c3f2897b1b7fdbc0fa93924e2bb8/research_notes/driver/2026-12-02_mna1_prefix_optimal_colex_bandwidth.md",
@@ -8572,9 +8572,19 @@
         "mother_problem_id": "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; explicit independent-work permission, exact published frontier, no formal Task/claim or review; recovery #7169"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "65e4fb6c783073bb57ecf00df5d66b8df703f839:research_notes/portable_direct/2026-12-03_onhour_mna1_semiprime_uniform_bandwidth_e141f7f4.md",
+        "outcome": "AUTHOR_PROVED / EXACT_FINITE_CHECK_RERUN / UNREVIEWED / MOTHER_OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable readback blob abb2a9cbc472866ad89797cb01bfc3cf0c7bea32 SHA256 d21e268f2f3eb59aee6ebc15915dbe81ea864c4e53c9b54e0082cc6d4c060b5d; original activity a8eb1df3e48f617181302b9772803f0fb014205a readback VERIFY_EM_PUBLICATION audit pending; GK journal 401e490078bab191c5442fd77f1ef3b495a2fd16; recovery #7169 no own native run; exact checker rerun passed.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 542.552,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T20:03:13.618Z",
       "run_id": "e141f7f4-7894-8329-9fb5-b46f128bde24",
@@ -8591,7 +8601,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T20:03:26.307Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10019,5 +10029,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T20:11:46.496Z"
+  "updated_at": "2026-12-02T20:12:28.859Z"
 }
