@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "5624f708-e578-8329-9df9-980b5bd39091"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -385,9 +383,9 @@
       "started_slots": 2
     },
     "OBJ-X6-FACTOR-LAYER-20260906": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 731.529,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1030.173,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 575,
+  "revision": 576,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3007,6 +3005,7 @@
     "5624f708-e578-8329-9df9-980b5bd39091": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T18:40:21.478Z",
+      "ended_at": "2026-12-02T18:35:20.122Z",
       "execution": {
         "author_ref": "ChatGPT informed PORTABLE; worker 6aca1a0cb1208191aec55f332c71ea1c; native identity unconfirmed",
         "frontier_ref": "8dead10ea39558fafaa0b6d95df7c4a96d3d890b:research_notes/portable_direct/X6FAC_ONHOUR_POWER_PUSHFORWARD_NULL_EXACT_20261202_e31d53a6.md",
@@ -3015,9 +3014,22 @@
         "scope": "Independent informed symbolic extension or exact rederivation of pinned X6FAC note; no formal claim or native computation attribution",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING_NATIVE_IDENTITY_ASSOCIATION",
+        "exact_task_read": "QUEUED_READ_ONLY_ORIGINAL_REQUEST",
+        "frontier_checkpoint_ref": "c7aa7be3aaf3598fe22543a213e3341185ff7f38:research_notes/portable_direct/2026-12-03_r4_x6fac_uniform_ideal_observer_rank_5624f708.md",
+        "native_mutations": "NONE",
+        "outcome": "AUTHOR_PROVED_UNIFORM_IDEAL_OBSERVER_RANK_AND_DIVISOR_NULL; exact finite checks; independent review pending",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "c7aa7be3aaf3598fe22543a213e3341185ff7f38:research_notes/portable_direct/2026-12-03_r4_x6fac_uniform_ideal_observer_rank_5624f708.md blob dd9acde99637114c29549ae14936808151ecf34f full-byte readback and checker replay identical",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-X6-FACTOR-LAYER-20260906",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 298.644,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T18:30:09.584Z",
       "run_id": "5624f708-e578-8329-9df9-980b5bd39091",
@@ -3034,7 +3046,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T18:30:21.478Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -9490,5 +9502,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T18:30:21.478Z"
+  "updated_at": "2026-12-02T18:35:20.122Z"
 }
