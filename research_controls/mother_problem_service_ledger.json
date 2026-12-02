@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "695bbd77-520c-8326-8ecf-69b52082388d",
-    "6adb18415ee4819092680958855e79c9": "a2dc0fc1-aa50-832c-9f6b-7254fc3abbd4"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "695bbd77-520c-8326-8ecf-69b52082388d"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -350,9 +349,9 @@
       "started_slots": 2
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 422.08,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 878.389,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-RH-METHOD-HARVEST-20261121": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 445,
+  "revision": 446,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4562,6 +4561,7 @@
     "a2dc0fc1-aa50-832c-9f6b-7254fc3abbd4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T12:16:39.866Z",
+      "ended_at": "2026-12-02T12:14:16.175Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / RA-629C868A22A736334628BEFA / recovery #7163",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/8d09f3f48269fad26b33263c7906f066bd87b3bd/research_notes/COMPOSITE_ROAD_RH_RESEARCHER_HANDOFF_20260909.md",
@@ -4569,9 +4569,19 @@
         "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/8d09f3f48269fad26b33263c7906f066bd87b3bd/docs/PORTABLE_RESEARCH_PROTOCOL.md"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/7fe2ca27c78d7e752df4a9fb013f85cd549a28c1/research_notes/portable_direct/2026-12-02_onhour_rh_composite_road_all_subcritical_tilts_a2dc0fc1.md",
+        "outcome": "AUTHOR_PROVED_CONDITIONAL_ON_RH_AND_EXACT_CHECK_NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/7fe2ca27c78d7e752df4a9fb013f85cd549a28c1/research_notes/portable_direct/2026-12-02_onhour_rh_composite_road_all_subcritical_tilts_a2dc0fc1.md blob 1d8364684c2d14fd9a34bfd867f0782293863af9; full immutable content readback; SHA256 f2a526cef5d0116f615f1fc4fe93f5b5066648480b5e9419bbd2fd38cf73f66b",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 456.309,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T12:06:27.414Z",
       "run_id": "a2dc0fc1-aa50-832c-9f6b-7254fc3abbd4",
@@ -4588,7 +4598,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T12:06:39.866Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -7541,5 +7551,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T12:10:26.242Z"
+  "updated_at": "2026-12-02T12:14:16.175Z"
 }
