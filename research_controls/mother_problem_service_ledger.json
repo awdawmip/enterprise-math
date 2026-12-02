@@ -269,7 +269,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 688.052,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 603,
+  "revision": 604,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -8474,6 +8474,14 @@
     },
     "e141f7f4-7894-8329-9fb5-b46f128bde24": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T20:13:26.307Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/843336dc9075c3f2897b1b7fdbc0fa93924e2bb8/research_notes/driver/2026-12-02_mna1_prefix_optimal_colex_bandwidth.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; explicit independent-work permission, exact published frontier, no formal Task/claim or review; recovery #7169"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS",
       "nominal_seconds": 600,
@@ -8481,6 +8489,7 @@
       "reserved_at": "2026-12-02T20:03:13.618Z",
       "run_id": "e141f7f4-7894-8329-9fb5-b46f128bde24",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T20:00:30Z started_at 2026-12-02T20:01:23.712329Z chat_ref null",
+      "save_by_at": "2026-12-02T20:11:26.307Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/843336dc9075c3f2897b1b7fdbc0fa93924e2bb8/research_notes/driver/2026-12-02_mna1_prefix_optimal_colex_bandwidth.md",
@@ -8491,7 +8500,8 @@
       "selection_seed": "seed-tst4og7gras8yypidmyi6",
       "service_score_before": 2,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T20:03:26.307Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -9919,5 +9929,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T20:03:13.618Z"
+  "updated_at": "2026-12-02T20:03:26.307Z"
 }
