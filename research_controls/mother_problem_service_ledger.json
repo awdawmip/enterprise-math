@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "e76b2fe2-b4d4-8329-8589-32a9bc807d16"
+    "6aca187128148191bc105970e7e1e7cf": "e76b2fe2-b4d4-8329-8589-32a9bc807d16",
+    "6adb18415ee4819092680958855e79c9": "a2dc0fc1-aa50-832c-9f6b-7254fc3abbd4"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -349,7 +350,7 @@
       "started_slots": 2
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 422.08,
       "served_slots": 1,
       "started_slots": 1
@@ -459,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 440,
+  "revision": 441,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4525,6 +4526,29 @@
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
+    "a2dc0fc1-aa50-832c-9f6b-7254fc3abbd4": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T12:06:27.414Z",
+      "run_id": "a2dc0fc1-aa50-832c-9f6b-7254fc3abbd4",
+      "run_identity_ref": "Automations.peek last_run in_progress scheduled_for 2026-12-02T12:00:39Z started_at 2026-12-02T12:04:08.173612Z; chat_ref null",
+      "selection": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / RA-629C868A22A736334628BEFA / recovery #7163",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/8d09f3f48269fad26b33263c7906f066bd87b3bd/research_notes/COMPOSITE_ROAD_RH_RESEARCHER_HANDOFF_20260909.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/8d09f3f48269fad26b33263c7906f066bd87b3bd/docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
+      "selection_seed": "08681fc7408dd6a75465889588186a64",
+      "service_score_before": 1,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "RESEARCHER"
+    },
     "a544ba41-ee5c-832c-b0c9-a7b29c26e642": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T07:14:17.203Z",
@@ -7463,5 +7487,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T12:05:59.328Z"
+  "updated_at": "2026-12-02T12:06:27.414Z"
 }
