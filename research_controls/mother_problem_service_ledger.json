@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "43b6713d-69e0-8324-8437-04c821d1a208"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -313,9 +311,9 @@
       "started_slots": 3
     },
     "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 707.938,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1126.137,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 635,
+  "revision": 636,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2533,6 +2531,7 @@
     "43b6713d-69e0-8324-8437-04c821d1a208": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T21:45:03.196Z",
+      "ended_at": "2026-12-02T21:42:01.395Z",
       "execution": {
         "author_ref": "ChatGPT informed independent portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c; native identity unconfirmed",
         "frontier_ref": "90789a93be250f9388977bd1db5eb8246f3dd986:research_notes/portable_direct/2026-12-02_r1_r043_boundary30_e76b2fe2.md",
@@ -2541,9 +2540,20 @@
         "scope": "Independent portable continuation, no formal claim; previous lane yielded, original owner read SUCCEEDED; fresh owner read r4-43b6713d-owner-read QUEUED.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "8fbc6bb23b57aae7f96bed4c9ffecd5e98bc4ed8:research_notes/portable_direct/2026-12-03_r4_r043_boundary36_43b6713d.md",
+        "next_action": "On next allocation sharpen n>=5 boundary at D>=38 and classify new hidden types; search for first genuine rooted successor collision. Retain D<=36 proof and exact checker.",
+        "outcome": "AUTHOR_PROVED_D36_FULL_COMPONENT_AND_HEREDITARY_FUTURE_SUFFICIENCY / EXACT_32877_TEMPLATE_CERTIFICATE / NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Science blob bfa785cfa20b59afb9fe07f0d227e8c8105fd16b complete readback; executed checker saved 3f65b4df04516e5455e957cc96af82df52a31a1e blob a1e4cdfe660ccd98ffa9f76faa5178328a616755 exact readback; journal b24c639ec973581110af980e6bb41057897d2a5a blob dde87de86d452073c0a09439d30bb6dd350433b3 verified. Current owner query r4-43b6713d-owner-read SUCCEEDED as_of 2026-12-02T21:40:02.349247+00:00 with no LEASED tasks; no protected run or native mutation; Activity pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 418.199,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T21:34:49.935Z",
       "run_id": "43b6713d-69e0-8324-8437-04c821d1a208",
@@ -2560,7 +2570,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T21:35:03.196Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -10397,5 +10407,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T21:35:03.196Z"
+  "updated_at": "2026-12-02T21:42:01.395Z"
 }
