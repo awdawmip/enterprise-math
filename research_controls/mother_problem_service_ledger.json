@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "c8326a82-39a8-8320-94a9-2ed5773ded8c"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -95,7 +97,7 @@
       "started_slots": 2
     },
     "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 734.551,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 465,
+  "revision": 466,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6039,6 +6041,29 @@
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
+    "c8326a82-39a8-8320-94a9-2ed5773ded8c": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T13:21:50.586Z",
+      "run_id": "c8326a82-39a8-8320-94a9-2ed5773ded8c",
+      "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T13:20:00Z started 13:20:04.653816Z chat_ref=null; prior own YIELDED; no native mutation this lane; owner read pending",
+      "selection": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/a69bd9694307c52f9dfec3741ab4a949e9e6c5bc/research_notes/driver/2026-12-02_hodge_rational_phase_packets_sharp_tangent_bee6ecf6.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting informed research on permitted existing frontier, not formal Task/CLAIM/Review"
+      },
+      "selection_seed": "c8326a82-drsfhxgbi5s-uf65g3fk69",
+      "service_score_before": 2,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
+    },
     "c945d6bf-bd14-832b-ac0c-9862bbbffdf7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T13:20:48.135Z",
@@ -7833,5 +7858,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T13:16:45.191Z"
+  "updated_at": "2026-12-02T13:21:50.586Z"
 }
