@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "727ab1e5-cc74-8326-8181-fe08e7f26e4c"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -187,9 +185,9 @@
       "started_slots": 2
     },
     "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 633.327,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 881.019,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 587,
+  "revision": 588,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4197,6 +4195,7 @@
     "727ab1e5-cc74-8326-8181-fe08e7f26e4c": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T19:13:31.847Z",
+      "ended_at": "2026-12-02T19:07:39.539Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; verified own recovery r1-727ab1e5-recovery-read",
         "frontier_ref": "f3b3cd6799d759b1ab988c262cbe17586bbe130f:research_notes/portable_direct/2026-12-02_r6_trisector_sparse_sensor_exact_cost_0868d456.md",
@@ -4205,9 +4204,19 @@
         "scope": "Independent symbolic theorem on abstract finite cyclic binary query interface from frozen trisector quotient; no native computation or review/CLAIM.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting study or reproduction of permitted scientific inputs only; no formal task authority"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "47becd21536ae9eaaea7acaf5f6f2419f90e2d1e:research_notes/portable_direct/2026-12-03_r1_trisector_three_hit_four_hit_graph_727ab1e5.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT THREE-HIT OPTIMAL QUERY COUNTS / FOUR-HIT PARITY GRAPH AND ALL-PRIME FAMILY / PARTIAL / NOT_REVIEWED / NATIVE BRC NOT RUN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full proof immutable readback identical, blob 39f8697b3181b20179ba48bdbcb40c136c7af5ef SHA256 45e1475040c0401a70e7a0b869e16c01a10964b308c69eca56a71f71cfbace10. Activity 7275a84f4d98d4053fbab5d1c4742dde9eea56bb and journal a6c86eb0a28334f997d923b08da1021823c0b788 full readbacks identical; strict Activity observation audit pending. Own recovery r1-727ab1e5-recovery-read no runs/uploads/unknown mutations; owner query r1-727ab1e5-owner-inventory SUCCEEDED INV-5628571ff85bee40f8e6ecdd86a524b6 no LEASED rows (552 tasks, as of 2026-12-02T19:05:07.222749Z). No formal protected execution or foreign owner mutation.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 247.692,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T19:03:20.510Z",
       "run_id": "727ab1e5-cc74-8326-8181-fe08e7f26e4c",
@@ -4224,7 +4233,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T19:03:31.847Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "TASK_RESEARCH"
     },
@@ -9672,5 +9681,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T19:07:23.468Z"
+  "updated_at": "2026-12-02T19:07:39.539Z"
 }
