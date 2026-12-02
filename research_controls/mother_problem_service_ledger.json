@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "7e77b955-e224-8320-b9aa-0a4ccb8eb987",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "5d5ad6ea-7d58-8331-afdd-7b622eca7c90"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -200,9 +199,9 @@
       "started_slots": 2
     },
     "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 491.928,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1057.058,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 463,
+  "revision": 464,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3613,6 +3612,7 @@
     "7e77b955-e224-8320-b9aa-0a4ccb8eb987": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T13:17:12.566Z",
+      "ended_at": "2026-12-02T13:16:37.696Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; r1-7e77b955-recovery confirms no own pending mutations, runs or uploads",
         "frontier_ref": "0692a5039b4a6a18ce85fcbedd26c75cd90a6db6:research_notes/portable_direct/BRC_SHOR_PROJECTED_SWAP_ORBIT_FIBERS_20261202_10571d66.md",
@@ -3621,9 +3621,19 @@
         "scope": "Independent symbolic management metadata: exact projected exchange orbit/fiber enumeration, paid charge certificates. No new BRC scientific arithmetic, no classical state propagation, no protected Task/claim/Result/review. Fixed source frontier fully read.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; mapped independent non-overwriting research only; exact frontier scope to be checked; no protected task or review claim"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "fca86ac93e60660ec334a47cfd31e3bec7443225:research_notes/portable_direct/2026-12-02_r1_brc_shor_multiband_prefix_7e77b955.md",
+        "outcome": "AUTHOR_PROOF_IDENTICAL_MULTIBAND_STABILIZER_LIVE_PREFIX_GATE_AND_PAID_ASSIGNMENT; 18366 exact checks/1805 paid witnesses; immutable replay; NOT_REVIEWED; no native BRC runtime; mother OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof immutable exact readback blob d3acd6d7704b0166403dc0e6c534a050cf119029 sha256 142e0e227573fecc978faf53fdea08697f0cde585bfd85a576e0cbfaced61f66; checker 9c5e8d2a139fe9f9d07cd5cd55f7892de02e956b immutable readback and identical replay; Activity b166664b6b022199be23f269b1114fb5f9c4dea0 verified count 206; strict observation audit pending; journal d8eda1b8ecf17a1f1348ba2d14f1f45b25f16283 verified; own recovery r1-7e77b955-recovery no pending requests/runs/uploads; owner query r1-owner-7e77b955-e224-8320-b9aa-0a4ccb8eb987 SUCCEEDED INV-1d4e70f82d5191aeb1891ff199794d3b, as of 13:08:40Z, 552 tasks and LEASED empty; no formal claim opened.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 565.13,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T13:06:31.595Z",
       "run_id": "7e77b955-e224-8320-b9aa-0a4ccb8eb987",
@@ -3640,7 +3650,7 @@
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T13:07:12.566Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -7813,5 +7823,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T13:09:26.712Z"
+  "updated_at": "2026-12-02T13:16:37.696Z"
 }
