@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "5a78ca30-9d1c-832a-9fad-177047e49dff"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -403,9 +401,9 @@
       "started_slots": 2
     },
     "PO-HBW-WEIGHTED-REPAIR-20260927": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 573.452,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 952.477,
+      "served_slots": 3,
       "started_slots": 3
     },
     "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 527,
+  "revision": 528,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2948,6 +2946,7 @@
     "5a78ca30-9d1c-832a-9fad-177047e49dff": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T16:20:01.651Z",
+      "ended_at": "2026-12-02T16:16:20.676Z",
       "execution": {
         "author_ref": "ChatGPT informed independent portable researcher, worker 6aca191dbd7c8191a2ba3714fcc5be7d run 5a78ca30-9d1c-832a-9fad-177047e49dff; native role not asserted",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/05b25eb6ca033387dc860cf4cae969da6e13d823/research_notes/portable_direct/2026-12-02_r2_hbw_all_threshold_residue_first_hit_d2af979e.md",
@@ -2955,9 +2954,20 @@
         "mother_problem_id": "PO-HBW-WEIGHTED-REPAIR-20260927",
         "source_permission_ref": "Current user instruction and docs/PORTABLE_RESEARCH_PROTOCOL.md; independent source-backed work only, no adoption of protected owner"
       },
+      "finish_evidence": {
+        "boundary_note": "Original prior owner read reconciled; current original r2-5a78ca30-owner-read SUCCEEDED, INV-9dff3b4c724ef3444daddeb724a69e8b, LEASED filter empty at 16:10:14 UTC. Portable only; no protected native run/mutation. Analytical BRC-derived fixed-law transfer saved; no new scientific numerical execution. Independent review and Activity pending. No new unit after save.",
+        "frontier_checkpoint_ref": "d0f66471996e17c7cd4f9cf49b45a3053b1fff0d:research_notes/portable_direct/2026-12-03_r2_hbw_dyadic_schur_first_hit_5a78ca30.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / NOT_REVIEWED / NATIVE_RUNTIME_NOT_RERUN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable proof blob cf9c518458c6431ff55b1bbd42a5da9722e3d5c2 full readback exact; journal a48021515e206b2e561fb2898e684a5749c62867 blob 971df5521210f4e5829361fbe20a4ae0cfd9bee9 exact",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "PO-HBW-WEIGHTED-REPAIR-20260927",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 379.025,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T16:09:50.773Z",
       "run_id": "5a78ca30-9d1c-832a-9fad-177047e49dff",
@@ -2974,7 +2984,7 @@
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T16:10:01.651Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -8772,5 +8782,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T16:10:01.651Z"
+  "updated_at": "2026-12-02T16:16:20.676Z"
 }
