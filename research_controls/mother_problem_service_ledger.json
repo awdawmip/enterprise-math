@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "d65e6194-c51c-8323-b613-bc93fa090c30"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -427,9 +425,9 @@
       "started_slots": 2
     },
     "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 334.929,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 720.284,
+      "served_slots": 2,
       "started_slots": 2
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 452,
+  "revision": 453,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6231,6 +6229,7 @@
     "d65e6194-c51c-8323-b613-bc93fa090c30": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T12:42:03.814Z",
+      "ended_at": "2026-12-02T12:38:29.169Z",
       "execution": {
         "author_ref": "ChatGPT portable researcher 6aca1a0cb1208191aec55f332c71ea1c run d65e6194-c51c-8323-b613-bc93fa090c30; native identity unconfirmed",
         "frontier_ref": "805d0b15270466fea7220e822db67fb7642ed32f:research_notes/portable_direct/x6_shell_composite_20261202_4583d090/REPORT.md",
@@ -6239,9 +6238,20 @@
         "scope": "Independent signed six-axis endpoint observer analysis extending frozen three-axis shell theorem; no legacy plane task intervention, no native CLAIM or BRC dynamics.",
         "source_permission_ref": "main:docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; allocation map 51842a3067fec563317976519dafad3ec07da564 explicit independent X6 shell direction; no intervention in legacy plane task"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "a3e0f9504b428947805a8a40b29fe550b311d402:research_notes/portable_direct/2026-12-02_r4_x6_joint_shell_minimal_moduli_d65e6194.md",
+        "next_action": "When reallocated, characterize optimal observers on irregular bounded sets, and prove safe composition/translation of depth-carry under declared future operations; do not repeat closed minimum-modulus proof without independent-check purpose.",
+        "outcome": "AUTHOR_PROVED_EXACT_MINIMUM_SHELL_MODULI_3_AND_6 / SPARSE_JOINT_OBSERVER / EXACT_FINITE_CHECKS / NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "a3e0f9504b428947805a8a40b29fe550b311d402:research_notes/portable_direct/2026-12-02_r4_x6_joint_shell_minimal_moduli_d65e6194.md blob 1410e51c9dcad62a0783b66bb8b03b503ed65d4c exact full readback and verifier rerun identical; GK journal 5791470a399ec7a072d6484b442e107dcd5dcbf6 blob 7dd0bb0ea4519a3e2ec7732a214ae648a32fa806 verified. Original owner query r4-d65e6194-leased-owners SUCCEEDED scoped projection 2026-12-02T12:35:20.056444Z empty LEASED result; exact historical task read SUCCEEDED with NO_CANONICAL_PUBLICATION_DIRECTORY (not native owner finding); no native mutation or protected execution. Activity pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 385.355,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T12:31:42.124Z",
       "run_id": "d65e6194-c51c-8323-b613-bc93fa090c30",
@@ -6258,7 +6268,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T12:32:03.814Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -7643,5 +7653,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T12:32:03.814Z"
+  "updated_at": "2026-12-02T12:38:29.169Z"
 }
