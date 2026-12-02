@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6accca87abc0819189aac26849424a40": "854f0f78-8678-8330-8677-1e545e522658"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -103,9 +101,9 @@
       "started_slots": 1
     },
     "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 321.492,
+      "served_slots": 1,
       "started_slots": 1
     },
     "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 224,
+  "revision": 225,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2303,6 +2301,7 @@
     "854f0f78-8678-8330-8677-1e545e522658": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T01:43:30.774Z",
+      "ended_at": "2026-12-02T01:38:52.266Z",
       "execution": {
         "author_ref": "ChatGPT public mathematics intake, worker 6accca87abc0819189aac26849424a40, run 854f0f78-8678-8330-8677-1e545e522658; informed portable source screening only; no review or native claim, no prior session capability",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/684754b69d1767a4c38b6c56af3fa2d0a43cc62c/research_returns/A3_A4_GENERATED_SUPPORT_QUOTIENT_INTERPOLATION_RETURN_20260830.md",
@@ -2310,9 +2309,21 @@
         "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
         "source_permission_ref": "b718b0f1b535e86672b3bc6b480e87b7baa6916c:docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING / current own Activity association not established; previous lane Activity preserved; no native CLAIM or mutation",
+        "boundary_note": "Integer lifting lemma and exact enumeration saved; public sources unchanged. Original task read SUCCEEDED; separate read-only Sites recovery outcome unconfirmed (no write side effect). Frozen taskbook forbids fresh claim despite NEEDS_DISPATCH projection. No protected run opened, no further science; Driver handoff only, no formal publication.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/a34312aa712a15ec3d112efc5b6d2863e2281e91/research_notes/public_math_intake_20261202/OPENAI_DEC02_A3_A4_RATIONAL_LP_INTEGER_SUPPORT_854f0f78.md",
+        "outcome": "SCOPED_LEMMA_AND_PUBLIC_SOURCE_SCREEN_COMPLETED; UNREVIEWED_NOT_ADMITTED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/a34312aa712a15ec3d112efc5b6d2863e2281e91/research_notes/public_math_intake_20261202/OPENAI_DEC02_A3_A4_RATIONAL_LP_INTEGER_SUPPORT_854f0f78.md blob 6125015021d6ad7d411f9dc9c50f4603fcbe688b, exact immutable full-text readback verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 321.492,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T01:33:16.113Z",
       "run_id": "854f0f78-8678-8330-8677-1e545e522658",
@@ -2329,7 +2340,7 @@
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T01:33:30.774Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accca87abc0819189aac26849424a40",
       "worker_role": "PUBLIC_MATH_INTAKE"
     },
@@ -4085,5 +4096,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T01:33:30.774Z"
+  "updated_at": "2026-12-02T01:38:52.266Z"
 }
