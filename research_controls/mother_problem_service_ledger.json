@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "f053bba0-1250-8330-91d0-006471dbdca5",
-    "6adb18415ee4819092680958855e79c9": "ef609641-7658-8332-84b0-951466354566"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "f053bba0-1250-8330-91d0-006471dbdca5"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -308,9 +307,9 @@
       "started_slots": 1
     },
     "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 136.966,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 528.87,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE": {
@@ -454,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 277,
+  "revision": 278,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4590,6 +4589,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T04:12:34.736Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a",
         "frontier_ref": "3edc25909eb3bddaff4f5bd20c026cd6a49dfa92:research_notes/portable_direct/PRIME_FUSION_F2_ONHOUR_INTERFACE_COMPATIBILITY_20261202_c2941c0a.md",
@@ -4598,9 +4598,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting research from durable scientific frontier; recovery #7143",
         "unit": "Independent exact arithmetic residual for the labelled channel map outside coprime guard; consume frozen F1/F2, no formal Task or Driver review."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "99c160ec1af49b5ae886e2da4f302b0b359b12ac:research_notes/portable_direct/PRIME_FUSION_ONHOUR_NONPRIMITIVE_RESIDUAL_20261202_ef609641.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED / EXACT_FINITE_CHECKS / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable readback matched: blob 3061b8943b915aba95d2cea583ba780465853ca0 sha256 177139c4ae22ed4a96465502cf14a49599ea32ab21a5ba7d6cdafd49a4581110. Own Activity association CAS/readback 56123086860489b0d31e4ff070899c563cd04589 (VERIFY_EM_PUBLICATION observation audit debt; atomic tree SHA unavailable). Global journal c3660603806a34fa4787e8191c6d4a852a0a2829 full readback. No native claim or pending request.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 391.904,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T04:05:41.323Z",
       "run_id": "ef609641-7658-8332-84b0-951466354566",
@@ -4617,7 +4627,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T04:06:02.832Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -4950,5 +4960,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T04:09:08.503Z"
+  "updated_at": "2026-12-02T04:12:34.736Z"
 }
