@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "3452da52-846c-8332-ad41-8d2181e0db33"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -13,9 +11,9 @@
       "started_slots": 2
     },
     "COHERENT_BRC_WORKING_EXTENSION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 981.585,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1551.741,
+      "served_slots": 3,
       "started_slots": 3
     },
     "EM-1162-DISCRETE-ROTATION-SPECTRUM": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 554,
+  "revision": 555,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1992,6 +1990,7 @@
     "3452da52-846c-8332-ad41-8d2181e0db33": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T17:40:44.958Z",
+      "ended_at": "2026-12-02T17:40:15.114Z",
       "execution": {
         "author_ref": "ChatGPT informed PORTABLE researcher; worker 6aca1a0cb1208191aec55f332c71ea1c platform run 3452da52-846c-8332-ad41-8d2181e0db33; native identity unconfirmed",
         "frontier_ref": "e71c29df69b8d67e6309b89d5c57d3e0746f9516:research_notes/portable_direct/2026-12-02_r2_cbrc_f7_b31_exact_quarter_8967bcdc.md",
@@ -1999,9 +1998,20 @@
         "mother_problem_id": "COHERENT_BRC_WORKING_EXTENSION",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent derivation/reproduction on durable research notes only; no protected task or native claim"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "bd7fb88c6472806bf6a4a29dea11ca7428feb9f1:research_notes/portable_direct/2026-12-03_r4_cbrc_f7_b32_twelve_residual_rows_3452da52.md",
+        "next_action": "On reallocation perform exact interval/forced-floor propagation and rational feasibility or original-row Farkas certificate from both saved B32 candidates; do not repeat same heuristic without changed structure.",
+        "outcome": "PARTIAL_B32_EXACT_TWELVE_ROW_RESIDUAL_FRONTIER_AND_SYMBOLIC_REPAIR_BOUND / NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Exact readback science blob af4d174768eed8663ebe96459014fe52e9094d4b; 3 witness and 3 checker blobs read back, quarter verifier rerun; global journal 69cae5b9c18ac93fc142f4786cff45522cdd2660 blob 6f6506c9b8c6d4189096a457d6ca270a3063bdff. Owner read SUCCEEDED (empty LEASED filter), no native writes or protected run; Activity pending real identity.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "COHERENT_BRC_WORKING_EXTENSION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 570.156,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T17:30:32.772Z",
       "run_id": "3452da52-846c-8332-ad41-8d2181e0db33",
@@ -2018,7 +2028,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T17:30:44.958Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -9175,5 +9185,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T17:32:51.413Z"
+  "updated_at": "2026-12-02T17:40:15.114Z"
 }
