@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "e0951ad2-0e94-8327-ad66-5a8e6945b29f"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -271,9 +269,9 @@
       "started_slots": 2
     },
     "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 700.787,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1030.981,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 533,
+  "revision": 534,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7408,6 +7406,7 @@
     "e0951ad2-0e94-8327-ad66-5a8e6945b29f": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T16:39:42.819Z",
+      "ended_at": "2026-12-02T16:35:13.013Z",
       "execution": {
         "author_ref": "ChatGPT portable worker 6aca1a0cb1208191aec55f332c71ea1c run e0951ad2-0e94-8327-ad66-5a8e6945b29f; native identity unconfirmed",
         "frontier_ref": "d559d779b6008185e6ed38b8eaf4085235f5c984:research_notes/portable_direct/RR133_CE_POSTSELECTION_NORMALIZER_AND_HISTORY_RESIDUAL_20261202_8c53f51c.md",
@@ -7415,9 +7414,20 @@
         "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independently derive or recheck public-to-project saved scientific notes only; no protected task or native claim"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "fbb31436b626e39665f0ca9a39300b24cf70f008:research_notes/portable_direct/2026-12-03_r4_rr133_causal_scheduler_lift_and_fixed_chance_criterion_e0951ad2.md",
+        "next_action": "On reallocation locate explicitly licensed mixed scheduler/stochastic or quotient resource with precise terminal materialization; check full history cylinder balances or a valid marginal lift. Do not repeat predecessor proof.",
+        "outcome": "AUTHOR_PROVED_CAUSAL_SCHEDULER_REALIZATION_AND_MARGINAL_LIFT / FIXED_CHANCE_POSTSELECTION_CRITERION / NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full exact connector readback science blob 4a223b6117542e4120c44de4ae6189be5179ee0c; global journal 32056f387112b83859c2fbcd4b1268bed48f86f7 blob 2ed9f9c281274dbd0501b7ceecfe5777ae6272f4 verified; original owner read SUCCEEDED status, detailed receipt read BACKEND_IDENTITY_CHECK_UNAVAILABLE operation_sent=false; no native claim or mutation initiated; Activity association pending real identity.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 330.194,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T16:29:29.691Z",
       "run_id": "e0951ad2-0e94-8327-ad66-5a8e6945b29f",
@@ -7434,7 +7444,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T16:29:42.819Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -8862,5 +8872,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T16:29:42.819Z"
+  "updated_at": "2026-12-02T16:35:13.013Z"
 }
