@@ -211,7 +211,7 @@ def _candidates(allocation_map, inventory, request, groups):
     """Prepare candidates, with native exact authorization still mandatory."""
     by_group = {}
     diagnostics = {"unmapped_tasks": [], "role_mismatch_tasks": [], "stale_mapping_tasks": [],
-                   "excluded_group_tasks": [], "unknown_waiting_history": True}
+                   "excluded_group_tasks": [], "review_only_tasks": [], "unknown_waiting_history": True}
     allowed_kinds = request.get("allowed_task_kinds", ["RESEARCH"])
     require(isinstance(allowed_kinds, list), "allowed_task_kinds must be a list")
     # Service duty is not a Source identity. A PUBLIC_MATH_INTAKE automation may
@@ -237,6 +237,12 @@ def _candidates(allocation_map, inventory, request, groups):
             diagnostics["role_mismatch_tasks"].append(task_id)
             continue
         if not task.get("publication_id"):
+            continue
+        review_only = "LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW"
+        if (task.get("review_required_for_research_continuation") is True
+                or task.get("evidence_status") == review_only
+                or (task.get("continuation") or {}).get("evidence_status") == review_only):
+            diagnostics["review_only_tasks"].append(task_id)
             continue
         by_group.setdefault(group_id, {"tasks": [], "portable": [], "reviews": []})["tasks"].append(task)
     for portable in request.get("portable_candidates", []):
@@ -356,15 +362,20 @@ def plan(operation, allocation_map, ledger, inventory, request, *, ledger_raw=No
             else:
                 least = min(scores.values())
                 lowest = [g for g, count in scores.items() if count == least]
-                tied = [g for g in lowest if g in candidates]
+                executable = [g for g in scores if g in candidates]
+                selected_score = min((scores[g] for g in executable), default=None)
+                tied = [g for g in executable if scores[g] == selected_score]
+                deferred = sorted(g for g in scores if selected_score is not None and scores[g] < selected_score)
                 diagnostics["global_group_scores"] = scores
                 diagnostics["global_minimum_service_groups"] = sorted(lowest)
-                diagnostics["minimum_groups_without_worker_candidate"] = sorted(set(lowest) - set(tied))
+                diagnostics["minimum_groups_without_worker_candidate"] = sorted(g for g in lowest if g not in candidates)
+                diagnostics["executable_minimum_service_score"] = selected_score
+                diagnostics["deferred_lower_service_groups"] = deferred
                 if not tied:
-                    next_action = "NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER_IN_GLOBAL_MINIMUM_GROUPS"
+                    next_action = "NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER"
                 else:
-                    next_action = "RESERVE_GLOBAL_MINIMUM"
-            if next_action == "RESERVE_GLOBAL_MINIMUM":
+                    next_action = "RESERVE_EXECUTABLE_MINIMUM"
+            if next_action == "RESERVE_EXECUTABLE_MINIMUM":
                 group_id = min(tied, key=lambda g: _digest_race(seed, "equal-mother-tie", g))
                 pool = candidates[group_id]
                 if pool["tasks"]:
@@ -387,6 +398,8 @@ def plan(operation, allocation_map, ledger, inventory, request, *, ledger_raw=No
                        "selection": choice, "recovery_required": False,
                        "inventory_snapshot_id": inventory.get("snapshot_id"),
                        "service_score_before": scores[group_id]}
+                if deferred:
+                    run["deferred_lower_service_groups"] = deferred
                 after["runs"][run_id] = run
                 after["active_run_by_worker"][worker_id] = run_id
                 _bucket(after, group_id)["inflight_slots"] += 1

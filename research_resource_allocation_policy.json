@@ -2,7 +2,7 @@
   "schema": "ENTERPRISE_MATH_EQUAL_MOTHER_RESOURCE_ALLOCATION_V1",
   "directive_id": "EM-EQUAL-MOTHER-RESOURCE-20261201",
   "status": "ACTIVE_USER_DIRECTIVE",
-  "effective_date": "2026-12-01",
+  "effective_date": "2026-12-02",
   "timezone": "Asia/Hong_Kong",
   "authority": "EXPLICIT_CURRENT_USER_INSTRUCTION",
   "source_user_text": "每一个问题都会永久性开放的，不会说是有终结的时候的。如何合理地分配资源需要重新考虑。平均分配，要求每一个母问题都得到同样的算力支持。",
@@ -13,16 +13,17 @@
     "account_map": "research_controls/mother_problem_allocation_map.json",
     "global_equal_weight": 1,
     "eligible_population": "All Source-mapped OPEN SCIENTIFIC mothers with available_for_budget=true. A worker's role or private candidate subset never changes the global denominator.",
-    "selection": "Choose from globally least-served accounts including outstanding reservations; intersect with this worker's genuinely authorized candidates; seeded random tie-break; no extra share for a role-limited worker's over-served old topic.",
+    "selection": "Compute served plus inflight scores over the full global roster. Prefer its least-served executable mothers. When a lower score has no currently lawful candidate for this run, record deferred lower-score accounts and select the lowest executable score; resolve ties with the saved seed. Deferred accounts keep their exact counts and priority on reentry.",
     "within_mother": "Choose a lawful bounded task or portable/review/literature unit using preserved scientific frontier, existing within-mother priority and waiting information; the child does not acquire a new mother-level share.",
     "parent_open_requires_continued_same_worker": false,
     "mother_completion_required_before_rotation": false,
     "subtask_creation_increases_share": false,
     "same_mother_across_workers_shares_budget": true,
     "single_worker_private_pool_is_global_fairness": false,
-    "no_eligible_minimum_for_worker": "Return a truthful unserved reason; broaden only within actual role/scope or do public coordination, never silently return to an over-served mother.",
+    "no_eligible_minimum_for_worker": "Look for a bounded lawful independent continuation or reproduction at the low waterline, then use the least-served executable account rather than stopping the queue. Stop allocation for this role only if it has no lawful candidate at any score; do not invent work or credit deferred mothers.",
     "temporarily_unavailable": "Keep the mother, counts and recovery obligation in the shared map with exact availability reason/evidence and recheck action. A task-local block does not freeze other eligible mothers.",
-    "new_mother_admission": "Explicit independent mother question and source-backed mapping. Reuse existing parent aliases; splitting, renaming or publishing another child does not reset accumulated service."
+    "new_mother_admission": "Explicit independent mother question and source-backed mapping. Reuse existing parent aliases; splitting, renaming or publishing another child does not reset accumulated service.",
+    "independent_continuation": "Use permitted research inputs to rederive a lemma, rerun a prior computation or certificate, test a boundary case, or develop a non-overwriting variant. Save actual results with reproducible input and provenance; distinguish reproduction from new mathematics and formal acceptance. A blocked formal route is not a ban on independent mathematics."
   },
   "budget": {
     "measure": "NOMINAL_RESEARCH_TIME_SLOTS",
@@ -91,5 +92,6 @@
     ],
     "preserves": "Task execution authority, mathematical validity and source constraints; priority and tool reuse may still guide work within a granted mother share.",
     "canonical_source": "This Source policy and its allocation map, ledger and executable planner; a stored prompt, note or stale continuation packet does not freeze old budget behavior."
-  }
+  },
+  "follow_up_directive": "An open mathematical question remains available for independent research even if a formal task, return, review, or scheduler route is blocked. Reproducing a previous proof, computation, or research step is legitimate independent research."
 }
