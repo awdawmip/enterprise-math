@@ -1,7 +1,8 @@
 {
   "active_run_by_worker": {
     "6aca191dbd7c8191a2ba3714fcc5be7d": "07c2eeca-c0c0-8330-9ed9-a668e2b570b0",
-    "6aca19ad73b48191855f3936035e18f4": "52bafc53-cbfc-8333-b54b-1cdb23de972a"
+    "6aca19ad73b48191855f3936035e18f4": "52bafc53-cbfc-8333-b54b-1cdb23de972a",
+    "6aca1ac514408191a3ac482c59f5b7c5": "8a164be7-6870-832c-a6d0-73b8e9da493f"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -86,7 +87,7 @@
       "started_slots": 3
     },
     "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 893.4200000000001,
       "served_slots": 2,
       "started_slots": 2
@@ -460,7 +461,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 616,
+  "revision": 617,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5266,6 +5267,29 @@
       "started_at": "2026-12-02T10:10:56.365Z",
       "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
+    },
+    "8a164be7-6870-832c-a6d0-73b8e9da493f": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T20:54:27.853Z",
+      "run_id": "8a164be7-6870-832c-a6d0-73b8e9da493f",
+      "run_identity_ref": "automations.peek: in_progress 2026-12-02T20:50:00Z started 2026-12-02T20:52:33.377872Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
+        "frontier_ref": "main allocation-map blob 8147c114c098e550987cd2d38116ab57a1523b63 locator research_notes/portable_direct/CLAUSEN_SWISHER_FORCED_SYMMETRIC_SQUARE_20261202_f61fb1cb.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting study of permitted frozen material only; no native claim or review"
+      },
+      "selection_seed": "01b7cc5cc4b9ca4e12635e7a052f2f5b",
+      "service_score_before": 2,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
     "8a6e0f76-8120-832e-ac75-842077ee5105": {
@@ -10110,5 +10134,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T20:34:56.955Z"
+  "updated_at": "2026-12-02T20:54:27.853Z"
 }
