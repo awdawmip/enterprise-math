@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "8c53f51c-dd64-832c-8225-9b396bb1f2f2",
     "6aca1a0cb1208191aec55f332c71ea1c": "e2658cfb-ffac-8326-8187-fdf9dfc0d7d5"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -272,9 +271,9 @@
       "started_slots": 2
     },
     "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 413.539,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 700.787,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 346,
+  "revision": 347,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3080,6 +3079,7 @@
     "8c53f51c-dd64-832c-8225-9b396bb1f2f2": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T07:35:06.631Z",
+      "ended_at": "2026-12-02T07:29:53.879Z",
       "execution": {
         "author_ref": "ChatGPT informed portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; platform run 8c53f51c-dd64-832c-8225-9b396bb1f2f2; native RA unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/2c69537195fef8509816e739546c2cfb763f227c/research_notes/portable_direct/2026-12-02_r2_ncoupled_effective_probability_boundary_197b7492.md",
@@ -3088,9 +3088,19 @@
         "scope": "Independent non-overwriting mathematical proof/reproduction from saved public-to-project frontier. No formal claim, native execution or review; own previous portable slot yielded, current owner read pending.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research, no protected execution or formal review"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "d559d779b6008185e6ed38b8eaf4085235f5c984:research_notes/portable_direct/RR133_CE_POSTSELECTION_NORMALIZER_AND_HISTORY_RESIDUAL_20261202_8c53f51c.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / NOT_REVIEWED: exact c.e. postselection normalizer, positive-support decision equivalence, TV residual bound, race counterexample and full terminal-history normalizer criterion; no formal Task/CLAIM/review",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback identical 15255 characters blob c70e6888ac225927671963dc94d71a985ffd091e; global journal 89ab62d1d45a767770253eeff07bcf019ae9a114 immutable readback verified. Original owner query equal-share-8c53f51c-owner-inventory-bounded SUCCEEDED; INV-b62b349dcf630ee8b7bd93353726b0c6 as of 07:24:34Z, RUNNING filter empty. No formal protected native mutations; prior own slot yielded; Activity association unconfirmed.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 287.248,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T07:24:44.438Z",
       "run_id": "8c53f51c-dd64-832c-8225-9b396bb1f2f2",
@@ -3107,7 +3117,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T07:25:06.631Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -6044,5 +6054,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T07:28:32.757Z"
+  "updated_at": "2026-12-02T07:29:53.879Z"
 }
