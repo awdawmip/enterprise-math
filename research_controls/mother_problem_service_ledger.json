@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "a63e0ca7-8774-832a-a2b4-7961f8cd3192",
     "6accd3a16ca88191a9d5cfd8e9334c62": "643ae734-40dc-8321-9c37-241521e1b3ac",
     "6adb18415ee4819092680958855e79c9": "bf026f7a-2bc8-8326-ac70-879765a09016"
   },
@@ -423,9 +422,9 @@
       "started_slots": 1
     },
     "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 278.718,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 579.9780000000001,
+      "served_slots": 2,
       "started_slots": 2
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
@@ -455,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 294,
+  "revision": 295,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3363,6 +3362,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T05:05:09.330Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; r1-a63e0ca7-own-recovery all six requests SUCCEEDED; runs=[] uploads=[]",
         "frontier_ref": "59004d9013f3c6e3005d45350a975e84980f89c9:research_notes/portable_direct/2026-12-02_r1_slowstruct_label_multiplicity_93d33aa1.md",
@@ -3371,9 +3371,19 @@
         "scope": "Independent symbolic inequalities on the exact frozen typed two-arm BRC direct-sum carrier; selected-start restriction and readout certificate; no non-BRC scientific computations, no Task/CLAIM/Result, no changes to others' artifacts.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting study of lawful saved frontier, exact frozen scope to be checked before start"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "721ee64af701f55d9a5d9dcdc467ca3d090870dc:research_notes/portable_direct/2026-12-02_r1_slowstruct_selected_defect_a63e0ca7.md",
+        "outcome": "AUTHOR_SYMBOLIC_PROOF / EXACT_SELECTED_DEFECT_AND_DYADIC_STRIPPING / PERIODIC_MASK_RANK_AND_WEIGHTED_DIVISOR_BOUND / NOT_REVIEWED / NATIVE_BRC_NOT_RUN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof immutable full content matched; blob 39f470c078b8c5d3c00422e73ccdbd59a7c394de SHA256 a4321415685a797e79a809230c2f35d2708277c3953fa7460dbb6b1ba0a55473; Activity 2b93c8c3cfa84b389f4b3079ce227d9aac33b66a full readback count 198, observation audit VERIFY_EM_PUBLICATION pending; journal 93bb7204ac6ddde6cdcca9180f4a4333bf58035d full readback; owner INV-99a6367488d50ddcbec3662ea64d4a54 SUCCEEDED as of 2026-12-02T04:59:26.946533Z total 552 no LEASED rows; own recovery six SUCCEEDED requests runs=[] uploads=[]; no protected Task/CLAIM/Result writes.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 301.26,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T04:59:45.090Z",
       "run_id": "a63e0ca7-8774-832a-a2b4-7961f8cd3192",
@@ -3390,7 +3400,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T05:00:08.070Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -5230,5 +5240,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:02:22.590Z"
+  "updated_at": "2026-12-02T05:05:09.330Z"
 }
