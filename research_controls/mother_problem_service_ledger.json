@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "ee0ab8c6-506c-832e-b6cc-0bd4361eff19"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -115,9 +113,9 @@
       "started_slots": 2
     },
     "MP-OAI003-QUASI-RIEMANN": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 800.88,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1175.317,
+      "served_slots": 3,
       "started_slots": 3
     },
     "MP-OAI023-CUBIC-GAUSS": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 470,
+  "revision": 471,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7307,6 +7305,7 @@
     "ee0ab8c6-506c-832e-b6cc-0bd4361eff19": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T13:39:17.951Z",
+      "ended_at": "2026-12-02T13:35:32.388Z",
       "execution": {
         "author_ref": "ChatGPT informed portable worker 6aca1a0cb1208191aec55f332c71ea1c run ee0ab8c6-506c-832e-b6cc-0bd4361eff19; native identity unconfirmed",
         "frontier_ref": "81690fe9877109947a6f8d1cd5ece0a835947e3e:research_notes/portable_direct/2026-12-02_r1_oai003_euler_necklace_9449fdde.md",
@@ -7315,9 +7314,20 @@
         "scope": "Independent mathematical continuation of saved OAI003 Euler necklace proof, no native claim or protected execution.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "b0b19f3fe686e4cfdb7067ed435e917e27a69d35:research_notes/portable_direct/2026-12-02_r4_oai003_principal_divisor_ee0ab8c6.md",
+        "next_action": "When allocated again, quantify actual residues and possible cancellation against frozen Mellin weights; separately treat off-residue terms; retain S and phase conventions; do not infer finite-order target theorem.",
+        "outcome": "AUTHOR_PROVED_EXACT_PRINCIPAL_DIVISOR_AND_POLE_ABSCISSA / CONDITIONAL_ON_FROZEN_LOCAL_IDENTITY_AND_CLASSICAL_HECKE_THEORY / EXACT_CHECKS / NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "b0b19f3fe686e4cfdb7067ed435e917e27a69d35:research_notes/portable_direct/2026-12-02_r4_oai003_principal_divisor_ee0ab8c6.md blob ad2e7dbdfe084c4223e5844bafefe7c94788ebd3 complete byte readback and embedded JS rerun 18 assertions. Global journal ab0d928139ba83e58f643079b29d18701ff05fbf blob afc761a92a5602c7df152e96d74d1bf24a2dda02 verified. Owner original r4-ee0ab8c6-owner-read SUCCEEDED empty filtered LEASED list; no protected native execution or mutation. Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 374.437,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T13:28:59.821Z",
       "run_id": "ee0ab8c6-506c-832e-b6cc-0bd4361eff19",
@@ -7334,7 +7344,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T13:29:17.951Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -7915,5 +7925,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T13:29:17.951Z"
+  "updated_at": "2026-12-02T13:35:32.388Z"
 }
