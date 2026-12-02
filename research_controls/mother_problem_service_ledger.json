@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
     "6aca191dbd7c8191a2ba3714fcc5be7d": "76326513-b93c-8329-bfb0-cf86927ca147",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "89e5a62d-fae8-8323-a9a8-d39175fbbd8e",
     "6adb18415ee4819092680958855e79c9": "ba7b6c74-7768-8324-b445-722c957bfa24"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -51,9 +50,9 @@
       "started_slots": 3
     },
     "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 692.608,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 963.1959999999999,
+      "served_slots": 3,
       "started_slots": 3
     },
     "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 669,
+  "revision": 670,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5649,6 +5648,7 @@
     "89e5a62d-fae8-8323-a9a8-d39175fbbd8e": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T23:13:08.435Z",
+      "ended_at": "2026-12-02T23:07:39.023Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/2b1e5124075905b1dc451f799faa08c3f64ab45c/research_notes/portable_direct/W59A_ONHOUR_MARKED_PATH_SCALE_CHARACTER_20261202_68cc9258.md",
@@ -5656,9 +5656,21 @@
         "mother_problem_id": "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent reproduction of permitted Source, not task claim"
       },
+      "finish_evidence": {
+        "activity_ref": "https://github.com/awdawmip/enterprise-math/blob/3b560791945f29706f8956bf77e9d3c62d2a7128/research_activity_records/RA-F4BCAF5C06964965C91555CF.json",
+        "detail": "Conditional symbolic graph-cycle and integral lattice identifiability proofs, sharp 2/7 comparison counts; source activity associated VERIFY_EM_PUBLICATION, machine sidecar not completed. No native run or formal Task/Result review; no outstanding mutation. Exact task status read dvr-w59a-exact-89e5a62d still pending read only. Old queue read consumed; current queue SUCCEEDED.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/2da8a0d79c8a5cd70bdf26a2da9a80ce0b4e9a45/research_notes/driver/2026-12-03_w59a_marked_source_cycle_calibration_89e5a62d.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/2da8a0d79c8a5cd70bdf26a2da9a80ce0b4e9a45/research_notes/driver/2026-12-03_w59a_marked_source_cycle_calibration_89e5a62d.md; immutable full readback matched; blob 52940d62858056c2621c2f7c049e48109487596a SHA256 58c9183be0a808814d769270436c37542ec96d1ceff43aaf4eae47082104ed84",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-48d7be2705a5ac1ea9f38a1a7419fba1",
       "mother_problem_id": "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 270.588,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T23:02:30.473Z",
       "run_id": "89e5a62d-fae8-8323-a9a8-d39175fbbd8e",
@@ -5675,7 +5687,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T23:03:08.435Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -10914,5 +10926,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T23:07:22.785Z"
+  "updated_at": "2026-12-02T23:07:39.023Z"
 }
