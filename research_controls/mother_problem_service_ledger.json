@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "586d7879-fbf4-832c-afc0-d27ae49d237b"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -365,7 +367,7 @@
       "started_slots": 3
     },
     "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 901.25,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 660,
+  "revision": 661,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3457,6 +3459,29 @@
       "started_at": "2026-12-02T20:58:53.355Z",
       "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "TASK_RESEARCH"
+    },
+    "586d7879-fbf4-832c-afc0-d27ae49d237b": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "PORTABLE_SOURCE_MAP:777cbfacc9f6f47e3da5ec61879b55e8f45c3950",
+      "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T23:01:58.168Z",
+      "run_id": "586d7879-fbf4-832c-afc0-d27ae49d237b",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T23:00:00Z started_at 2026-12-02T22:59:44.213825Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-586d7879-recovery clear",
+        "frontier_ref": "research_task_records/RS-PARITY-M7-ORIGINAL-TRACE-COMPACT-7-8-EXACT-CERTIFICATE/TP2-6498B953D91A8DE6B8CC.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting lawful source research, no formal claim"
+      },
+      "selection_seed": "56004def6351457a1f217883f98ac8e4",
+      "service_score_before": 2,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "TASK_RESEARCH"
     },
     "587c8bce-2128-8333-af89-d121f7898ea8": {
@@ -10767,5 +10792,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T22:59:53.633Z"
+  "updated_at": "2026-12-02T23:01:58.168Z"
 }
