@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6accd3a16ca88191a9d5cfd8e9334c62": "f2ebf54b-0cb0-8325-8710-e221230daec2",
-    "6adb18415ee4819092680958855e79c9": "cf6c9193-57c4-832a-8875-ecc83f667df7"
+    "6accd3a16ca88191a9d5cfd8e9334c62": "f2ebf54b-0cb0-8325-8710-e221230daec2"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -380,9 +379,9 @@
       "started_slots": 1
     },
     "OBJ-X6-CRAIG-PATH-REFINEMENT": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 494.59,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 795.694,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-X6-FACTOR-LAYER-20260906": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 379,
+  "revision": 380,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5182,6 +5181,7 @@
     "cf6c9193-57c4-832a-8875-ecc83f667df7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T09:10:55.172Z",
+      "ended_at": "2026-12-02T09:05:56.276Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; own recovery #7151",
         "frontier_ref": "a18780143f3f7f0de04ef60c6d2199afa30f0222:research_notes/portable_direct/2026-12-01_r1_x6_deletion_fixed_table_exact_tangent_width.md",
@@ -5190,9 +5190,21 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent research/reproduction only, no Task claim or review; prior Source durable checkpoint",
         "unit": "Independent exact mathematical follow-up/reproduction of the fixed two-level deletion-table tangent-width frontier, preserving original input and authorship; no protected task or review."
       },
+      "finish_evidence": {
+        "activity_status": "RA-629C868A22A736334628BEFA checkpoint onhour-cf6c9193-x6-deletion associated at 39ebca74fb8897fdb9becc51062c82e1e6dac576; full record readback verified; observation sidecar audit remains VERIFY_EM_PUBLICATION",
+        "boundary_note": "Own recovery #7151 succeeded, no protected claim/run/pending writes. Exact continuation #7152 now SUCCEEDED read-only; no live claim at observation, no formal Task claim attempted. Account journal 0ba6d17c01eaaded99fa8c0433481089851dbf35 exact readback verified. Next slot reallocate. No new scientific unit after save.",
+        "frontier_checkpoint_ref": "de88db9a22a0640347944f705bcac47c2088d765:research_notes/portable_direct/2026-12-02_onhour_x6_deletion_fixed_table_radial_and_diameter_cf6c9193.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED_EXACT_RADIAL_RANGE_OBLIQUE_SUPPORT_AND_COMPLEX_DIAMETER / EXACT_CHECKER_RERUN / UNREVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "de88db9a22a0640347944f705bcac47c2088d765:research_notes/portable_direct/2026-12-02_onhour_x6_deletion_fixed_table_radial_and_diameter_cf6c9193.md blob df718cbd3ce9c021136799dfaa826e6ab4ddde53 sha256 6f4a24457e0af159633316e981b520dbf12b0876e08b940fee1a2af7494dca5e; exact full readback and checker rerun verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-X6-CRAIG-PATH-REFINEMENT",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 301.104,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T09:00:42.502Z",
       "run_id": "cf6c9193-57c4-832a-8875-ecc83f667df7",
@@ -5209,7 +5221,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T09:00:55.172Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -6539,5 +6551,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T09:04:32.138Z"
+  "updated_at": "2026-12-02T09:05:56.276Z"
 }
