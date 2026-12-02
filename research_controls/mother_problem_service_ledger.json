@@ -376,7 +376,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 857.4780000000001,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-X6-CRAIG-PATH-REFINEMENT": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 517,
+  "revision": 518,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3654,6 +3654,14 @@
     },
     "6fbb4b2d-4410-8323-b2bb-098f60d749c1": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T16:09:24.485Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; #7166 recovery",
+        "frontier_ref": "f6cd9ae2f5b8da8706141bf9d1be5d25191a9cc7:research_notes/portable_direct/2026-12-02_onhour_square_shell_interval_wheel_4f42c810.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; #7166 own recovery; previous portable full immutable readback f6cd9ae2f5b8da8706141bf9d1be5d25191a9cc7 blob ffda0dc5a55eeb3221bb1dae8b93b8ecb2487edb; original frozen publication TP2-A2DB6A0428DC8F6E2EE0, independent execution only, no native Task claim"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION",
       "nominal_seconds": 600,
@@ -3661,6 +3669,7 @@
       "reserved_at": "2026-12-02T15:58:54.902Z",
       "run_id": "6fbb4b2d-4410-8323-b2bb-098f60d749c1",
       "run_identity_ref": "Automations.peek last_run in_progress 6fbb4b2d-4410-8323-b2bb-098f60d749c1 scheduled 2026-12-02T16:00:18Z started 2026-12-02T15:57:00.069270Z; chat_ref null",
+      "save_by_at": "2026-12-02T16:07:24.485Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; #7166 recovery",
         "frontier_ref": "f6cd9ae2f5b8da8706141bf9d1be5d25191a9cc7:research_notes/portable_direct/2026-12-02_onhour_square_shell_interval_wheel_4f42c810.md",
@@ -3671,7 +3680,8 @@
       "selection_seed": "d4ba913e13a0f846e01e54d2e99a675e",
       "service_score_before": 2,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T15:59:24.485Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -8628,5 +8638,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:58:54.902Z"
+  "updated_at": "2026-12-02T15:59:24.485Z"
 }
