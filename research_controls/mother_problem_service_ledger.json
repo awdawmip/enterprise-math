@@ -388,7 +388,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 731.529,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 574,
+  "revision": 575,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3006,6 +3006,15 @@
     },
     "5624f708-e578-8329-9df9-980b5bd39091": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T18:40:21.478Z",
+      "execution": {
+        "author_ref": "ChatGPT informed PORTABLE; worker 6aca1a0cb1208191aec55f332c71ea1c; native identity unconfirmed",
+        "frontier_ref": "8dead10ea39558fafaa0b6d95df7c4a96d3d890b:research_notes/portable_direct/X6FAC_ONHOUR_POWER_PUSHFORWARD_NULL_EXACT_20261202_e31d53a6.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-X6-FACTOR-LAYER-20260906",
+        "scope": "Independent informed symbolic extension or exact rederivation of pinned X6FAC note; no formal claim or native computation attribution",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-X6-FACTOR-LAYER-20260906",
       "nominal_seconds": 600,
@@ -3013,6 +3022,7 @@
       "reserved_at": "2026-12-02T18:30:09.584Z",
       "run_id": "5624f708-e578-8329-9df9-980b5bd39091",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T18:30:00Z started 18:28:43.060424Z chat_ref null",
+      "save_by_at": "2026-12-02T18:38:21.478Z",
       "selection": {
         "author_ref": "ChatGPT informed PORTABLE; worker 6aca1a0cb1208191aec55f332c71ea1c; native identity unconfirmed",
         "frontier_ref": "8dead10ea39558fafaa0b6d95df7c4a96d3d890b:research_notes/portable_direct/X6FAC_ONHOUR_POWER_PUSHFORWARD_NULL_EXACT_20261202_e31d53a6.md",
@@ -3023,7 +3033,8 @@
       "selection_seed": "5624f708-e578-8329-9df9-980b5bd39091-bauwyc0gltrerm2cnvhjca",
       "service_score_before": 2,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T18:30:21.478Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -9479,5 +9490,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T18:30:09.584Z"
+  "updated_at": "2026-12-02T18:30:21.478Z"
 }
