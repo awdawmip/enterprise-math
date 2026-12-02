@@ -1,0 +1,63 @@
+# OAI090 — quantitative local hexagonal rigidity from low Gaussian energy
+
+2026-12-02 UTC. PORTABLE author: TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed. Mother MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY. Run 813f6387-efe0-832d-9de5-6bdf5cde9e51; verified reserve 090cf3ac68cd3388ac105b6c3c1a0f6ba556700d, start a913f19c4231a13a145a01f5d5123bc376aac6d4. Owner read equal-share-813f6387-owner-read SUCCEEDED, INV-85c74dd4d8f6e36ad9680ecfc10cfaa5 as of 2026-12-02T16:23:27.281313Z: 552 tasks, 349 NEEDS_DISPATCH, 145 COMPLETE, 38 BLOCKED, 20 DORMANT, RUNNING filter empty. No native protected run or formal mutation. Prior own portable slot YIELDED. P000 and ACTIVE worldview read; this is explicitly external Euclidean R^2, not native X6 or a full native slice. No BRC native computation. Original authors and source pins preserved.
+
+## Exact inputs and scope
+
+Actual immutable reads: caaf36ebc6584b3e4b226b09e61ee9249926355b:research_notes/portable_direct/OAI090_BANDLIMITED_BOUNDARY_DEFECT_LEDGER_20261202_277abdfb.md (blob 5ef5c1d26ebccee2263a79a8302c02bf58e7621e), especially periodic defect identity (3); c5f57fcc93416b58e96ddfd845b1d72488835795:research_notes/portable_direct/OAI090_ONHOUR_HEX_SHELL_THETA_TAIL_20261201.md (blob 85d95197ce727f4b34bc1adfb95faf806fcf098a). The frozen external paper is identified by these predecessors (openai/math@adc7f1241b42e322a6451854ab7e4b4c146bf78a:preprints/An-atomic-certificate-for-triangular-lattice-universal-optimality-September-26-2026/build/main.tex); not independently reread in this unit. No claim of proof of existence of its sharp auxiliary, or of priority over existing packing stability literature.
+
+Let X be a simple periodic set with N distinct motif points modulo a lattice of covolume N (density 1), and E_X(alpha) its ordered Gaussian pair energy per particle including translates, excluding only the exact self term, with k(x)=exp(-pi alpha |x|^2). Let A be the density-one triangular lattice and d^2=2/sqrt(3) its minimum squared spacing. Suppose E_X(alpha)<=E_A(alpha)+eta, eta>=0, for a specified alpha>=1. The new result is an unconditional quantitative geometric implication of this energy hypothesis, uniform over motif size and lattice period. It does not require a sharp auxiliary function.
+
+## 1. Pay for deletion of short pairs
+
+Choose 0<s<d, r=s/2 and define q=min(1,(E_A(alpha)+eta) exp(pi alpha s^2)). Delete every motif orbit that has an incident ordered pair of displacement length <s, including pairs with another translate of the same motif. Every deleted representative contributes at least exp(-pi alpha s^2) to the ordered pair sum, so the fraction deleted b satisfies b<=q. The remaining periodic set Y has density rho=1-b and separation >=s. For q<1 it is nonempty. Nothing about the remaining energy is assumed. All pair counts here retain translation multiplicities.
+
+The predecessor's certified E_A(1)<0.16 and q_1=exp(-pi d^2)>0.0265 imply E_A(1)/q_1<7 (0.16<7*0.0265). For alpha>=1, every lattice displacement has length >=d, so termwise comparison yields E_A(alpha)<=E_A(1)exp(-pi(alpha-1)d^2)<7exp(-pi alpha d^2). Thus q<=min(1,7exp(-pi alpha(d^2-s^2))+eta exp(pi alpha s^2)). This uses the prior certified interval, not a fresh numerical experiment. Alternatively the same constant can be replaced by the explicit finite positive shell-tail bound.
+
+## 2. Voronoi area and side-count defect
+
+For each retained point y, its bounded ordinary Voronoi polygon P has n>=3 genuine facets, outward unit normals u_i ordered cyclically, angular gaps theta_i in (0,pi) summing to 2pi, and support distances h_i>=r. The gaps are <pi because otherwise some direction is not bounded by any supporting halfspace; boundedness follows from periodicity. The inner polygon P0 defined by the same normals with all support distances r is contained in P, is tangential, and has area r^2 sum_i tan(theta_i/2). Indeed successive tangent lines meet at tangential distance r tan(theta_i/2) from their tangency points; summing triangles with apex y proves the formula. Jensen gives area(P)>=r^2 F(n), F(x)=x tan(pi/x), x>=3. For the regular hexagon F(6)=2sqrt(3); r^2F(6)=s^2/d^2.
+
+Use an adequately large integer superperiod of the lattice to view the Voronoi tiling on a torus, without a cell meeting its own copy. Euler V-E+F=0 and vertex degree >=3 give E<=3F, hence the sum of polygon side counts is <=6F. Degeneracy of cocircular points increases vertex degree and preserves the inequality. Divide to obtain mean n<=6. F'<0 and F''(x)=2pi^2 sec^2(pi/x)tan(pi/x)/x^3>0. Define a nonnegative local defect
+  L(P)=area(P)/r^2-F(6)-F'(6)(n-6).
+Its nonnegativity follows from convexity. The total per original particle obeys
+  (1/N) sum_{retained motif} r^2 L(P) <= 1-rho s^2/d^2 =: A_s.
+Indeed the area sum over retained motif cells is covolume N; the linear term being subtracted is nonnegative in aggregate. This is a complete area identity plus inequality, not a statistical cell independence model.
+
+If n!=6 then L(P)>=1/100. To see this, the tangent remainder of F is monotone away from x=6. On [5,7] the displayed F''>=2pi^3/7^4>54/2401; the integral Taylor remainder at 5 or 7 is >27/2401>1/100. For integer n outside these endpoints it is at least as large.
+
+## 3. Angular and radial defects with explicit margins
+
+For n=6 put t_i=theta_i/2, t0=pi/6. For 0<=t<pi/2,
+ tan t-tan t0-sec^2(t0)(t-t0)>=(t-t0)^2/8.
+For t>=t0, Taylor's integral and tan''>=2tan(t0)>1/2 give more than this bound. For t<t0 integrate the Taylor remainder on [(t+t0)/2,t0]; the length is (t0-t)/2, the weight (u-t) is >=(t0-t)/2, and tan''(u)=2sec^2(u)tan(u)>=2u>=pi/6>1/2. The bound follows, including t=t0 by equality. Summing the tangent remainders cancels the linear terms. Consequently
+  L(P) >= (1/32) sum_{i=1}^6 (theta_i-pi/3)^2.
+This explicitly pays angular disorder.
+
+Suppose all six gaps differ from pi/3 by at most tau, where 0<tau<=pi/12, so the circular distance between any two distinct normals is at least pi/4. Choose 0<epsilon<=1/8. If one support distance h_i>=r(1+epsilon), place the rectangle
+  R_i={ (r+z)u_i + t u_i^perp : 0<z<epsilon*r, |t|<r/8 }
+in P. Its own halfspace condition holds. For j!=i with nonnegative cosine, its scalar product with u_j is at most (9/8)r/sqrt(2)+r/8<r (equivalent to 9<7sqrt(2), true after squaring 81<98); for negative cosine it is at most r/8. Thus all other inequalities hold, including when h_j=r. The rectangle lies outside P0 and has area epsilon*r^2/4. Therefore L(P)>=epsilon/4. This controls actual radial support, not just the tangential polygon.
+
+Set m=min(1/100,tau^2/32,epsilon/4)>0. Call a retained cell good when n=6, all angular gaps differ from pi/3 by <=tau, and every h_i<r(1+epsilon). Every bad retained cell has L(P)>=m. Its fraction measured against the original N is at most A_s/(r^2 m). Each good cell has six facet-neighbor displacement vectors of lengths in [s,s(1+epsilon)), with cyclic angle gaps in [pi/3-tau,pi/3+tau]. Voronoi facet neighbors are actual retained points, since the supporting bisector distance is half the neighbor separation. No assumption of a common global orientation is made.
+
+## 4. Lift back to original cells (pay the deleted-state residual)
+
+A good Y-cell lies in B_s(y): every direction is within (pi/3+tau)/2<=5pi/24<pi/4 of some normal, so its radial distance is bounded by r(1+epsilon)/cos(pi/4)<2r=s (9sqrt(2)<16). If no deleted point lies within distance 2s of y, its Voronoi cell in X equals its Y-cell: any point in the cell is closer to y than to any such deleted point, by the triangle inequality. Any newly inserted constraint at a distance >=2s is strictly inactive, since the cell radius is <s. To count affected centers, for each deleted point the retained centers within 2s have disjoint interiors of radius-r disks, all contained in the disk of radius 2s+r=5r. There are at most 25, by the area ratio. The same count holds per period by counting ordered pairs of representatives and translates and reversing them, so at most 25b of the original points are affected. The deletion itself costs b.
+
+Combining:
+  bad_original_fraction <= min(1, 26 q + [1-(1-q)s^2/d^2]/(r^2 m))         (T)
+for q<1; if q=1 the trivial bound 1 applies. Here "good original" means its actual Voronoi cell has exactly six facet neighbors, with all lengths in [s,s(1+epsilon)) and angular gaps within tau of pi/3. The original set need not have a minimum separation independent of N. Formula (T) pays the short-pair mass, loss of density, nonhexagonal topology, angular disorder, radial disorder, and deleted-neighbor effect separately. It is uniform for all periodic density-one sets and every alpha>=1.
+
+## 5. Asymptotic quantitative implication, uniform in motif size
+
+Take alpha>1 sufficiently large and s^2=d^2-(log alpha)/(pi alpha)>0. Suppose eta<=K exp(-pi alpha d^2) for fixed K>=0. Then q<=(7+K)/alpha. A_s<=q+(log alpha)/(pi alpha d^2). For fixed tau,epsilon in the admissible range, r^2 is bounded below eventually, and (T) gives bad_original_fraction=O_{K,tau,epsilon}(log(alpha)/alpha). Thus for a sequence of arbitrary periodic motifs with increasing alpha, almost every point has a near-regular hexagonal local neighborhood under this energy comparison. This is not a statement that a fixed finite alpha minimizer exists, nor that different local orientations agree. One can also take tau proportional to (log(alpha)/alpha)^(1/3) and epsilon proportional to tau^2, for sufficiently large alpha: then m is a positive constant times tau^2 and (T) gives bad fraction O_K((log(alpha)/alpha)^(1/3)), angle tolerance O((log(alpha)/alpha)^(1/3)), radial tolerance O((log(alpha)/alpha)^(2/3)). This is a jointly shrinking local structural error bound.
+
+## 6. Exact periodic uniqueness, and a conditional single-alpha route
+
+If a fixed density-one periodic X satisfies E_X(alpha)<=E_A(alpha) for an unbounded sequence of alpha, it must be a triangular lattice up to rigid motion. Indeed any displacement of length l<d gives E_X(alpha)>=exp(-pi alpha l^2)/N, contradicting E_A(alpha)<7exp(-pi alpha d^2) along the sequence. Thus X has separation >=d. Apply the area inequality with r=d/2 and no deletions: A_s=0. Every cell has L=0, hence n=6 and all gaps equal pi/3. No h_i can exceed r, by the positive rectangle bound with any epsilon<=min(1/8,h_i/r-1). Hence every cell is a regular hexagon of inradius d/2. Starting at a point x with its six normals, all six neighbors exist at distance d; the regular hexagon of each neighbor has one reciprocal normal, so its six directions are the same set. Induction on lattice steps yields the complete triangular lattice A' inside X. Any point outside A' is at distance <=d/sqrt(3)<d from a lattice point, by triangulating its equilateral fundamental cells, contradicting separation. Therefore X=A'. This is an explicit equality characterization for universal minimizers in the periodic setting and does not rely on the existence of a sharp Gaussian auxiliary.
+
+At a single alpha, if the sharp auxiliary f of predecessor identity (3) exists and k-f is strictly positive for every displacement of length in (0,d), then periodic equality E_X=E_A forces no such displacement by the nonnegative pair-defect sum. The same packing equality argument gives uniqueness. The actual zero structure of the corrected auxiliary on (0,d) is not established here. More generally, if a uniform gap g_s=inf_{0<|z|<s}(k-f)(z)>0 is certified, the deletion fraction in (T) can instead be bounded by eta/g_s using (3). That is the direct bridge from the predecessor's two-channel ledger to the new local rigidity theorem. Do not assume g_s>0 when the origin is a zero or there are extra contacts.
+
+## Verification and next action
+
+AUTHOR_ANALYTIC_PROOF, NOT_REVIEWED. Complete proof uses only planar Voronoi geometry, Euler counting, convexity and the immutable positive reference-energy certificate. Numerical constants 1/100, 1/32, 25, 26 and 7 are justified by explicit elementary inequalities; no new code run, no native BRC experiment, no independent review and no claim of literature novelty. Main theorem conditional only on the stated energy comparison, not on an auxiliary existence proof. External model preserved. Mother OPEN; current local analytic unit complete. Next: derive actual small-distance gap or its alternative from the frozen corrected auxiliary to obtain single-alpha periodic uniqueness or fixed-alpha local rigidity; analyze defects and orientation propagation for nonperiodic density-one configurations without incorrectly importing periodic Euler identities. Retain predecessor finite boundary ledger. Activity association pending; no formal Task/Result/review changed.
