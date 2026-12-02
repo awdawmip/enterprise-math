@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "7a6d2585-3fe0-832d-a1c8-50e3cb1dd96c",
-    "6adb18415ee4819092680958855e79c9": "6fbb4b2d-4410-8323-b2bb-098f60d749c1"
+    "6aca187128148191bc105970e7e1e7cf": "7a6d2585-3fe0-832d-a1c8-50e3cb1dd96c"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -374,9 +373,9 @@
       "started_slots": 2
     },
     "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 857.4780000000001,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1341.361,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-X6-CRAIG-PATH-REFINEMENT": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 523,
+  "revision": 524,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3702,6 +3701,7 @@
     "6fbb4b2d-4410-8323-b2bb-098f60d749c1": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T16:09:24.485Z",
+      "ended_at": "2026-12-02T16:07:28.368Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; #7166 recovery",
         "frontier_ref": "f6cd9ae2f5b8da8706141bf9d1be5d25191a9cc7:research_notes/portable_direct/2026-12-02_onhour_square_shell_interval_wheel_4f42c810.md",
@@ -3709,9 +3709,19 @@
         "mother_problem_id": "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; #7166 own recovery; previous portable full immutable readback f6cd9ae2f5b8da8706141bf9d1be5d25191a9cc7 blob ffda0dc5a55eeb3221bb1dae8b93b8ecb2487edb; original frozen publication TP2-A2DB6A0428DC8F6E2EE0, independent execution only, no native Task claim"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "282b7e39fa36efa77131ab791f0c68ba15c7f91b:research_notes/portable_direct/2026-12-03_onhour_square_shell_native_6fbb4b2d.md",
+        "outcome": "PARTIAL: actual pinned M100 native Python evaluator benchmark 384 inputs x 3 adapters; 33 hits each; full compact filter and ledger not imported, M1000 native rejected; no formal protected run",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable readback blob 4a4e28207c2712ae5eccf9c0d989fd924b135cb8 SHA256 056afcbc9588e797c6e1603060d9ed6df532a1c4e2679160be17eda96c62b3b8; Activity 2fd6eac8b915fdb78b612d0264f934f80a326d51 readback; GK 26aeedb6c0287a86a4a94725d4c87d2161484d41 readback; own recovery #7166 no protected claim/run; raw data local",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 483.883,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T15:58:54.902Z",
       "run_id": "6fbb4b2d-4410-8323-b2bb-098f60d749c1",
@@ -3728,7 +3738,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T15:59:24.485Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -8718,5 +8728,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T16:05:15.886Z"
+  "updated_at": "2026-12-02T16:07:28.368Z"
 }
