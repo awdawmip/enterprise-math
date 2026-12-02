@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "3f38023f-5084-8333-9bb5-028227298f74"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -235,9 +233,9 @@
       "started_slots": 1
     },
     "OBJ-EARLY-BOTTLENECK-REVISIT-20260930": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 175.951,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 391.387,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 281,
+  "revision": 282,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1261,6 +1259,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T04:21:04.407Z",
       "execution": {
         "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native SID unconfirmed",
         "frontier_ref": "cf23bd466389017c860a283132e0f87764a699e1:research_notes/portable_direct/R004_MARKED_QUOTIENT_TWO_STEP_NO_GO_20261202_afbb5a48.md",
@@ -1269,9 +1268,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; MOTHER_PROBLEM_EQUAL_SHARE.md blob 84c549947d2f3d832a92509481be8d28c32481ed; independently recheck a durable informed portable frontier without formal task mutation, preserve all source and scope restrictions",
         "unit": "Independent marked quotient residual compression proof/recheck; preserve exact frozen source; no formal Task or protected run"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "c2d560c9b23b1c9d2486f9ef77fe796802808e00:research_notes/portable_direct/R004_SEPARATOR_RELATION_DYNAMIC_DEFECT_20261202_3f38023f.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_FINITE_CHECK / NOT_REVIEWED: bounded observation-row separator width exact dynamic labeled kernel; all-order deletion collision even width 0; 302 matrix pairs, 1760 active masks, 14960 membership and 2672 profile checks; no measured resource speedup",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable readback identical 16084 chars blob 942ea3811e635e85ed5ca87d3b3d83fa42d592b2, saved code rerun identical. Current owner read equal-share-3f38023f-owner-inventory SUCCEEDED INV-6e7415cc1782226af2ff5a32e29407b1 as of 2026-12-02T04:17:31.440059Z no RUNNING entries in projection. No formal native claim, no protected run, Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 215.436,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T04:17:17.400Z",
       "run_id": "3f38023f-5084-8333-9bb5-028227298f74",
@@ -1288,7 +1297,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T04:17:28.971Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "RESEARCHER"
     },
@@ -5010,5 +5019,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T04:17:28.971Z"
+  "updated_at": "2026-12-02T04:21:04.407Z"
 }
