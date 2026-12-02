@@ -256,7 +256,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 306.318,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-INVENTORY-RATIONALIZATION-20261123": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 409,
+  "revision": 410,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1496,6 +1496,15 @@
     },
     "353b0c7c-bdf0-8321-8dd0-2023a016f675": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T10:37:31.576Z",
+      "execution": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca1a0cb1208191aec55f332c71ea1c run 353b0c7c-bdf0-8321-8dd0-2023a016f675; native identity unconfirmed",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/a1417ef053d80fa5e9fd022099c17a733a766ea2/research_notes/portable_direct/2026-12-02_r2_p14_environment_return_gram_minimax_79413dcb.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+        "scope": "Independent symbolic and exact arithmetic continuation of published P14 environment return Gram minimax note, with no native CLAIM or protected state mutation.",
+        "source_permission_ref": "main:docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent continuation of prior portable work only"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
       "nominal_seconds": 600,
@@ -1503,6 +1512,7 @@
       "reserved_at": "2026-12-02T10:27:17.255Z",
       "run_id": "353b0c7c-bdf0-8321-8dd0-2023a016f675",
       "run_identity_ref": "automations.peek in_progress 2026-12-02T10:30:00Z started 10:25:44.469579Z chat_ref null; matches current invocation",
+      "save_by_at": "2026-12-02T10:35:31.576Z",
       "selection": {
         "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca1a0cb1208191aec55f332c71ea1c run 353b0c7c-bdf0-8321-8dd0-2023a016f675; native identity unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/a1417ef053d80fa5e9fd022099c17a733a766ea2/research_notes/portable_direct/2026-12-02_r2_p14_environment_return_gram_minimax_79413dcb.md",
@@ -1513,7 +1523,8 @@
       "selection_seed": "45f047aa45e2a5a7b331226a41466486",
       "service_score_before": 1,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T10:27:31.576Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -6997,5 +7008,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T10:27:17.255Z"
+  "updated_at": "2026-12-02T10:27:31.576Z"
 }
