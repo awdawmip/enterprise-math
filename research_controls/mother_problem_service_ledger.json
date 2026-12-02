@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6accd3a16ca88191a9d5cfd8e9334c62": "bee6ecf6-2fa8-8329-9ead-6fe6d822d2df",
     "6adb18415ee4819092680958855e79c9": "4f42c810-e278-8325-940b-a6c5c15bcc44"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -98,9 +97,9 @@
       "started_slots": 2
     },
     "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 404.987,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 734.551,
+      "served_slots": 2,
       "started_slots": 2
     },
     "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 421,
+  "revision": 422,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5147,6 +5146,7 @@
     "bee6ecf6-2fa8-8329-9ead-6fe6d822d2df": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T11:11:30.929Z",
+      "ended_at": "2026-12-02T11:07:00.493Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E; own Driver lane, informed nonblind portable work; source authors retained",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/4865ff715dd9a07762281aa1d59d9f483b0c2e78/research_notes/driver/2026-12-02_portfolio_e37119/hodge.md",
@@ -5154,9 +5154,21 @@
         "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; current user independently authorizes non-overwriting scoped reproduction; no native task claim or role transfer"
       },
+      "finish_evidence": {
+        "activity_status": "Own RA-F4BCAF5C06964965C91555CF associated and verified at c76fc7e11cde303cccbd0feca8f482b59fd14fb0, machine observation VERIFY_EM_PUBLICATION",
+        "boundary_note": "Common tangent dimension 3 sharp for arbitrary rational graph packets at nonsplit q, explicit 15-graph packets generating both rational Weil lines, special-fiber and fixed-support scope only; no full mixed-object Atiyah obstruction or generic algebraicity proved. No protected native research run opened, no new science after preservation, no formal Result/Review or Task completion.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/a69bd9694307c52f9dfec3741ab4a949e9e6c5bc/research_notes/driver/2026-12-02_hodge_rational_phase_packets_sharp_tangent_bee6ecf6.md",
+        "outcome": "SHARP_RATIONAL_GRAPH_TANGENT_THEOREM_AND_EXPLICIT_PURE_WEIL_PACKETS_PROVED_AND_EXACTLY_CROSSCHECKED_UNREVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/a69bd9694307c52f9dfec3741ab4a949e9e6c5bc/research_notes/driver/2026-12-02_hodge_rational_phase_packets_sharp_tangent_bee6ecf6.md blob 8ba8b7278b85583600b7675383fac515d9ea5c1e sha256 13da6d76db4e4e570099cfc8e89a84ecb2d0a1fce069b70a12e1aaa1e3fb3ae5; exact immutable readback; saved checker rerun 3200 rank and 54 coefficient checks zero discrepancies",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 329.564,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T11:01:19.445Z",
       "run_id": "bee6ecf6-2fa8-8329-9ead-6fe6d822d2df",
@@ -5173,7 +5185,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T11:01:30.929Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -7178,5 +7190,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T11:01:30.929Z"
+  "updated_at": "2026-12-02T11:07:00.493Z"
 }
