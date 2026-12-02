@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "e2658cfb-ffac-8326-8187-fdf9dfc0d7d5"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -169,9 +167,9 @@
       "started_slots": 2
     },
     "MP-R3-X6-FIXED-MAP-BITS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 397.397,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 735.069,
+      "served_slots": 2,
       "started_slots": 2
     },
     "MP-R4-BRC-M14-RESIDUAL-FIDELITY": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 347,
+  "revision": 348,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5101,6 +5099,7 @@
     "e2658cfb-ffac-8326-8187-fdf9dfc0d7d5": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T07:38:32.757Z",
+      "ended_at": "2026-12-02T07:34:10.429Z",
       "execution": {
         "author_ref": "ChatGPT portable TASK_RESEARCH, worker 6aca1a0cb1208191aec55f332c71ea1c platform run e2658cfb-ffac-8326-8187-fdf9dfc0d7d5; native session unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/80227bd4b9f25cc6be5e1adfe329baf583c85024/research_notes/portable_direct/2026-12-01_r2_on_r3_t16_direct_cover_b45bf4ec.md",
@@ -5109,9 +5108,20 @@
         "scope": "Independent portable continuation of published T16 direct-cover note; no native claim, no other owner mutation.",
         "source_permission_ref": "main:docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "b59286765e6056a079cf0ddb607fb0b0b70e7306:research_notes/portable_direct/r3_t16_full_cover_20261202_e2658cfb/REPORT.md",
+        "next_action": "When next allocated, compare other directional closure banks, or attack seven-dirty support sets with exact phase and weighted defect constraints; do not redo t16 six-set coverage except for independent audit.",
+        "outcome": "AUTHOR_PROVED_FULL_T16_SIX_DIRTY_CLOSURE_EXACT_COMPACT_CSP_CHECK_NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Report b59286765e6056a079cf0ddb607fb0b0b70e7306 blob b315c6e6b640868ee634624999f6279e355bcbca exact complete readback; verifier 3d895ebbd6b9a07ef7790afab1b143345a96f12a blob 4f03b31608f3de9dc13050317ab4fd371c261480 exact complete readback, executed author direct verifier before publication. 222 incompatible supports, 230230 six-sets, 0 uncovered; no protected native execution or write, original read r4-e2658cfb-owner-read last RUNNING then identity check unavailable; Activity pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 337.672,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T07:28:14.018Z",
       "run_id": "e2658cfb-ffac-8326-8187-fdf9dfc0d7d5",
@@ -5128,7 +5138,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T07:28:32.757Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -6054,5 +6064,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T07:29:53.879Z"
+  "updated_at": "2026-12-02T07:34:10.429Z"
 }
