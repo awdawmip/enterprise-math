@@ -215,7 +215,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 261.893,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 357,
+  "revision": 358,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4900,6 +4900,14 @@
     },
     "cb17c2dc-30e8-832d-842f-0d12e1ba2951": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T08:16:53.585Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; own recovery #7149",
+        "frontier_ref": "d54b3a9ba932cfe63cb4345b6d79b99d3fca8fa9:research_notes/portable_direct/2026-12-02_r1_brc_sort_adjacent_gate_information_cost.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-BRC-UINT64-RESIDUAL-SORTING",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent reproduction or bounded non-overwriting research using published durable evidence only; exact source check before science"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-BRC-UINT64-RESIDUAL-SORTING",
       "nominal_seconds": 600,
@@ -4907,6 +4915,7 @@
       "reserved_at": "2026-12-02T08:06:42.793Z",
       "run_id": "cb17c2dc-30e8-832d-842f-0d12e1ba2951",
       "run_identity_ref": "automations.peek 2026-12-02T08:00:02Z scheduled; started 08:04:31.111610Z; in_progress",
+      "save_by_at": "2026-12-02T08:14:53.585Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; own recovery #7149",
         "frontier_ref": "d54b3a9ba932cfe63cb4345b6d79b99d3fca8fa9:research_notes/portable_direct/2026-12-02_r1_brc_sort_adjacent_gate_information_cost.md",
@@ -4917,7 +4926,8 @@
       "selection_seed": "cb17c2dc-yculxpvpjc",
       "service_score_before": 1,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T08:06:53.585Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -6215,5 +6225,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T08:06:42.793Z"
+  "updated_at": "2026-12-02T08:06:53.585Z"
 }
