@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "aeced7e8-9230-8321-ad27-b95a11d50c11",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "b0fa5347-59f8-8332-9bd8-02a0f79b3dbd"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -338,9 +337,9 @@
       "started_slots": 2
     },
     "OBJ-RH-BRC-CARRY-CLOSURE-20260909": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 432.267,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 896.038,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-RH-COMPOSITE-ROAD-20260905": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 649,
+  "revision": 650,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7109,6 +7108,7 @@
     "aeced7e8-9230-8321-ad27-b95a11d50c11": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T22:14:20.661Z",
+      "ended_at": "2026-12-02T22:12:04.432Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-aeced7e8-recovery no runs/uploads/pending mutations",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/312cdedfb013b64645d8c19c00c2196643eabafe/research_notes/portable_direct/2026-12-02_r2_rhcarry_single_grid_mellin_density_f053bba0.md",
@@ -7116,9 +7116,19 @@
         "mother_problem_id": "OBJ-RH-BRC-CARRY-CLOSURE-20260909",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting study of lawful published frontier; exact scope before start"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "b29e9f0c5d17d789637f818a828cbcf54f1b7bd3:research_notes/portable_direct/2026-12-03_r1_rhcarry_uniform_spectral_energy_aeced7e8.md",
+        "outcome": "AUTHOR_PROOF_FULL_SPECTRAL_ENERGY_AND_PRIME_SQUARE_BIAS / 2048_EXACT_CHECKS / NOT_REVIEWED / NATIVE_BRC_NOT_RUN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable proof full readback and SHA256 e5bfabdac308b07870d9ab10b3685ae9e96c1369abb91e1ce99a74b023e7e08f; embedded checker replay identical; Activity 5f0acc1f67b472f133142c6309321a17f12afc84 and journal 5c20ee86d4cc89d23e51ffd59b0ae85fda9be3cc verified; strict Activity observation audit pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "PORTABLE_SOURCE_MAP:2b30d1092b3afe5a12940d81e34d8b79f03ce3ff",
       "mother_problem_id": "OBJ-RH-BRC-CARRY-CLOSURE-20260909",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 463.771,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T22:04:00.200Z",
       "run_id": "aeced7e8-9230-8321-ad27-b95a11d50c11",
@@ -7135,7 +7145,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T22:04:20.661Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10611,5 +10621,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T22:11:41.510Z"
+  "updated_at": "2026-12-02T22:12:04.432Z"
 }
