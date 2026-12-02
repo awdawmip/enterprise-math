@@ -20,7 +20,7 @@ function runAll(){
   function offer(u,v,c1,c2,J){
    let [l1,h1]=invlog(u.a,u.b),[l2,h2]=invlog(v.a,v.b),l=l1+l2,h=h1+h2,bits=bit(u.b)+bit(v.b);
    let p={a:u.a.toString()+"/"+u.b.toString(),b:v.a.toString()+"/"+v.b.toString(),c:[c1,c2],J,bits,l,h};
-   for(let i=0;i<2;i++){if(i===1&&J!==1)continue;let arr=buckets[i].get(bits)||[];if(arr.some(x=>x.h<l))continue;arr=arr.filter(x=>!(h<x.l));arr.push(p);buckets[i].set(bits,arr)}
+   for(let i=0;i<2;i++){if(i===1&&J!==1)continue;let arr=buckets[i].get(bits)||[];if(arr.some(x=>(x.a===p.a&&x.b===p.b)||(x.a===p.b&&x.b===p.a)))continue;if(arr.some(x=>x.h<l))continue;arr=arr.filter(x=>!(h<x.l));arr.push(p);buckets[i].set(bits,arr)}
   }
   offer({a:1n,b:2n},{a:1n,b:3n},1,1,1);offer({a:1n,b:3n},{a:1n,b:7n},2,1,1);
   for(let b=2;b*b+1<=B;b++)for(let a=1;a<b&&a*a+b*b<=B;a++){
