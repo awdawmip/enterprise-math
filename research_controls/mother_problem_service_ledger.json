@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6adb18415ee4819092680958855e79c9": "322ff23d-4484-8331-bd7c-271f03a27e2a"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -421,9 +419,9 @@
       "started_slots": 2
     },
     "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 579.9780000000001,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1059.817,
+      "served_slots": 3,
       "started_slots": 3
     },
     "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 506,
+  "revision": 507,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1622,6 +1620,7 @@
     "322ff23d-4484-8331-bd7c-271f03a27e2a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T15:16:24.491Z",
+      "ended_at": "2026-12-02T15:14:24.330Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; recovery #7165",
         "frontier_ref": "721ee64af701f55d9a5d9dcdc467ca3d090870dc:research_notes/portable_direct/2026-12-02_r1_slowstruct_selected_defect_a63e0ca7.md",
@@ -1629,9 +1628,19 @@
         "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; user-authorized independent reproduction of existing durable portable research; original source and firewall to be checked before start; no formal Task claim or review"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "b9d9620380d8a2ea09c4da5a99abaeeb105c9d24:research_notes/portable_direct/2026-12-02_onhour_slowstruct_mask_brc_replay_322ff23d.md",
+        "outcome": "PARTIAL: actual original typed BRC 61-coordinate operator-interface replay; periodic/prefix/direct agree on three fixtures, 60 kernel calls; genuine feedback-bank and modular evidence pending",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable readback blob fba2b9cd17ce32f44d36f7b2c5469f726294d0a8 SHA256 1fb7da52c240356f8bdbf7adef1c6fe5da60f39f776fa43574be5185a297fcb8; Activity 4a48d6c17904678794b9dc29dd503c7bdb5fec1e (observation audit pending); GK journal 80c11c17afd115aa0d437975d7feeb5a3c033ecf; recovery 7165 verified, no native protected run acquired.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 479.839,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T15:06:06.506Z",
       "run_id": "322ff23d-4484-8331-bd7c-271f03a27e2a",
@@ -1648,7 +1657,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T15:06:24.491Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -8458,5 +8467,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:13:30.453Z"
+  "updated_at": "2026-12-02T15:14:24.330Z"
 }
