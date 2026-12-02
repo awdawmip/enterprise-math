@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "393963b7-d54c-8323-a48b-9cdb1e030fb6"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "393963b7-d54c-8323-a48b-9cdb1e030fb6",
+    "6aca19ad73b48191855f3936035e18f4": "a3c8d86f-0c40-8326-9043-7e5bfc1a94da"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -253,7 +254,7 @@
       "started_slots": 2
     },
     "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 1487.901,
       "served_slots": 2,
       "started_slots": 2
@@ -459,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 590,
+  "revision": 591,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6088,6 +6089,29 @@
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
+    "a3c8d86f-0c40-8326-9043-7e5bfc1a94da": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T19:20:18.823Z",
+      "run_id": "a3c8d86f-0c40-8326-9043-7e5bfc1a94da",
+      "run_identity_ref": "automations.peek in_progress 2026-12-02T19:20:00Z started 19:18:56.702249Z chat_ref=null; no active own budget record; previous own work yielded; no known own native write; owner read original pending",
+      "selection": {
+        "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "31be51c01dfc71835a7bab85db6cc9df8bc963b9:research_notes/portable_direct/P14_RETURN_GRAM_SHARP_EVENT_AND_JOINT_EXIT_FEASIBILITY_20261202_353b0c7c.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting informed science; no formal claim/review"
+      },
+      "selection_seed": "9nwnj3r7v69m4k8c6s2pq0fz",
+      "service_score_before": 2,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
+    },
     "a544ba41-ee5c-832c-b0c9-a7b29c26e642": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T07:14:17.203Z",
@@ -9716,5 +9740,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T19:11:33.415Z"
+  "updated_at": "2026-12-02T19:20:18.823Z"
 }
