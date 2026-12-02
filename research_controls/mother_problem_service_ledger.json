@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "b688278f-7d7c-8327-8315-452dc8506deb"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -221,7 +223,7 @@
       "started_slots": 2
     },
     "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 260.571,
       "served_slots": 1,
       "started_slots": 1
@@ -451,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 297,
+  "revision": 298,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3753,6 +3755,32 @@
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
+    "b688278f-7d7c-8327-8315-452dc8506deb": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T05:13:28.843Z",
+      "run_id": "b688278f-7d7c-8327-8315-452dc8506deb",
+      "run_identity_ref": "automations.peek: scheduled 2026-12-02T05:10:00Z, started 2026-12-02T05:12:06.837105Z, in_progress; chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; native research identity unconfirmed; no formal CLAIM",
+        "frontier_ref": "9d121d2ea51c466062dd45b0017864e6bf041a9e:research_notes/portable_direct/cfd_block_discharge_20261202_fb7c7e73/REPORT.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; current user independent continuation; existing durable portable scientific note (read exact selected source before research)"
+      },
+      "selection_seed": "b688278f-r4qaqj52gsk-9w0wky71nbs",
+      "service_score_before": 1,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
+    },
     "b6af414b-8204-8320-a919-f04baaaf9bd9": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T19:12:21.772Z",
@@ -5261,5 +5289,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:06:30.104Z"
+  "updated_at": "2026-12-02T05:13:28.843Z"
 }
