@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "e3fac649-8824-8331-aa6e-13d6054688de",
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "e96375c9-6a44-832e-a01a-da3ba8f10756",
     "6accd3a16ca88191a9d5cfd8e9334c62": "b6e012fe-8438-8328-a10f-c2c22137c0bc",
     "6adb18415ee4819092680958855e79c9": "10999c0e-2ab4-832c-86c9-5fc122e64e94"
   },
@@ -261,7 +262,7 @@
       "started_slots": 1
     },
     "OBJ-INVENTORY-RATIONALIZATION-20261123": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 252.94,
       "served_slots": 1,
       "started_slots": 1
@@ -455,7 +456,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 234,
+  "revision": 235,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4063,6 +4064,32 @@
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
+    "e96375c9-6a44-832e-a01a-da3ba8f10756": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-INVENTORY-RATIONALIZATION-20261123",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T02:09:37.606Z",
+      "run_id": "e96375c9-6a44-832e-a01a-da3ba8f10756",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T02:10:00Z started_at 2026-12-02T02:07:20.380327Z chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT informed portable researcher; native identity unconfirmed; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run e96375c9-6a44-832e-a01a-da3ba8f10756",
+        "frontier_ref": "8067e4639c3f319d53d0f2f2b65cc50f0783552b:research_notes/portable_direct/C77_POSITIVE_RATIO_ALGEBRAIC_GRID_COLLISION_REPROOF_20261201_534db1da.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-INVENTORY-RATIONALIZATION-20261123",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
+      "selection_seed": "73f9a85d1ba2e460c7f18b996f2d045e",
+      "service_score_before": 1,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
+    },
     "f1fa6074-8244-8327-8825-c14efe56865b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T14:06:16.576Z",
@@ -4258,5 +4285,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:07:10.447Z"
+  "updated_at": "2026-12-02T02:09:37.606Z"
 }
