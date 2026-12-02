@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6accd3a16ca88191a9d5cfd8e9334c62": "b3da221d-8c04-832d-a40a-a5623b4bea4f"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -125,7 +127,7 @@
       "started_slots": 2
     },
     "MP-OAI028-GAUSSIAN-PRIME-WALKS": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 665.0409999999999,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 495,
+  "revision": 496,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5546,6 +5548,29 @@
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "TASK_RESEARCH"
     },
+    "b3da221d-8c04-832d-a40a-a5623b4bea4f": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T15:02:05.114Z",
+      "run_id": "b3da221d-8c04-832d-a40a-a5623b4bea4f",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T15:00:00Z started_at 2026-12-02T15:00:01.691587Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DVR-DEBB5E own informed Driver lane; shared prior exposure disclosed",
+        "frontier_ref": "0cff90d40d0b72b493b183f0e9af3affea3f298e:research_notes/portable_direct/2026-12-02_r2_oai028_d2_dual_strip_f3b99a06.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; saved scientific frontier from shared service ledger; informed portable rederivation, no formal task ownership; user authorization"
+      },
+      "selection_seed": "b56cf7a07f6fbed4fa22d1d4086a08a503358e36a5a69aaabffdc99644f4cf27",
+      "service_score_before": 2,
+      "source_role": "RESEARCH_DRIVER",
+      "state": "RESERVED",
+      "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
+      "worker_role": "RESEARCH_DRIVER"
+    },
     "b45bf4ec-3050-8320-b293-f9fad1930911": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T12:19:37.615Z",
@@ -8287,5 +8312,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:01:38.755Z"
+  "updated_at": "2026-12-02T15:02:05.114Z"
 }
