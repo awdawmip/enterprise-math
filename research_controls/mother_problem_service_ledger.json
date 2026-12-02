@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "a8bd66fa-f68c-832c-8ce0-4573eebd63a4",
     "6aca19ad73b48191855f3936035e18f4": "3136d99a-29dc-832f-921c-5cd202e17ee7"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -80,9 +79,9 @@
       "started_slots": 2
     },
     "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 1068.0059999999999,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1596.3639999999998,
+      "served_slots": 3,
       "started_slots": 3
     },
     "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 571,
+  "revision": 572,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6003,6 +6002,7 @@
     "a8bd66fa-f68c-832c-8ce0-4573eebd63a4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T18:26:41.908Z",
+      "ended_at": "2026-12-02T18:25:30.266Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run a8bd66fa-f68c-832c-8ce0-4573eebd63a4; native research identity unconfirmed",
         "frontier_ref": "b7a89405a6fd2a7b81c7b95124b71395648ba4c9:research_notes/portable_direct/T6_P13_Q18_EQUAL_FULL_LIFT_JOIN_20261202_b96ab499.md",
@@ -6010,9 +6010,20 @@
         "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
         "source_permission_ref": "Current user instruction; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; prior durable independent portable frontier; no protected task claim"
       },
+      "finish_evidence": {
+        "boundary_note": "Portable only; owner read r2-a8bd66fa-owner-read SUCCEEDED, INV-91fd2c33fbcaf0db8796add013892c69, LEASED filter empty; no protected run or native mutation. Partial (10,8) prefix 1236992 complete tuples; stopped before next. No new scientific unit after save; Activity association and independent review pending.",
+        "frontier_checkpoint_ref": "fab7fb1c01c89a6b995d220cca608252059640f1:research_notes/portable_direct/T6_P13_Q18_ASYMMETRIC_JOINS_20261203_a8bd66fa.md",
+        "outcome": "PARTIAL / AUTHOR_EXACT_FINITE_CHECK_THREE_ASYMMETRIC_SPLITS / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Report blob 3c02380c02c2fc7feb29169ea9733b8c287450c4 exact readback; source and exact output b5bac1ca463bb1069f6acd424f2dc17ed7bb3301, 6f5cfba8030de1ca4a60057fe4cf19f658dc5edc, 765aab7936b41371c773a37b98a1d968535e82e9, 7425b2873ef63ea9801b1744f32cd5f79de44e25 all exact readback; GK journal 069d78c94ee5fe231871cc686107bc3f69e4264f blob 3c4a3bfd34b22c87731cc05dee20608c90bc5340 verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 528.358,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T18:16:27.745Z",
       "run_id": "a8bd66fa-f68c-832c-8ce0-4573eebd63a4",
@@ -6029,7 +6040,7 @@
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T18:16:41.908Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -9433,5 +9444,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T18:21:12.278Z"
+  "updated_at": "2026-12-02T18:25:30.266Z"
 }
