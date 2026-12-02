@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "f76291b0-6290-8321-8029-cefa0bbd5620",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "4592c062-0624-8332-b12b-f2927f17c414"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -38,9 +37,9 @@
       "started_slots": 2
     },
     "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 368.661,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 750.855,
+      "served_slots": 2,
       "started_slots": 2
     },
     "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": {
@@ -454,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 319,
+  "revision": 320,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5457,6 +5456,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T06:16:12.963Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-f76291b0-recovery-read",
         "frontier_ref": "b7338e1519e9abd573162fd05cd3ac33c399a351:research_notes/portable_direct/W59A_SPECTRAL_ALL_ORDER_CERTIFICATE_20261202_6bb2320c.md",
@@ -5464,9 +5464,19 @@
         "mother_problem_id": "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md — independent non-overwriting study of existing lawful research; no formal task authority"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "d3105f65ba8158abcb046e1ba21c42839980a33d:research_notes/portable_direct/2026-12-02_r1_w59a_moment_residual_certificates_f76291b0.md",
+        "outcome": "AUTHOR_PROOF_MOMENT_RESIDUAL_OPTIMAL_CERTIFICATE_AND_SCALED_ROUNDING; 2672 exact proof-algebra assertions and immutable replay; mother OPEN; NOT_REVIEWED; native BRC not run",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full science readback matched exact text, blob 60c5244203417cc4331200a4a7795ca5730e05f9 SHA256 898f0c751befdcba33292039c1aaed2cdd77022292cf79ad9d3e4ff9deb39779; saved checker replay 2672 assertions / 320 cases; Activity c8c904e835c585c10907c8302dd0d77d1375139b full readback identical, strict observation audit VERIFY_EM_PUBLICATION; account journal ab7b19c2ef32ed41758800208b8e79913470b144 readback identical. Own recovery r1-f76291b0-recovery-read no protected run, no uploads or pending mutation; owner read r1-f76291b0-owner-inventory SUCCEEDED INV-0a950c36c6e0ddced8ceb299e9fca8bd LEASED filter empty, 552 total, observed as of 06:09:02.714163Z. No formal mutation, deferred lower X6 debt retained.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 382.194,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T06:09:41.104Z",
       "run_id": "f76291b0-6290-8321-8029-cefa0bbd5620",
@@ -5483,7 +5493,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T06:09:50.769Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -5626,5 +5636,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T06:13:40.685Z"
+  "updated_at": "2026-12-02T06:16:12.963Z"
 }
