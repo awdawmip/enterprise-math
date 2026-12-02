@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6accd3a16ca88191a9d5cfd8e9334c62": "8a6e0f76-8120-832e-ac75-842077ee5105"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -89,7 +91,7 @@
       "started_slots": 2
     },
     "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 3931.076,
       "served_slots": 1,
       "started_slots": 1
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 351,
+  "revision": 352,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3119,6 +3121,29 @@
       "state": "YIELDED",
       "worker_id": "6accca87abc0819189aac26849424a40",
       "worker_role": "PUBLIC_MATH_INTAKE"
+    },
+    "8a6e0f76-8120-832e-ac75-842077ee5105": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T07:57:43.388Z",
+      "run_id": "8a6e0f76-8120-832e-ac75-842077ee5105",
+      "run_identity_ref": "automations.peek: in_progress; scheduled_for 2026-12-02T08:00:00Z; started_at 2026-12-02T07:56:16.927625Z; chat_ref null",
+      "selection": {
+        "author_ref": "EM-DVR-DEBB5E, original managed Driver; author of independent portable work, prior exposure disclosed",
+        "frontier_ref": "ddcefa38dd1ab979f039bd980282cc08c7e6d7bc:research_notes/portable_direct/2026-12-02_r1_hodge_discriminant_recovery_9372a351.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; current user-authorized independent non-overwriting reproduction of already saved science, no protected task or owner rights"
+      },
+      "selection_seed": "97151b04106aa532f6acd32a603a6665d4577c6121a52d685e1473ec487b7f84",
+      "service_score_before": 1,
+      "source_role": "RESEARCH_DRIVER",
+      "state": "RESERVED",
+      "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
+      "worker_role": "RESEARCH_DRIVER"
     },
     "8c53f51c-dd64-832c-8225-9b396bb1f2f2": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6110,5 +6135,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T07:55:18.574Z"
+  "updated_at": "2026-12-02T07:57:43.388Z"
 }
