@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "93d33aa1-b36c-832f-9817-67cc429768ce",
     "6aca1ac514408191a3ac482c59f5b7c5": "bd07e7f0-2064-8333-8ae7-643881eb596f"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -396,6 +397,12 @@
       "served_slots": 1,
       "started_slots": 1
     },
+    "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "PO-X6-UPPER-STRUCTURE-20260906": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 513.674,
@@ -423,7 +430,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 206,
+  "revision": 207,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2317,6 +2324,29 @@
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
+    "93d33aa1-b36c-832f-9817-67cc429768ce": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T00:04:46.430Z",
+      "run_id": "93d33aa1-b36c-832f-9817-67cc429768ce",
+      "run_identity_ref": "automations.peek: in_progress; scheduled_for 2026-12-02T00:00:00Z; started_at 2026-12-02T00:00:12.625333Z; chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-93d33aa1-own-recovery; independent portable proof only, no CLAIM or review authority",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-SLOWSTRUCT-RETURN-DEFECT-AUDIT-20260930/TP2-F010A0E21830942C176B.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
+      "selection_seed": "r1-0e4c71d5c4a286819ad2baec17d32ced",
+      "service_score_before": 0,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
     "961e17ac-0fac-8329-966e-327dfe1285ed": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T18:18:03.105Z",
@@ -3773,5 +3803,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T00:03:30.888Z"
+  "updated_at": "2026-12-02T00:04:46.430Z"
 }
