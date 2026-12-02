@@ -424,7 +424,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 278.718,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
       "inflight_slots": 0,
@@ -453,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 289,
+  "revision": 290,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3321,9 +3321,18 @@
     },
     "a63e0ca7-8774-832a-a2b4-7961f8cd3192": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T05:10:08.070Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; r1-a63e0ca7-own-recovery all six requests SUCCEEDED; runs=[] uploads=[]",
+        "frontier_ref": "59004d9013f3c6e3005d45350a975e84980f89c9:research_notes/portable_direct/2026-12-02_r1_slowstruct_label_multiplicity_93d33aa1.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
+        "scope": "Independent symbolic inequalities on the exact frozen typed two-arm BRC direct-sum carrier; selected-start restriction and readout certificate; no non-BRC scientific computations, no Task/CLAIM/Result, no changes to others' artifacts.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting study of lawful saved frontier, exact frozen scope to be checked before start"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
       "nominal_seconds": 600,
@@ -3331,6 +3340,7 @@
       "reserved_at": "2026-12-02T04:59:45.090Z",
       "run_id": "a63e0ca7-8774-832a-a2b4-7961f8cd3192",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T05:00:00Z started_at 2026-12-02T04:57:26.224591Z chat_ref null",
+      "save_by_at": "2026-12-02T05:08:08.070Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; r1-a63e0ca7-own-recovery all six requests SUCCEEDED; runs=[] uploads=[]",
         "frontier_ref": "59004d9013f3c6e3005d45350a975e84980f89c9:research_notes/portable_direct/2026-12-02_r1_slowstruct_label_multiplicity_93d33aa1.md",
@@ -3341,7 +3351,8 @@
       "selection_seed": "cdf30ecdb06c6aec5aae8c4220755567",
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T05:00:08.070Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -5145,5 +5156,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T04:59:45.090Z"
+  "updated_at": "2026-12-02T05:00:08.070Z"
 }
