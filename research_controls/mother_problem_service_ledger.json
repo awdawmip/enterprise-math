@@ -76,7 +76,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 433.121,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 436,
+  "revision": 437,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1576,6 +1576,14 @@
     },
     "328adf9b-a640-8320-a81c-7df57f0f0aa4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T12:10:15.158Z",
+      "execution": {
+        "author_ref": "EM-DVR-DEBB5E; original informed Driver lane; original contributors retained; portable non-overwriting science",
+        "frontier_ref": "8e3272f6979b3b020565b5baf04fc000fc5fc927:research_notes/driver/2026-12-02_portfolio_e37119_rotation5/weil.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; current user independent-work authorization"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
       "nominal_seconds": 600,
@@ -1583,6 +1591,7 @@
       "reserved_at": "2026-12-02T12:00:00.991Z",
       "run_id": "328adf9b-a640-8320-a81c-7df57f0f0aa4",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T12:00:00Z started_at 2026-12-02T11:57:38.770047Z chat_ref null",
+      "save_by_at": "2026-12-02T12:08:15.158Z",
       "selection": {
         "author_ref": "EM-DVR-DEBB5E; original informed Driver lane; original contributors retained; portable non-overwriting science",
         "frontier_ref": "8e3272f6979b3b020565b5baf04fc000fc5fc927:research_notes/driver/2026-12-02_portfolio_e37119_rotation5/weil.md",
@@ -1593,7 +1602,8 @@
       "selection_seed": "6a26b96a4fc315ffb00f5a8f6007a241e821770f67509ac0c712ba1dbd3d2ace",
       "service_score_before": 1,
       "source_role": "RESEARCH_DRIVER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T12:00:15.158Z",
+      "state": "STARTED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -7406,5 +7416,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T12:00:00.991Z"
+  "updated_at": "2026-12-02T12:00:15.158Z"
 }
