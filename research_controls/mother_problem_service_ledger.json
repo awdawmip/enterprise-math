@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6accd3a16ca88191a9d5cfd8e9334c62": "643ae734-40dc-8321-9c37-241521e1b3ac",
-    "6adb18415ee4819092680958855e79c9": "bf026f7a-2bc8-8326-ac70-879765a09016"
+    "6accd3a16ca88191a9d5cfd8e9334c62": "643ae734-40dc-8321-9c37-241521e1b3ac"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -434,9 +433,9 @@
       "started_slots": 2
     },
     "POINCARE-BRC-RECOGNITION-20260909": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 302.456,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 593.156,
+      "served_slots": 2,
       "started_slots": 2
     },
     "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY": {
@@ -454,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 295,
+  "revision": 296,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3898,6 +3897,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T05:05:30.611Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; recovery #7144",
         "frontier_ref": "2d50d8ce60dac850337a4ac76f7812a2a146361a:research_notes/portable_direct/2026-12-02_r1_p3r_integral_forest_gauge_affine_qo_84794acd.md",
@@ -3905,9 +3905,19 @@
         "mother_problem_id": "POINCARE-BRC-RECOGNITION-20260909",
         "source_permission_ref": "Explicit user independent continuation; docs/PORTABLE_RESEARCH_PROTOCOL.md; pinned informed portable note verified at 2d50d8ce60dac850337a4ac76f7812a2a146361a; no formal Task or independent review claim."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "46021de6a4a770617d3efb580ecda59a7f9d34ce:research_notes/portable_direct/POINCARE_ONHOUR_INTEGRAL_EULER_REAL_ONE_TET_QO_20261202_bf026f7a.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / EXACT_FINITE_CHECKS / NOT_REVIEWED / REGINA_NOT_EXECUTED; integer Euler representative row and geometric affine QO witness with 81 cases",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable complete byte readback blob 0323dea7987dc0e21480b6f387186f9516c8ed41 SHA256 f85b27dc2d1ef68c5179ea0f7f5ad7b60a89f8376a413ca333eb48d41802b543. Own recovery #7144 no pending mutations/open runs; Activity 97886623636d2495a10bbdfa0eb143e5490cc300 verified CAS (observation audit VERIFY_EM_PUBLICATION); GK journal 04007430ac23dfd56b39fecce77162f2693b5fb3 verified; support #3077 pending. No formal claim.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "POINCARE-BRC-RECOGNITION-20260909",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 290.7,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T05:00:26.971Z",
       "run_id": "bf026f7a-2bc8-8326-ac70-879765a09016",
@@ -3924,7 +3934,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T05:00:39.911Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -5240,5 +5250,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:05:09.330Z"
+  "updated_at": "2026-12-02T05:05:30.611Z"
 }
