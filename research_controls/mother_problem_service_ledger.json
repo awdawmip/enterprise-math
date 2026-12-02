@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "ac655333-9cb8-832a-9850-f2a28c0cdbf5"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -343,9 +341,9 @@
       "started_slots": 2
     },
     "OBJ-RH-COMPOSITE-ROAD-20260905": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 459.069,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 724.038,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 302,
+  "revision": 303,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3467,6 +3465,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T05:21:29.714Z",
       "execution": {
         "author_ref": "ChatGPT independent informed TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "ab6dd4fad3e05618cf3275e02f43900f08016234:research_notes/portable_direct/RH_COMPOSITE_ROAD_LOG_SCALE_LIMIT_20261202_202abd55.md",
@@ -3475,9 +3474,19 @@
         "scope": "Independent analytic work from immutable RH composite-road frontier; no formal task/claim/review, no foreign ownership.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "e04b6ec3f661afee13bd62ba431d28d41d939bb5:research_notes/portable_direct/RH_COMPOSITE_ROAD_HALF_SHIFT_ALL_PASS_TAIL_20261202_ac655333.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF_CONDITIONAL_ON_RH / AUTHOR_EXACT_FINITE_CHECK / NOT_REVIEWED: half-shift all-pass exact identity, uniform finite-a tail bound, tilted membership criterion, critical pole obstruction and weighted log-scale limit; 2592 integer Gram checks",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable readback identical 12890 characters, blob 46488119d5c5cd81a02d4eeff21d578d21edceab; saved JS rerun 2592 exact checks, 0 failures. Global journal efb4c66052f3303d03078a7fc602cd93a0f840d4 full readback verified. Owner query ac655333-owner-inventory SUCCEEDED INV-9ebeb5518f34a5ad47640934f0cb4ba1 as of 05:16:57.294590Z no RUNNING entries; prior owner query SUCCEEDED. Independent PORTABLE, no formal Task/CLAIM mutation, Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-20260905",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 264.969,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T05:16:52.866Z",
       "run_id": "ac655333-9cb8-832a-9850-f2a28c0cdbf5",
@@ -3494,7 +3503,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T05:17:04.745Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -5347,5 +5356,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:18:22.660Z"
+  "updated_at": "2026-12-02T05:21:29.714Z"
 }
