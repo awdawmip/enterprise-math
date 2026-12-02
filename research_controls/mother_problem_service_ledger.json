@@ -77,7 +77,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 777.2909999999999,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 627,
+  "revision": 628,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2070,6 +2070,14 @@
     },
     "342b16af-6118-8327-b230-757f5ed1f1b5": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T21:20:08.091Z",
+      "execution": {
+        "author_ref": "ChatGPT informed PORTABLE researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 342b16af-6118-8327-b230-757f5ed1f1b5; native SID unconfirmed",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7c5efeb8a8f8a32e1806314b86ccbc7b18819280/research_notes/driver/2026-12-02_weil_prime_threshold_strip_schur_328adf9b.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
+        "source_permission_ref": "Current user independent research authorization; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; no protected publication/CLAIM or review authority"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
       "nominal_seconds": 600,
@@ -2077,6 +2085,7 @@
       "reserved_at": "2026-12-02T21:09:54.684Z",
       "run_id": "342b16af-6118-8327-b230-757f5ed1f1b5",
       "run_identity_ref": "automations.peek in_progress; scheduled_for 2026-12-02T21:10:00Z; started_at 2026-12-02T21:06:15.361890Z; chat_ref null",
+      "save_by_at": "2026-12-02T21:18:08.091Z",
       "selection": {
         "author_ref": "ChatGPT informed PORTABLE researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 342b16af-6118-8327-b230-757f5ed1f1b5; native SID unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7c5efeb8a8f8a32e1806314b86ccbc7b18819280/research_notes/driver/2026-12-02_weil_prime_threshold_strip_schur_328adf9b.md",
@@ -2087,7 +2096,8 @@
       "selection_seed": "kcncitgh8y-vfkg2fgvf7k-448t7w85n9c-cqfy1etcg5",
       "service_score_before": 2,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T21:10:08.091Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -10283,5 +10293,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T21:09:54.684Z"
+  "updated_at": "2026-12-02T21:10:08.091Z"
 }
