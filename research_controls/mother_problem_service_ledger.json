@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "e3fac649-8824-8331-aa6e-13d6054688de",
     "6adb18415ee4819092680958855e79c9": "10999c0e-2ab4-832c-86c9-5fc122e64e94"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -439,7 +440,7 @@
       "started_slots": 1
     },
     "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 244.173,
       "served_slots": 1,
       "started_slots": 1
@@ -453,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 230,
+  "revision": 231,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3742,6 +3743,32 @@
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
+    "e3fac649-8824-8331-aa6e-13d6054688de": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T02:05:56.470Z",
+      "run_id": "e3fac649-8824-8331-aa6e-13d6054688de",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T02:00:00Z started_at 2026-12-02T02:03:47.549998Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e3fac649-own-recovery, runs=[], uploads=[], no pending mutation",
+        "frontier_ref": "0081ff2aebf04b29d7e29bc7ff57729ce8de5a3e:research_notes/portable_direct/PFSS_INVARIANCE_ORBIT_OBSTRUCTION_AND_EXACT_SUPPORT_RANK_20261202_a2763beb.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting use of prior durable portable research, no formal task authority"
+      },
+      "selection_seed": "040256037b458fa6792896d32c8cb9d1",
+      "service_score_before": 1,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
     "e53c86d1-02c8-8331-bbb6-f50859dceda9": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T19:20:34.545Z",
@@ -4184,5 +4211,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:05:13.352Z"
+  "updated_at": "2026-12-02T02:05:56.470Z"
 }
