@@ -82,7 +82,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 546.654,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 427,
+  "revision": 428,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5147,6 +5147,15 @@
     },
     "b96ab499-0e7c-8332-bf2d-42189fe17e49": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T11:30:01.439Z",
+      "execution": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH; worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "be82b008e0cf73d8eae070d3c1cf545e1c3cbe4f:research_notes/driver/2026-12-02_portfolio_e37119_rotation4/t6.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
+        "scope": "Independent exact p=13 local necessary-model analysis; frozen prior inputs; no native Task, CLAIM or review.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research on lawful frozen materials only, no formal review, claim or foundation admission"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
       "nominal_seconds": 600,
@@ -5154,6 +5163,7 @@
       "reserved_at": "2026-12-02T11:19:47.043Z",
       "run_id": "b96ab499-0e7c-8332-bf2d-42189fe17e49",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T11:20:00Z started 11:17:54.430278Z chat_ref=null; prior own YIELDED, prior read SUCCEEDED; no native protected mutation; current read only pending",
+      "save_by_at": "2026-12-02T11:28:01.439Z",
       "selection": {
         "author_ref": "ChatGPT portable TASK_RESEARCH; worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7af792a335500be82e884d49c45f9eb9c55b342c/research_notes/portable_direct/2026-12-01_r2_on_t6_p13_q18_three_residue_support_7247c878.md",
@@ -5164,7 +5174,8 @@
       "selection_seed": "b96ab499-qx0s6xa82ji-lj455wgqkor",
       "service_score_before": 1,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T11:20:01.439Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -7270,5 +7281,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T11:19:47.043Z"
+  "updated_at": "2026-12-02T11:20:01.439Z"
 }
