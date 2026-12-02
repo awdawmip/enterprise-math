@@ -22,7 +22,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 974.301,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 559,
+  "revision": 560,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6015,6 +6015,14 @@
     },
     "ab58719a-a0dc-8326-a03c-8a751fb55e26": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T18:08:07.401Z",
+      "execution": {
+        "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c / own RA-F4BCAF5C06964965C91555CF",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/90b33b175ed376984c1d8b5e5ae987f9ae1713bf/research_notes/portable_direct/1162_ONHOUR_COLOURED_SUBDIVISION_FIFTEEN_MODE_20261202_474bae36.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-1162-DISCRETE-ROTATION-SPECTRUM",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; non-overwriting independent rederivation or bounded review of a saved portable unit; no formal task ownership"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-1162-DISCRETE-ROTATION-SPECTRUM",
       "nominal_seconds": 600,
@@ -6022,6 +6030,7 @@
       "reserved_at": "2026-12-02T17:57:44.112Z",
       "run_id": "ab58719a-a0dc-8326-a03c-8a751fb55e26",
       "run_identity_ref": "automations.peek in_progress, scheduled_for 2026-12-02T18:00:00Z, started_at 2026-12-02T17:55:08.680981Z, chat_ref null",
+      "save_by_at": "2026-12-02T18:06:07.401Z",
       "selection": {
         "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c / own RA-F4BCAF5C06964965C91555CF",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/90b33b175ed376984c1d8b5e5ae987f9ae1713bf/research_notes/portable_direct/1162_ONHOUR_COLOURED_SUBDIVISION_FIFTEEN_MODE_20261202_474bae36.md",
@@ -6032,7 +6041,8 @@
       "selection_seed": "dvr-ab58719a-l5nb88cdd4ql3uncavnbbl",
       "service_score_before": 2,
       "source_role": "RESEARCH_DRIVER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T17:58:07.401Z",
+      "state": "STARTED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -9254,5 +9264,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T17:57:54.890Z"
+  "updated_at": "2026-12-02T17:58:07.401Z"
 }
