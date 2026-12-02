@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "aa3a4b22-2258-8325-97f9-5a3b79b90196"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -223,9 +221,9 @@
       "started_slots": 2
     },
     "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 544.289,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 862.912,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 491,
+  "revision": 492,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5163,6 +5161,7 @@
     "aa3a4b22-2258-8325-97f9-5a3b79b90196": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T14:46:35.510Z",
+      "ended_at": "2026-12-02T14:41:54.133Z",
       "execution": {
         "author_ref": "ChatGPT portable worker 6aca1a0cb1208191aec55f332c71ea1c run aa3a4b22-2258-8325-97f9-5a3b79b90196; native identity unconfirmed",
         "frontier_ref": "0563a34bd00e55dfb5e002591bdec522bec8016e:research_notes/portable_direct/2026-12-02_r2_cfd_fullfield_rms_residual_b688278f.md",
@@ -5171,9 +5170,20 @@
         "scope": "Independent CFD residual-bound proof/verification based on saved permitted frontier; no native execution; original owner read failed before submission, previous own portable slot YIELDED, no pending native mutation.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independently rederive/check saved science, no protected publication or native claim"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "50ec9c73af1dd239418a5206dc628c36533e5180:research_notes/portable_direct/2026-12-02_r4_cfd_spectral_age_ledger_aa3a4b22.md",
+        "next_action": "On reallocation benchmark optimized band input aggregation and fixed-point acceptance against bitpacked full carry and raw TV cap using verified frozen pilot and held-out cases; actual carry-history base cancellation remains open.",
+        "outcome": "AUTHOR_PROVED_ONLINE_SPECTRAL_AGE_LEDGER / EXACT_AUTHOR_CHECKS / REACHABLE_PERPETUAL_DISCHARGE / NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Science blob 9abb8992f996253ebc9accf0827e6aa98ed67b65 full byte readback and embedded verifier rerun identical; global journal 085338a8731351567997c26cc14d36f4395c84de blob 03f36e0afb8048bd4a578f8c094fc7965c9b7c71 verified; original owner query r4-aa3a4b22-owner-read failed before submission, no native mutation or protected execution; Activity pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 318.623,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T14:36:22.427Z",
       "run_id": "aa3a4b22-2258-8325-97f9-5a3b79b90196",
@@ -5190,7 +5200,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T14:36:35.510Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -8232,5 +8242,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:40:24.668Z"
+  "updated_at": "2026-12-02T14:41:54.133Z"
 }
