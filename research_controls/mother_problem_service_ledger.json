@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "552daa35-2324-832c-a761-1059f48f7478",
     "6adb18415ee4819092680958855e79c9": "adb3107a-aea8-8321-8a95-69de3ab46f89"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -23,6 +24,12 @@
       "observed_wall_elapsed_seconds": 471.833,
       "served_slots": 1,
       "started_slots": 1
+    },
+    "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
     },
     "EM-FREE-F6D046-RAMANUJAN-GEOMETRY": {
       "inflight_slots": 0,
@@ -435,7 +442,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 212,
+  "revision": 213,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1366,6 +1373,29 @@
       "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
+    },
+    "552daa35-2324-832c-a761-1059f48f7478": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T00:11:43.140Z",
+      "run_id": "552daa35-2324-832c-a761-1059f48f7478",
+      "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T00:10:00Z started 2026-12-02T00:09:29.724753Z chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT informed portable researcher; native identity unconfirmed; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 552daa35-2324-832c-a761-1059f48f7478",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_task_records/RS-EM7D3C9A-1255-GLOBAL-JET-COMPOSITION/TP2-7D3C9A6C2E1409F1255C.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/ad642f8ce37bb526189f647aa5cc4458982f4a70/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
+      "selection_seed": "56b33be4691416a9049ad5844043bb7d",
+      "service_score_before": 0,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
     },
     "587c8bce-2128-8333-af89-d121f7898ea8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3873,5 +3903,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T00:09:28.022Z"
+  "updated_at": "2026-12-02T00:11:43.140Z"
 }
