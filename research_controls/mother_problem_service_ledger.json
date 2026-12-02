@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "fd496de1-6608-8333-893a-541afdccf09f",
     "6adb18415ee4819092680958855e79c9": "322ff23d-4484-8331-bd7c-271f03a27e2a"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -194,9 +193,9 @@
       "started_slots": 2
     },
     "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 487.835,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 769.595,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 505,
+  "revision": 506,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -8415,6 +8414,7 @@
     "fd496de1-6608-8333-893a-541afdccf09f": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T15:18:48.693Z",
+      "ended_at": "2026-12-02T15:13:30.453Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; current worker 6aca191dbd7c8191a2ba3714fcc5be7d; run fd496de1-6608-8333-893a-541afdccf09f; native identity unconfirmed",
         "frontier_ref": "42515eb72f36df374368cc3f08a3bc782e8679b6:research_notes/portable_direct/2026-12-02_r2_a3_occupancy_orbits_1242d904.md",
@@ -8422,9 +8422,20 @@
         "mother_problem_id": "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION",
         "source_permission_ref": "Current user direction; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent research of durable permitted frontier only"
       },
+      "finish_evidence": {
+        "boundary_note": "Original owner read r2-fd496de1-owner-read SUCCEEDED; INV-21aec600ae729355bf2e247c6c8b3954 as of 15:11:29 UTC, 552 canonical tasks, LEASED filter empty. No protected task or native mutation. Activity linkage, independent review and frozen dynamics realization pending. One portable scientific unit only; no new unit at close.",
+        "frontier_checkpoint_ref": "f78b6cc354dce32c8d81af35e1b92116c834d52b:research_notes/portable_direct/2026-12-02_r2_a3_sharp_occupancy_rate_fd496de1.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED / EXACT_FINITE_CHECK / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof blob 17c1404b5e7adfa6b5d8cdbd7dc0aa08c5927809 full immutable readback; checker db6a60a940b7e7562561f9ead154e484941e9279 blob 1e1f9b0fbb1779c1891ca17b88f7d0f6d1bc2695 immutable rerun identical; journal feff7bc0c3abbbf9c0a3a52d204844a426865655 blob 2b5e5da197f5f492c44e50848c7e14eb1a5bd03b exact readback",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 281.76,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T15:08:35.295Z",
       "run_id": "fd496de1-6608-8333-893a-541afdccf09f",
@@ -8441,11 +8452,11 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T15:08:48.693Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:10:12.281Z"
+  "updated_at": "2026-12-02T15:13:30.453Z"
 }
