@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "813f6387-efe0-832d-9de5-6bdf5cde9e51"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -133,9 +131,9 @@
       "started_slots": 3
     },
     "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 688.2539999999999,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 918.5129999999999,
+      "served_slots": 3,
       "started_slots": 3
     },
     "MP-OAI116-NONCOMMUTATIVE-HITTING": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 530,
+  "revision": 531,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4299,6 +4297,7 @@
     "813f6387-efe0-832d-9de5-6bdf5cde9e51": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T16:33:39.102Z",
+      "ended_at": "2026-12-02T16:27:29.361Z",
       "execution": {
         "author_ref": "TASK_RESEARCH portable worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "caaf36ebc6584b3e4b226b09e61ee9249926355b:research_notes/portable_direct/OAI090_BANDLIMITED_BOUNDARY_DEFECT_LEDGER_20261202_277abdfb.md",
@@ -4306,9 +4305,20 @@
         "mother_problem_id": "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting research"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "e1f2f36f20b4b1552bf125da517f72e598699227:research_notes/portable_direct/OAI090_PERIODIC_GAUSSIAN_LOCAL_RIGIDITY_20261202_813f6387.md",
+        "next_action": "Certify actual short-distance auxiliary gap for fixed-alpha uniqueness; extend to nonperiodic density-one geometry with explicit boundary costs.",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / NOT_REVIEWED: explicit periodic Gaussian local rigidity bound uniform motif size, asymptotic shrinking tolerance, uniqueness for unbounded alpha, conditional single-alpha uniqueness. External Euclidean model only.",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Exact immutable readback 12706 characters, blob f71ad4f01b8e783fcd83b3d1390ccb678ea7a597; global journal 28a599925c48329e172417c4e4bda9976ecd17e0 verified. Owner query SUCCEEDED INV-85c74dd4d8f6e36ad9680ecfc10cfaa5, RUNNING filter empty at observed snapshot. No protected native run or formal write; Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 230.259,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T16:23:26.976Z",
       "run_id": "813f6387-efe0-832d-9de5-6bdf5cde9e51",
@@ -4325,7 +4335,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T16:23:39.102Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -8817,5 +8827,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T16:23:39.102Z"
+  "updated_at": "2026-12-02T16:27:29.361Z"
 }
