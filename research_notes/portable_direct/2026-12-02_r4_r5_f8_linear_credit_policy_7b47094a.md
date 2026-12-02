@@ -1,0 +1,47 @@
+# R5 F8: a credit-potential proof replacing the 6,164-entry policy
+
+2026-12-02. AUTHOR_PROVED_SYMBOLIC_UPPER_BOUND / EXACT_SOURCE_PARTITION_RECHECK / NOT_INDEPENDENTLY_REVIEWED. Independent informed portable worker 6aca1a0cb1208191aec55f332c71ea1c, run 7b47094a-ff24-8330-a625-8e50f75b9a61. Native identity and Activity unconfirmed. Mother OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124. No protected native CLAIM/Result/Review opened.
+
+## Frozen scope and provenance
+
+Original 954-event derived radius-two indexed-center scalar model at science pin 435e77af0d180eac32bd1f9c4c464bc4010b7551, 256 named labels, physical query prices k=214..314, doubled truthful intervals [2N_h(k)-tau,2N_h(k)+tau], unmarked arbitrary errors, fixed tau=58182461585441404127941754879. Taskbook fabb196922ac7a97e095e95c6fe91f1349cc3619:research_tasks/RS-R5-F8-FULL-256-COST-8335-20261124.md (blob 381e49086f4320b4874c328e136334441d22931c); publication TP2-40045B934392C598FA78. Previous author result 0b38f95c9c857be60a7a2b29e5ff3f754b4e6af7:research_notes/portable_direct/2026-12-02_r2_r5_f8_full256_exact8335_695bbd77.md (blob 945434f7574f1a6b0e461a31564afebfe7a6bb47) proved 8335 with a low-band DAG of 6164 entries and inherited H17 lower bound. This work is a simpler proof of the same fixed f=8 upper bound and extension to any nonnegative integer error allowance f under the same observer/noise pin, NOT a second discovery of the f=8 threshold. H17 lower source 2e4db17caabdc56fd42523e94e3cce06cc9625d0:research_notes/portable_direct/r5_f8_h17_plus6_split_band_glue_20261118/RESEARCH.md (blob 923e135a10a0bce90841e43559aeda127136cfd9); its original f=8 proof and f=0..8 solver regression are dependencies, not independent lower verification by this run. No new native BRC operation or physical experiment claimed.
+
+## General lemma: finite credit pays for separating queries
+
+Let H be a finite nonempty set of hypotheses, a perfect partition query of cost p, and a finite family of cheaper partition queries, each of cost at most q, with discrete common refinement. The true label stays fixed, at most f answers are arbitrary; any actual support may be enlarged to a containing partition class, so an assigned-class mismatch implies an actual mismatch. All labels have equal initial error allowance f.
+
+Ask the perfect query f+1 times. Let c_h be the number of assigned singleton answers h. The mismatch count is f+1-c_h. A label is live exactly when c_h>=1. Its remaining credit (one plus remaining error allowance) is c_h. Hence the sum W of credits of the live labels is exactly f+1, independent of their distribution. At each subsequent step with >=2 live labels, choose a cheap partition which separates at least one pair of live labels (exists by discrete common refinement). No one class contains the entire live set. For any received class at least one live label is excluded, so its credit decreases by one (delete at zero). W decreases by at least one and never increases. On any admissible history the true label has positive credit. After at most f cheap queries there is at most one live label, and that label is the truth. Thus cost <=p(f+1)+qf. This is a potential proof, not a Bellman search; no dependence on number of labels except the finite observer family. It applies to arbitrary actual answers, including empty supports (choose any containing maximal class). One can stop as soon as unique. If there is no admissible history left the policy can stop without affecting correctness.
+
+## Application to frozen R5
+
+Write h=l+16d+64c+128b. The exact high partitions for 296 and 223 are respectively the four d classes and four (b,c) classes. Given these high fields, the three low partitions on l=0..15 are the same in each of 16 fibers: 214 has pairs {2,8},{3,9},{6,12},{7,13} and all other labels singleton; 215 has pair {1,2} and all others singleton; 216 is perfect. The common refinement of 214 and 215 is discrete. Explicit low policy: use 216 r+1 times at remaining allowance r; assign each answer a containing singleton in the known fiber; store counts c_l as initial credits; while >1 positive credit, choose 214 if it splits the positive set, else 215. Assign response to a containing maximal class in that fiber, decrement credits for labels outside it; stop at unique label. Cost <=216(r+1)+215r = 216+431r. For r=8 this is 3664, without the previous policy DAG, a state symmetry quotient or lookup. At most 16 integer counters in [0,r+1]; the class data are fixed. This reduces policy representation size, not necessarily actual implementation CPU or physical precision.
+
+For either high partition, repeat until a unique class remains under residual allowance a. If the survivor has e mismatches, the number n of questions until first uniqueness satisfies n<=a+e+1: before the last query a competing class is live and has at least n-1-a matching assigned answers; these disjoint-class matches are all mismatches to the eventual survivor, and at most e. (If initially unique, no query is needed.) Thus sequential 296 then 223 leaves r=f-e1-e2 and costs <=296(f+e1+1)+223(f-e1+e2+1). The full upper bound is
+296(f+e1+1)+223(f-e1+e2+1)+216(r+1)+215r
+=735+950f-358e1-208e2 <=735+950f.
+For f=8 the guaranteed total is 8335; equality with the inherited H17 lower bound follows. Also at f=0..8 the upper bounds match the reported H17 solver regression (735,1685,2635,3585,4535,5485,6435,7385,8335); the lower solver was not rerun here. No assertion of optimality for f>8. Because the exact supports at smaller tau are subsets of those at the pinned integer endpoint (integer centers), the same upper strategy works throughout the previous [L,U) chamber, L=25845652773852463277015040000, U=tau+1; for f=8 the inherited H17 chamber lower yields equality. The high and low mismatch counts are simulated conservative charges (no actual error is charged twice, since phases are disjoint); a common true h is never removed. The final label is decoded from the three determined fields. Query count <=4f+3-2e1-e2, hence <=35 for f=8.
+
+## Exact recheck and evidence
+
+The frozen JS rebuild at da0d15138fb53ca3abd5b6a22aa83364a07a87de:research_checks/R5_F8_REBUILD_20261202_695bbd77.js (blob 737ed207517b110f146ac6f5ec9bf4a9c78bfbb3) was actually executed. 824772 cohort additions, per_budget hash 9cc63ca013a1652219245c42c554cd2bb23b87ee19b54a8cf9b1477b6dd2bd49, center hash 98597812f7c6616acc3294bdc55273ad13f2604f43dabb057aaab9fb41e8cdf8, maximal-support hash 129035e1b332bf61556bf5007010ba1fa41a63588df5be77b23a402a398f5c2e. Rechecked two high masks and every low partition in all 16 fibers, 512 high label memberships, 768 low membership checks, all 120 low label pairs, all 65519 nonsingleton nonempty live subsets, and 165 residual-budget pairs for f=0..8; no assertion failed. The general f proof does not rely on finite f enumeration. Author cross-check only; no native attribution.
+
+Reproduce by executing the exact rebuild text with new Function(text+";return verify()")(), then the following checker with its returned object.
+
+```javascript
+function check(z){
+const assert=(x,m)=>{if(!x)throw Error(m)};
+let part={},highChecks=0,lowChecks=0,subsets=0,pairs=0,costCases=0;
+const maximal=a=>[...new Set(a.filter(Boolean))].filter(s=>!a.some(t=>s!==t&&(s&t)===s)).sort((a,b)=>a-b);
+for(const k of [223,296]){let expected=Array(4).fill(0n);for(let h=0;h<256;h++)expected[k===223?h>>6:(h>>4)&3]|=1n<<BigInt(h);const masks=z.supports[k-214].slice(1);assert(masks.length===4&&expected.every(m=>masks.includes(m)),"high");highChecks+=256;}
+for(let b=0;b<2;b++)for(let c=0;c<2;c++)for(let d=0;d<4;d++){let offset=128*b+64*c+16*d;for(let k of [214,215,216]){let p=maximal(z.supports[k-214].slice(1).map(s=>Number((s>>BigInt(offset))&65535n)));for(let i=0;i<16;i++)assert(p.filter(s=>s>>i&1).length===1,"partition");if(part[k])assert(p.join()===part[k].join(),"fiber");else part[k]=p;lowChecks+=16;}}
+assert(part[216].length===16,"perfect");
+for(let i=0;i<16;i++)for(let j=i+1;j<16;j++){assert([214,215].some(k=>!part[k].some(m=>(m>>i&1)&&(m>>j&1))),"pair");pairs++}
+for(let live=1;live<65536;live++){if((live&(live-1))===0)continue;const k=[214,215].find(k=>!part[k].some(m=>(m&live)===live));assert(k!==undefined,"split");for(const m of part[k])assert((m&live)!==live,"progress");subsets++}
+let bounds=[];for(let f=0;f<=8;f++){let max=0;for(let e1=0;e1<=f;e1++)for(let e2=0;e2<=f-e1;e2++){let r=f-e1-e2,v=296*(f+e1+1)+223*(f-e1+e2+1)+216*(r+1)+215*r;assert(v===735+950*f-358*e1-208*e2,"cost");max=Math.max(max,v);costCases++}bounds.push(max)}
+return {highChecks,lowChecks,pairs,subsets,costCases,bounds,part};
+}
+```
+
+## Recovery and next action
+
+Previous own slot YIELDED, no active shared-ledger run before reserve; no pending native writes in the previous report. Reserve commit 59858ea0296134683e10a503ab112f040527c67c and start 5c70eb97668fb465aff33ffa9b25e6db80477d06 read back exactly. Native owner read r4-7b47094a-owner-read observed RUNNING at last check before science; read-only, no mutation. Formal owner state/Activity and independent math review are separate from this portable result. Next after reallocation: independently derive an analytic lower bound matching 735+950f, or obtain a compact adversary for the fixed f=8 lower dependency, without rerunning the finished upper DAG; test whether the potential argument permits weighted variable price splits. Preserve original frozen input and previous authors. Parent remains open for independent continuation.
