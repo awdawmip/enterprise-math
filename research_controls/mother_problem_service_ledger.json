@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "68ff84ed-ce68-832b-986a-cb3b84de7156",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "7f1303e4-3208-8322-a0b3-956658e879c9",
     "6adb18415ee4819092680958855e79c9": "45580b1c-8eb8-832c-b775-992b3e55a95f"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -435,9 +434,9 @@
       "started_slots": 2
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 847.717,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1107.29,
+      "served_slots": 3,
       "started_slots": 3
     },
     "POINCARE-BRC-RECOGNITION-20260909": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 480,
+  "revision": 481,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3739,6 +3738,7 @@
     "7f1303e4-3208-8322-a0b3-956658e879c9": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T14:11:41.039Z",
+      "ended_at": "2026-12-02T14:06:00.612Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E (own informed Driver lane, prior exposure disclosed)",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/56064794d962b806c856730b005eda9893385e51/research_notes/portable_direct/2026-12-02_r2_r11_two_tick_delay_phase_front_01903507.md",
@@ -3746,9 +3746,21 @@
         "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; informed portable independent bounded rederivation of existing saved science; current user authorization, no formal task ownership"
       },
+      "finish_evidence": {
+        "activity_status": "Associated with own RA-F4BCAF5C06964965C91555CF at 008c8282d5cf5109846642ed1cc04fe2c848e294; machine observation remains VERIFY_EM_PUBLICATION",
+        "boundary_note": "New symbolic proof under fixed positive typed R11 model; no BRC trajectory executed; no native CLAIM, formal review or Result. Actual extended input validation remains open. No new scientific unit opened. Separate queue read transient identity check failure has no write effect.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/68017f5cd2b28e84035cec4ad43f583c6cf7d034/research_notes/driver/2026-12-02_r11_arbitrary_finite_initial_delay_maxplus_orbit_7f1303e4.md",
+        "outcome": "ARBITRARY_FINITE_INITIAL_DELAY_EXACT_MAXPLUS_LAG_CLOSURE_AND_THREE_ORBIT_RIGIDITY_CONDITIONAL_PROOF",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/68017f5cd2b28e84035cec4ad43f583c6cf7d034/research_notes/driver/2026-12-02_r11_arbitrary_finite_initial_delay_maxplus_orbit_7f1303e4.md blob 1868345fded7d717170a737726be223a7cc663b8 sha256 10b46bd3c4df1a41a2af6040cef9f4cf44a519d63295fdbb47be7b2fc33d4dd8; full immutable readback equal",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 259.573,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T14:01:29.147Z",
       "run_id": "7f1303e4-3208-8322-a0b3-956658e879c9",
@@ -3765,7 +3777,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T14:01:41.039Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -8075,5 +8087,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:03:04.623Z"
+  "updated_at": "2026-12-02T14:06:00.612Z"
 }
