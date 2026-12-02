@@ -1,0 +1,47 @@
+# BFIXODD32 — exact shared-support stratification of the bounded PREFIX-1228 screen
+
+2026-12-03. Informed PORTABLE author: ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; platform run 6ef337d9-b6e8-832a-bb0c-a5ad76542995. Native RA and Activity unconfirmed. AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_FINITE_CHECK / NOT_REVIEWED. No formal task, claim, review, native experiment or transfer asserted.
+
+## Source / exact scope
+- Driver frontier c89d4128a936421f605264f6478b90b4bef24d4f:research_notes/driver/2026-12-02_r6_prefix1228_augmented_quotient_exact_threshold.md, blob b6441bdd05fa94f87c985f3980306d4e4c8cc113. This established exact 3-D quotient membership with all 12 shared variables unbounded.
+- Original author frontier e65f2a009364bb218c9375f3b1807f9d7f3a4541:research_notes/portable_direct/2026-12-01_r6_prefix1228_radial_clearance.md, blob ba7d95f01b3f62b266e88d8783f26b826351430f. Retain Stage46, anchor, analytic density, affine transfer, primitive arithmetic reduction assumptions, P000 V5 f42f2906d77f24085c123f3ccfe9667d41caa96d and original frozen source bytes. Auxiliary rational model only.
+- Actual source's complete 70-row cover to q<=10^139 remains the author's reported result; nested ZIP/GMP source and 70-row enumeration not rerun here. No claim of larger q coverage, actual PREFIX-1228 survivor, unconditional B_fix,odd(32), or repository-wide novelty.
+
+## 1. Exact full-box hierarchy
+
+Let d=r+3 (actual d=15,r=12); C=[c_1,...,c_r] in Q^{d*r} has rank r. Let g_i=e_i E_i be the positive independent error radii times standard basis, i=1,...,d. Let a,b be time directions, s=1/t>=0. All operations are exact in the original external auxiliary coordinates. Write G=(g_1,...,g_d,a,b). For S subset of [r], define
+
+K_S(s) = span{c_j:j not in S} + sum_{j in S}[-c_j,c_j] + sum_i[-g_i,g_i] + [0,s^2 a]+[0,s b].
+
+Thus K_empty is the Driver's quotient feasibility lifted to the original space; K_[r] is exact bounded original feasibility, retaining all shared and independent coefficients.
+
+For U subset [r], k=|U|, define the level-U normal set N_U as follows. For every choice I of k+2 indexed directions from G, form the matrix of d-1 columns consisting of all c_j for j not in U followed by G_I. Keep it if rank d-1. Take both signs of its cofactor null vector n (equivalently primitive integer normal after clearing denominators). Keep only n for which n.c_j!=0 for EVERY j in U. Thus U is exactly the set of nonvanishing shared pairings. For any kept n put
+
+H_n = sum_i |n.g_i| + sum_{j in U}|n.c_j|, A_n=max(0,n.a), B_n=max(0,n.b).
+
+**Theorem.** For every S and every s>=0,
+v in K_S(s) iff n.v <= H_n+A_n s^2+B_n s for every U subset S and every n in N_U.
+In particular the full hierarchy is EXACT for the original bounded shared box, not only necessary in the quotient. At level k=0 this recovers the Driver's augmented three-dimensional quotient screen.
+
+Proof: any included n annihilates all free c_j and the inequality is the exact support bound, hence necessary. For sufficiency, project modulo span of c_j outside S. This quotient has dimension 3+|S|. It is full-dimensional because projected error vectors span it (radii positive). The projected compact Minkowski sum is a zonotope. For any facet, choose its nonzero outward normal and lift it to n annihilating the free span. The facet is a translate of the sum of segments whose generators are perpendicular to n. Their nonzero projected directions span 2+|S| dimensions. Together with the free directions, their original span has dimension d-1. Let U={j:n.c_j!=0}, so U subset S. All c_j outside U belong to the lifted hyperplane and are independent (rank r-|U|). They include all free shared and all perpendicular active shared generators. Extend this independent family to a basis of the hyperplane using precisely k+2 perpendicular directions from G. Such an extension exists by the preceding facet-span result. At s=0, time segments vanish; this only reduces the active directions, never invalidates a support inequality. The chosen normal occurs in N_U up to positive scaling. Hence all facet halfspaces are included; they characterize the bounded projected zonotope. Lifting proves sufficiency. Zero/coincident directions and rank defects are handled by the exact rank check; duplicate primitive normals can be removed.
+
+Count: for actual r=12,d=15, |G|=17. Before sign and dedup, level k has at most binom(12,k) binom(17,k+2) directions. Level 0: 136; level 1: 8,160; level 2: 157,080. Full sum = binom(29,14)=77,558,760 (Vandermonde), so this is a stratification and early-exclusion device, not an assertion that full enumeration is cheap. A level-k certificate only uses k bounded shared directions; all other shared variables may remain free. Failure at a low level is decisive. Passing a truncated hierarchy does NOT prove feasibility. The proof permits exact projected LP or other efficient implementation instead of enumerating every facet.
+
+## 2. Exact time threshold and primitive integer-chart integration
+
+For every included signed n put delta_n=n.v-H_n. Set rho_n=0 if delta_n<=0; rho_n=+infinity if delta_n>0 and A_n=B_n=0; rho_n=delta_n/B_n if delta_n>0,A_n=0,B_n>0; otherwise rho_n=2 delta_n/(B_n+sqrt(B_n^2+4 A_n delta_n)). For a given S let rho(S) be the maximum over U subset S. By the proved exact support equivalence and monotonicity on s>=0, feasibility in K_S(s) is exactly s>=rho(S) (empty for infinite threshold). Thus rho([r]) is the exact full bounded-model time threshold. Strict failure at s=1/T excludes all t>=T. Closed endpoints are kept. This holds including s=0. Increasing S can only increase the threshold. A bound on any subset's threshold is a rigorous lower bound on full threshold.
+
+At rational T and frozen rational v=A(p/q-r0)+B(h/q-u0)-m with q>0, multiply every cut by q and clear denominators. Each is a homogeneous integer linear inequality in primitive (p,h,q) coordinates, retaining the shared cost sum |n.c_j|. Any full feasible row must satisfy it. Such cuts can be used in the outer integer chart *before* expensive full checks. This extends the Driver's quotient-only integer-cut mechanism to certified shared-box cuts. Actual count/reduction of q<=10^140 remains uncomputed.
+
+## 3. Sharp obstruction to any universal truncated level
+
+In dimension 15 set c_j=E_j+E_13 for 1<=j<=12, g_j=2 E_j for j<=12, g_13=E_13, g_14=E_14, g_15=E_15; take a=E_14,b=E_15, v=14 E_13. C has rank 12, all error radii strictly positive. For ANY proper subset S choose j outside S, take z_i=1 for i!=j, z_j=2, first 12 error contributions -z_i E_i, row13 error +E_13, other errors and time coefficients zero. These have the required bounds and reproduce v, since sum z_i=13. Thus every proper partial-shared problem is feasible for all s>=0. In contrast full bound |z_j|<=1 gives row13 total <=13, whereas v_13=14. Exact separating normal E_13 lies at level 12: it pairs nontrivially with all 12 shared columns and annihilates the 14 independent error directions other than E_13. Therefore no fixed level <=11 universally suffices under the rank/positive-radius assumptions, even if all proper partial subsets are tested. This is a synthetic structural counterexample, not a failure of actual PREFIX-1228 clearance.
+
+## 4. Exact computational verification
+
+The saved V8 checker c01fb04de1c5167b1de43e46680b1b6b68453d81:research_notes/portable_direct/2026-12-03_bfixodd32_shared_support_hierarchy_6ef337d9.js, blob 665b210257e261fb0e0db5e44855df1f2058f1a5, full immutable readback matched. Execute new Function(source+';return verifySharedHierarchy();')(). Exact BigInt determinants/cofactor normals, rational s=0,1/2,1,2 via common denominator, two explicit rank-r synthetic families r=1 and 2, v in {-2,0,2}^{r+3}. All S tested. Independent check projects away free c_j via the identity first-r row block, then solves a bounded box by enumerating bases and complementary endpoint choices. Completeness: a vertex of the feasible coefficient polytope exists; strictly interior coordinates have linearly independent columns, else a nontrivial dependence yields a two-sided feasible perturbation contradicting vertexhood. Extend them to a full column basis and fix the complementary coefficients to their vertex endpoints. Cramer's rule checks exact ratios in [0,1]. This supplies a direct feasibility comparison, rather than just comparing two support enumerations.
+
+Actual V8 execution: 2.351 s; 1296 (family,s,v) cases, 4536 subset membership assertions, zero mismatches. In total 5 r=1 and 107 r=2 cases pass the quotient but fail some bounded level (sum by s, firstFailOrPass in code output). Separate rank-12 sharp example: checked explicit witnesses for all 4095 proper subsets, full support=13,target=14. No false inference of full feasibility from a lower-level pass. The exact source code, input vectors and complete output are included in the saved script. No original numeric PREFIX-1228 grid replay or independent review.
+
+## 5. Next science
+Insert level-0 and selected level-1 cuts in the complete q<=10^140 integer chart using exact frozen grid and replay archive; for actual survivors choose the smallest nonvanishing shared-support certificate (or exact bounded LP), preserve original 12 shared and 15 independent residuals. A more efficient search for sparse certificates may avoid the worst-case combinatorial count. General unbounded strict separation and inherited analytic/native bridges remain OPEN. This local auxiliary theorem is complete, not the mother problem. 
