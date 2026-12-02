@@ -148,7 +148,7 @@ const ResearchEqualShare = (() => {
       canonical_claim_count_available: countKnown, waiting_days: days}];
   }
   function candidates(map, inventory, request, groups) {
-    const byGroup = {}, diagnostics = {unmapped_tasks: [], role_mismatch_tasks: [], stale_mapping_tasks: [], excluded_group_tasks: [], unknown_waiting_history: true};
+    const byGroup = {}, diagnostics = {unmapped_tasks: [], role_mismatch_tasks: [], stale_mapping_tasks: [], excluded_group_tasks: [], review_only_tasks: [], unknown_waiting_history: true};
     const allowed = request.allowed_task_kinds || ['RESEARCH'];
     require(Array.isArray(allowed), 'allowed_task_kinds must be a list');
     const sourceRole = request.source_role || request.worker_role;
@@ -161,6 +161,11 @@ const ResearchEqualShare = (() => {
       const required = (task.continuation || {}).required_role;
       if (required && required !== sourceRole) { diagnostics.role_mismatch_tasks.push(task.task_id); continue; }
       if (!task.publication_id) continue;
+      if (task.review_required_for_research_continuation === true ||
+          task.evidence_status === 'LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW' ||
+          (task.continuation || {}).evidence_status === 'LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW') {
+        diagnostics.review_only_tasks.push(task.task_id); continue;
+      }
       byGroup[group] ||= {tasks: [], portable: [], reviews: []}; byGroup[group].tasks.push(task);
     }
     for (const portable of request.portable_candidates || []) {
@@ -239,11 +244,16 @@ const ResearchEqualShare = (() => {
           const scores = Object.fromEntries(globalGroups.map(g => [g,(after.groups[g]?.served_slots||0)+(after.groups[g]?.inflight_slots||0)]));
           const least = Math.min(...Object.values(scores));
           const lowest = globalGroups.filter(g => scores[g] === least);
-          const available = lowest.filter(g => poolByGroup[g]);
+          const executable = globalGroups.filter(g => poolByGroup[g]);
+          const selectedScore = executable.length ? Math.min(...executable.map(g => scores[g])) : null;
+          const available = executable.filter(g => scores[g] === selectedScore);
+          const deferred = selectedScore === null ? [] : globalGroups.filter(g => scores[g] < selectedScore).sort();
           diagnostics.global_group_scores = scores;
           diagnostics.global_minimum_service_groups = lowest.slice().sort();
           diagnostics.minimum_groups_without_worker_candidate = lowest.filter(g => !poolByGroup[g]).sort();
-          if (!available.length) nextAction = 'NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER_IN_GLOBAL_MINIMUM_GROUPS';
+          diagnostics.executable_minimum_service_score = selectedScore;
+          diagnostics.deferred_lower_service_groups = deferred;
+          if (!available.length) nextAction = 'NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER';
           else {
           const group = minimum(available, g => race(seed,'equal-mother-tie',g));
           const pool = poolByGroup[group]; let choice;
@@ -261,6 +271,7 @@ const ResearchEqualShare = (() => {
             run_identity_ref:request.run_identity_ref,mother_problem_id:group,state:'RESERVED',reserved_at:at(now),
             nominal_seconds:600,allocation_map_source_commit:map.source_commit||null,selection_seed:seed,selection:choice,recovery_required:false,
             inventory_snapshot_id:inventory.snapshot_id||null,service_score_before:scores[group]};
+          if (deferred.length) run.deferred_lower_service_groups = deferred;
           after.runs[id] = run; after.active_run_by_worker[worker] = id; bucket(after,group).inflight_slots++;
           changed = true; nextAction = 'COMMIT_RESERVATION_CAS_THEN_VERIFY_EXACT_AUTHORIZATION';
           }
