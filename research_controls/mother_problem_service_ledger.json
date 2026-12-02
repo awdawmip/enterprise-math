@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "e8228a15-cf00-8327-951a-e3481579699c",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "eaaef6c9-35c0-8332-bec6-8c94da83c2ac",
     "6adb18415ee4819092680958855e79c9": "68cc9258-f8d4-8321-ad5b-ebbac3a7c978"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -231,9 +230,9 @@
       "started_slots": 2
     },
     "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 265.889,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 475.85,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-EARLY-BOTTLENECK-REVISIT-20260930": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 398,
+  "revision": 399,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6231,6 +6230,7 @@
     "eaaef6c9-35c0-8332-bec6-8c94da83c2ac": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T10:15:30.113Z",
+      "ended_at": "2026-12-02T10:09:00.074Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E (own informed Driver lane; source authors retained; independent portable reproduction/extension, not independent decisive review)",
         "frontier_ref": "10e31e52a58df0d9cfeb6bdbcbad6daf6d56d987:research_notes/portable_direct/2026-12-02_r1_disc_compat_joint_observer_budget_3d1416da.md",
@@ -6238,9 +6238,21 @@
         "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; user-authorized independent non-overwriting science, no reserved task claim"
       },
+      "finish_evidence": {
+        "activity_status": "Associated with own RA-F4BCAF5C06964965C91555CF at c0cbd482edd31a72488d1671ca5ef80dc0d9d51c, exact readback; VERIFY_EM_PUBLICATION sidecar pending",
+        "boundary_note": "Purely symbolic external probability theorem; no native BRC or classical model simulation, no formal Result/claim/review; no protected run; mother remains OPEN. No further science opened.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/a6ee6987f2d2390bdf837d1b311be2c1ba7cc61b/research_notes/driver/2026-12-02_disc_compat_biased_cycle_exact_overlap_eaaef6c9.md",
+        "outcome": "AUTHOR_PROVED_BIASED_CYCLE_SHARP_BUDGET_AND_INCONSISTENT_MARGINAL_EXACT_OVERLAP_TEST_AND_ROBUST_BOUNDS_NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/a6ee6987f2d2390bdf837d1b311be2c1ba7cc61b/research_notes/driver/2026-12-02_disc_compat_biased_cycle_exact_overlap_eaaef6c9.md blob 995e702289e077e5a3cd3450d5774e79d7ec6252 sha256 e5a8d2948505be6ebd04e034d3689f2834b1094b7ac0d9d67348e9fb3dce8d17; exact immutable full-text readback",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 209.961,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T10:05:25.361Z",
       "run_id": "eaaef6c9-35c0-8332-bec6-8c94da83c2ac",
@@ -6257,7 +6269,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T10:05:30.113Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -6838,5 +6850,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T10:08:06.886Z"
+  "updated_at": "2026-12-02T10:09:00.074Z"
 }
