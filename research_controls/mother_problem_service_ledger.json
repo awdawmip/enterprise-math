@@ -252,7 +252,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 383.266,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS": {
       "inflight_slots": 0,
@@ -461,7 +461,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 614,
+  "revision": 615,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5513,6 +5513,15 @@
     },
     "903a2941-c974-832d-a2e8-500dd16a3572": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T20:41:11.097Z",
+      "execution": {
+        "author_ref": "ChatGPT informed PORTABLE worker 6aca1a0cb1208191aec55f332c71ea1c; native identity unconfirmed",
+        "frontier_ref": "b80eb6cf8529d5936e357e98b231df787496ac51:research_notes/portable_direct/GEO6_DECORATED_CARRIER_DIRECT_GAUGE_ORBIT_RECHECK_20261202_68f51e00.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830",
+        "scope": "Independent symbolic continuation of verified GEO6 decorated-carrier gauge orbit frontier. No formal claim or native arithmetic substitution; owner query original r4-903a2941-owner-read pending.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830",
       "nominal_seconds": 600,
@@ -5520,6 +5529,7 @@
       "reserved_at": "2026-12-02T20:30:59.746Z",
       "run_id": "903a2941-c974-832d-a2e8-500dd16a3572",
       "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-02T20:30:00Z started 20:29:28.377961Z chat_ref null",
+      "save_by_at": "2026-12-02T20:39:11.097Z",
       "selection": {
         "author_ref": "ChatGPT informed PORTABLE worker 6aca1a0cb1208191aec55f332c71ea1c; native identity unconfirmed",
         "frontier_ref": "b80eb6cf8529d5936e357e98b231df787496ac51:research_notes/portable_direct/GEO6_DECORATED_CARRIER_DIRECT_GAUGE_ORBIT_RECHECK_20261202_68f51e00.md",
@@ -5530,7 +5540,8 @@
       "selection_seed": "8ead2f28352671b61ff976990fb0dd28",
       "service_score_before": 2,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T20:31:11.097Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -10088,5 +10099,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T20:30:59.746Z"
+  "updated_at": "2026-12-02T20:31:11.097Z"
 }
