@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "90b99551-f284-8333-a351-9258279eeebf",
     "6adb18415ee4819092680958855e79c9": "10999c0e-2ab4-832c-86c9-5fc122e64e94"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -146,9 +145,9 @@
       "started_slots": 1
     },
     "MP-OAI142-PRIME-FIELD-FACTORIZATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 314.117,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 814.24,
+      "served_slots": 2,
       "started_slots": 2
     },
     "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": {
@@ -454,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 229,
+  "revision": 230,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2493,6 +2492,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T02:05:13.352Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "5acee1184681e340120d809309d38859435e91ea:research_notes/portable_direct/OAI142_ONHOUR_CYCLOTOMIC_ORBIT_TABLE_20261202_cd3a672f.md",
@@ -2501,9 +2501,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting reproduction or continuation of durable saved portable science, no native CLAIM or review",
         "unit": "Independent external finite-field cyclotomic orbit certificate analysis/reproduction; no canonical A-E Task claim, review or mutation; own recovery r6-90b99551-recovery showed no runs/uploads and sole completed registration; previous durable frontier is from a different author."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "7315ab98f8a4fe7f76a59cbf74551f4cd64084e3:research_notes/portable_direct/2026-12-02_r6_oai142_jacobi_primary_generator_90b99551.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_FINITE_CHECK / PARTIAL / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "7315ab98f8a4fe7f76a59cbf74551f4cd64084e3 full exact immutable note blob a50a1a577e47624e9a1dee49b872c04db0f1547c SHA256 88ef5f9a64a84bc6bbc3c5ffcd65a3f894c3a546c131d1adbe7e69704d35a200 embedded executed checker 270 cases; journal cc341c229db210e540e41a8a6be0c31ff40d810c verified; Activity ff93665dbd9714f991abad46a77f8d91c703de11 verified exact record and sidecar, EM_REPRESENTED; portable, no protected run/pending mutation",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 500.123,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T01:56:39.276Z",
       "run_id": "90b99551-f284-8333-a351-9258279eeebf",
@@ -2520,7 +2530,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T01:56:53.229Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -4174,5 +4184,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:03:27.856Z"
+  "updated_at": "2026-12-02T02:05:13.352Z"
 }
