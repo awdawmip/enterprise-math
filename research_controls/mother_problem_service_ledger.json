@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "727ab1e5-cc74-8326-8181-fe08e7f26e4c",
-    "6adb18415ee4819092680958855e79c9": "932b50b8-2ac0-8333-964e-fbe5467a96be"
+    "6aca187128148191bc105970e7e1e7cf": "727ab1e5-cc74-8326-8181-fe08e7f26e4c"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -206,9 +205,9 @@
       "started_slots": 3
     },
     "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 494.49399999999997,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 976.5609999999999,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-BRC-UINT64-RESIDUAL-SORTING": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 586,
+  "revision": 587,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5350,6 +5349,7 @@
     "932b50b8-2ac0-8333-964e-fbe5467a96be": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T19:09:21.401Z",
+      "ended_at": "2026-12-02T19:07:23.468Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; #7167 SUCCEEDED and #6801 release verified; #7169 read-only; no native claim",
         "frontier_ref": "d656991f99c8f4527c395b633ae1a916cb8ef1a5:research_notes/portable_direct/2026-12-02_r6_rp15_interval_slope_bitplane_849caa13.md",
@@ -5358,9 +5358,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; docs/MOTHER_PROBLEM_EQUAL_SHARE.md; independent published-source continuation/reproduction, no formal owner or review authority",
         "unit": "RP15 exact symbolic typed-BRC observer continuation; frozen input unchanged; no claim, no native experiment claimed"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "03317c27c4ed70d7d5dc8cc39d3ff8c41462804c:research_notes/portable_direct/2026-12-03_onhour_rp15_grouped_replay_932b50b8/REPORT.md",
+        "outcome": "PARTIAL: actual native grouped-cap observer exact; negative measured micro cost; early reject and full-law regression remain open",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full-byte readback REPORT blob e8f58a012d45a63c7c9585daa98475ad860ad82b; executed scripts local/remote identical Git blobs a0381471afd48ac4f0dde3a08d1a7203ced16cee and 69d45b5a5d99c2d956670db31e13593bdb79b609; actual result JSON local/remote identical blobs 11b5837f64330a0078f2898aeb0a4676c185de10 and fcb8d0eae9334e96e993932ef44efa446a4003c5; Activity readback 7aaacd75f4dc1547b54e7202b02a8964e901ea1c (observation audit pending); global journal readback 685a126978eaabfc815e330377f848b424ed9c82; no protected native run or unknown mutation.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "PORTABLE_SOURCE_LEDGER:ce644e39ebcc9371cb7d28c876c134f3a6842f7d",
       "mother_problem_id": "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 482.067,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T18:59:07.681Z",
       "run_id": "932b50b8-2ac0-8333-964e-fbe5467a96be",
@@ -5377,7 +5387,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T18:59:21.401Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -9662,5 +9672,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T19:06:58.299Z"
+  "updated_at": "2026-12-02T19:07:23.468Z"
 }
