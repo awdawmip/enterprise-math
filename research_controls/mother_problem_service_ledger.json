@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "9ee1626d-5640-8329-b2de-f3c687b011f4"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -391,9 +389,9 @@
       "started_slots": 2
     },
     "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 343.972,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 823.69,
+      "served_slots": 2,
       "started_slots": 2
     },
     "P022_OBSERVATION_HISTORY_IDENTIFIABILITY": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 449,
+  "revision": 450,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4527,6 +4525,7 @@
     "9ee1626d-5640-8329-b2de-f3c687b011f4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T12:32:23.280Z",
+      "ended_at": "2026-12-02T12:30:22.998Z",
       "execution": {
         "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "82230415a453f7faa5c9907f9fe0149ff19c5c42:research_notes/portable_direct/X6CM_DISTINCT_INERT_PRIME_NONDECAY_AND_CONDITIONING_20261202_96c900a5.md",
@@ -4535,9 +4534,20 @@
         "scope": "Independent analytic continuation of frozen cyclotomic lattice model and distinct-prime nondecay; no native simulation, no formal claim or review",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research on saved scientific frontier, no formal Task or review"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "07272502d6aa153dd734f73f20448d4432c8810c:research_notes/portable_direct/X6CM_PRIMITIVE_BALL_OCCUPANCY_20261202_9ee1626d.md",
+        "next_action": "When allocated again, bound actual mixed-index CRT witness-weight discrepancy using exact weighted singleton correction; full-normalization route quantitatively obstructed. Preserve four locks, frozen scope and original role.",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_FINITE_CHECK / NOT_REVIEWED: full signed primitive ball two-sided inert-prime bad-fraction bound with O(kappa^12) gap; delta=1/30000, majorant exponent obstruction eta<1/90000; weighted atom correction. Actual mixed probabilities remain open.",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof complete immutable 15109-char readback equal blob b3c88734b7f022b9a367700841cac8a31d7df6de; actual JS verifier 74dea32ba41ec8f5c4039ce6a53701c8656ab7ef:research_notes/portable_direct/X6CM_PRIMITIVE_BALL_OCCUPANCY_20261202_9ee1626d.js blob 0f42fb8107efe2bc886c9617cf48e9852ba11e50 exact readback and repeated execution identical; 2714873 assertions zero failures. Global journal 297aee6cc97e1fb30a4b326d14047aa278d93185 exact readback. Owner original query r3-9ee1626d-owner-running SUCCEEDED INV-43e8a1bd803937711849d48c31aebf16 as of 12:25:12.935189Z, 552 tasks RUNNING filter empty. No protected native execution or write mutation. Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 479.718,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T12:22:04.744Z",
       "run_id": "9ee1626d-5640-8329-b2de-f3c687b011f4",
@@ -4554,7 +4564,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T12:22:23.280Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -7597,5 +7607,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T12:22:23.280Z"
+  "updated_at": "2026-12-02T12:30:22.998Z"
 }
