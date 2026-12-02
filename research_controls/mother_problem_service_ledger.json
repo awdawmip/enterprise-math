@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "237f5b36-ed34-8322-873f-a1441473541b"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -241,9 +239,9 @@
       "started_slots": 2
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 698.63,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1077.363,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 509,
+  "revision": 510,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1335,6 +1333,7 @@
     "237f5b36-ed34-8322-873f-a1441473541b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T15:32:45.545Z",
+      "ended_at": "2026-12-02T15:29:04.278Z",
       "execution": {
         "author_ref": "TASK_RESEARCH portable worker 6aca19ad73b48191855f3936035e18f4",
         "frontier_ref": "ebe21287a4bbffdde1353986762038c7d3f32d53:research_notes/portable_direct/BORSUK_R6_AXIS_ASYMMETRIC_WITNESS_20261202_8d1d42ed.md",
@@ -1342,9 +1341,20 @@
         "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md (blob verified this turn); independent non-overwriting work only"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "54fd50c1210eec0094c7caf435b9b2a3dcc02314:research_notes/portable_direct/BORSUK_R6_GAIN_DISPERSION_AXIAL_EXTENSION_20261202_237f5b36.md",
+        "next_action": "Sharpen signed-sum feasibility and optimize upper threshold; test actual pair coordinates under truncation; preserve formal Gen2 review separately.",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_FINITE_CHECK / NOT_REVIEWED: Borsuk R6 axial interval [-d*,.469], d* in (.2645,.2646), explicit off-axis slab; 10000 full interval cells plus tail and root bracket; external Euclidean model only.",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback matched 14289 chars blob e142c0d6bb94601700c2b32c81d8841743c6249a; embedded V8 BigInt checker replay identical. Global journal b48e85ad472b75483251c9da1b2f2affd6cb72d6 verified. Owner read SUCCEEDED INV-596000fe9399bbaa5129def60ffd94ad 552 tasks RUNNING filter empty. No native protected research run or write; Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 378.733,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T15:22:34.528Z",
       "run_id": "237f5b36-ed34-8322-873f-a1441473541b",
@@ -1361,7 +1371,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T15:22:45.545Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -8502,5 +8512,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:22:45.545Z"
+  "updated_at": "2026-12-02T15:29:04.278Z"
 }
