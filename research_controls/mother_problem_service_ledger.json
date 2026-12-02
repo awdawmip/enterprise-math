@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "d91b6ebd-5e28-8330-bf65-7a68b1566741"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -331,9 +329,9 @@
       "started_slots": 2
     },
     "OBJ-RH-APPLICATIONS-WEIGHTED-20261122": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 339.935,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 647.331,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-RH-BRC-CARRY-CLOSURE-20260909": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 371,
+  "revision": 372,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5324,6 +5322,7 @@
     "d91b6ebd-5e28-8330-bf65-7a68b1566741": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T08:59:27.429Z",
+      "ended_at": "2026-12-02T08:54:34.825Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-EC49-PRIME-DENOMINATOR-FAMILY-20261122/TP2-DB171770183E82051548.json",
@@ -5332,9 +5331,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md independent non-overwriting research; exact permitted source to be verified; no formal CLAIM",
         "unit": "Independent symbolic proof or exact arithmetic reproduction within EC49 weighted RH prime denominator family; frozen publication only; no task state mutation"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "ed890daec20ad529cf7de50dc58bb5b1645f7b7d:research_notes/portable_direct/2026-12-02_r6_ec49_exact_fourier_smooth_window_d91b6ebd.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_INTEGER_CHECK / CONDITIONAL_GRH / PARTIAL / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "GitHub immutable full readback exact, blob eb6986db32f396daf1b17d5f56eb015e04d345ae; Activity 391ad698c7e85833e016e28b5a98f7327ebb6613 readback exact (VERIFY_EM_PUBLICATION); account journal 4fce822c63a3d6f2059ba2649c69a2d4a63543fa readback exact; independent portable no CLAIM; own recovery no live run/uploads, LEASED inventory empty.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 307.396,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T08:49:15.599Z",
       "run_id": "d91b6ebd-5e28-8330-bf65-7a68b1566741",
@@ -5351,7 +5360,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T08:49:27.429Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -6416,5 +6425,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T08:49:27.429Z"
+  "updated_at": "2026-12-02T08:54:34.825Z"
 }
