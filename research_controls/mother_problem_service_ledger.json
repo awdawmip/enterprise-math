@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "277abdfb-2d98-832e-879e-ef1e4aa14c7d"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -133,9 +131,9 @@
       "started_slots": 2
     },
     "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 537.242,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 688.2539999999999,
+      "served_slots": 2,
       "started_slots": 2
     },
     "MP-OAI116-NONCOMMUTATIVE-HITTING": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 386,
+  "revision": 387,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1245,6 +1243,7 @@
     "277abdfb-2d98-832e-879e-ef1e4aa14c7d": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T09:31:48.798Z",
+      "ended_at": "2026-12-02T09:24:19.810Z",
       "execution": {
         "author_ref": "ChatGPT portable TASK_RESEARCH, worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "c5f57fcc93416b58e96ddfd845b1d72488835795:research_notes/portable_direct/OAI090_ONHOUR_HEX_SHELL_THETA_TAIL_20261201.md",
@@ -1253,9 +1252,19 @@
         "scope": "Independent portable analytic continuation of the saved external triangular lattice theta estimates, no formal Task, CLAIM or native experiment",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed work, no protected Task mutation"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "caaf36ebc6584b3e4b226b09e61ee9249926355b:research_notes/portable_direct/OAI090_BANDLIMITED_BOUNDARY_DEFECT_LEDGER_20261202_277abdfb.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF_CONDITIONAL_ON_SHARP_AUXILIARY / NOT_REVIEWED: bandlimited collar majorant, finite disk O(1/R) geometric error and real/Fourier defect ledger, periodic equality criterion. No finite checker run.",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback identical 11125 chars blob 5ef5c1d26ebccee2263a79a8302c02bf58e7621e. Original owner query equal-share-277abdfb-owner-read SUCCEEDED, INV-06f2e8be3643c044d5d576a50174a492, as_of 2026-12-02T09:21:48.527140Z, 552 tasks RUNNING filter empty. No formal mutation, no native claim, Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 151.012,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T09:21:36.907Z",
       "run_id": "277abdfb-2d98-832e-879e-ef1e4aa14c7d",
@@ -1272,7 +1281,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T09:21:48.798Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -6644,5 +6653,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T09:21:48.798Z"
+  "updated_at": "2026-12-02T09:24:19.810Z"
 }
