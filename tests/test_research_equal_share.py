@@ -199,7 +199,7 @@ class SlotTests(unittest.TestCase):
         self.assertEqual(finished["ledger_after"]["groups"]["A"]["served_slots"],1)
         self.assertNotIn("claim_id", finished["ledger_after"]["runs"][req["run_id"]]["execution"])
 
-    def test_driver_restricted_to_a_cannot_take_extra_a_while_b_c_are_behind(self):
+    def test_work_conserving_fallback_keeps_b_c_debt_and_prioritizes_reentry(self):
         review = {"mother_problem_id":"A", "result_ref":"test:Result-A",
                   "driver_authorization_receipt_ref":"test:own-DA", "author_ref":"test:own-driver"}
         req = self.request("driver-1","driver",worker_role="RESEARCH_DRIVER",source_role="RESEARCH_DRIVER",
@@ -211,10 +211,38 @@ class SlotTests(unittest.TestCase):
         self.commit("finish",{**req,"now":core.at(self.now),"finish_evidence":{
             "safe_boundary_verified":True,"pending_mutation_resolved":True,"outcome":"PARTIAL",
             "review_evidence_ref":"test:actual-math-review-record"}})
-        refused = self.calculate("reserve",{**req,"run_id":"driver-2","run_identity_ref":"test:driver-2","now":core.at(self.now)})
-        self.assertFalse(refused["commit_required"])
-        self.assertTrue(refused["next_action"].startswith("NO_SLOT_FOR_ROLE"))
-        self.assertEqual(refused["diagnostics"]["global_minimum_service_groups"],["B","C"])
+        next_req = {**req, "run_id": "driver-2", "run_identity_ref": "test:driver-2", "now": core.at(self.now)}
+        fallback = self.commit("reserve", next_req)
+        self.assertEqual(fallback["mother_problem_id"], "A")
+        self.assertEqual(fallback["diagnostics"]["global_minimum_service_groups"], ["B", "C"])
+        self.assertEqual(fallback["diagnostics"]["deferred_lower_service_groups"], ["B", "C"])
+        self.assertEqual(fallback["ledger_after"]["runs"]["driver-2"]["deferred_lower_service_groups"], ["B", "C"])
+        for mother in ["B", "C"]:
+            self.assertEqual(fallback["ledger_after"]["groups"].get(mother, {}).get("served_slots", 0), 0)
+        portable = {"mother_problem_id":"B", "frontier_ref":"test:frozen-proof",
+                    "source_permission_ref":"test:independent-reproduction", "author_ref":"test:actual-author",
+                    "unit":"Recompute the prior proof's frozen certificate"}
+        recovered = self.calculate("reserve", self.request("reentry", "worker-other",
+                                  allowed_task_kinds=[], portable_candidates=[portable]),
+                                  inventory={"tasks":[]})
+        self.assertEqual(recovered["mother_problem_id"], "B")
+        self.assertEqual(recovered["execution_mode"], "PORTABLE")
+        self.assertEqual(recovered["diagnostics"]["deferred_lower_service_groups"], [])
+
+    def test_review_only_candidate_not_offered_but_ordinary_frozen_remains(self):
+        inventory = copy.deepcopy(self.inventory)
+        b = next(t for t in inventory["tasks"] if t["task_id"] == "B0")
+        c = next(t for t in inventory["tasks"] if t["task_id"] == "C0")
+        b.update(state="FROZEN_RETURN", evidence_status="LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW")
+        c.update(state="FROZEN_RETURN", review_required_for_research_continuation=False)
+        inventory["tasks"] = [b,c]
+        plan = self.calculate("reserve", self.request(), inventory=inventory)
+        self.assertEqual(plan["exact_task_id"], "C0")
+        self.assertEqual(plan["diagnostics"]["review_only_tasks"], ["B0"])
+        inventory["tasks"] = [b]
+        none = self.calculate("reserve", self.request(), inventory=inventory)
+        self.assertEqual(none["next_action"], "NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER")
+        self.assertFalse(none["commit_required"])
 
     def test_source_blocking_is_explicit_and_reentry_keeps_debt(self):
         mapping = copy.deepcopy(self.mapping)
