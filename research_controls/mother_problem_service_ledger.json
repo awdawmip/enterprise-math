@@ -106,7 +106,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION": {
       "inflight_slots": 0,
@@ -453,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 223,
+  "revision": 224,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2302,6 +2302,14 @@
     },
     "854f0f78-8678-8330-8677-1e545e522658": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T01:43:30.774Z",
+      "execution": {
+        "author_ref": "ChatGPT public mathematics intake, worker 6accca87abc0819189aac26849424a40, run 854f0f78-8678-8330-8677-1e545e522658; informed portable source screening only; no review or native claim, no prior session capability",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/684754b69d1767a4c38b6c56af3fa2d0a43cc62c/research_returns/A3_A4_GENERATED_SUPPORT_QUOTIENT_INTERPOLATION_RETURN_20260830.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
+        "source_permission_ref": "b718b0f1b535e86672b3bc6b480e87b7baa6916c:docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
       "nominal_seconds": 600,
@@ -2309,6 +2317,7 @@
       "reserved_at": "2026-12-02T01:33:16.113Z",
       "run_id": "854f0f78-8678-8330-8677-1e545e522658",
       "run_identity_ref": "automations.peek: in_progress, scheduled_for=2026-12-02T01:30:00Z, started_at=2026-12-02T01:29:50.724161Z, chat_ref=null",
+      "save_by_at": "2026-12-02T01:41:30.774Z",
       "selection": {
         "author_ref": "ChatGPT public mathematics intake, worker 6accca87abc0819189aac26849424a40, run 854f0f78-8678-8330-8677-1e545e522658; informed portable source screening only; no review or native claim, no prior session capability",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/684754b69d1767a4c38b6c56af3fa2d0a43cc62c/research_returns/A3_A4_GENERATED_SUPPORT_QUOTIENT_INTERPOLATION_RETURN_20260830.md",
@@ -2319,7 +2328,8 @@
       "selection_seed": "ba91d3d47d06501fb24c5bf4a8afad2b",
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T01:33:30.774Z",
+      "state": "STARTED",
       "worker_id": "6accca87abc0819189aac26849424a40",
       "worker_role": "PUBLIC_MATH_INTAKE"
     },
@@ -4075,5 +4085,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T01:33:16.113Z"
+  "updated_at": "2026-12-02T01:33:30.774Z"
 }
