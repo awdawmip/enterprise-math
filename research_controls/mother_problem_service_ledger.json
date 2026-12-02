@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "afb9d2f9-f7f8-8329-90d5-f9634563117e"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -155,7 +157,7 @@
       "started_slots": 1
     },
     "MP-R1-R284-INTEGER-NONZERO": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 572.457,
       "served_slots": 1,
       "started_slots": 1
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 339,
+  "revision": 340,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3992,6 +3994,29 @@
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
+    "afb9d2f9-f7f8-8329-90d5-f9634563117e": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T07:14:30.963Z",
+      "run_id": "afb9d2f9-f7f8-8329-90d5-f9634563117e",
+      "run_identity_ref": "automations.peek: in_progress; scheduled_for 2026-12-02T07:10:00Z; started_at 2026-12-02T07:12:41.726413Z; chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run afb9d2f9-f7f8-8329-90d5-f9634563117e; native identity unconfirmed",
+        "frontier_ref": "407114044353e38e81e6c6c97bab597656d22dab:research_notes/portable_direct/2026-12-01_r6_r284_all_offset_poles.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; current user authorized independent reproduction of saved portable scientific frontiers; no protected task adopted"
+      },
+      "selection_seed": "afb9d2f9-f7f8-8329-90d5-f9634563117e-5grxqwdnmds-aag88s08gwg",
+      "service_score_before": 1,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
+    },
     "afbb5a48-4a0c-8320-8b68-6ad8eacab582": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T19:38:54.140Z",
@@ -5927,5 +5952,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T07:11:16.563Z"
+  "updated_at": "2026-12-02T07:14:30.963Z"
 }
