@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "64ef56bb-bb70-832a-8531-43feb363c9e8"
+    "6aca1ac514408191a3ac482c59f5b7c5": "64ef56bb-bb70-832a-8531-43feb363c9e8",
+    "6adb18415ee4819092680958855e79c9": "f71b86b2-840c-8328-87bf-e06cf246d0ee"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -217,7 +218,7 @@
       "started_slots": 1
     },
     "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 297.863,
       "served_slots": 1,
       "started_slots": 1
@@ -453,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 248,
+  "revision": 249,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4337,6 +4338,33 @@
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
+    "f71b86b2-840c-8328-87bf-e06cf246d0ee": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T02:57:55.372Z",
+      "run_id": "f71b86b2-840c-8328-87bf-e06cf246d0ee",
+      "run_identity_ref": "automations.peek in_progress; scheduled_for 2026-12-02T03:00:52Z started_at 2026-12-02T02:56:08.741850Z chat_ref null; matches current invocation",
+      "selection": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a, recovery #7140",
+        "frontier_ref": "bbf15f08231e7eb7012dcba08b014f0bac779870:research_artifacts/COORD_RESEARCH_BRIDGE_AUDIT_20260916/2026-12-02_r6_address_delta_fiber.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
+        "source_permission_ref": "Current explicit independent research permission; docs/PORTABLE_RESEARCH_PROTOCOL.md; durable published informed frontier, exact input and firewall check before start; no protected Task or formal review.",
+        "unit": "Independent reproduction or refinement of published scientific frontier; preserve authorship"
+      },
+      "selection_seed": "b377e16b5c9f3b421a4ae9dc8a6092f1",
+      "service_score_before": 1,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "TASK_RESEARCH"
+    },
     "fb7c7e73-bb94-8321-8f4e-aff5495e11d8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T16:45:28.162Z",
@@ -4476,5 +4504,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:55:58.202Z"
+  "updated_at": "2026-12-02T02:57:55.372Z"
 }
