@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6accd3a16ca88191a9d5cfd8e9334c62": "ab58719a-a0dc-8326-a03c-8a751fb55e26"
+    "6accd3a16ca88191a9d5cfd8e9334c62": "ab58719a-a0dc-8326-a03c-8a751fb55e26",
+    "6adb18415ee4819092680958855e79c9": "c265d99a-4454-832e-96da-26df07f11865"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -91,7 +92,7 @@
       "started_slots": 2
     },
     "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 4065.8940000000002,
       "served_slots": 2,
       "started_slots": 2
@@ -459,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 560,
+  "revision": 561,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7002,6 +7003,29 @@
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
+    "c265d99a-4454-832e-96da-26df07f11865": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "PORTABLE_SOURCE_MAP:efac915c71a5450aaf342a510f24e6578d71394d",
+      "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T18:00:50.107Z",
+      "run_id": "c265d99a-4454-832e-96da-26df07f11865",
+      "run_identity_ref": "automations.peek 6adb18415ee4819092680958855e79c9 last_run.id=c265d99a-4454-832e-96da-26df07f11865 in_progress scheduled_for=2026-12-02T18:00:43Z started_at=2026-12-02T17:57:33.425070Z chat_ref=null",
+      "selection": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; last successful recovery #7166; #7167 pending read-only, prior YIELDED and release #6801 verified; independent PORTABLE only",
+        "frontier_ref": "4865ff715dd9a07762281aa1d59d9f483b0c2e78:research_notes/driver/2026-12-02_portfolio_e37119/hodge.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; docs/MOTHER_PROBLEM_EQUAL_SHARE.md; current user authorization for independent published-source reproduction, no role-bound Task/review mutation; source mapped and header verified"
+      },
+      "selection_seed": "onhour-c265d99a-50e50dfc2cdac035c543d45fb2a4caab",
+      "service_score_before": 2,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "TASK_RESEARCH"
+    },
     "c2941c0a-8088-8320-a548-658e675f0594": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T19:15:36.523Z",
@@ -9264,5 +9288,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T17:58:07.401Z"
+  "updated_at": "2026-12-02T18:00:50.107Z"
 }
