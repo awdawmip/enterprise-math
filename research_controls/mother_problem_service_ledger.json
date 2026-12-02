@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "f053bba0-1250-8330-91d0-006471dbdca5",
     "6adb18415ee4819092680958855e79c9": "ef609641-7658-8332-84b0-951466354566"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -337,7 +338,7 @@
       "started_slots": 1
     },
     "OBJ-RH-BRC-CARRY-CLOSURE-20260909": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 195.502,
       "served_slots": 1,
       "started_slots": 1
@@ -453,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 275,
+  "revision": 276,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4620,6 +4621,32 @@
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
+    "f053bba0-1250-8330-91d0-006471dbdca5": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-RH-BRC-CARRY-CLOSURE-20260909",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T04:08:48.236Z",
+      "run_id": "f053bba0-1250-8330-91d0-006471dbdca5",
+      "run_identity_ref": "automations.peek verified in_progress; scheduled_for 2026-12-02T04:10:00Z; started_at 2026-12-02T04:07:38.685056Z; chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run f053bba0-1250-8330-91d0-006471dbdca5; native SID unconfirmed; no formal CLAIM",
+        "frontier_ref": "4f426dec52b765670d4c13b7871c776f0c64bf4c:research_notes/portable_direct/RH_CARRY_UPPER_SHELL_TRIANGULAR_OBSERVER_20261202_4ab354b0.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RH-BRC-CARRY-CLOSURE-20260909",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; current user independent continuation authorization"
+      },
+      "selection_seed": "r2-f053bba0-3692a4c5e5a50bcf0d9496df4fdf7e77",
+      "service_score_before": 1,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "TASK_RESEARCH"
+    },
     "f1fa6074-8244-8327-8825-c14efe56865b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T14:06:16.576Z",
@@ -4913,5 +4940,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T04:06:41.842Z"
+  "updated_at": "2026-12-02T04:08:48.236Z"
 }
