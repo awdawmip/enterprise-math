@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "172e7edf-1644-8324-b139-51b32d5d009b"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -41,7 +43,7 @@
       "started_slots": 2
     },
     "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 747.079,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 549,
+  "revision": 550,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1225,6 +1227,29 @@
       "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
+    },
+    "172e7edf-1644-8324-b139-51b32d5d009b": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T17:24:45.703Z",
+      "run_id": "172e7edf-1644-8324-b139-51b32d5d009b",
+      "run_identity_ref": "Automations.peek current in_progress scheduled 2026-12-02T17:20:00Z started 17:22:48.304993Z; chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "d6605f19be7bac367058959e178f7c45f2ac17d3:research_notes/portable_direct/2026-12-02_r6_jt2_clausen_cubic_tail_64ef56bb.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent informed non-overwriting scientific unit from durable frontier, no formal Task/CLAIM/Review"
+      },
+      "selection_seed": "3f76614a8cc987d88a563d6809866945",
+      "service_score_before": 2,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
     },
     "197b7492-5790-8326-b862-3b93e0dab74c": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -9095,5 +9120,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T17:16:42.088Z"
+  "updated_at": "2026-12-02T17:24:45.703Z"
 }
