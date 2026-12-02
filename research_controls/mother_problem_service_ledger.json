@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "e96375c9-6a44-832e-a01a-da3ba8f10756"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -259,9 +257,9 @@
       "started_slots": 1
     },
     "OBJ-INVENTORY-RATIONALIZATION-20261123": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 252.94,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 718.6279999999999,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 239,
+  "revision": 240,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4102,6 +4100,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T02:17:43.478Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; native identity unconfirmed; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run e96375c9-6a44-832e-a01a-da3ba8f10756",
         "frontier_ref": "8067e4639c3f319d53d0f2f2b65cc50f0783552b:research_notes/portable_direct/C77_POSITIVE_RATIO_ALGEBRAIC_GRID_COLLISION_REPROOF_20261201_534db1da.md",
@@ -4109,9 +4108,21 @@
         "mother_problem_id": "OBJ-INVENTORY-RATIONALIZATION-20261123",
         "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#旧任务接续与成果保全"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING/unconfirmed; portable author proof; no native protected mutation or CLAIM. Original exact owner read r2-e96375c9-c77-owner-read SUCCEEDED READY/NEEDS_DISPATCH actor and claim null.",
+        "boundary_note": "Recovered same platform STARTED run; new uniform polynomial sublevel and quantitative regular compact bound saved; no new unit, no reserve/start replay. Deferred lower group preserved.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/cd2bfcb08b4a5ab953f869836ccf9227bd4e344b/research_notes/portable_direct/2026-12-02_r2_c77_quantitative_grid_collision_e96375c9.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "cd2bfcb08b4a5ab953f869836ccf9227bd4e344b:research_notes/portable_direct/2026-12-02_r2_c77_quantitative_grid_collision_e96375c9.md blob 33202e3da8c5b7573f0f9bb4e4ff7e2b3e449470 full exact immutable readback; journal 2270d762c11093c988090dcbdaef7dc4f3d5d173 verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-INVENTORY-RATIONALIZATION-20261123",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 465.688,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T02:09:37.606Z",
       "run_id": "e96375c9-6a44-832e-a01a-da3ba8f10756",
@@ -4128,7 +4139,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T02:09:57.790Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -4327,5 +4338,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:11:58.174Z"
+  "updated_at": "2026-12-02T02:17:43.478Z"
 }
