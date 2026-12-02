@@ -244,7 +244,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 428.113,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830": {
       "inflight_slots": 0,
@@ -453,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 304,
+  "revision": 305,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2789,9 +2789,18 @@
     },
     "8d1d42ed-1904-8324-bc88-6c10acfd2e17": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T05:37:39.577Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "ChatGPT informed portable research4; native identity unconfirmed; run 8d1d42ed-1904-8324-bc88-6c10acfd2e17",
+        "frontier_ref": "cd1f867368b042fe7e3490c4b349804369fe0b8b:research_notes/portable_direct/2026-12-01_borsuk_r6_shifted_halfball_cube_cone_obstruction.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902",
+        "scope": "Independent external Euclidean Borsuk R6 proof continuation; no native claim, no protected task or review mutation.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902",
       "nominal_seconds": 600,
@@ -2799,6 +2808,7 @@
       "reserved_at": "2026-12-02T05:27:26.922Z",
       "run_id": "8d1d42ed-1904-8324-bc88-6c10acfd2e17",
       "run_identity_ref": "automation peek in_progress, scheduled 2026-12-02T05:30:00Z, started 05:25:59.403324Z, chat_ref null",
+      "save_by_at": "2026-12-02T05:35:39.577Z",
       "selection": {
         "author_ref": "ChatGPT informed portable research4; native identity unconfirmed; run 8d1d42ed-1904-8324-bc88-6c10acfd2e17",
         "frontier_ref": "cd1f867368b042fe7e3490c4b349804369fe0b8b:research_notes/portable_direct/2026-12-01_borsuk_r6_shifted_halfball_cube_cone_obstruction.md",
@@ -2809,7 +2819,8 @@
       "selection_seed": "11e6aa92bf530e3cf7d3e10647180ef1",
       "service_score_before": 1,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T05:27:39.577Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -5384,5 +5395,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:27:26.922Z"
+  "updated_at": "2026-12-02T05:27:39.577Z"
 }
