@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "10571d66-0158-8328-aa53-e720c22a1e5a"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -197,7 +199,7 @@
       "started_slots": 1
     },
     "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 298.719,
       "served_slots": 1,
       "started_slots": 1
@@ -451,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 261,
+  "revision": 262,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -656,6 +658,32 @@
       "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
+    },
+    "10571d66-0158-8328-aa53-e720c22a1e5a": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T03:19:03.151Z",
+      "run_id": "10571d66-0158-8328-aa53-e720c22a1e5a",
+      "run_identity_ref": "automations.peek verified current in_progress, scheduled_for 2026-12-02T03:20:00Z, started_at 03:17:27.760589Z, chat_ref null; latest own run YIELDED; no prior protected native run identified; current owner read pending",
+      "selection": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native identity unconfirmed",
+        "frontier_ref": "460a8f225c3e99f57c8e334e3772a0feec1252a5:research_notes/portable_direct/2026-12-01_r6_brc_shor_support_extension.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; current MOTHER_PROBLEM_EQUAL_SHARE.md blob 84c549947d2f3d832a92509481be8d28c32481ed; independently continue previously durable portable research, exact source and restrictions checked before start"
+      },
+      "selection_seed": "r3-10571d66-533lha1d57s-1dkvpv5bucm",
+      "service_score_before": 1,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
     },
     "10999c0e-2ab4-832c-86c9-5fc122e64e94": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4679,5 +4707,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T03:17:33.908Z"
+  "updated_at": "2026-12-02T03:19:03.151Z"
 }
