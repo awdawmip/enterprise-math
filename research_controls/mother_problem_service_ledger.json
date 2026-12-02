@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "16dc1573-932c-8328-a51e-f4a4a13992cc"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -97,9 +95,9 @@
       "started_slots": 1
     },
     "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 404.987,
+      "served_slots": 1,
       "started_slots": 1
     },
     "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 221,
+  "revision": 222,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -710,6 +708,7 @@
     "16dc1573-932c-8328-a51e-f4a4a13992cc": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T01:08:25.901Z",
+      "ended_at": "2026-12-02T01:05:10.888Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322; own registered lane r6-16dc1573-recovery verified, no runs or pending writes",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-HODGE-H0Q-NONSPLIT-WEIL-INDEPENDENT-OBSTRUCTION-AUDIT/TP2-31692BDDB326C04B4D62.json blob c5a779504703960c4713dff875d430c3a0493eab",
@@ -718,9 +717,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; exact H0Q native read r6-16dc1573-task-1 SUCCEEDED at 00:57:06Z, READY actor/claim null; independent non-overwriting partial mathematical reconstruction only, no formal claim, reviewer disposition or acceptance",
         "unit": "Independent symbolic derivation of a load-bearing obstruction/projector premise from H0Q pinned source definitions; distinguish actual derived object from virtual class."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "ce89c4f13636335f2f9fa1e9331bc0c5d8d6e497:research_notes/portable_direct/2026-12-02_r6_hodge_h0q_fourteen_graph_character_filter_16dc1573.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_FINITE_CHECK / PARTIAL / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "ce89c4f13636335f2f9fa1e9331bc0c5d8d6e497:research_notes/portable_direct/2026-12-02_r6_hodge_h0q_fourteen_graph_character_filter_16dc1573.md blob ae5da608e8219a6a0b44cc1799fa6dafa1d82d62 exact immutable full byte-equal readback; embedded checker executed; no protected run or pending writes; Activity association pending",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 404.987,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T00:57:43.915Z",
       "run_id": "16dc1573-932c-8328-a51e-f4a4a13992cc",
@@ -748,7 +757,7 @@
       "service_score_before": 0,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T00:58:25.901Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -4041,5 +4050,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T00:58:25.901Z"
+  "updated_at": "2026-12-02T01:05:10.888Z"
 }
