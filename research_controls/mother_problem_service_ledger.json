@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "d6f491c3-1548-8331-960e-3bdb70f63208"
+    "6aca19ad73b48191855f3936035e18f4": "d6f491c3-1548-8331-960e-3bdb70f63208",
+    "6aca1a0cb1208191aec55f332c71ea1c": "6b35cdd4-f474-832b-aadf-90a3bed2b698"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -361,7 +362,7 @@
       "started_slots": 1
     },
     "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 507.274,
       "served_slots": 1,
       "started_slots": 1
@@ -453,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 242,
+  "revision": 243,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1827,6 +1828,33 @@
       "started_at": "2026-12-01T12:54:54.916Z",
       "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
+      "worker_role": "RESEARCHER"
+    },
+    "6b35cdd4-f474-832b-aadf-90a3bed2b698": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T02:27:42.331Z",
+      "run_id": "6b35cdd4-f474-832b-aadf-90a3bed2b698",
+      "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T02:30:00Z started 02:25:57.730742Z chat_ref null, matched invocation",
+      "selection": {
+        "author_ref": "ChatGPT informed portable researcher; native identity unconfirmed",
+        "frontier_ref": "e6f3df35355139572e408698eb01ca6d642b9917:research_notes/portable_direct/riesel_r4_fifteen_prefix_20261201_82e7b2c3/REPORT.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
+        "prior_run": "82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research of previously durable portable material"
+      },
+      "selection_seed": "8619bc0c7afac221dd6451725f602d19",
+      "service_score_before": 1,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
     "6bb2320c-a484-8329-ab10-75cb50a96a25": {
@@ -4377,5 +4405,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:21:18.131Z"
+  "updated_at": "2026-12-02T02:27:42.331Z"
 }
