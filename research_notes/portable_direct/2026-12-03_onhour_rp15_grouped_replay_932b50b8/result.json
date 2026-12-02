@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "manifest_counts": {
+    "PARENT_RUNTIME_PINS.json": 1010,
+    "MANIFEST.json": 150
+  },
+  "actual_bank_core_calls": 1415,
+  "total_core_calls": 2393,
+  "fields": 98,
+  "candidate_scores": 1078,
+  "complete_original_certificate_matches": 98,
+  "timings": [
+    {
+      "repeat": 0,
+      "variant": "fused",
+      "ns": 46121523
+    },
+    {
+      "repeat": 0,
+      "variant": "grouped",
+      "ns": 66754994
+    },
+    {
+      "repeat": 1,
+      "variant": "grouped",
+      "ns": 72122166
+    },
+    {
+      "repeat": 1,
+      "variant": "fused",
+      "ns": 54636787
+    },
+    {
+      "repeat": 2,
+      "variant": "fused",
+      "ns": 52090748
+    },
+    {
+      "repeat": 2,
+      "variant": "grouped",
+      "ns": 65868270
+    }
+  ],
+  "baseline_counts": {
+    "(143, 2, 16)": {
+      "unchanged_field_shortcuts": 68,
+      "candidate_row_visits": 4320,
+      "materialized_selected_rows": 752
+    },
+    "(323, 2, 18)": {
+      "unchanged_field_shortcuts": 16,
+      "candidate_row_visits": 6836,
+      "materialized_selected_rows": 1104
+    },
+    "(391, 2, 18)": {
+      "unchanged_field_shortcuts": 28,
+      "candidate_row_visits": 7876,
+      "materialized_selected_rows": 1264
+    }
+  },
+  "grouped_counts": {
+    "(143, 2, 16)": {
+      "events": 70648,
+      "nonzero": 11828,
+      "component_bits": 1041260,
+      "unchanged_field_shortcuts": 68,
+      "materialized_selected_rows": 752
+    },
+    "(323, 2, 18)": {
+      "events": 127740,
+      "nonzero": 20788,
+      "component_bits": 2382244,
+      "unchanged_field_shortcuts": 16,
+      "materialized_selected_rows": 1104
+    },
+    "(391, 2, 18)": {
+      "events": 137700,
+      "nonzero": 23616,
+      "component_bits": 2200444,
+      "unchanged_field_shortcuts": 28,
+      "materialized_selected_rows": 1264
+    }
+  },
+  "seconds": 5.032521863999989,
+  "scope": "frozen actual BRC bank; 98 original raw fields; all 11 candidate C/J; complete selected outputs, candidate histories and debit; not whole-law or RNG replay"
+}
