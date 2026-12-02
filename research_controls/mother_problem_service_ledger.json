@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "16ffbdc5-9cf0-832e-8578-c11627a7609b"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -427,9 +425,9 @@
       "started_slots": 3
     },
     "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 720.284,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 963.693,
+      "served_slots": 3,
       "started_slots": 3
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 659,
+  "revision": 660,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1276,6 +1274,7 @@
     "16ffbdc5-9cf0-832e-8578-c11627a7609b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T23:05:50.224Z",
+      "ended_at": "2026-12-02T22:59:53.633Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/a3e0f9504b428947805a8a40b29fe550b311d402/research_notes/portable_direct/2026-12-02_r4_x6_joint_shell_minimal_moduli_d65e6194.md",
@@ -1283,9 +1282,20 @@
         "mother_problem_id": "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905",
         "source_permission_ref": "awdawmip/enterprise-math:docs/PORTABLE_RESEARCH_PROTOCOL.md"
       },
+      "finish_evidence": {
+        "activity_ref": "43b6d34fec2ed13ae4c3cbc31e81b0ca9be21a7a:research_activity_records/RA-0ABD84561C86E53067DB0322.json",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/1050c42738fb732e19fd4130191d402295acad90/research_notes/portable_direct/2026-12-03_r6_x6_depth_equivariance_16ffbdc5.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "1050c42738fb732e19fd4130191d402295acad90:research_notes/portable_direct/2026-12-03_r6_x6_depth_equivariance_16ffbdc5.md#sha256=b90efc8ee974a43b06629098ad07cdfd15ab083d822d81013939ecc242cdb935",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 243.409,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T22:55:37.732Z",
       "run_id": "16ffbdc5-9cf0-832e-8578-c11627a7609b",
@@ -1302,7 +1312,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T22:55:50.224Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10757,5 +10767,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T22:55:50.224Z"
+  "updated_at": "2026-12-02T22:59:53.633Z"
 }
