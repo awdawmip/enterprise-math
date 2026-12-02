@@ -2,14 +2,15 @@
   "active_run_by_worker": {
     "6aca191dbd7c8191a2ba3714fcc5be7d": "07c2eeca-c0c0-8330-9ed9-a668e2b570b0",
     "6aca19ad73b48191855f3936035e18f4": "52bafc53-cbfc-8333-b54b-1cdb23de972a",
-    "6aca1ac514408191a3ac482c59f5b7c5": "8a164be7-6870-832c-a6d0-73b8e9da493f"
+    "6aca1ac514408191a3ac482c59f5b7c5": "8a164be7-6870-832c-a6d0-73b8e9da493f",
+    "6adb18415ee4819092680958855e79c9": "5745bffb-4e6c-8330-822f-b723b263045e"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
   "groups": {
     "BRC-BASELINE-RESIDUAL-LAWS": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 431.491,
       "served_slots": 2,
       "started_slots": 2
@@ -461,7 +462,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 618,
+  "revision": 619,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3208,6 +3209,29 @@
       "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
+    },
+    "5745bffb-4e6c-8330-822f-b723b263045e": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "BRC-BASELINE-RESIDUAL-LAWS",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T20:58:34.441Z",
+      "run_id": "5745bffb-4e6c-8330-822f-b723b263045e",
+      "run_identity_ref": "Verified Automations.peek current in_progress 5745bffb-4e6c-8330-822f-b723b263045e; scheduled 2026-12-02T21:00:38Z started 20:56:34.756Z chat_ref=null",
+      "selection": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; own #7167 recovery receipt; informed independent portable research",
+        "frontier_ref": "f99e838740cfd275c348684b56ef32d2f790d734:research_notes/driver/2026-12-02_brc_h5_terminal_parity_exponential_instability.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "BRC-BASELINE-RESIDUAL-LAWS",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; explicit current user authorization for independent source-exposed non-overwriting mathematical reproduction; no formal Task/CLAIM/review"
+      },
+      "selection_seed": "03054b309f5f874b052858dd1242af3c",
+      "service_score_before": 2,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "TASK_RESEARCH"
     },
     "587c8bce-2128-8333-af89-d121f7898ea8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -10145,5 +10169,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T20:54:44.081Z"
+  "updated_at": "2026-12-02T20:58:34.441Z"
 }
