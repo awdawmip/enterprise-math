@@ -70,7 +70,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 492.495,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY": {
       "inflight_slots": 0,
@@ -453,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 268,
+  "revision": 269,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1978,9 +1978,18 @@
     },
     "6714c896-65c0-8321-9b8d-8f67e0cf41cb": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T03:58:50.956Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
+        "frontier_ref": "awdawmip/enterprise-math@023db57a25fa015ecc1b6770396e867f4c7df8c3:research_notes/portable_direct/2026-12-01_r1_1195_phase_corrected_selector_and_arithmetic_residual.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting research; exact scientific scope to be confirmed before start; own recovery r6-6714c896-recovery no runs/uploads/unknown; owner inventory read still running, independent portable only, no claim/review or protected output change",
+        "unit": "Independent proof or reproducible calculation extending phase-corrected rank-five spectral selector and arithmetic residual; preserve frozen source and author EM-DIRECT-0C386E"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
       "nominal_seconds": 600,
@@ -1988,6 +1997,7 @@
       "reserved_at": "2026-12-02T03:48:30.073Z",
       "run_id": "6714c896-65c0-8321-9b8d-8f67e0cf41cb",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T03:50:00Z started 2026-12-02T03:46:20.956774Z chat_ref null",
+      "save_by_at": "2026-12-02T03:56:50.956Z",
       "selection": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "awdawmip/enterprise-math@023db57a25fa015ecc1b6770396e867f4c7df8c3:research_notes/portable_direct/2026-12-01_r1_1195_phase_corrected_selector_and_arithmetic_residual.md",
@@ -1998,7 +2008,8 @@
       "selection_seed": "9f08704f7d84f3dfb67b1b3268f89ec0",
       "service_score_before": 1,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T03:48:50.956Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -4806,5 +4817,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T03:48:30.073Z"
+  "updated_at": "2026-12-02T03:48:50.956Z"
 }
