@@ -274,7 +274,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 413.539,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 343,
+  "revision": 344,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3078,6 +3078,15 @@
     },
     "8c53f51c-dd64-832c-8225-9b396bb1f2f2": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T07:35:06.631Z",
+      "execution": {
+        "author_ref": "ChatGPT informed portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; platform run 8c53f51c-dd64-832c-8225-9b396bb1f2f2; native RA unconfirmed",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/2c69537195fef8509816e739546c2cfb763f227c/research_notes/portable_direct/2026-12-02_r2_ncoupled_effective_probability_boundary_197b7492.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
+        "scope": "Independent non-overwriting mathematical proof/reproduction from saved public-to-project frontier. No formal claim, native execution or review; own previous portable slot yielded, current owner read pending.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research, no protected execution or formal review"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
       "nominal_seconds": 600,
@@ -3085,6 +3094,7 @@
       "reserved_at": "2026-12-02T07:24:44.438Z",
       "run_id": "8c53f51c-dd64-832c-8225-9b396bb1f2f2",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T07:20:00Z started_at 07:23:00.533896Z chat_ref=null",
+      "save_by_at": "2026-12-02T07:33:06.631Z",
       "selection": {
         "author_ref": "ChatGPT informed portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; platform run 8c53f51c-dd64-832c-8225-9b396bb1f2f2; native RA unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/2c69537195fef8509816e739546c2cfb763f227c/research_notes/portable_direct/2026-12-02_r2_ncoupled_effective_probability_boundary_197b7492.md",
@@ -3095,7 +3105,8 @@
       "selection_seed": "e9e9lufisoq60gxmlujq25ij",
       "service_score_before": 1,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T07:25:06.631Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -5998,5 +6009,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T07:24:44.438Z"
+  "updated_at": "2026-12-02T07:25:06.631Z"
 }
