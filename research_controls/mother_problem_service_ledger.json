@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "6ef337d9-b6e8-832a-bb0c-a5ad76542995"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -179,7 +181,7 @@
       "started_slots": 3
     },
     "MP-R6-BFIXODD32": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 3392.167,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 630,
+  "revision": 631,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4374,6 +4376,29 @@
       "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
+    },
+    "6ef337d9-b6e8-832a-bb0c-a5ad76542995": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "MP-R6-BFIXODD32",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T21:23:57.149Z",
+      "run_id": "6ef337d9-b6e8-832a-bb0c-a5ad76542995",
+      "run_identity_ref": "automations.peek last_run confirmed in_progress scheduled 2026-12-02T21:20:00Z started 2026-12-02T21:19:43.476619Z chat_ref=null; previous original slot recovered and verified YIELDED; owner projection read queued, no known native mutation or protected own run",
+      "selection": {
+        "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/c89d4128a936421f605264f6478b90b4bef24d4f/research_notes/driver/2026-12-02_r6_prefix1228_augmented_quotient_exact_threshold.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R6-BFIXODD32",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting informed research from durable ledger frontier, no formal task acquisition"
+      },
+      "selection_seed": "qnjjaygmahn-820dqipq31k-xbfxm9ktfs-l4611841lag",
+      "service_score_before": 2,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
     },
     "6fbb4b2d-4410-8323-b2bb-098f60d749c1": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -10315,5 +10340,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T21:23:20.716Z"
+  "updated_at": "2026-12-02T21:23:57.149Z"
 }
