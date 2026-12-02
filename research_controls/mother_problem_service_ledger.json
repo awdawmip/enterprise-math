@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "52bafc53-cbfc-8333-b54b-1cdb23de972a"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -157,9 +155,9 @@
       "started_slots": 3
     },
     "MP-R1-R284-INTEGER-NONZERO": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 986.3910000000001,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 4439.338,
+      "served_slots": 3,
       "started_slots": 3
     },
     "MP-R2-X6-K6": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 629,
+  "revision": 630,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2960,6 +2958,7 @@
     "52bafc53-cbfc-8333-b54b-1cdb23de972a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T20:35:47.769Z",
+      "ended_at": "2026-12-02T21:23:20.716Z",
       "execution": {
         "author_ref": "ChatGPT TASK_RESEARCH portable worker 6aca19ad73b48191855f3936035e18f4; native researcher ID unconfirmed",
         "frontier_ref": "9ae738864baa89896bc0b5ca3971e001447a5843:research_notes/portable_direct/2026-12-02_r2_r284_prime_power_lift_afb9d2f9.md",
@@ -2968,9 +2967,21 @@
         "scope": "Independent symbolic arithmetic research from frozen portable frontier; no formal CLAIM, no native mutation, no protected owner adoption; previous own slot YIELDED, owner projection read requested on original ID.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting informed research only"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "5a42aecb269d34266a98b116facd917212562ae8:research_notes/portable_direct/2026-12-03_r3_r284_diagonal_padic_jet_52bafc53.md",
+        "next_action": "On future allocation seek closed expression for Z_s(0) and simultaneous-class obstruction; no extrapolation to global integer nonzero.",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_FINITE_RECHECK / NOT_REVIEWED; recovery of original started R284 diagonal p-adic jet; 6 all-depth nonsquare cases, 7 square branches at depth k, 2105 exact normalized checks; old union coverage not new",
+        "pending_mutation_resolved": true,
+        "recovery_platform_run_id": "6ef337d9-b6e8-832a-bb0c-a5ad76542995",
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full 7343-character readback matched blob e03123e955723c6a308b325f9413784db6ead924; original code 0936a66d0fc1bd3d8b56a6919dde4c25c340d113 verified rerun 32.396s; global journal 226c1d8a8488684b5de049bca497306624fb223c readback matched. Original portable scope only; no protected native execution or known native write; current owner read pending; Activity association unconfirmed.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 3452.947,
+      "overrun_wall_seconds": 2852.947,
       "recovery_required": false,
       "reserved_at": "2026-12-02T20:25:32.462Z",
       "run_id": "52bafc53-cbfc-8333-b54b-1cdb23de972a",
@@ -2987,7 +2998,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T20:25:47.769Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10304,5 +10315,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T21:13:45.750Z"
+  "updated_at": "2026-12-02T21:23:20.716Z"
 }
