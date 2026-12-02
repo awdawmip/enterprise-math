@@ -1,8 +1,7 @@
 {
   "active_run_by_worker": {
     "6aca191dbd7c8191a2ba3714fcc5be7d": "e96375c9-6a44-832e-a01a-da3ba8f10756",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "b6e012fe-8438-8328-a10f-c2c22137c0bc",
-    "6adb18415ee4819092680958855e79c9": "10999c0e-2ab4-832c-86c9-5fc122e64e94"
+    "6accd3a16ca88191a9d5cfd8e9334c62": "b6e012fe-8438-8328-a10f-c2c22137c0bc"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -165,9 +164,9 @@
       "started_slots": 1
     },
     "MP-R2-X6-K6": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 637.803,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1122.551,
+      "served_slots": 2,
       "started_slots": 2
     },
     "MP-R3-X6-FIXED-MAP-BITS": {
@@ -455,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 237,
+  "revision": 238,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -667,6 +666,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T02:11:32.604Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a, own recovery #7139",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/07b4912310e647bb01cee76dbadc3e5fcf06f7ca/research_notes/portable_direct/2026-12-01_r2_x6_r389_prefix31_large_base_width_barriers_c945d6bf.md",
@@ -675,9 +675,19 @@
         "source_permission_ref": "Current user independent portable research authorization; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; reproduce or refine accessible published mathematical evidence separately, no protected Task/review, subject to exact scientific source firewall",
         "unit": "Independent exact reproduction or boundary refinement of published portable frontier; original author retained"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "18b5153965656d6bb44bd89b02fb2390ff8169a4:research_notes/portable_direct/X6_K6_ONHOUR_PREFIX32_WIDTH4_REPAIR_LOWER_BOUND_20261202_10999c0e.md",
+        "outcome": "PARTIAL: exact prefix32 closure and width-four repair lower bounds; author exact checked; UNREVIEWED / NOT_ADMITTED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full-file readback matched publication 18b5153965656d6bb44bd89b02fb2390ff8169a4, blob e1a87d97aaced995cf289135b4171113b0061242. Activity association pending: atomic tree connector lacked base tree metadata, no write attempted. Own recovery #7139 succeeded, no protected run or pending mutation.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-R2-X6-K6",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 484.748,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T02:03:15.697Z",
       "run_id": "10999c0e-2ab4-832c-86c9-5fc122e64e94",
@@ -695,7 +705,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T02:03:27.856Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -4305,5 +4315,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:09:57.790Z"
+  "updated_at": "2026-12-02T02:11:32.604Z"
 }
