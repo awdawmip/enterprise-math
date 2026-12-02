@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "e76b2fe2-b4d4-8329-8589-32a9bc807d16",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "695bbd77-520c-8326-8ecf-69b52082388d",
     "6adb18415ee4819092680958855e79c9": "a2dc0fc1-aa50-832c-9f6b-7254fc3abbd4"
   },
@@ -315,9 +314,9 @@
       "started_slots": 2
     },
     "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 351.787,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 707.938,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 444,
+  "revision": 445,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6690,6 +6689,7 @@
     "e76b2fe2-b4d4-8329-8589-32a9bc807d16": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T12:14:30.091Z",
+      "ended_at": "2026-12-02T12:10:26.242Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e76b2fe2-own-recovery verified no runs/uploads/unresolved requests",
         "frontier_ref": "4ebb643bdbf619f02446a97fb9b5d505b29b8e75:research_activity_records/RA-B82240E8488EF5A1DA5186C4.json#r1-r043c6-link-7550bf70",
@@ -6698,9 +6698,19 @@
         "scope": "Independent non-overwriting symbolic continuation of R043 rooted local future sufficiency; no formal task, review or protected owner mutation; frozen scientific inputs preserved",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting study of mapped lawful scientific evidence; exact scope checked before start; no reserved formal task authority"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "90789a93be250f9388977bd1db5eb8246f3dd986:research_notes/portable_direct/2026-12-02_r1_r043_boundary30_e76b2fe2.md",
+        "outcome": "AUTHOR_PROOF_R043_D_LE_30_FULL_HIDDEN_RECONSTRUCTION_AND_FINITE_HORIZON_CLOSURE; 522 close templates / 2568 maps zero failures; new 486 templates / 2376 maps; exact immutable replay; NOT_REVIEWED; no native BRC experiment; mother OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Science full immutable readback exact blob cd03cd856e7c9db1a271d8857cb492b78174ec7c SHA256 180c64ad00f450df32c8fb10123b1a407c451e9860853f2da0980e4802ba5ec2; checker 2d06229f054b49887efdb3bd2bbe304d51d677a8 full readback and JSON replay exact; Activity 927405fea710d8d5467ed0ac3522b43cd615480c full readback exact (strict observation audit VERIFY_EM_PUBLICATION); KB journal 8c84817fcd6d057f93c096c003df8732bc1b15fa readback exact; owner inventory SUCCEEDED INV-1432b35bdd606af3346f7d93c26b946d LEASED empty 552 tasks; own recovery r1-e76b2fe2-own-recovery no protected runs, uploads, unknown mutations; portable only.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 356.151,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T12:04:19.015Z",
       "run_id": "e76b2fe2-b4d4-8329-8589-32a9bc807d16",
@@ -6717,7 +6727,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T12:04:30.091Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -7531,5 +7541,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T12:10:06.213Z"
+  "updated_at": "2026-12-02T12:10:26.242Z"
 }
