@@ -100,7 +100,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT": {
       "inflight_slots": 0,
@@ -453,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 220,
+  "revision": 221,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -709,6 +709,15 @@
     },
     "16dc1573-932c-8328-a51e-f4a4a13992cc": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T01:08:25.901Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322; own registered lane r6-16dc1573-recovery verified, no runs or pending writes",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-HODGE-H0Q-NONSPLIT-WEIL-INDEPENDENT-OBSTRUCTION-AUDIT/TP2-31692BDDB326C04B4D62.json blob c5a779504703960c4713dff875d430c3a0493eab",
+        "mode": "PORTABLE",
+        "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; exact H0Q native read r6-16dc1573-task-1 SUCCEEDED at 00:57:06Z, READY actor/claim null; independent non-overwriting partial mathematical reconstruction only, no formal claim, reviewer disposition or acceptance",
+        "unit": "Independent symbolic derivation of a load-bearing obstruction/projector premise from H0Q pinned source definitions; distinguish actual derived object from virtual class."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM",
       "nominal_seconds": 600,
@@ -716,6 +725,7 @@
       "reserved_at": "2026-12-02T00:57:43.915Z",
       "run_id": "16dc1573-932c-8328-a51e-f4a4a13992cc",
       "run_identity_ref": "peek in_progress 2026-12-02T00:50:00Z started 2026-12-02T00:51:49.797841Z chat_ref null existing chat",
+      "save_by_at": "2026-12-02T01:06:25.901Z",
       "selection": {
         "mode": "CANONICAL_TASK",
         "publication_id": "TP2-31692BDDB326C04B4D62",
@@ -737,7 +747,8 @@
       "selection_seed": "9a9640d81106fc38e82ffb4a6b3cf7aaa7974002080c770d5f60ff92d1c46b0c",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T00:58:25.901Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -4030,5 +4041,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T00:57:43.915Z"
+  "updated_at": "2026-12-02T00:58:25.901Z"
 }
