@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1ac514408191a3ac482c59f5b7c5": "be7c1cc0-61d0-8322-ab54-4c70e33f545b"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -29,7 +31,7 @@
       "started_slots": 2
     },
     "EM-FREE-F6D046-RAMANUJAN-GEOMETRY": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 1015.0260000000001,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 453,
+  "revision": 454,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5469,6 +5471,29 @@
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
+    "be7c1cc0-61d0-8322-ab54-4c70e33f545b": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T12:52:22.037Z",
+      "run_id": "be7c1cc0-61d0-8322-ab54-4c70e33f545b",
+      "run_identity_ref": "automation peek in_progress; scheduled_for 2026-12-02T12:50:00Z started 2026-12-02T12:50:11.064772Z; chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322; own session recovery r6-be7c1cc0-own-status",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-EMF6D046-R106-TWO-ADIC-HERMITIAN-UNITARY/TP2-402BA15B13CB1466DCBD.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting proof/reproduction using permitted frozen inputs; no formal task claim or review; respect reserved publications"
+      },
+      "selection_seed": "a61793a6036f6b13885149bcdc35e16b",
+      "service_score_before": 2,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
+      "worker_role": "RESEARCHER"
+    },
     "bee6ecf6-2fa8-8329-9ead-6fe6d822d2df": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T11:11:30.929Z",
@@ -7653,5 +7678,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T12:38:29.169Z"
+  "updated_at": "2026-12-02T12:52:22.037Z"
 }
