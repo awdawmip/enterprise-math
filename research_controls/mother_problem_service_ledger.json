@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "0904b39e-74a4-832c-8ce5-25c5f904b5ad"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -329,7 +331,7 @@
       "started_slots": 3
     },
     "OBJ-RH-APPLICATIONS-WEIGHTED-20261122": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 647.331,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 672,
+  "revision": 673,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -833,6 +835,29 @@
       "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
+    },
+    "0904b39e-74a4-832c-8ce5-25c5f904b5ad": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T23:19:13.664Z",
+      "run_id": "0904b39e-74a4-832c-8ce5-25c5f904b5ad",
+      "run_identity_ref": "automations.peek last_run in_progress scheduled_for 2026-12-02T23:20:00Z started_at 2026-12-02T23:17:23.604705Z chat_ref=null; current invocation matched",
+      "selection": {
+        "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-EC49-PRIME-DENOMINATOR-FAMILY-20261122/TP2-DB171770183E82051548.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting informed research only"
+      },
+      "selection_seed": "vjlsmhxz49-i2pauws2r1h",
+      "service_score_before": 2,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
     },
     "09978c76-d660-8324-8a33-c2973513ab48": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -10947,5 +10972,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T23:12:42.532Z"
+  "updated_at": "2026-12-02T23:19:13.664Z"
 }
