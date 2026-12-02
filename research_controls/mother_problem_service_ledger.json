@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "aeced7e8-9230-8321-ad27-b95a11d50c11",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "be465c1e-d940-832c-b874-3cfab256cf5c"
+    "6aca187128148191bc105970e7e1e7cf": "aeced7e8-9230-8321-ad27-b95a11d50c11"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -62,9 +61,9 @@
       "started_slots": 3
     },
     "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 757.578,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 992.71,
+      "served_slots": 3,
       "started_slots": 3
     },
     "EM-PI-POWER-SPECTRAL-SELECTOR": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 646,
+  "revision": 647,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7902,6 +7901,7 @@
     "be465c1e-d940-832c-b874-3cfab256cf5c": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T22:13:13.910Z",
+      "ended_at": "2026-12-02T22:07:09.042Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/49c4cee4e4bb5f26121f89c3125a43e003fe1f7d/research_notes/driver/2026-12-02_portfolio_e37119_rotation2/winding.md",
@@ -7909,9 +7909,20 @@
         "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
         "source_permission_ref": "awdawmip/enterprise-math:docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc"
       },
+      "finish_evidence": {
+        "activity_ref": "https://github.com/awdawmip/enterprise-math/blob/6ef8dfdf225d17a65ab380a30a05a154d000edd1/research_activity_records/RA-F4BCAF5C06964965C91555CF.json",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/6ef8dfdf225d17a65ab380a30a05a154d000edd1/research_activity_records/RA-F4BCAF5C06964965C91555CF.json#dvr-r1160a-all-height-be465c1e",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/d6c08d26694caf6c17f2d1efb81bc6a91b763a61/research_notes/driver/2026-12-03_r1160a_all_height_pareto_event_sweep_be465c1e.md (blob 480425714690aea5bf569c8176588fc7aedf6ea8; immutable exact readback and rerun)",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-48d7be2705a5ac1ea9f38a1a7419fba1",
       "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 235.132,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T22:02:51.921Z",
       "run_id": "be465c1e-d940-832c-b874-3cfab256cf5c",
@@ -7928,7 +7939,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T22:03:13.910Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -10566,5 +10577,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T22:04:20.661Z"
+  "updated_at": "2026-12-02T22:07:09.042Z"
 }
