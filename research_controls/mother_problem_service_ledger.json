@@ -1,8 +1,7 @@
 {
   "active_run_by_worker": {
     "6aca191dbd7c8191a2ba3714fcc5be7d": "07c2eeca-c0c0-8330-9ed9-a668e2b570b0",
-    "6aca19ad73b48191855f3936035e18f4": "52bafc53-cbfc-8333-b54b-1cdb23de972a",
-    "6aca1a0cb1208191aec55f332c71ea1c": "903a2941-c974-832d-a2e8-500dd16a3572"
+    "6aca19ad73b48191855f3936035e18f4": "52bafc53-cbfc-8333-b54b-1cdb23de972a"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -249,9 +248,9 @@
       "started_slots": 3
     },
     "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 383.266,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 609.124,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 615,
+  "revision": 616,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5514,6 +5513,7 @@
     "903a2941-c974-832d-a2e8-500dd16a3572": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T20:41:11.097Z",
+      "ended_at": "2026-12-02T20:34:56.955Z",
       "execution": {
         "author_ref": "ChatGPT informed PORTABLE worker 6aca1a0cb1208191aec55f332c71ea1c; native identity unconfirmed",
         "frontier_ref": "b80eb6cf8529d5936e357e98b231df787496ac51:research_notes/portable_direct/GEO6_DECORATED_CARRIER_DIRECT_GAUGE_ORBIT_RECHECK_20261202_68f51e00.md",
@@ -5522,9 +5522,20 @@
         "scope": "Independent symbolic continuation of verified GEO6 decorated-carrier gauge orbit frontier. No formal claim or native arithmetic substitution; owner query original r4-903a2941-owner-read pending.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "56e4ed0b121937af9a57057ae1bc49087e21814f:research_notes/portable_direct/2026-12-03_r4_geo6_absolute_atom_gauge_fibre_903a2941.md",
+        "next_action": "On reallocation verify effective current original RR/DR authority and dependencies by exact receipts; type-map any genuinely new accepted datum, preserve existing selector atlas; do not repeat relative orbit recheck or this full fibre proof without a specific need.",
+        "outcome": "AUTHOR_PROVED_ABSOLUTE_ATOM_GAUGE_CENTRALIZER_FIBRES / EXACT_FINITE_ENUMERATION / NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Science blob 8fcb26fcd6a25865fd4cd6c166a637962620f005 exact byte readback; direct JS replay identical 3711 assertions; journal commit 67f9c93ea07254abf94b582f08bf5dfa11f96977 blob ce1d074c7f7f42d51329fc173c039dd5fc003611 verified. No protected native run or native mutation; current owner read r4-903a2941-owner-read QUEUED (read-only, original retained); earlier GEO6 owner and exact reads SUCCEEDED status only. Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 225.858,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T20:30:59.746Z",
       "run_id": "903a2941-c974-832d-a2e8-500dd16a3572",
@@ -5541,7 +5552,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T20:31:11.097Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -10099,5 +10110,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T20:31:11.097Z"
+  "updated_at": "2026-12-02T20:34:56.955Z"
 }
