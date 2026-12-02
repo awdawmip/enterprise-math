@@ -202,7 +202,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "OBJ-BRC-UINT64-RESIDUAL-SORTING": {
       "inflight_slots": 0,
@@ -447,7 +447,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 217,
+  "revision": 218,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3898,6 +3898,15 @@
     },
     "fbb4ded1-36f0-8329-b521-86a9347de4cc": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T00:43:09.237Z",
+      "execution": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c; platform run fbb4ded1-36f0-8329-b521-86a9347de4cc; native identity unconfirmed",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-RIDGE-RP15-EARLY-REJECT-20260929/TP2-91E89E9950F16623BF67.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929",
+        "scope": "Independent symbolic BRC observer certificate for frozen RP15 early-reject semantics; no formal task/claim, no non-BRC numerical calculation; owner query SUCCEEDED r4-fbb4ded1-owner-read, fixed inventory LEASED empty; exact task read pending.",
+        "source_permission_ref": "db22ad406d4134a67939c918b1742e107d41357c:docs/PORTABLE_RESEARCH_PROTOCOL.md"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929",
       "nominal_seconds": 600,
@@ -3905,6 +3914,7 @@
       "reserved_at": "2026-12-02T00:32:32.471Z",
       "run_id": "fbb4ded1-36f0-8329-b521-86a9347de4cc",
       "run_identity_ref": "automations.peek current in_progress 2026-12-02T00:30:00Z; started 00:29:22.237422Z; chat_ref null; matched invocation",
+      "save_by_at": "2026-12-02T00:41:09.237Z",
       "selection": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca1a0cb1208191aec55f332c71ea1c; platform run fbb4ded1-36f0-8329-b521-86a9347de4cc; native identity unconfirmed",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-RIDGE-RP15-EARLY-REJECT-20260929/TP2-91E89E9950F16623BF67.json",
@@ -3915,7 +3925,8 @@
       "selection_seed": "b42eb25064fb819fd8c8ebc443d71d51",
       "service_score_before": 0,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T00:33:09.237Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -3967,5 +3978,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T00:32:32.471Z"
+  "updated_at": "2026-12-02T00:33:09.237Z"
 }
