@@ -42,11 +42,11 @@ python tools/research_equal_share.py \
 
 当 `commit_required=true`，用现有 `github.update_file` 提交账本单文件，`sha` 必须等于计划的 `expected_blob_sha`，`content` 必须是计划完整 `ledger_after_text`；不得 force 或覆盖他人的并发分配。写入后核对返回 blob 和实际 ledger 中本轮 reservation。竞争失败就重新读取当前完整 ledger，沿同一 run_id 重算；未知写结果先核对原目标与 reservation，再决定是否仍需提交。`commit_required=false` 时核对已存在的同轮记录，不重复计费或新建份额。
 
-每个真实运行仅一个时隙；同一运行重试不能得到第二个。先按完整当前 roster 的全局已服务及在途水位选择母问题，并列用本运行保存的 seed 打乱；然后才在低水位母问题内选择本角色的合法单元，原任务优先级和等待规则只在选中母问题内使用。不能把候选先缩成某 worker 的熟悉题/可做子池，再在小池内平均；真实角色没有合法低水位单元时记未服务或做公共协调，不能回到已经超额的旧题。子任务数量、多个 Goal 标签、研究者熟悉程度、P0 或永久 OPEN 均不增加母问题份额。关联映射不确定时显式保留待核身份，不能为获得额外份额任意拆题；确定属于同一母问题的多个任务共用其预算。
+每个真实运行仅一个时隙。先按完整共享名单算每个开放、可分配母问题的已服务加在途份额，再选当前有实际可执行单元的最低水位；同档沿同一 seed 随机。优先用较低水位的合法研究、独立复算或审核入口。若较低水位暂无本轮可做入口，计划明确列出 `deferred_lower_service_groups` 并继续分配可执行的最低档，不能退回习惯题或按本角色私有名单另算。暂缓项不会被记为已服务、不会丢份额或从共享分母消失，一能执行就按原低水位优先；母问题未完成或子任务多都不增加份额。
 
-暂不可服务只由共享 map 的 `available_for_budget=false` 排除，须有 `availability_reason`、证据与 `recheck_after`；worker 的局部无候选不能改动全局分母。脚本返回 `NO_SLOT_FOR_ROLE` 时保留实际低水位母问题及缺项，由协调角色补可执行前沿；不能由本 worker 临时把它标不可用以换回旧题。
+**开放数学问题可以持续独立研究。** 正式 Task 卡在归属、冻结、审核或控制面，只影响那条正式工作流。以已获准的科学材料另做推导、复跑以前的研究步骤或证书、重做对照实验、检查边界条件，都可以作为有实质产出的 PORTABLE 单元；固定输入、记录作者和执行证据，说明是复算还是新发现。保持原成果、归属和独立审核，不借用正式任务权限，不触碰另行保留给原线的任务。冻结专供审核的 publication 不当作普通领取候选；没有禁止正常的、可接续的冻结成果。
 
-`NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER_IN_GLOBAL_MINIMUM_GROUPS` 只说明本次提供的候选中没有合法低水位单元，不证明母问题无法研究。按返回的低水位目标读取必要的精确 Task、Result 或获准科学入口，找到真实可执行单元后可在尚未 reserve 的同一 run/seed 下重新生成计划；仍无合法单元才如实记录未服务，不伪造 review、Task 或前沿。
+只有本轮所有水位都没有合法候选时返回 `NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER`。用必要的精确来源补候选或继续协调，按同一 run/seed 在尚未 reserve 时重算；不能据一个 worker 看不到工作判定数学不能做。共享 map 的 `available_for_budget=false` 仍须有事实依据、`availability_reason`、证据及 `recheck_after`；临时候选缺失本身不改分母。
 
 ## 接入现有科学执行
 
@@ -66,7 +66,7 @@ FREE A 的来源隔离仍有效。不得为分配而让盲态研究者读取科�
 
 科学材料按原协议保存、读回。正式 run 适合交接时调用 `publish_checkpoint(release=true)`，保留真实 `continuation_state=OPEN` 即可；准备真正 freeze 时按现有 Result 路径处理，不能为轮转伪造 Result。portable 保存无需虚构 native run。finish 结束的是这次预算时隙，不是母问题、Task 或数学审查。平台中断、保存失败和未知副作用保留原请求及证据，按账本合同记录真实中断；不凭 timeout 抹去 in-flight 或宣称安全释放。
 
-本次运行结束后不因“尚有下一动作”继续同母问题新单元。下一次触发重新选择母问题，并在获分配时复用该母问题最高有效前沿；永久 OPEN 不妨碍轮转。科学之外的必要恢复开销与实际超时如实记录，不能用 nominal quota 或 checkpoint 数量冒充精确 CPU/token 计量。模型、推理强度或实际资源未被平台公开时标为未知，不承诺已经做到不可观测的物理算力相等。
+本次运行结束后不因“尚有下一动作”继续同母问题新单元。下一次触发重新选择母问题，并在获分配时复用该母问题最高有效前沿，或按本轮目的复算一个已保存步骤；永久 OPEN 不妨碍轮转。科学之外的必要恢复开销与实际超时如实记录，不能用 nominal quota 或 checkpoint 数量冒充精确 CPU/token 计量。模型、推理强度或实际资源未被平台公开时标为未知，不承诺已经做到不可观测的物理算力相等。
 
 ## 上线与验收
 
