@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "5a78ca30-9d1c-832a-9fad-177047e49dff"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -401,7 +403,7 @@
       "started_slots": 2
     },
     "PO-HBW-WEIGHTED-REPAIR-20260927": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 573.452,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 525,
+  "revision": 526,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2942,6 +2944,29 @@
       "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "TASK_RESEARCH"
+    },
+    "5a78ca30-9d1c-832a-9fad-177047e49dff": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "PO-HBW-WEIGHTED-REPAIR-20260927",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T16:09:50.773Z",
+      "run_id": "5a78ca30-9d1c-832a-9fad-177047e49dff",
+      "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-02T16:10:00Z started 2026-12-02T16:08:33.043460Z chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT informed independent portable researcher, worker 6aca191dbd7c8191a2ba3714fcc5be7d run 5a78ca30-9d1c-832a-9fad-177047e49dff; native role not asserted",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/05b25eb6ca033387dc860cf4cae969da6e13d823/research_notes/portable_direct/2026-12-02_r2_hbw_all_threshold_residue_first_hit_d2af979e.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-HBW-WEIGHTED-REPAIR-20260927",
+        "source_permission_ref": "Current user instruction and docs/PORTABLE_RESEARCH_PROTOCOL.md; independent source-backed work only, no adoption of protected owner"
+      },
+      "selection_seed": "3do0kgsg8ib-pcw5hk927wf-8brzgrwtl9a-3hah904t4xo",
+      "service_score_before": 2,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
     },
     "5bad6fae-95d0-832c-8f43-2559ecc43a5d": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -8737,5 +8762,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T16:07:33.579Z"
+  "updated_at": "2026-12-02T16:09:50.773Z"
 }
