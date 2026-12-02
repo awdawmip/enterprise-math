@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "7a6d2585-3fe0-832d-a1c8-50e3cb1dd96c",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "3f7551c2-01c8-8324-93aa-479854f92fd7",
     "6adb18415ee4819092680958855e79c9": "6fbb4b2d-4410-8323-b2bb-098f60d749c1"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -237,9 +236,9 @@
       "started_slots": 2
     },
     "OBJ-EARLY-BOTTLENECK-REVISIT-20260930": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 391.387,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 624.619,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 522,
+  "revision": 523,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1953,6 +1952,7 @@
     "3f7551c2-01c8-8324-93aa-479854f92fd7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T16:11:22.654Z",
+      "ended_at": "2026-12-02T16:05:15.886Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E; own informed Driver lane; prior authors retained; independent portable reproduction, not decisive review",
         "frontier_ref": "c2d560c9b23b1c9d2486f9ef77fe796802808e00:research_notes/portable_direct/R004_SEPARATOR_RELATION_DYNAMIC_DEFECT_20261202_3f38023f.md",
@@ -1960,9 +1960,21 @@
         "mother_problem_id": "OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; current informed Driver and user-authorized independent non-overwriting reproduction; no reserved formal Task access"
       },
+      "finish_evidence": {
+        "activity_status": "Associated own RA-F4BCAF5C06964965C91555CF at 57d92434bb9c798757afcfc6652f26d928a8e69b, exact readback; observation sidecar pending",
+        "boundary_note": "Homogeneous external finite-ring auxiliary, arbitrary outside contexts, exact interface state bound not update-runtime lower bound. No formal claim, protected run, Result, independent review or native BRC execution. Mother OPEN; no further science.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/c76f44f875b2de773d16644e50ed5eb14b0e333d/research_notes/driver/2026-12-03_r004_separator_context_minimality_3f7551c2.md",
+        "outcome": "AUTHOR_PROVED_EXACT_UNIVERSAL_CONTEXT_EQUIVALENCE_AND_SHARP_SEPARATOR_INFORMATION_ORDER / 11992_EXACT_ROOT_OBSERVATIONS_REPLAYED / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/c76f44f875b2de773d16644e50ed5eb14b0e333d/research_notes/driver/2026-12-03_r004_separator_context_minimality_3f7551c2.md blob 1722b710acb28294ddb39ab1b7929283dcfc83ee sha256 7b63a3f58f180843a6f19cfec58def217afbb4f9ab0fc3950962e5a5282b8e10; complete immutable text readback and code replay verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 233.232,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T16:01:08.897Z",
       "run_id": "3f7551c2-01c8-8324-93aa-479854f92fd7",
@@ -1979,7 +1991,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T16:01:22.654Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -8706,5 +8718,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T16:02:09.492Z"
+  "updated_at": "2026-12-02T16:05:15.886Z"
 }
