@@ -281,7 +281,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 481.157,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 543,
+  "revision": 544,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1119,6 +1119,14 @@
     },
     "1375ff39-40e0-8333-927b-3d63fcaf98a2": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T17:18:14.671Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; independent portable continuation; no CLAIM or review",
+        "frontier_ref": "473de6192e2788e252510b59c90997a419303fda:research_notes/portable_direct/HXPI_PRIME_NORM_UNIFORM_SIEVE_AND_LABEL_RESIDUAL_20261202_02992226.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#每次定时研究的闭环"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
       "nominal_seconds": 600,
@@ -1126,6 +1134,7 @@
       "reserved_at": "2026-12-02T17:08:02.385Z",
       "run_id": "1375ff39-40e0-8333-927b-3d63fcaf98a2",
       "run_identity_ref": "automations.peek in_progress; scheduled_for 2026-12-02T17:00:35Z; started_at 2026-12-02T17:04:46.958774Z; chat_ref null",
+      "save_by_at": "2026-12-02T17:16:14.671Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; independent portable continuation; no CLAIM or review",
         "frontier_ref": "473de6192e2788e252510b59c90997a419303fda:research_notes/portable_direct/HXPI_PRIME_NORM_UNIFORM_SIEVE_AND_LABEL_RESIDUAL_20261202_02992226.md",
@@ -1136,7 +1145,8 @@
       "selection_seed": "i6315gehgc-5visglujufh-46n8202hccn-kzdx69utkjg",
       "service_score_before": 2,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T17:08:14.671Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -9020,5 +9030,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T17:08:02.385Z"
+  "updated_at": "2026-12-02T17:08:14.671Z"
 }
