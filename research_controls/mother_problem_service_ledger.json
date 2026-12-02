@@ -262,7 +262,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 718.6279999999999,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 598,
+  "revision": 599,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1321,6 +1321,14 @@
     },
     "1e8e51fc-7464-8333-b5a3-60549dc15029": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T20:05:46.199Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
+        "frontier_ref": "849287fb61f75946151ae31cf18512f606ae7979:research_task_records/RS-C77-RATIONAL-POSITIVE-RATIO-20261123/TP2-7352AE047A4BE2383892.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-INVENTORY-RATIONALIZATION-20261123",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; own recovery r6-1e8e51fc-recovery shows no runs and only successful session_start; independent derivation, no formal CLAIM or owner mutation; global owner query original r6-1e8e51fc-owner pending"
+      },
       "inventory_snapshot_id": "Source map blob aec7bc509c0a4a4ce1ee62664243a342236836ad; own recovery status verified; independent portable pool",
       "mother_problem_id": "OBJ-INVENTORY-RATIONALIZATION-20261123",
       "nominal_seconds": 600,
@@ -1328,6 +1336,7 @@
       "reserved_at": "2026-12-02T19:55:35.073Z",
       "run_id": "1e8e51fc-7464-8333-b5a3-60549dc15029",
       "run_identity_ref": "Verified automation peek 2026-12-02T19:50:00Z in_progress; actual last_run id",
+      "save_by_at": "2026-12-02T20:03:46.199Z",
       "selection": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "849287fb61f75946151ae31cf18512f606ae7979:research_task_records/RS-C77-RATIONAL-POSITIVE-RATIO-20261123/TP2-7352AE047A4BE2383892.json",
@@ -1338,7 +1347,8 @@
       "selection_seed": "2f68fcd6ed63b28a3690c85006507eda",
       "service_score_before": 2,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T19:55:46.199Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "TASK_RESEARCH"
     },
@@ -9841,5 +9851,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T19:55:35.073Z"
+  "updated_at": "2026-12-02T19:55:46.199Z"
 }
