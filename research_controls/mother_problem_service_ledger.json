@@ -227,7 +227,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 544.289,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 489,
+  "revision": 490,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5151,6 +5151,15 @@
     },
     "aa3a4b22-2258-8325-97f9-5a3b79b90196": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T14:46:35.510Z",
+      "execution": {
+        "author_ref": "ChatGPT portable worker 6aca1a0cb1208191aec55f332c71ea1c run aa3a4b22-2258-8325-97f9-5a3b79b90196; native identity unconfirmed",
+        "frontier_ref": "0563a34bd00e55dfb5e002591bdec522bec8016e:research_notes/portable_direct/2026-12-02_r2_cfd_fullfield_rms_residual_b688278f.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
+        "scope": "Independent CFD residual-bound proof/verification based on saved permitted frontier; no native execution; original owner read failed before submission, previous own portable slot YIELDED, no pending native mutation.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independently rederive/check saved science, no protected publication or native claim"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
       "nominal_seconds": 600,
@@ -5158,6 +5167,7 @@
       "reserved_at": "2026-12-02T14:36:22.427Z",
       "run_id": "aa3a4b22-2258-8325-97f9-5a3b79b90196",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T14:30:00Z started 14:34:33.576669Z chat_ref=null",
+      "save_by_at": "2026-12-02T14:44:35.510Z",
       "selection": {
         "author_ref": "ChatGPT portable worker 6aca1a0cb1208191aec55f332c71ea1c run aa3a4b22-2258-8325-97f9-5a3b79b90196; native identity unconfirmed",
         "frontier_ref": "0563a34bd00e55dfb5e002591bdec522bec8016e:research_notes/portable_direct/2026-12-02_r2_cfd_fullfield_rms_residual_b688278f.md",
@@ -5168,7 +5178,8 @@
       "selection_seed": "aa3a4b22-p29xv15ksn981mq7f3a0s9",
       "service_score_before": 2,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T14:36:35.510Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -8210,5 +8221,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:36:22.427Z"
+  "updated_at": "2026-12-02T14:36:35.510Z"
 }
