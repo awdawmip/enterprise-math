@@ -181,7 +181,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 513.488,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "MP-R6-BFIXODD32": {
       "inflight_slots": 0,
@@ -456,7 +456,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 253,
+  "revision": 254,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4378,9 +4378,17 @@
     },
     "f43088be-165c-8333-9608-18d652d4b7c5": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T03:10:58.119Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "EM-DVR-DEBB5E (own Driver lane; independent portable contribution, prior exposure disclosed)",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/78f572769b8d05fcc798340c1a564fb91e00557d/research_notes/portable_direct/EC49_SHARED_EXPOSURE_PACKET_REPRESENTATIVES.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R4-BRC-M14-RESIDUAL-FIDELITY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; current user allows independent non-overwriting reproduction; exact mapped research-note frontier, no native task authority"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R4-BRC-M14-RESIDUAL-FIDELITY",
       "nominal_seconds": 600,
@@ -4388,6 +4396,7 @@
       "reserved_at": "2026-12-02T03:00:43.580Z",
       "run_id": "f43088be-165c-8333-9608-18d652d4b7c5",
       "run_identity_ref": "automations.peek: in_progress; scheduled_for 2026-12-02T03:00:00Z; started_at 2026-12-02T02:58:33.814037Z; chat_ref null",
+      "save_by_at": "2026-12-02T03:08:58.119Z",
       "selection": {
         "author_ref": "EM-DVR-DEBB5E (own Driver lane; independent portable contribution, prior exposure disclosed)",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/78f572769b8d05fcc798340c1a564fb91e00557d/research_notes/portable_direct/EC49_SHARED_EXPOSURE_PACKET_REPRESENTATIVES.md",
@@ -4398,7 +4407,8 @@
       "selection_seed": "1229ff3aa498a1a3f3d5f3fd65734dae6ee3369c50f426be305bd14540792e85",
       "service_score_before": 1,
       "source_role": "RESEARCH_DRIVER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T03:00:58.119Z",
+      "state": "STARTED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -4579,5 +4589,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T03:00:43.580Z"
+  "updated_at": "2026-12-02T03:00:58.119Z"
 }
