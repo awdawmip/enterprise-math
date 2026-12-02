@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "7a6d2585-3fe0-832d-a1c8-50e3cb1dd96c"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -109,9 +107,9 @@
       "started_slots": 2
     },
     "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 610.634,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 934.721,
+      "served_slots": 3,
       "started_slots": 3
     },
     "MP-OAI003-QUASI-RIEMANN": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 524,
+  "revision": 525,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4027,6 +4025,7 @@
     "7a6d2585-3fe0-832d-a1c8-50e3cb1dd96c": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T16:12:09.492Z",
+      "ended_at": "2026-12-02T16:07:33.579Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; r1-7a6d2585-recovery-read",
         "frontier_ref": "20d0debf674ff5a24171ad15912a1dff36bb5fc9:research_notes/portable_direct/2026-12-02_r6_p021_constrained_transport_cycle_lattice_53978b38.md",
@@ -4034,9 +4033,19 @@
         "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md independent study of permitted frozen source; no formal claim or review"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "fcc6cdf5b1e4d7b5de84b7c48b91020085f2e4de:research_notes/portable_direct/2026-12-03_r1_p021_cactus_spectrum_7a6d2585.md",
+        "outcome": "AUTHOR_PROOF_P021_EXACT_CYCLE_COORDINATES_CACTUS_SPECTRUM_SHARP_GAPS_AND_SUBSET_SUM_REDUCTION; 91189 fiber checks, 295292 spectrum checks, 63832 normalized greedy target checks, 3905 subset-sum encodings; immutable replay; NOT_REVIEWED; no native BRC computation; mother OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable exact full proof readback fcc6cdf5b1e4d7b5de84b7c48b91020085f2e4de blob a5c51397cde2d1d9f4ee16a334962decd1744c80 SHA256 7cba0c3ab352bd8e2a9c1937dd00f509d879f35260e9b212bf8a586f7df73d12; checker 6df9f29277d14e9b65cb01d9fe5c7fa84d3ab6a8 blob b413d8fcf8a26a5dd62800d4684c692a6809281b exact replay; Activity 880684cb043355c1391bbb645032b7ebb806865c full readback 209 events, strict observation audit VERIFY_EM_PUBLICATION; journal 9069fb48df3c035c8f9c0272f2397c95c707e651 verified. Own r1-7a6d2585-recovery-read no runs/uploads/unknown mutations; owner read r1-7a6d2585-owner-inventory SUCCEEDED INV-a8be6986bb6cd226dcade51df49a5e72 no LEASED at observed 16:01:51Z; no formal run.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 324.087,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T16:01:57.656Z",
       "run_id": "7a6d2585-3fe0-832d-a1c8-50e3cb1dd96c",
@@ -4053,7 +4062,7 @@
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T16:02:09.492Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -8728,5 +8737,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T16:07:28.368Z"
+  "updated_at": "2026-12-02T16:07:33.579Z"
 }
