@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "58823bea-8228-8322-b696-ee008d4fc193"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -295,9 +293,9 @@
       "started_slots": 2
     },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 368.132,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 676.251,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 266,
+  "revision": 267,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1636,6 +1634,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T03:38:56.316Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; native identity unconfirmed",
         "frontier_ref": "b208271defd5af6f6bdf5188151c0c0d39b63030:research_notes/portable_direct/POWER_ONHOUR_WHEEL_COVERAGE_COST_20261201_981e8679.md",
@@ -1645,9 +1644,20 @@
         "scope": "Independent portable mathematical continuation of prior durable POWER note; no formal task execution, CLAIM or protected state mutation. Native status identity check unavailable (no operation sent); bridge owner read requested, no ownership asserted.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research of durable prior portable artifact"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "d3896d56d8e9d99c845f19522f88d1b3067bc304:research_notes/portable_direct/power_hub_fiber_floor_sum_20261202_58823bea/REPORT.md",
+        "next_action": "When reallocated, evaluate per-branch hub support on frozen R85/R87 benchmark inputs, compare all cost including CRT preprocessing vs exact LLL, validate original factor constraints; preserve witness vs exhaustive coverage distinction.",
+        "outcome": "AUTHOR_PROVED_EXACT_HUB_FIBER_PROJECTION_FLOOR_SUM_SUPPORT_AND_OUTPUT_SENSITIVE_ENUMERATION_CONDITIONAL_COST_BOUND_EXACT_FINITE_CHECKS_NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "d3896d56d8e9d99c845f19522f88d1b3067bc304:research_notes/portable_direct/power_hub_fiber_floor_sum_20261202_58823bea/REPORT.md blob 99cf4b02e49c96f09e1568542b5cb82a7185f42f exact full readback; verifier bdc805b47748e94a7fdc841633c8cfc8cbd1e6ee:research_notes/portable_direct/power_hub_fiber_floor_sum_20261202_58823bea/verify.js blob acf3ee320a55843bce648a03602496aff13fa980 full readback and identical executed output; owner #7141 and exact task #7142 SUCCEEDED; portable no protected run, Activity association pending",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 308.119,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T03:33:35.422Z",
       "run_id": "58823bea-8228-8322-b696-ee008d4fc193",
@@ -1665,7 +1675,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T03:33:48.197Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -4768,5 +4778,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T03:33:48.197Z"
+  "updated_at": "2026-12-02T03:38:56.316Z"
 }
