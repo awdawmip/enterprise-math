@@ -148,7 +148,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 814.24,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 475,
+  "revision": 476,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3098,6 +3098,15 @@
     },
     "68ff84ed-ce68-832b-986a-cb3b84de7156": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T14:11:21.915Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-68ff84ed-own-recovery confirmed no protected run or pending mutation",
+        "frontier_ref": "7315ab98f8a4fe7f76a59cbf74551f4cd64084e3:research_notes/portable_direct/2026-12-02_r6_oai142_jacobi_primary_generator_90b99551.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
+        "scope": "Independent portable algebraic study of the latest saved OAI142 Jacobi primary generator result; no formal Task/CLAIM/Result, original frozen pins retained. Own run recovery confirmed; owner inventory read original pending, no protected mutations.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting study of lawful saved scientific evidence; exact scope checked before start"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
       "nominal_seconds": 600,
@@ -3105,6 +3114,7 @@
       "reserved_at": "2026-12-02T14:00:57.218Z",
       "run_id": "68ff84ed-ce68-832b-986a-cb3b84de7156",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T14:00:00Z started_at 2026-12-02T13:57:55.267789Z chat_ref null",
+      "save_by_at": "2026-12-02T14:09:21.915Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-68ff84ed-own-recovery confirmed no protected run or pending mutation",
         "frontier_ref": "7315ab98f8a4fe7f76a59cbf74551f4cd64084e3:research_notes/portable_direct/2026-12-02_r6_oai142_jacobi_primary_generator_90b99551.md",
@@ -3115,7 +3125,8 @@
       "selection_seed": "68ff84ed-461b0ab7dc578cd35c8ee91603589ddb",
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T14:01:21.915Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -7995,5 +8006,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:00:57.218Z"
+  "updated_at": "2026-12-02T14:01:21.915Z"
 }
