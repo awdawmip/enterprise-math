@@ -365,7 +365,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 507.274,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M": {
       "inflight_slots": 0,
@@ -454,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 243,
+  "revision": 244,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1832,9 +1832,19 @@
     },
     "6b35cdd4-f474-832b-aadf-90a3bed2b698": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T02:37:52.879Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "ChatGPT informed portable researcher; native identity unconfirmed",
+        "frontier_ref": "e6f3df35355139572e408698eb01ca6d642b9917:research_notes/portable_direct/riesel_r4_fifteen_prefix_20261201_82e7b2c3/REPORT.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
+        "prior_run": "82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1",
+        "scope": "Independent informed portable follow-up to durable prior proof; no native task/claim, no protected write, frozen prior inputs preserved.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research of previously durable portable material"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
       "nominal_seconds": 600,
@@ -1842,6 +1852,7 @@
       "reserved_at": "2026-12-02T02:27:42.331Z",
       "run_id": "6b35cdd4-f474-832b-aadf-90a3bed2b698",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T02:30:00Z started 02:25:57.730742Z chat_ref null, matched invocation",
+      "save_by_at": "2026-12-02T02:35:52.879Z",
       "selection": {
         "author_ref": "ChatGPT informed portable researcher; native identity unconfirmed",
         "frontier_ref": "e6f3df35355139572e408698eb01ca6d642b9917:research_notes/portable_direct/riesel_r4_fifteen_prefix_20261201_82e7b2c3/REPORT.md",
@@ -1853,7 +1864,8 @@
       "selection_seed": "8619bc0c7afac221dd6451725f602d19",
       "service_score_before": 1,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T02:27:52.879Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -4405,5 +4417,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:27:42.331Z"
+  "updated_at": "2026-12-02T02:27:52.879Z"
 }
