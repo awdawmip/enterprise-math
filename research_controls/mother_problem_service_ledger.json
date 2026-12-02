@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "aeced7e8-9230-8321-ad27-b95a11d50c11",
     "6accd3a16ca88191a9d5cfd8e9334c62": "be465c1e-d940-832c-b874-3cfab256cf5c"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -337,7 +338,7 @@
       "started_slots": 2
     },
     "OBJ-RH-BRC-CARRY-CLOSURE-20260909": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 432.267,
       "served_slots": 2,
       "started_slots": 2
@@ -459,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 644,
+  "revision": 645,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7105,6 +7106,29 @@
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
+    "aeced7e8-9230-8321-ad27-b95a11d50c11": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "PORTABLE_SOURCE_MAP:2b30d1092b3afe5a12940d81e34d8b79f03ce3ff",
+      "mother_problem_id": "OBJ-RH-BRC-CARRY-CLOSURE-20260909",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T22:04:00.200Z",
+      "run_id": "aeced7e8-9230-8321-ad27-b95a11d50c11",
+      "run_identity_ref": "automations.peek current in_progress 2026-12-02T22:00:00Z",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-aeced7e8-recovery no runs/uploads/pending mutations",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/312cdedfb013b64645d8c19c00c2196643eabafe/research_notes/portable_direct/2026-12-02_r2_rhcarry_single_grid_mellin_density_f053bba0.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RH-BRC-CARRY-CLOSURE-20260909",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting study of lawful published frontier; exact scope before start"
+      },
+      "selection_seed": "a900fa3bbedc3a7c7688c5517a69a989",
+      "service_score_before": 2,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "TASK_RESEARCH"
+    },
     "af070287-d26c-8330-a0e4-96429d36cb59": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T15:14:34.534Z",
@@ -10532,5 +10556,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T22:03:13.910Z"
+  "updated_at": "2026-12-02T22:04:00.200Z"
 }
