@@ -372,7 +372,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 374.114,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION": {
       "inflight_slots": 0,
@@ -455,7 +455,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 251,
+  "revision": 252,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2819,9 +2819,17 @@
     },
     "979d94c4-94c8-8328-8af3-d245b2dcc385": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T03:09:24.794Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-979d94c4-own-recovery runs=[] uploads=[]",
+        "frontier_ref": "132755edff246db0243c12d31dbeba53152dd89f:research_notes/portable_direct/2026-12-02_r6_perfect_prime_ap_endpoint_coefficients_m11.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; prior DURABLE portable frontier, separate non-overwriting independent reproduction, frozen science retained"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
       "nominal_seconds": 600,
@@ -2829,6 +2837,7 @@
       "reserved_at": "2026-12-02T02:59:14.286Z",
       "run_id": "979d94c4-94c8-8328-8af3-d245b2dcc385",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T03:00:00Z started_at 2026-12-02T02:56:52.140124Z chat_ref null",
+      "save_by_at": "2026-12-02T03:07:24.794Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-979d94c4-own-recovery runs=[] uploads=[]",
         "frontier_ref": "132755edff246db0243c12d31dbeba53152dd89f:research_notes/portable_direct/2026-12-02_r6_perfect_prime_ap_endpoint_coefficients_m11.md",
@@ -2839,7 +2848,8 @@
       "selection_seed": "7cf354788978b96358554b72fe990ccd",
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T02:59:24.794Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -4542,5 +4552,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:59:14.286Z"
+  "updated_at": "2026-12-02T02:59:24.794Z"
 }
