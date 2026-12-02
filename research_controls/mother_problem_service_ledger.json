@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6accd3a16ca88191a9d5cfd8e9334c62": "643ae734-40dc-8321-9c37-241521e1b3ac"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -139,9 +137,9 @@
       "started_slots": 1
     },
     "MP-OAI116-NONCOMMUTATIVE-HITTING": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 379.441,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 626.9549999999999,
+      "served_slots": 2,
       "started_slots": 2
     },
     "MP-OAI142-PRIME-FIELD-FACTORIZATION": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 296,
+  "revision": 297,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1986,6 +1984,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T05:06:30.104Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E / original managed driver; actual prior exposure retained; independent portable author-side analysis, not independent formal review",
         "frontier_ref": "e094453018dd97e6f1f04bdd608e4ba68c859c3c:research_notes/portable_direct/2026-12-01_r1_oai116_diagonal_jets_and_ordered_residual.md",
@@ -1993,9 +1992,21 @@
         "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; current user authorization for independent reproduction or bounded external mathematical proof, non-overwriting; no native task/review authority"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING separate Activity association; no protected run or native mutation",
+        "boundary_note": "Completed one external characteristic-zero mathematical unit with exact proof and finite crosscheck. Original author and source pins retained. No formal Task, CLAIM, Result acceptance, review, or parent completion. No additional scientific unit started; X6 exclusive historical continuation deferred.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/bba6551b4f0a9039bf7fbfd8f5c58a888a7c9920/research_notes/driver/2026-12-02_oai116_recursive_swap_all_order_detection.md",
+        "outcome": "AUTHOR_PROVED_ALL_ORDER_RECURSIVE_SWAP_RANK_AND_LOGARITHMIC_UNIVERSAL_SEPARATION_LOWER_BOUND / EXACT_BIGINT_REGRESSION / NOT_REVIEWED / MOTHER_OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/bba6551b4f0a9039bf7fbfd8f5c58a888a7c9920/research_notes/driver/2026-12-02_oai116_recursive_swap_all_order_detection.md blob aebdf6efb232cb0fe08811b253f771e415a2e1b2; full immutable UTF-8 readback matched",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 247.514,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T05:02:11.752Z",
       "run_id": "643ae734-40dc-8321-9c37-241521e1b3ac",
@@ -2012,7 +2023,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T05:02:22.590Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -5250,5 +5261,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:05:30.611Z"
+  "updated_at": "2026-12-02T05:06:30.104Z"
 }
