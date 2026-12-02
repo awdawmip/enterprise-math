@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "e76b2fe2-b4d4-8329-8589-32a9bc807d16",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "328adf9b-a640-8320-a81c-7df57f0f0aa4"
+    "6aca187128148191bc105970e7e1e7cf": "e76b2fe2-b4d4-8329-8589-32a9bc807d16"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -74,9 +73,9 @@
       "started_slots": 2
     },
     "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 433.121,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 777.2909999999999,
+      "served_slots": 2,
       "started_slots": 2
     },
     "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 439,
+  "revision": 440,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1578,6 +1577,7 @@
     "328adf9b-a640-8320-a81c-7df57f0f0aa4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T12:10:15.158Z",
+      "ended_at": "2026-12-02T12:05:59.328Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E; original informed Driver lane; original contributors retained; portable non-overwriting science",
         "frontier_ref": "8e3272f6979b3b020565b5baf04fc000fc5fc927:research_notes/driver/2026-12-02_portfolio_e37119_rotation5/weil.md",
@@ -1585,9 +1585,21 @@
         "mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; current user independent-work authorization"
       },
+      "finish_evidence": {
+        "activity_status": "Own RA-F4BCAF5C06964965C91555CF associated, exact readback 94531ab5dda298e1e85222c1919735826e3c7a0a, machine observation VERIFY_EM_PUBLICATION",
+        "boundary_note": "General threshold lemma; explicit L0+10^-28, margin 4e-20 conditional on previous saved R_240>=8e-20 author certificate; 14 exact rational checks passed, including old tail, but Arb head not independently rerun. No protected native research run opened, no formal Result/Review/Task closure, no further scientific unit.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/7c5efeb8a8f8a32e1806314b86ccbc7b18819280/research_notes/driver/2026-12-02_weil_prime_threshold_strip_schur_328adf9b.md",
+        "outcome": "PROVED_CONDITIONAL_PRIME_POWER_THRESHOLD_STRIP_SCHUR_CONTINUATION_AND_EXACT_RATIONAL_AUDIT_UNREVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/7c5efeb8a8f8a32e1806314b86ccbc7b18819280/research_notes/driver/2026-12-02_weil_prime_threshold_strip_schur_328adf9b.md blob 84a075caf83548a4966d254e922f561ab429df42 sha256 ec55f428f3623e98af2522423eb4af5ed48314e90ddeb4a7838f6c52e4900360; immutable full-text readback verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 344.17,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T12:00:00.991Z",
       "run_id": "328adf9b-a640-8320-a81c-7df57f0f0aa4",
@@ -1604,7 +1616,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T12:00:15.158Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -7451,5 +7463,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T12:04:30.091Z"
+  "updated_at": "2026-12-02T12:05:59.328Z"
 }
