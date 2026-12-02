@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "4279d6df-ffb4-8328-98e2-25209ff48bfc"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -167,7 +169,7 @@
       "started_slots": 2
     },
     "MP-R3-X6-FIXED-MAP-BITS": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 735.069,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 483,
+  "revision": 484,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1855,6 +1857,29 @@
       "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
+    },
+    "4279d6df-ffb4-8328-98e2-25209ff48bfc": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T14:10:00.405Z",
+      "run_id": "4279d6df-ffb4-8328-98e2-25209ff48bfc",
+      "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T14:10:00Z started 2026-12-02T14:08:15.754693Z chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 4279d6df-ffb4-8328-98e2-25209ff48bfc; native identity unconfirmed",
+        "frontier_ref": "b59286765e6056a079cf0ddb607fb0b0b70e7306:research_notes/portable_direct/r3_t16_full_cover_20261202_e2658cfb/REPORT.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
+        "source_permission_ref": "Current user request and docs/PORTABLE_RESEARCH_PROTOCOL.md; independent research on saved permitted frontier; no protected Task/CLAIM"
+      },
+      "selection_seed": "53iania2je4-d4ykujph6x8-3smhoxmmt29-6aabeiz52pr",
+      "service_score_before": 2,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
     },
     "45580b1c-8eb8-832c-b775-992b3e55a95f": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -8106,5 +8131,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:08:49.697Z"
+  "updated_at": "2026-12-02T14:10:00.405Z"
 }
