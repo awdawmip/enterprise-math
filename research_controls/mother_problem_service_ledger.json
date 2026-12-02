@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "586d7879-fbf4-832c-afc0-d27ae49d237b",
     "6accd3a16ca88191a9d5cfd8e9334c62": "89e5a62d-fae8-8323-a9a8-d39175fbbd8e",
     "6adb18415ee4819092680958855e79c9": "ba7b6c74-7768-8324-b445-722c957bfa24"
   },
@@ -369,9 +368,9 @@
       "started_slots": 3
     },
     "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 901.25,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1182.853,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 666,
+  "revision": 667,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3466,6 +3465,7 @@
     "586d7879-fbf4-832c-afc0-d27ae49d237b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T23:12:08.993Z",
+      "ended_at": "2026-12-02T23:06:50.596Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-586d7879-recovery clear",
         "frontier_ref": "research_task_records/RS-PARITY-M7-ORIGINAL-TRACE-COMPACT-7-8-EXACT-CERTIFICATE/TP2-6498B953D91A8DE6B8CC.json",
@@ -3473,9 +3473,19 @@
         "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting lawful source research, no formal claim"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "4a03c0995d9c262f2272999e09df0794236a1296:research_notes/portable_direct/2026-12-03_r1_parity_m7_beta_tilt_sharp_ratios_586d7879.md",
+        "outcome": "AUTHOR_PROOF_BETA_TILT_MOMENT_RATIO_AND_M7_POSITIVE_TAIL_R_GE_7_POW_57; SIX_EXACT_BIGINT_CHECKS; NOT_REVIEWED; PROTECTED_COMPACT_JOB_NOT_INVOKED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full proof readback matched blob 35bef9db76ed073add3518220edb4b1f9195f55b SHA256 eb9d30cdaa51b3147126f4172ca08c835c77f11fc08591291614445a7eabd25a; embedded checker reexecuted successfully. Activity e3a309feba42bb6d2825e7de1871a399d50e65c1 and journal 6e9d85e17fc56aa58f3f7551943ab7b63cba8e91 exact readback; strict Activity observation audit pending. Own recovery no runs/uploads/pending mutations. Owner inventory INV-89ee472ec7980ab35b07ab0cebbc55dc SUCCEEDED as-of 2026-12-02T23:03:14.913771Z no LEASED among 552; Source changed during read, no live authority inferred. No protected execution opened.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "PORTABLE_SOURCE_MAP:777cbfacc9f6f47e3da5ec61879b55e8f45c3950",
       "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 281.603,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T23:01:58.168Z",
       "run_id": "586d7879-fbf4-832c-afc0-d27ae49d237b",
@@ -3492,7 +3502,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T23:02:08.993Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10870,5 +10880,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T23:03:08.435Z"
+  "updated_at": "2026-12-02T23:06:50.596Z"
 }
