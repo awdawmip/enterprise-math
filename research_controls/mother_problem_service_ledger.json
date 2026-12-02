@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "b45cd349-aee0-8323-b64f-cc1ddbc73762",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "f3b99a06-30d0-8320-b5f7-d7213a21cba5",
     "6adb18415ee4819092680958855e79c9": "cb17c2dc-30e8-832d-842f-0d12e1ba2951"
   },
@@ -327,9 +326,9 @@
       "started_slots": 1
     },
     "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 291.394,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 515.56,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-RH-APPLICATIONS-WEIGHTED-20261122": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 360,
+  "revision": 361,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4328,6 +4327,7 @@
     "b45cd349-aee0-8323-b64f-cc1ddbc73762": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T08:16:36.888Z",
+      "ended_at": "2026-12-02T08:10:21.054Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-b45cd349-own-recovery",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/909abbf561098c2900d1560200542a1fba4ebafe/research_notes/portable_direct/2026-12-02_r2_on_rf_five_state_exact_memory_repair_4c92f261.md",
@@ -4335,9 +4335,19 @@
         "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting reproduction/derivation from durable prior research, frozen inputs retained"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "0c8e02cb59a81372797da934b45169e4ab1df01e:research_notes/portable_direct/2026-12-02_r1_rf_priced_preparation_phase_boundary_b45cd349.md",
+        "outcome": "AUTHOR_PROVED_GENERAL_PAID_LATENCY_AND_SHARP_NONVANISHING_PHASE_CRITERION; TARGET_REPAIR_AND_PRICED_PREPARATION_FRONTIER; 324 cases / 670 exact assertions, immutable replay; MOTHER OPEN, NOT_REVIEWED, external finite rational model",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable science readback matched blob e070c0aafd91f1bb3fa26b55ba277da81fe49bd4 SHA256 b924b35f9edb5ea7c67c2e102837ae45594f18d0e3a7339fedb2327ed1fc2269; extracted saved checker replay 324 cases 670 assertions, all identical. Activity be2f61a7f444c945c497bef1a2c7c467110108ec blob 769a20dae52ed2d954c4ab135179ba659885f8aa full readback matched, count 201, strict audit VERIFY_EM_PUBLICATION. GK journal 80bd8932025403bcd421dbd35242207f91d4d4d0 full immutable readback matched, both global entry blobs verified same commit. Own recovery r1-b45cd349-own-recovery same-ID metadata read SUCCEEDED, requests all SUCCEEDED no runs or uploads. Owner r1-b45cd349-owner-inventory SUCCEEDED snapshot INV-dafccac562a92747526907009d8c0eb6 as of 08:05:39.884939Z total 552, no LEASED. No native protected execution, no formal mutation.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 224.166,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T08:06:27.267Z",
       "run_id": "b45cd349-aee0-8323-b64f-cc1ddbc73762",
@@ -4354,7 +4364,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T08:06:36.888Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -6259,5 +6269,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T08:08:03.547Z"
+  "updated_at": "2026-12-02T08:10:21.054Z"
 }
