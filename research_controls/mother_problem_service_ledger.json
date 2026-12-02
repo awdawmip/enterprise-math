@@ -172,7 +172,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 735.069,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "MP-R4-BRC-M14-RESIDUAL-FIDELITY": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 484,
+  "revision": 485,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1860,6 +1860,14 @@
     },
     "4279d6df-ffb4-8328-98e2-25209ff48bfc": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T14:20:13.075Z",
+      "execution": {
+        "author_ref": "ChatGPT portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 4279d6df-ffb4-8328-98e2-25209ff48bfc; native identity unconfirmed",
+        "frontier_ref": "b59286765e6056a079cf0ddb607fb0b0b70e7306:research_notes/portable_direct/r3_t16_full_cover_20261202_e2658cfb/REPORT.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
+        "source_permission_ref": "Current user request and docs/PORTABLE_RESEARCH_PROTOCOL.md; independent research on saved permitted frontier; no protected Task/CLAIM"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
       "nominal_seconds": 600,
@@ -1867,6 +1875,7 @@
       "reserved_at": "2026-12-02T14:10:00.405Z",
       "run_id": "4279d6df-ffb4-8328-98e2-25209ff48bfc",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T14:10:00Z started 2026-12-02T14:08:15.754693Z chat_ref null",
+      "save_by_at": "2026-12-02T14:18:13.075Z",
       "selection": {
         "author_ref": "ChatGPT portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 4279d6df-ffb4-8328-98e2-25209ff48bfc; native identity unconfirmed",
         "frontier_ref": "b59286765e6056a079cf0ddb607fb0b0b70e7306:research_notes/portable_direct/r3_t16_full_cover_20261202_e2658cfb/REPORT.md",
@@ -1877,7 +1886,8 @@
       "selection_seed": "53iania2je4-d4ykujph6x8-3smhoxmmt29-6aabeiz52pr",
       "service_score_before": 2,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T14:10:13.075Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -8131,5 +8141,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:10:00.405Z"
+  "updated_at": "2026-12-02T14:10:13.075Z"
 }
