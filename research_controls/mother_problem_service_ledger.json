@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "a63e0ca7-8774-832a-a2b4-7961f8cd3192"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -419,7 +421,7 @@
       "started_slots": 1
     },
     "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 278.718,
       "served_slots": 1,
       "started_slots": 1
@@ -451,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 288,
+  "revision": 289,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3317,6 +3319,32 @@
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
+    "a63e0ca7-8774-832a-a2b4-7961f8cd3192": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T04:59:45.090Z",
+      "run_id": "a63e0ca7-8774-832a-a2b4-7961f8cd3192",
+      "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T05:00:00Z started_at 2026-12-02T04:57:26.224591Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; r1-a63e0ca7-own-recovery all six requests SUCCEEDED; runs=[] uploads=[]",
+        "frontier_ref": "59004d9013f3c6e3005d45350a975e84980f89c9:research_notes/portable_direct/2026-12-02_r1_slowstruct_label_multiplicity_93d33aa1.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting study of lawful saved frontier, exact frozen scope to be checked before start"
+      },
+      "selection_seed": "cdf30ecdb06c6aec5aae8c4220755567",
+      "service_score_before": 1,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
     "a9434666-f75c-8324-85d4-392d4741e394": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T21:11:46.830Z",
@@ -5117,5 +5145,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T04:58:47.266Z"
+  "updated_at": "2026-12-02T04:59:45.090Z"
 }
