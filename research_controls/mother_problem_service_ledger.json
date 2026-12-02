@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "e8228a15-cf00-8327-951a-e3481579699c",
     "6adb18415ee4819092680958855e79c9": "68cc9258-f8d4-8321-ad5b-ebbac3a7c978"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -398,9 +397,9 @@
       "started_slots": 1
     },
     "P022_OBSERVATION_HISTORY_IDENTIFIABILITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 493.726,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1002.746,
+      "served_slots": 2,
       "started_slots": 2
     },
     "PO-HBW-WEIGHTED-REPAIR-20260927": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 400,
+  "revision": 401,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6110,6 +6109,7 @@
     "e8228a15-cf00-8327-951a-e3481579699c": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T10:11:26.853Z",
+      "ended_at": "2026-12-02T10:09:55.873Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e8228a15-recovery-read",
         "frontier_ref": "research_task_records/RS-P022-COMPOSITE-FRANEL-EQUAL-DEPTH-ESCAPE/TP2-E4537008BB8B0CCFF88F.json blob c117a854fe3377a361e2956677bf4d09e68c4411; pinned taskbook blob 9836721fcf415caf47f33957b416e9fd79fb7253",
@@ -6118,9 +6118,19 @@
         "scope": "Independent non-overwriting mathematical study, no formal Task/CLAIM; global owner read queued, original receipt temporarily unavailable; own session recovery has no runs/uploads/pending mutations.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting research on permitted source, no formal task authority"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "0d6cef2f8397ccb40d98fa96db26d9753133f6fd:research_notes/portable_direct/2026-12-02_r1_p022_rank_nine_five_prime_gate_e8228a15.md",
+        "outcome": "AUTHOR_PROOF_RANK_NINE_FIVE_PRIME_GATE; EXACT_REPLAY; NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable proof readback blob 03ea79b8df8c996a5e39fd24e6cd7f5c927d469f SHA256 c7fb26dcf533e71e582444bb72d83f9ded6e57c90c49057d9f4df77225c83fb9; exact checker replay 179079 updates, 5 tuples, zero rank passes, 2 midpoint witnesses; Activity bbf98fd98e424e7b44f8229dbc3e5fae288c71e3 and journal d66286b27f62502713a1034af51c38d9c74916a5 full readbacks verified. Own recovery clear and owner inventory INV-0ebe277f0952d0f3de42d3cb736f2a19 no leased entries. Portable only; no formal execution to release. Strict Activity observation audit pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "P022_OBSERVATION_HISTORY_IDENTIFIABILITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 509.02,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T10:00:55.249Z",
       "run_id": "e8228a15-cf00-8327-951a-e3481579699c",
@@ -6137,7 +6147,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T10:01:26.853Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -6861,5 +6871,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T10:09:22.045Z"
+  "updated_at": "2026-12-02T10:09:55.873Z"
 }
