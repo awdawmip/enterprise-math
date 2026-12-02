@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "28ca7c9b-e560-832c-9b31-1d5219c3dd9b"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -31,9 +29,9 @@
       "started_slots": 1
     },
     "EM-FREE-F6D046-RAMANUJAN-GEOMETRY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 511.148,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1015.0260000000001,
+      "served_slots": 2,
       "started_slots": 2
     },
     "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 287,
+  "revision": 288,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1059,6 +1057,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T04:58:47.266Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE/RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-EMF6D046-R106-TWO-ADIC-HERMITIAN-UNITARY/TP2-402BA15B13CB1466DCBD.json",
@@ -1066,9 +1065,21 @@
         "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING_ASSOCIATION",
+        "boundary_note": "Portable independent proof saved and fully read back; global C3 excluded, three polarized classes distinct, group order <=8; no native claim; independent review and exact group/theta remain. Global journal 15181b4c04e0290068473d5ed769ca7a8f1f363c verified.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/0d80bd08ae95c8701e0992bf5dbab6bae41cc07c/research_notes/portable_direct/2026-12-02_r6_p46_global_unitary_frobenius_obstruction_28ca7c9b.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/0d80bd08ae95c8701e0992bf5dbab6bae41cc07c/research_notes/portable_direct/2026-12-02_r6_p46_global_unitary_frobenius_obstruction_28ca7c9b.md blob 957551b6c7a909e3911643b3731930383dcd49fb, exact full readback",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 503.878,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T04:50:08.685Z",
       "run_id": "28ca7c9b-e560-832c-9b31-1d5219c3dd9b",
@@ -1085,7 +1096,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T04:50:23.388Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "TASK_RESEARCH"
     },
@@ -5106,5 +5117,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T04:50:23.388Z"
+  "updated_at": "2026-12-02T04:58:47.266Z"
 }
