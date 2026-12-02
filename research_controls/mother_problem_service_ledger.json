@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "979d94c4-94c8-8328-8af3-d245b2dcc385",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "f43088be-165c-8333-9608-18d652d4b7c5"
+    "6aca187128148191bc105970e7e1e7cf": "979d94c4-94c8-8328-8af3-d245b2dcc385"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -176,9 +175,9 @@
       "started_slots": 1
     },
     "MP-R4-BRC-M14-RESIDUAL-FIDELITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 513.488,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 885.0040000000001,
+      "served_slots": 2,
       "started_slots": 2
     },
     "MP-R6-BFIXODD32": {
@@ -454,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 256,
+  "revision": 257,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4391,6 +4390,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T03:07:09.635Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E (own Driver lane; independent portable contribution, prior exposure disclosed)",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/78f572769b8d05fcc798340c1a564fb91e00557d/research_notes/portable_direct/EC49_SHARED_EXPOSURE_PACKET_REPRESENTATIVES.md",
@@ -4398,9 +4398,21 @@
         "mother_problem_id": "MP-R4-BRC-M14-RESIDUAL-FIDELITY",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; current user allows independent non-overwriting reproduction; exact mapped research-note frontier, no native task authority"
       },
+      "finish_evidence": {
+        "activity_status": "PENDING separate Activity association; no new native mutation or protected research run",
+        "boundary_note": "Exact theorem and actual 50-graph exhaustive simple-path packing crosscheck saved and verified; no further scientific unit started. Deferred X6 mother retains its service debt. No native BRC calculation, formal claim, Result, review, or closure.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/eded5296d7c01dbf1f09b80161837de1d454e340/research_notes/driver/2026-12-02_ec49_serial_parallel_corridor_quotient.md",
+        "outcome": "SCOPED_SERIAL_PARALLEL_CORRIDOR_QUOTIENT_AND_COMPRESSED_COVERAGE_PROVED_UNREVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/eded5296d7c01dbf1f09b80161837de1d454e340/research_notes/driver/2026-12-02_ec49_serial_parallel_corridor_quotient.md blob 013938353a8e977e431f6de479937f76b7791e1e; complete immutable text equality verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R4-BRC-M14-RESIDUAL-FIDELITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 371.516,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T03:00:43.580Z",
       "run_id": "f43088be-165c-8333-9608-18d652d4b7c5",
@@ -4417,7 +4429,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T03:00:58.119Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -4609,5 +4621,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T03:02:14.753Z"
+  "updated_at": "2026-12-02T03:07:09.635Z"
 }
