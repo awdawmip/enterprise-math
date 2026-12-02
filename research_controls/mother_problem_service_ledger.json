@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "393963b7-d54c-8323-a48b-9cdb1e030fb6",
     "6aca19ad73b48191855f3936035e18f4": "a3c8d86f-0c40-8326-9043-7e5bfc1a94da"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -380,9 +379,9 @@
       "started_slots": 3
     },
     "OBJ-X6-CRAIG-PATH-REFINEMENT": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 795.694,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1338.466,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-X6-FACTOR-LAYER-20260906": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 592,
+  "revision": 593,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2129,6 +2128,7 @@
     "393963b7-d54c-8323-a48b-9cdb1e030fb6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T19:21:33.415Z",
+      "ended_at": "2026-12-02T19:20:36.187Z",
       "execution": {
         "author_ref": "ChatGPT portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 393963b7-d54c-8323-a48b-9cdb1e030fb6; native research identity unconfirmed",
         "frontier_ref": "de88db9a22a0640347944f705bcac47c2088d765:research_notes/portable_direct/2026-12-02_onhour_x6_deletion_fixed_table_radial_and_diameter_cf6c9193.md",
@@ -2136,9 +2136,19 @@
         "mother_problem_id": "OBJ-X6-CRAIG-PATH-REFINEMENT",
         "source_permission_ref": "Current user direction; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent permitted frontier only"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "750b77a57e054dd167f0f24440adf998edf06a96:research_notes/portable_direct/2026-12-03_r2_x6_near_radial_support_393963b7.md",
+        "outcome": "PARTIAL",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "commit 750b77a57e054dd167f0f24440adf998edf06a96, blob 3c3324fcc6d039be283d05471d1c14fb8d6332eb, complete exact immutable readback; journal 2d68e77045669d1d3c536021a2cf72a0dfb4305f exact; native read only pending; no formal mutations or protected run in this portable execution",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-X6-CRAIG-PATH-REFINEMENT",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 542.772,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T19:11:19.591Z",
       "run_id": "393963b7-d54c-8323-a48b-9cdb1e030fb6",
@@ -2155,7 +2165,7 @@
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T19:11:33.415Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -9750,5 +9760,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T19:20:30.526Z"
+  "updated_at": "2026-12-02T19:20:36.187Z"
 }
