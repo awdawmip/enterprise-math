@@ -448,12 +448,12 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 286.616,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     }
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 307,
+  "revision": 308,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4579,9 +4579,18 @@
     },
     "e1458797-f1c0-8323-8ea5-edeba71fc563": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T06:00:34.365Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
+        "frontier_ref": "dbe242097597d0495eef3ade2e155fc653ab07be:research_notes/portable_direct/2026-12-02_r1_rsa_prior_art_961e17ac.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "RSA_COLLISION_COLLAPSE_PRACTICE_20260827",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; TP2-0798C0D5D6CFA605184A pinned scope: independent literature classification only, no collision generation or factorization improvement; own recovery r6-e1458797-recovery no runs or uploads; owner query RUNNING; no native task or claim",
+        "unit": "Independent source-backed prior-art comparison of accepted RSA order-depth / subgroup obstruction, preserving prior author R1 and original Result; no formal audit or new cryptographic extraction."
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "RSA_COLLISION_COLLAPSE_PRACTICE_20260827",
       "nominal_seconds": 600,
@@ -4589,6 +4598,7 @@
       "reserved_at": "2026-12-02T05:50:16.485Z",
       "run_id": "e1458797-f1c0-8323-8ea5-edeba71fc563",
       "run_identity_ref": "automations.peek e1458797-f1c0-8323-8ea5-edeba71fc563 in_progress scheduled 2026-12-02T05:50:00Z started 2026-12-02T05:47:21.145415Z chat_ref null; current runtime matches",
+      "save_by_at": "2026-12-02T05:58:34.365Z",
       "selection": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-RSA-EXPONENT-COLLISION-EXTERNAL-PRIOR-ART-DUPLICATION-AUDIT/TP2-0798C0D5D6CFA605184A.json",
@@ -4599,7 +4609,8 @@
       "selection_seed": "7011b630-aab0e535-52fd406e-11be296b",
       "service_score_before": 1,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T05:50:34.365Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -5433,5 +5444,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T05:50:16.485Z"
+  "updated_at": "2026-12-02T05:50:34.365Z"
 }
