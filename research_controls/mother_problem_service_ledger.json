@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "849caa13-7f90-8325-87f4-5fbf2f653d40"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -205,9 +203,9 @@
       "started_slots": 2
     },
     "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 301.78,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 494.49399999999997,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-BRC-UINT64-RESIDUAL-SORTING": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 350,
+  "revision": 351,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2997,6 +2995,7 @@
     "849caa13-7f90-8325-87f4-5fbf2f653d40": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T08:02:05.860Z",
+      "ended_at": "2026-12-02T07:55:18.574Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-RIDGE-RP15-EARLY-REJECT-20260929/TP2-91E89E9950F16623BF67.json",
@@ -3005,9 +3004,20 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; permitted independent scientific reproduction, no formal claim",
         "unit": "Independent symbolic BRC RP15 early-reject bound and scope; no classical reference computation or task-state change"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "d656991f99c8f4527c395b633ae1a916cb8ef1a5:research_notes/portable_direct/2026-12-02_r6_rp15_interval_slope_bitplane_849caa13.md",
+        "next_action": "Verify actual frozen RP15 ZIP bytes/hash and BRC Q_W/J_W carrier, then typed BRC equivalence and full cost regression.",
+        "outcome": "PARTIAL / AUTHOR_SYMBOLIC_PROOF / CONDITIONAL_ON_INHERITED_TYPED_BRC_OBSERVER / NOT_REVIEWED / NATIVE_REPLAY_PENDING",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "GitHub immutable complete exact content readback d656991f99c8f4527c395b633ae1a916cb8ef1a5 blob 9120ff1275933dd9cd5b959053c7f8fbe764dd48; global journal 9da5f9b45c80662cc24474998410f8747bc0006a verified; own recovery no pending run/upload/mutation, active owner filter SUCCEEDED empty, independent PORTABLE no native claim. Activity association separately pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 192.714,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T07:51:45.739Z",
       "run_id": "849caa13-7f90-8325-87f4-5fbf2f653d40",
@@ -3024,7 +3034,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T07:52:05.860Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -6100,5 +6110,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T07:52:05.860Z"
+  "updated_at": "2026-12-02T07:55:18.574Z"
 }
