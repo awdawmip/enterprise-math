@@ -216,7 +216,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 597.155,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916": {
       "inflight_slots": 0,
@@ -461,7 +461,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 479,
+  "revision": 480,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1862,6 +1862,15 @@
     },
     "45580b1c-8eb8-832c-b775-992b3e55a95f": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T14:13:04.623Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163; recovery #7164",
+        "frontier_ref": "f5fb06779e0f416233bea25a9f13d30e217a3319:research_notes/portable_direct/2026-12-02_onhour_brc_sort_sequential_query_lower_bound_cb17c2dc.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-BRC-UINT64-RESIDUAL-SORTING",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob15c4b2a909baa5042adf95818751a99a4dca84bc; independent reproduction of prior durable portable evidence, no protected task",
+        "unit": "Independent exact sequential-observation reproduction and analysis of reuse/gap boundary; no native benchmark claim"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-BRC-UINT64-RESIDUAL-SORTING",
       "nominal_seconds": 600,
@@ -1869,6 +1878,7 @@
       "reserved_at": "2026-12-02T14:02:50.456Z",
       "run_id": "45580b1c-8eb8-832c-b775-992b3e55a95f",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T14:00:49Z started 14:01:12.052446Z chat_ref=null; recovery #7164",
+      "save_by_at": "2026-12-02T14:11:04.623Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163; recovery #7164",
         "frontier_ref": "f5fb06779e0f416233bea25a9f13d30e217a3319:research_notes/portable_direct/2026-12-02_onhour_brc_sort_sequential_query_lower_bound_cb17c2dc.md",
@@ -1879,7 +1889,8 @@
       "selection_seed": "onhour-45580b1c-r5mqe6m6qbh-3fnpt5wirpd",
       "service_score_before": 2,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T14:03:04.623Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "RESEARCHER"
     },
@@ -8064,5 +8075,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:02:50.456Z"
+  "updated_at": "2026-12-02T14:03:04.623Z"
 }
