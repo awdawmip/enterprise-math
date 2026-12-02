@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "264c96a7-1060-8321-aafb-436e0b49548b"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -409,9 +407,9 @@
       "started_slots": 3
     },
     "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 662.815,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 894.664,
+      "served_slots": 3,
       "started_slots": 3
     },
     "PO-QFT-NATIVE-APPROX-SAMPLING-20260927": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 653,
+  "revision": 654,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1603,6 +1601,7 @@
     "264c96a7-1060-8321-aafb-436e0b49548b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T22:33:15.892Z",
+      "ended_at": "2026-12-02T22:27:07.741Z",
       "execution": {
         "author_ref": "ChatGPT independent TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native researcher identity unconfirmed",
         "frontier_ref": "abaecd9ce52bf3a802bc7dddc73bfa7a7a1cd507:research_notes/portable_direct/QFT_LP_CERTIFIED_PARTIAL_ROW_INTERVAL_READOUT_20261202_5523a1d1.md",
@@ -1611,9 +1610,19 @@
         "scope": "Independent symbolic interval readout mathematics only; no native run, formal claim or review. Preserve frozen inputs from prior frontier.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed non-overwriting mathematical work; not native Task or review."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "744bdcc5c52e8d1ad0dfeb374cc1df34729b127c:research_notes/portable_direct/QFT_LP_TWO_ARM_SHARP_INTERVAL_AND_TOLERANCE_20261203_264c96a7.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / CONDITIONAL_INTERFACE_THEOREM / NOT_REVIEWED / NOT_EXECUTED_NATIVE; separate-arm sharp interval, exact rational-threshold test, tolerance-adjusted optimal fixed-policy observation cost and joint TV bound.",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback exactly matched 14826 characters, blob 9c01fdd0bae20a372c8cb133030337d4dd8c6c41; account journal 76dc5a434e5ebe779b3174c7257499fb53b891d4 verified. Owner query QUEUED; no native mutation, formal CLAIM or protected run; native Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 231.849,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T22:23:04.607Z",
       "run_id": "264c96a7-1060-8321-aafb-436e0b49548b",
@@ -1630,7 +1639,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T22:23:15.892Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10667,5 +10676,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T22:23:15.892Z"
+  "updated_at": "2026-12-02T22:27:07.741Z"
 }
