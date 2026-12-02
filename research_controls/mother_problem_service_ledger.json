@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "c75de63b-e078-8321-9412-7d6aa19f92d2"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -53,7 +55,7 @@
       "started_slots": 1
     },
     "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 366.183,
       "served_slots": 1,
       "started_slots": 1
@@ -451,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 321,
+  "revision": 322,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4397,6 +4399,32 @@
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
+    "c75de63b-e078-8321-9412-7d6aa19f92d2": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T06:26:37.227Z",
+      "run_id": "c75de63b-e078-8321-9412-7d6aa19f92d2",
+      "run_identity_ref": "automations.peek in_progress; scheduled_for=2026-12-02T06:20:00Z; started_at=2026-12-02T06:24:43.352193Z; chat_ref=null",
+      "selection": {
+        "author_ref": "ChatGPT independent informed TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "b30a708c934dc82391cab1ddbe87f3083b431fad:research_notes/portable_direct/2026-12-02_r6_ns_a3_helicity_defect_causal_inverse_bd07e7f0.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
+      },
+      "selection_seed": "a7c60ef5f6e36c12c5a63794d9101517b9619488",
+      "service_score_before": 1,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
+    },
     "c945d6bf-bd14-832b-ac0c-9862bbbffdf7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T13:20:48.135Z",
@@ -5646,5 +5674,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T06:16:42.117Z"
+  "updated_at": "2026-12-02T06:26:37.227Z"
 }
