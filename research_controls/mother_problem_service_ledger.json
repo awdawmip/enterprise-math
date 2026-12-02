@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "a3c8d86f-0c40-8326-9043-7e5bfc1a94da"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -253,9 +251,9 @@
       "started_slots": 2
     },
     "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 1487.901,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1732.2040000000002,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-INVENTORY-RATIONALIZATION-20261123": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 593,
+  "revision": 594,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6102,6 +6100,7 @@
     "a3c8d86f-0c40-8326-9043-7e5bfc1a94da": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T19:30:30.526Z",
+      "ended_at": "2026-12-02T19:24:34.829Z",
       "execution": {
         "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "31be51c01dfc71835a7bab85db6cc9df8bc963b9:research_notes/portable_direct/P14_RETURN_GRAM_SHARP_EVENT_AND_JOINT_EXIT_FEASIBILITY_20261202_353b0c7c.md",
@@ -6109,9 +6108,20 @@
         "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting informed science; no formal claim/review"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "aa78e5b6bad2968e977fbe56ec49d12688d5f985:research_notes/portable_direct/P14_OPERATOR_OVERLAP_DUAL_SHARP_OBSERVER_OBSTRUCTION_20261203_a3c8d86f.md",
+        "next_action": "For both nonsharp POVMs derive full-rank perturbation capacity and rank bounds; bind original private v05-v09 evidence and actual typed BRC return before physical attribution.",
+        "outcome": "AUTHOR_SYMBOLIC_PROOF / NOT_REVIEWED / NATIVE_ATTRIBUTION_PENDING_BRC_REVALIDATION; exact complex trace-norm overlap dual, non-Hermitian witness obstruction, sharp-reference rank and noise threshold",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full 14362-character readback equal to submitted proof, blob 6ce2a5f63ada99b01440c15352a162bb38d5c1e3; GK journal ffa9247fc5526feac7393c105ce933252ca19d8b verified; owner original a3c8d86f-owner-read SUCCEEDED INV-7f94077c3198849fa3b292c5e7eb1747, no RUNNING tasks in projection; no native CLAIM or mutation; Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 244.303,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T19:20:18.823Z",
       "run_id": "a3c8d86f-0c40-8326-9043-7e5bfc1a94da",
@@ -6128,7 +6138,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T19:20:30.526Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -9760,5 +9770,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T19:20:36.187Z"
+  "updated_at": "2026-12-02T19:24:34.829Z"
 }
