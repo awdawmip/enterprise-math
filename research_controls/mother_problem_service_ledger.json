@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "979d94c4-94c8-8328-8af3-d245b2dcc385",
-    "6aca1ac514408191a3ac482c59f5b7c5": "64ef56bb-bb70-832a-8531-43feb363c9e8",
     "6accd3a16ca88191a9d5cfd8e9334c62": "f43088be-165c-8333-9608-18d652d4b7c5"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -45,9 +44,9 @@
       "started_slots": 1
     },
     "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 370.528,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 747.079,
+      "served_slots": 2,
       "started_slots": 2
     },
     "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION": {
@@ -455,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 255,
+  "revision": 256,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1792,6 +1791,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T03:02:14.753Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "10062c1f3adc422aa366a539c7a4af1cadd4dd51:research_notes/portable_direct/JT2_ONHOUR_D24_UR_NORM_JET_TRANSFER_20261202_6d289bec.md",
@@ -1800,9 +1800,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting reproduction or extension, subject to exact source review; own recovery r6-64ef56bb-recovery-own confirmed no runs or pending writes; global LEASED query r6-64ef56bb-owner pending; independent portable no claim or owner mutation",
         "unit": "Independent verification or mathematical extension of D24 unramified norm jet transfer at latest immutable frontier; retain original authors and frozen sources."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "d6605f19be7bac367058959e178f7c45f2ac17d3:research_notes/portable_direct/2026-12-02_r6_jt2_clausen_cubic_tail_64ef56bb.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_FINITE_CHECK / PARTIAL / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Exact immutable readback blob fc42d34e5dcb7654789cee9e1fe55fdf0e2e317b; SHA256 6a4fde72b75e6e33df005b35fc78833b2787b8edc5098192317ea9d2768607fd; Activity EM_REPRESENTED b2c943988b686387dec84529536550706664c2f0, observation 4adffa02adc65b8c0689161686895db79bd8a071; journal 7077f09ce9067c2525df3c4a0a3dcf38d15b5b5e; all read back; own recovery and owner inventory read succeeded; no native CLAIM or outstanding mutation",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 376.551,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T02:55:41.893Z",
       "run_id": "64ef56bb-bb70-832a-8531-43feb363c9e8",
@@ -1819,7 +1829,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T02:55:58.202Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -4599,5 +4609,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T03:01:53.092Z"
+  "updated_at": "2026-12-02T03:02:14.753Z"
 }
