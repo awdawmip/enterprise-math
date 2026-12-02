@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6adb18415ee4819092680958855e79c9": "ece2f90d-fd40-8329-902d-c3feff2455d2"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -229,9 +227,9 @@
       "started_slots": 3
     },
     "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 475.85,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 739.8330000000001,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-EARLY-BOTTLENECK-REVISIT-20260930": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 641,
+  "revision": 642,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -9788,6 +9786,7 @@
     "ece2f90d-fd40-8329-902d-c3feff2455d2": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T22:08:16.847Z",
+      "ended_at": "2026-12-02T22:02:40.830Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; own recovery #7169 and last YIELDED receipt",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/a6ee6987f2d2390bdf837d1b311be2c1ba7cc61b/research_notes/driver/2026-12-02_disc_compat_biased_cycle_exact_overlap_eaaef6c9.md",
@@ -9795,9 +9794,21 @@
         "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; user-authorized informed independent reproduction from published frontier, no protected Task/CLAIM/review"
       },
+      "finish_evidence": {
+        "activity_status": "Own Activity associated; VERIFY_EM_PUBLICATION observation audit pending",
+        "frontier_checkpoint_ref": "acd9dca2f150d542bd64646cbdb31590cdff12c8:research_notes/portable_direct/2026-12-03_onhour_disc_compat_cycle_budget_cut_ece2f90d.md",
+        "next_action": "When allocated again, derive projected off-face inequalities or construct typed native preparation/receiver-to-joint-readout bridge. Preserve frozen science and external comparison scope; do not repeat compatible simplex or critical cut proof. Native preparation and calibrated joint observer remain missing.",
+        "outcome": "PARTIAL / AUTHOR_PROVED_EXTERNAL_SYMBOLIC_CRITICAL_FACE_CUT_IFF_AND_GENERAL_LINEAR_SIZE_EXTENDED_LP / EXACT_HAND_CHECKED_COUNTEREXAMPLE / NOT_REVIEWED_NOT_ADMITTED / NATIVE_MODEL_NOT_EXECUTED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable readback exact bytes, blob 601646c28925cde2ec1e19c45072b4674ab7263d SHA256 1f4c549728fede52e37ac18ae720d2830d25c8f71d1ec15d66dbd36e9f9d55d7; Activity RA-629C868A22A736334628BEFA CAS/readback 88c9df5b3aecb5826e644cd3026cd52a8a7c81c8 (observation audit pending); GK journal c76998e2ef9a089eb21b77af0125b80f7b3965d8 full readback; own recovery #7169 and prior YIELDED, no native claim/run or unknown mutation created this slot.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 263.983,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T21:58:05.303Z",
       "run_id": "ece2f90d-fd40-8329-902d-c3feff2455d2",
@@ -9814,7 +9825,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T21:58:16.847Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10486,5 +10497,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T21:58:16.847Z"
+  "updated_at": "2026-12-02T22:02:40.830Z"
 }
