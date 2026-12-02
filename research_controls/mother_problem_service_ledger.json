@@ -209,7 +209,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 494.49399999999997,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-BRC-UINT64-RESIDUAL-SORTING": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 579,
+  "revision": 580,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5315,6 +5315,15 @@
     },
     "932b50b8-2ac0-8333-964e-fbe5467a96be": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T19:09:21.401Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; #7167 SUCCEEDED and #6801 release verified; #7169 read-only; no native claim",
+        "frontier_ref": "d656991f99c8f4527c395b633ae1a916cb8ef1a5:research_notes/portable_direct/2026-12-02_r6_rp15_interval_slope_bitplane_849caa13.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; docs/MOTHER_PROBLEM_EQUAL_SHARE.md; independent published-source continuation/reproduction, no formal owner or review authority",
+        "unit": "RP15 exact symbolic typed-BRC observer continuation; frozen input unchanged; no claim, no native experiment claimed"
+      },
       "inventory_snapshot_id": "PORTABLE_SOURCE_LEDGER:ce644e39ebcc9371cb7d28c876c134f3a6842f7d",
       "mother_problem_id": "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929",
       "nominal_seconds": 600,
@@ -5322,6 +5331,7 @@
       "reserved_at": "2026-12-02T18:59:07.681Z",
       "run_id": "932b50b8-2ac0-8333-964e-fbe5467a96be",
       "run_identity_ref": "automations.peek last_run.id=932b50b8-2ac0-8333-964e-fbe5467a96be in_progress scheduled_for=2026-12-02T19:00:17Z started_at=2026-12-02T18:56:34.197716Z chat_ref=null",
+      "save_by_at": "2026-12-02T19:07:21.401Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; #7167 SUCCEEDED and #6801 release verified; #7169 read-only; no native claim",
         "frontier_ref": "d656991f99c8f4527c395b633ae1a916cb8ef1a5:research_notes/portable_direct/2026-12-02_r6_rp15_interval_slope_bitplane_849caa13.md",
@@ -5332,7 +5342,8 @@
       "selection_seed": "onhour-932b50b8-89e3b791b2ad8e90e10fe2d8e646eeb9",
       "service_score_before": 2,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T18:59:21.401Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -9561,5 +9572,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T18:59:07.681Z"
+  "updated_at": "2026-12-02T18:59:21.401Z"
 }
