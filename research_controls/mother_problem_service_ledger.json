@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1ac514408191a3ac482c59f5b7c5": "90b99551-f284-8333-a351-9258279eeebf"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -143,7 +145,7 @@
       "started_slots": 1
     },
     "MP-OAI142-PRIME-FIELD-FACTORIZATION": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 314.117,
       "served_slots": 1,
       "started_slots": 1
@@ -451,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 225,
+  "revision": 226,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2446,6 +2448,32 @@
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
+    "90b99551-f284-8333-a351-9258279eeebf": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T01:56:39.276Z",
+      "run_id": "90b99551-f284-8333-a351-9258279eeebf",
+      "run_identity_ref": "peek in_progress 2026-12-02T01:50:00Z started 2026-12-02T01:53:21.539294Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
+        "frontier_ref": "5acee1184681e340120d809309d38859435e91ea:research_notes/portable_direct/OAI142_ONHOUR_CYCLOTOMIC_ORBIT_TABLE_20261202_cd3a672f.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting reproduction or continuation of durable saved portable science, no native CLAIM or review"
+      },
+      "selection_seed": "c6c90e9d9f26b1bf4af90032ce0ea399d9dc4b1dff79093f97eaa33cf90dab23",
+      "service_score_before": 1,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
+      "worker_role": "RESEARCHER"
+    },
     "9372a351-20dc-8326-b823-764501a4e0bd": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-01T23:07:59.812Z",
@@ -4096,5 +4124,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T01:38:52.266Z"
+  "updated_at": "2026-12-02T01:56:39.276Z"
 }
