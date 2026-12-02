@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "a544ba41-ee5c-832c-b0c9-a7b29c26e642"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -61,9 +59,9 @@
       "started_slots": 2
     },
     "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 338.218,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 757.578,
+      "served_slots": 2,
       "started_slots": 2
     },
     "EM-PI-POWER-SPECTRAL-SELECTOR": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 338,
+  "revision": 339,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3709,6 +3707,7 @@
     "a544ba41-ee5c-832c-b0c9-a7b29c26e642": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T07:14:17.203Z",
+      "ended_at": "2026-12-02T07:11:16.563Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/2b0567d947a66e94b15f18153e5211fc5601f9e9/research_notes/portable_direct/2026-12-02_r2_r1160a_cross_power_linear_pareto_filter_01fb0470.md",
@@ -3717,9 +3716,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting rederivation from durable permitted materials",
         "unit": "Independent proof/reproduction of cross-power rational atom Pareto filter, keeping original frozen inputs"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "47dd86fdf9298963fecd77c3277e696b6ac571e7:research_notes/portable_direct/2026-12-02_r1_r1160a_exact_octant_pareto_a544ba41.md",
+        "outcome": "PARTIAL / AUTHOR_PROVED exact octant winding theorem and certified Pareto to H=10^6; 698512 parity checks, 968 direct lift checks, 8 boxes, no ambiguity; NOT_REVIEWED; external carrier only",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof exact immutable readback blob 1b2894ff9c1d732a3539a6f45a50f109bcd145c6 SHA256 2378da69031a5f5e619cf686911e0b8faddfd9e5f02d33653c142a1be681fa64; code 626af9b729553cda2a57188cdb6ff05f95affcbe immutable rerun; results 0a40811636e4e2ac700551e8cd72a984baf6b054 full readback; Activity {\"commit_sha\":\"a7c643b991d581765d3a162c1d14568b1b266e14\",\"content_sha\":\"b024383f6c4b8ad5f7f189e384c1003a7b4c78d7\",\"count\":200} full readback, strict observation audit VERIFY_EM_PUBLICATION; GK journal 3091a99eea0a79e6e9b71b87b95d1f4e7a397588 full readback. Own recovery no runs/uploads and all original requests SUCCEEDED; owner inventory INV-5feff28295c0f5dbaaef0c886ab3758e SUCCEEDED, no LEASED entries; no formal mutation.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 419.36,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T07:04:03.180Z",
       "run_id": "a544ba41-ee5c-832c-b0c9-a7b29c26e642",
@@ -3736,7 +3745,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T07:04:17.203Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -5918,5 +5927,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T07:09:49.513Z"
+  "updated_at": "2026-12-02T07:11:16.563Z"
 }
