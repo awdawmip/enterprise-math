@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1ac514408191a3ac482c59f5b7c5": "28ca7c9b-e560-832c-9b31-1d5219c3dd9b"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -29,7 +31,7 @@
       "started_slots": 1
     },
     "EM-FREE-F6D046-RAMANUJAN-GEOMETRY": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 511.148,
       "served_slots": 1,
       "started_slots": 1
@@ -451,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 285,
+  "revision": 286,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1050,6 +1052,32 @@
       "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
+    },
+    "28ca7c9b-e560-832c-9b31-1d5219c3dd9b": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T04:50:08.685Z",
+      "run_id": "28ca7c9b-e560-832c-9b31-1d5219c3dd9b",
+      "run_identity_ref": "automations.peek in_progress 2026-12-02T04:47:53.753546Z; scheduled 04:50Z",
+      "selection": {
+        "author_ref": "EM-DIRECT-780BBE/RA-0ABD84561C86E53067DB0322",
+        "frontier_ref": "7a19cc17df741f4f41277b9b60484009dccc4dd3:research_task_records/RS-EMF6D046-R106-TWO-ADIC-HERMITIAN-UNITARY/TP2-402BA15B13CB1466DCBD.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc"
+      },
+      "selection_seed": "e786c39fb010886498d29f74762404b0",
+      "service_score_before": 1,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
+      "worker_role": "TASK_RESEARCH"
     },
     "2c0c5b72-f940-832c-a4e3-11a8e6d46dc1": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5068,5 +5096,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T04:34:07.848Z"
+  "updated_at": "2026-12-02T04:50:08.685Z"
 }
