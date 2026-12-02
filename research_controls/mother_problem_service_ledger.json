@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "9f5b2506-68dc-832f-91e2-12e0383be2b4",
     "6adb18415ee4819092680958855e79c9": "c265d99a-4454-832e-96da-26df07f11865"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -164,9 +163,9 @@
       "started_slots": 2
     },
     "MP-R2-X6-K6": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 1122.551,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1422.853,
+      "served_slots": 3,
       "started_slots": 3
     },
     "MP-R3-X6-FIXED-MAP-BITS": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 565,
+  "revision": 566,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5698,6 +5697,7 @@
     "9f5b2506-68dc-832f-91e2-12e0383be2b4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T18:12:39.498Z",
+      "ended_at": "2026-12-02T18:07:39.800Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-9f5b2506-own-recovery",
         "frontier_ref": "18b5153965656d6bb44bd89b02fb2390ff8169a4:research_notes/portable_direct/X6_K6_ONHOUR_PREFIX32_WIDTH4_REPAIR_LOWER_BOUND_20261202_10999c0e.md",
@@ -5705,9 +5705,19 @@
         "mother_problem_id": "MP-R2-X6-K6",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting study only, no formal task authority"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "dd1075dad4551308006f2a1e44dbb089141b0b95:research_notes/portable_direct/2026-12-03_r1_x6_k6_prefix33_width4_repair_9f5b2506.md",
+        "outcome": "PARTIAL / AUTHOR_CHECKED exact prefix33 closure and width-four lower bounds 6/4; 135 new admissible closures, 16 new verified clauses, saved certificate replay; NOT_REVIEWED; native BRC not run",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable science byte readback matched blob 4378afc26c17141aa926ee9aa8c100fd2e7a017f SHA256 3ce633156579d89ac53cf927c63ecb375e867270da267bd1635dc04d3bfbcd59; replay exact prefix and repair results identical; Activity 89c75ec590e8db64ebd8e0bf8d9f1fc9094f1d3b byte readback matched (strict observation audit pending); journal aa61ad8be0b602b71166756f2cc0cde61e8ccd69 byte readback matched. Own recovery r1-9f5b2506-own-recovery no unknown mutations, runs or uploads; owner inventory SUCCEEDED INV-f5526267488e4fd493b5b913a91de7fb no LEASED rows as of 18:02:25Z. No protected native execution.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R2-X6-K6",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 300.302,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T18:02:27.337Z",
       "run_id": "9f5b2506-68dc-832f-91e2-12e0383be2b4",
@@ -5724,7 +5734,7 @@
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T18:02:39.498Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -9345,5 +9355,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T18:02:55.158Z"
+  "updated_at": "2026-12-02T18:07:39.800Z"
 }
