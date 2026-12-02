@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "695bbd77-520c-8326-8ecf-69b52082388d"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -319,9 +317,9 @@
       "started_slots": 2
     },
     "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 477.833,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 991.1480000000001,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 446,
+  "revision": 447,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3054,6 +3052,7 @@
     "695bbd77-520c-8326-8ecf-69b52082388d": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T12:20:06.213Z",
+      "ended_at": "2026-12-02T12:18:39.528Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 695bbd77-520c-8326-8ecf-69b52082388d; native identity unconfirmed",
         "frontier_ref": "b25e7a8caeb818af390b750a4ebf62e5d47fceb1:research_notes/portable_direct/2026-12-02_r6_r5_split_band_canonical_state_rectangle_bounds.md",
@@ -3061,9 +3060,20 @@
         "mother_problem_id": "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124",
         "source_permission_ref": "Current user authorized informed independent research; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; map 51842a3067fec563317976519dafad3ec07da564; no protected task adopted"
       },
+      "finish_evidence": {
+        "boundary_note": "Frozen 256-label F8 scalar threshold exact 8335 by constructive upper certificate plus inherited H17 lower. Owner query r2-695bbd77-owner-read SUCCEEDED, LEASED empty in as-of snapshot. No native protected run or unresolved mutation. Activity and independent review pending; no new science after save.",
+        "frontier_checkpoint_ref": "0b38f95c9c857be60a7a2b29e5ff3f754b4e6af7:research_notes/portable_direct/2026-12-02_r2_r5_f8_full256_exact8335_695bbd77.md",
+        "outcome": "AUTHOR_PROVED / EXACT_FINITE_CERTIFICATE_CHECKED / LOCAL_THRESHOLD_RESOLVED / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof blob 945434f7574f1a6b0e461a31564afebfe7a6bb47 exact readback; immutable rebuild da0d15138fb53ca3abd5b6a22aa83364a07a87de, policy cdccc65fcc99422ab008eff44231e78e34b5fa29, certificate db342469caea1129b45056c14153eb4c9f1fbcb7 exact byte readbacks and actual replay 6231 states / 22486 branches / high worst 8335; GK journal 9032b7d3b5d4f078962239fdc5d7aa3cb69aeb48 exact readback",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 513.315,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T12:09:55.660Z",
       "run_id": "695bbd77-520c-8326-8ecf-69b52082388d",
@@ -3080,7 +3090,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T12:10:06.213Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -7551,5 +7561,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T12:14:16.175Z"
+  "updated_at": "2026-12-02T12:18:39.528Z"
 }
