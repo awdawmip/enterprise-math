@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "c75de63b-e078-8321-9412-7d6aa19f92d2"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -55,9 +53,9 @@
       "started_slots": 1
     },
     "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 366.183,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 738.314,
+      "served_slots": 2,
       "started_slots": 2
     },
     "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 323,
+  "revision": 324,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4405,6 +4403,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T06:33:02.855Z",
       "execution": {
         "author_ref": "ChatGPT independent informed TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "b30a708c934dc82391cab1ddbe87f3083b431fad:research_notes/portable_direct/2026-12-02_r6_ns_a3_helicity_defect_causal_inverse_bd07e7f0.md",
@@ -4413,9 +4412,19 @@
         "scope": "Independent analytic continuation from saved portable note; no formal Task/CLAIM/review or foreign ownership.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "ab9277b781b8dc20af37ea2775b2f083e3a7242f:research_notes/portable_direct/NS_A3_SHARP_SHIFT_AND_SHELL_CAUSAL_BOUND_20261202_c75de63b.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_FINITE_GEOMETRY_CHECK / NOT_REVIEWED: sharp single-shift cross-sign and shell norm; phase-independent lower witness; improved all-time inverse including viscous gap; no formal Task/CLAIM/review",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable readback identical 13838 characters, blob c39a21f4380a102a0efd167ad7696118321c1ecc; saved JS rerun 72 pairs, 216 geometry checks, 3 radical comparisons, no failures. Global journal 6122b6682a3c09e526e21dd6e2d0c126b2005d4f verified. Original current owner request c75de63b-owner-inventory SUCCEEDED, 552 tasks, no RUNNING returned as-of 06:26:42.827840Z. PORTABLE no formal protected mutation; Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 372.131,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T06:26:37.227Z",
       "run_id": "c75de63b-e078-8321-9412-7d6aa19f92d2",
@@ -4432,7 +4441,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T06:26:50.724Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -5685,5 +5694,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T06:26:50.724Z"
+  "updated_at": "2026-12-02T06:33:02.855Z"
 }
