@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "53978b38-f2d0-832e-8756-04be6995f9fc"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -109,9 +107,9 @@
       "started_slots": 2
     },
     "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 325.299,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 610.634,
+      "served_slots": 2,
       "started_slots": 2
     },
     "MP-OAI003-QUASI-RIEMANN": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 329,
+  "revision": 330,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1787,6 +1785,7 @@
     "53978b38-f2d0-832e-8756-04be6995f9fc": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T07:01:34.937Z",
+      "ended_at": "2026-12-02T06:56:20.272Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "9718c7841065082e10ca147c14469ba90a7547a7:research_notes/portable_direct/P021_ONHOUR_FINE_WITNESS_COUPLING_GAP_20261202_76213efa.md",
@@ -1795,9 +1794,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting reproduction, no formal task authority; own recovery r6-53978b38-recovery-read no run/upload/unknown writes; active owner query RUNNING; no shared task-state mutation",
         "unit": "Independent symbolic and finite combinatorial reproduction/extension of P021 fine-witness layered joins; original frozen inputs and previous author retained, no native claim"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "20d0debf674ff5a24171ad15912a1dff36bb5fc9:research_notes/portable_direct/2026-12-02_r6_p021_constrained_transport_cycle_lattice_53978b38.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_FINITE_AUTHOR_CHECK / PARTIAL / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "GitHub immutable full exact content readback 20d0debf674ff5a24171ad15912a1dff36bb5fc9 blob aa379dbbc768117d0814138a9a383a6c15c1d4d0; journal a2cfcae7cb78d84fdc3fd4aebaf0d58a9436b7d4 verified; own native recovery no runs, original owner query SUCCEEDED LEASED empty; no native CLAIM. Activity association is separate, pending at finish.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 285.335,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T06:51:17.317Z",
       "run_id": "53978b38-f2d0-832e-8756-04be6995f9fc",
@@ -1814,7 +1823,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T06:51:34.937Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -5782,5 +5791,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T06:51:34.937Z"
+  "updated_at": "2026-12-02T06:56:20.272Z"
 }
