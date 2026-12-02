@@ -298,7 +298,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 368.132,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION": {
       "inflight_slots": 0,
@@ -453,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 265,
+  "revision": 266,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1632,9 +1632,19 @@
     },
     "58823bea-8228-8322-b696-ee008d4fc193": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T03:43:48.197Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "ChatGPT informed portable researcher; native identity unconfirmed",
+        "frontier_ref": "b208271defd5af6f6bdf5188151c0c0d39b63030:research_notes/portable_direct/POWER_ONHOUR_WHEEL_COVERAGE_COST_20261201_981e8679.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
+        "prior_run": "981e8679-ab64-8331-80fe-4fca065ca60d",
+        "scope": "Independent portable mathematical continuation of prior durable POWER note; no formal task execution, CLAIM or protected state mutation. Native status identity check unavailable (no operation sent); bridge owner read requested, no ownership asserted.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research of durable prior portable artifact"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
       "nominal_seconds": 600,
@@ -1642,6 +1652,7 @@
       "reserved_at": "2026-12-02T03:33:35.422Z",
       "run_id": "58823bea-8228-8322-b696-ee008d4fc193",
       "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T03:30:00Z started 03:31:08.031599Z chat_ref null matches invocation",
+      "save_by_at": "2026-12-02T03:41:48.197Z",
       "selection": {
         "author_ref": "ChatGPT informed portable researcher; native identity unconfirmed",
         "frontier_ref": "b208271defd5af6f6bdf5188151c0c0d39b63030:research_notes/portable_direct/POWER_ONHOUR_WHEEL_COVERAGE_COST_20261201_981e8679.md",
@@ -1653,7 +1664,8 @@
       "selection_seed": "e5f93a22e076243ee8457ef9e85d81cc",
       "service_score_before": 1,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T03:33:48.197Z",
+      "state": "STARTED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -4756,5 +4768,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T03:33:35.422Z"
+  "updated_at": "2026-12-02T03:33:48.197Z"
 }
