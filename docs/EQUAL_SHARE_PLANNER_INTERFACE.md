@@ -34,13 +34,21 @@ releasing any actually created native execution.
 
 ## Global fairness and accounting
 
-Compute `served_slots + inflight_slots` for every shared-map OPEN SCIENTIFIC
-group currently available for budget. Only then intersect the least-served
-groups with this worker's lawful candidate set. A driver that only has an A
-review cannot take an extra A slot while B/C have a lower global waterline.
-The response is `NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER_IN_GLOBAL_MINIMUM_GROUPS`,
-including the relevant missing groups. A coordinator may establish a lawful
-frontier or correct a real blocker; it cannot impersonate another researcher.
+Compute `served_slots + inflight_slots` across the full shared-map roster of
+budget-available OPEN SCIENTIFIC mothers. Select the lowest score with a lawful
+candidate for this run; ties use the saved seed. The diagnostic
+`global_minimum_service_groups` remains all global minima. A fallback reservation
+records `deferred_lower_service_groups` both in diagnostics and in the run;
+deferral changes no skipped group's counts and restores its priority as soon as
+it has a lawful candidate. Only if no score has a candidate, return
+`NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER`. A frozen publication explicitly
+marked for Driver review is excluded as a canonical task candidate, not as an
+independent scientific question.
+
+A portable candidate may reproduce an earlier calculation, proof step, or
+certificate using permitted materials. Preserve exact sources, real author and
+actual verification evidence; label this work reproduction rather than a new
+theorem or an official Task, Result, or review.
 
 The allocation map may mark `available_for_budget: false` only with a shared
 `availability_reason`, nonempty `evidence`, and `recheck_after`. This is not a
