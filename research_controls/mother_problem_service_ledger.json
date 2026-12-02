@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "02992226-2e08-8323-b327-bd4ec675bd8b"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -277,9 +275,9 @@
       "started_slots": 2
     },
     "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 191.555,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 481.157,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 365,
+  "revision": 366,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -612,6 +610,7 @@
     "02992226-2e08-8323-b327-bd4ec675bd8b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T08:30:36.790Z",
+      "ended_at": "2026-12-02T08:25:26.392Z",
       "execution": {
         "author_ref": "ChatGPT portable TASK_RESEARCH; worker 6aca19ad73b48191855f3936035e18f4; platform run 02992226-2e08-8323-b327-bd4ec675bd8b; native RA unconfirmed",
         "frontier_ref": "18a0f44ab9ce381afb97fe2ee50d476a8c103d82:research_notes/portable_direct/HXPI_BOUNDARY_VALUATION_AND_NORM_MULTIPLICITY_20261202_d411c88c.md",
@@ -620,9 +619,19 @@
         "scope": "Independent mathematical derivation from existing frozen HXPI portable source; no formal Task, CLAIM, native experiment or Review.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed non-overwriting science from durable source, no protected Task or Review authority"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "473de6192e2788e252510b59c90997a419303fda:research_notes/portable_direct/HXPI_PRIME_NORM_UNIFORM_SIEVE_AND_LABEL_RESIDUAL_20261202_02992226.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_FINITE_CHECK / NOT_REVIEWED: uniform O(m/log m) HXPI prime-norm upper bound; exact split-prime power and CRT wheel counts; original label valuation fibers and mixed-primality witness. No formal Task, CLAIM or review.",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback identical 26288 characters blob 08f43132b643763047321b71f50e0cb6b45ba2e0; embedded JS reran identical; journal 64680b0bda2445cd7aec595c04ed44712bf53826 readback identical. Original owner query 02992226-owner-read SUCCEEDED, INV-7450956fefd6f9d35264e13e92d1c36b, 552 tasks RUNNING filter empty at 08:20:24.277019Z. No protected native mutation. Activity association unconfirmed.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 289.602,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T08:20:23.882Z",
       "run_id": "02992226-2e08-8323-b327-bd4ec675bd8b",
@@ -639,7 +648,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T08:20:36.790Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -6325,5 +6334,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T08:20:36.790Z"
+  "updated_at": "2026-12-02T08:25:26.392Z"
 }
