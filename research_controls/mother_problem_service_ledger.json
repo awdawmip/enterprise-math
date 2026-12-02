@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "a8bd66fa-f68c-832c-8ce0-4573eebd63a4"
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "a8bd66fa-f68c-832c-8ce0-4573eebd63a4",
+    "6aca19ad73b48191855f3936035e18f4": "3136d99a-29dc-832f-921c-5cd202e17ee7"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -67,7 +68,7 @@
       "started_slots": 2
     },
     "EM-PI-POWER-SPECTRAL-SELECTOR": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 872.172,
       "served_slots": 2,
       "started_slots": 2
@@ -459,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 569,
+  "revision": 570,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1842,6 +1843,29 @@
       "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
+    },
+    "3136d99a-29dc-832f-921c-5cd202e17ee7": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T18:21:01.176Z",
+      "run_id": "3136d99a-29dc-832f-921c-5cd202e17ee7",
+      "run_identity_ref": "automations.peek in_progress, scheduled_for 2026-12-02T18:20:00Z, started_at 18:18:30.701043Z, chat_ref null; latest own ledger YIELDED; native owner read 3136d99a-owner-read in progress, no known own native claim/mutation; only independent portable",
+      "selection": {
+        "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "6812fcbbf9e3d87549549beb04eb55775c342abc:research_notes/portable_direct/2026-12-02_r6_1195_mobius_selector_hidden_eichler_residual_6714c896.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting informed research only; no formal claim or review"
+      },
+      "selection_seed": "55jyrcdkkq9-ln06uqiml2n-1n5xa9xnpb1-hqysm8yaj6n",
+      "service_score_before": 2,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
     },
     "322ff23d-4484-8331-bd7c-271f03a27e2a": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -9399,5 +9423,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T18:16:41.908Z"
+  "updated_at": "2026-12-02T18:21:01.176Z"
 }
