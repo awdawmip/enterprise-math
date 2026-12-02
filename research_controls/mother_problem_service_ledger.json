@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca19ad73b48191855f3936035e18f4": "813f6387-efe0-832d-9de5-6bdf5cde9e51"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -131,7 +133,7 @@
       "started_slots": 3
     },
     "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 688.2539999999999,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 528,
+  "revision": 529,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4293,6 +4295,29 @@
       "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
+    },
+    "813f6387-efe0-832d-9de5-6bdf5cde9e51": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T16:23:26.976Z",
+      "run_id": "813f6387-efe0-832d-9de5-6bdf5cde9e51",
+      "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T16:20:00Z started 16:22:01.676317Z chat_ref=null; previous own portable YIELDED",
+      "selection": {
+        "author_ref": "TASK_RESEARCH portable worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "caaf36ebc6584b3e4b226b09e61ee9249926355b:research_notes/portable_direct/OAI090_BANDLIMITED_BOUNDARY_DEFECT_LEDGER_20261202_277abdfb.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting research"
+      },
+      "selection_seed": "mua1prqiige-1kbe4b8hrqo-g4zuogl21aj-emt2460lo29",
+      "service_score_before": 2,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca19ad73b48191855f3936035e18f4",
+      "worker_role": "TASK_RESEARCH"
     },
     "82e7b2c3-8ccc-832a-9a15-28dc8cdc30a1": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -8782,5 +8807,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T16:16:20.676Z"
+  "updated_at": "2026-12-02T16:23:26.976Z"
 }
