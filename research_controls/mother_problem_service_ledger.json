@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "68ff84ed-ce68-832b-986a-cb3b84de7156"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -145,9 +143,9 @@
       "started_slots": 2
     },
     "MP-OAI142-PRIME-FIELD-FACTORIZATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 814.24,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1262.022,
+      "served_slots": 3,
       "started_slots": 3
     },
     "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 482,
+  "revision": 483,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3144,6 +3142,7 @@
     "68ff84ed-ce68-832b-986a-cb3b84de7156": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T14:11:21.915Z",
+      "ended_at": "2026-12-02T14:08:49.697Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-68ff84ed-own-recovery confirmed no protected run or pending mutation",
         "frontier_ref": "7315ab98f8a4fe7f76a59cbf74551f4cd64084e3:research_notes/portable_direct/2026-12-02_r6_oai142_jacobi_primary_generator_90b99551.md",
@@ -3152,9 +3151,19 @@
         "scope": "Independent portable algebraic study of the latest saved OAI142 Jacobi primary generator result; no formal Task/CLAIM/Result, original frozen pins retained. Own run recovery confirmed; owner inventory read original pending, no protected mutations.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting study of lawful saved scientific evidence; exact scope checked before start"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "c065c78b2393451d34bebee7efa48c1a48c41f53:research_notes/portable_direct/2026-12-02_r1_oai142_binary_jacobi_68ff84ed.md",
+        "outcome": "AUTHOR_PROOF_LOGARITHMIC_JACOBI_CHAIN_AND_EXCEPTIONAL_PRIME_TABLE; 2409 exact cases, 133636 assertions, immutable checker replay identical; NOT_REVIEWED; no native BRC execution or full factorization run; mother OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable proof readback identical blob 3747a359f334689f1e5c4118a8fde4bb9c59d265 SHA256 5d156420c03746998be313c03abea7ed1b0958e551d81454ecb3ab84875a5543; checker 8df4a1d73dddb2b5b283f9a072063aa180612ac0 readback and replay identical, SHA256 51e6eb5509a3ceaeb3b2a9fa18bcfd435665260afb7c3fcae5f941c26248a6c1; account journal 24a9d2a84dedca7860674430712b949783355345 full readback; Activity 7aace7324363ed2a4a573b8da92c7081164addba full readback, strict observation audit VERIFY_EM_PUBLICATION pending. Own recovery no protected run or pending writes; original owner read r1-68ff84ed-owner-inventory SUCCEEDED, INV-ae6d5b6008f490815cef816aae204e8c, no LEASED rows among 552 as of 14:00:08.834600Z; no formal mutation.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 447.782,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T14:00:57.218Z",
       "run_id": "68ff84ed-ce68-832b-986a-cb3b84de7156",
@@ -3171,7 +3180,7 @@
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T14:01:21.915Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -8097,5 +8106,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:08:17.465Z"
+  "updated_at": "2026-12-02T14:08:49.697Z"
 }
