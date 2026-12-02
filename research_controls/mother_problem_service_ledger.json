@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "0904b39e-74a4-832c-8ce5-25c5f904b5ad"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -331,7 +329,7 @@
       "started_slots": 3
     },
     "OBJ-RH-APPLICATIONS-WEIGHTED-20261122": {
-      "inflight_slots": 1,
+      "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 647.331,
       "served_slots": 2,
       "started_slots": 2
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 673,
+  "revision": 674,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -838,6 +836,8 @@
     },
     "0904b39e-74a4-832c-8ce5-25c5f904b5ad": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "cancellation_reason": "Start operation blocked by platform safety check; exact ledger readback confirms RESERVED only. No new scientific unit started and no native mutation or claim issued. Cancel unused reservation without service credit.",
+      "ended_at": "2026-12-02T23:19:58.801Z",
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
       "nominal_seconds": 600,
@@ -855,7 +855,7 @@
       "selection_seed": "vjlsmhxz49-i2pauws2r1h",
       "service_score_before": 2,
       "source_role": null,
-      "state": "RESERVED",
+      "state": "CANCELLED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -10972,5 +10972,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T23:19:13.664Z"
+  "updated_at": "2026-12-02T23:19:58.801Z"
 }
