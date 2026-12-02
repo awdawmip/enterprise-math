@@ -286,7 +286,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 334.462,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 391,
+  "revision": 392,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5782,6 +5782,15 @@
     },
     "e48ebb52-96f4-8327-b987-24683ed2e240": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T10:04:41.837Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 (existing activity and own session recovery verified)",
+        "frontier_ref": "d7cb47086625ca5edb233979f117faeb37d13ac0:research_notes/portable_direct/2026-12-02_r6_q30_return_profile_cube_matching_collision_99d3b732.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting science; no canonical Task or CLAIM",
+        "unit": "Independent exact symbolic analysis of frozen Q30 rotation tomography return-profile collisions; preserve P000, frozen observer and author; no native numerical execution or canonical task mutation"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
       "nominal_seconds": 600,
@@ -5789,6 +5798,7 @@
       "reserved_at": "2026-12-02T09:54:31.382Z",
       "run_id": "e48ebb52-96f4-8327-b987-24683ed2e240",
       "run_identity_ref": "automations.peek current in_progress scheduled_for 2026-12-02T09:50:00Z started_at 2026-12-02T09:52:40.630693Z; chat_ref null",
+      "save_by_at": "2026-12-02T10:02:41.837Z",
       "selection": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322 (existing activity and own session recovery verified)",
         "frontier_ref": "d7cb47086625ca5edb233979f117faeb37d13ac0:research_notes/portable_direct/2026-12-02_r6_q30_return_profile_cube_matching_collision_99d3b732.md",
@@ -5799,7 +5809,8 @@
       "selection_seed": "41f6245ea4003e7ab2ca82903bb6b3e6",
       "service_score_before": 1,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T09:54:41.837Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -6724,5 +6735,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T09:54:31.382Z"
+  "updated_at": "2026-12-02T09:54:41.837Z"
 }
