@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "90b99551-f284-8333-a351-9258279eeebf"
+    "6aca1ac514408191a3ac482c59f5b7c5": "90b99551-f284-8333-a351-9258279eeebf",
+    "6adb18415ee4819092680958855e79c9": "10999c0e-2ab4-832c-86c9-5fc122e64e94"
   },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
@@ -163,7 +164,7 @@
       "started_slots": 1
     },
     "MP-R2-X6-K6": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 637.803,
       "served_slots": 1,
       "started_slots": 1
@@ -453,7 +454,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 227,
+  "revision": 228,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -658,6 +659,33 @@
       "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
+    },
+    "10999c0e-2ab4-832c-86c9-5fc122e64e94": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deferred_lower_service_groups": [
+        "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
+      ],
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "MP-R2-X6-K6",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T02:03:15.697Z",
+      "run_id": "10999c0e-2ab4-832c-86c9-5fc122e64e94",
+      "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-02T02:00:07Z started 2026-12-02T02:01:18.017233Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a, own recovery #7139",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/07b4912310e647bb01cee76dbadc3e5fcf06f7ca/research_notes/portable_direct/2026-12-01_r2_x6_r389_prefix31_large_base_width_barriers_c945d6bf.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R2-X6-K6",
+        "source_permission_ref": "Current user independent portable research authorization; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; reproduce or refine accessible published mathematical evidence separately, no protected Task/review, subject to exact scientific source firewall",
+        "unit": "Independent exact reproduction or boundary refinement of published portable frontier; original author retained"
+      },
+      "selection_seed": "cec53ff510dff7e73cafe7c8b745448c",
+      "service_score_before": 1,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6adb18415ee4819092680958855e79c9",
+      "worker_role": "TASK_RESEARCH"
     },
     "1163db4c-e830-8323-aa79-be2570ab79bd": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4135,5 +4163,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T01:56:53.229Z"
+  "updated_at": "2026-12-02T02:03:15.697Z"
 }
