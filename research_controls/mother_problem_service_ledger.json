@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1a0cb1208191aec55f332c71ea1c": "b9d59dc8-71dc-8320-bd6e-2f3b9205dd1f"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -175,9 +173,9 @@
       "started_slots": 3
     },
     "MP-R4-BRC-M14-RESIDUAL-FIDELITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 885.0040000000001,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1131.5990000000002,
+      "served_slots": 3,
       "started_slots": 3
     },
     "MP-R6-BFIXODD32": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 596,
+  "revision": 597,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7176,6 +7174,7 @@
     "b9d59dc8-71dc-8320-bd6e-2f3b9205dd1f": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T19:36:51.200Z",
+      "ended_at": "2026-12-02T19:30:57.795Z",
       "execution": {
         "author_ref": "ChatGPT informed PORTABLE worker 6aca1a0cb1208191aec55f332c71ea1c; native identity unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/eded5296d7c01dbf1f09b80161837de1d454e340/research_notes/driver/2026-12-02_ec49_serial_parallel_corridor_quotient.md",
@@ -7184,9 +7183,20 @@
         "scope": "Independent symbolic extension/recheck of saved EC49 serial-parallel corridor quotient; no native task claim, no substitute native arithmetic",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed research on saved notes, no protected task claim"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "76ef5e907b38950f94e05c69984b29e78d9c63b4:research_notes/portable_direct/2026-12-03_r4_ec49_two_boundary_convex_cost_quotient_b9d59dc8.md",
+        "next_action": "On reallocation study gadget decomposition recognition and multi-boundary net-balance interfaces or joint paired-direction feasibility; native physical bridge and independent review pending.",
+        "outcome": "AUTHOR_PROVED_TWO_BOUNDARY_CONVEX_COST_AGGREGATE_QUOTIENT / EXACT_COUNTEREXAMPLES_AND_FINITE_CHECKS / NOT_INDEPENDENTLY_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Science blob 39d116ec2f4f569ef330e4240ac3be819190a0ec full-byte readback and checker rerun identical (67 graphs, 2520 queries); global journal 4a4d25019fb5da4f640a974b52459aab7b3c44aa blob 9b1a77b39a8508e0226afd7dff0930eefcdfc564 verified. Owner r4-b9d59dc8-owner-read SUCCEEDED empty LEASED list; no native mutation or protected execution; Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R4-BRC-M14-RESIDUAL-FIDELITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 246.595,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T19:26:40.418Z",
       "run_id": "b9d59dc8-71dc-8320-bd6e-2f3b9205dd1f",
@@ -7203,7 +7213,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T19:26:51.200Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1a0cb1208191aec55f332c71ea1c",
       "worker_role": "RESEARCHER"
     },
@@ -9806,5 +9816,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T19:26:51.200Z"
+  "updated_at": "2026-12-02T19:30:57.795Z"
 }
