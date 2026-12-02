@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6aca1ac514408191a3ac482c59f5b7c5": "bde5c353-bcd8-8323-a862-950994731d76"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -215,7 +217,7 @@
       "started_slots": 3
     },
     "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 490.781,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 636,
+  "revision": 637,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7774,6 +7776,29 @@
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
+    "bde5c353-bcd8-8323-a862-950994731d76": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T21:49:02.771Z",
+      "run_id": "bde5c353-bcd8-8323-a862-950994731d76",
+      "run_identity_ref": "automations.peek in_progress scheduled 2026-12-02T21:50:00Z started 2026-12-02T21:47:19.233548Z chat_ref null",
+      "selection": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
+        "frontier_ref": "da322adb7a2bf4892441a1000c69bef77b9eac65:research_notes/portable_direct/CELL_ADDRESS_ONHOUR_WHOLE_TRACE_FIBER_AND_PRIMITIVE_ALPHABET_20261202_f71b86b2.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent published-science, no protected task/claim, source scope checked before science"
+      },
+      "selection_seed": "bde5c353-ijwrkqa80n-tn3szeyn4fh-qpcscy1wew-zrke1280qt8",
+      "service_score_before": 2,
+      "source_role": "RESEARCHER",
+      "state": "RESERVED",
+      "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
+      "worker_role": "TASK_RESEARCH"
+    },
     "bdf70c9f-5324-832a-afbe-b542c8d3551b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T20:11:20.730Z",
@@ -10407,5 +10432,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T21:42:01.395Z"
+  "updated_at": "2026-12-02T21:49:02.771Z"
 }
