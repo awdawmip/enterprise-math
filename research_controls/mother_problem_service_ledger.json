@@ -430,7 +430,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 513.674,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "POINCARE-BRC-RECOGNITION-20260909": {
       "inflight_slots": 0,
@@ -453,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 271,
+  "revision": 272,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4537,9 +4537,18 @@
     },
     "e9bf8a74-4e94-8333-a89c-b19ad22e87b7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T04:11:07.799Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e9bf8a74-own-recovery no runs/uploads/unknown mutations",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/56064794d962b806c856730b005eda9893385e51/research_notes/portable_direct/2026-12-02_r2_r11_two_tick_delay_phase_front_01903507.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
+        "scope": "Independent exact symbolic proof about R11 positive typed BRC transition; no new non-BRC model computation; frozen source unchanged; own recovery no protected run; no Task/CLAIM/Result.",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting study of saved lawful evidence, exact scope checked before start"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
       "nominal_seconds": 600,
@@ -4547,6 +4556,7 @@
       "reserved_at": "2026-12-02T04:00:41.571Z",
       "run_id": "e9bf8a74-4e94-8333-a89c-b19ad22e87b7",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T04:00:00Z started_at 2026-12-02T03:58:39.922374Z chat_ref null",
+      "save_by_at": "2026-12-02T04:09:07.799Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e9bf8a74-own-recovery no runs/uploads/unknown mutations",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/56064794d962b806c856730b005eda9893385e51/research_notes/portable_direct/2026-12-02_r2_r11_two_tick_delay_phase_front_01903507.md",
@@ -4557,7 +4567,8 @@
       "selection_seed": "72b8f20c9d41e9ab35ce8645f07a1b62",
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T04:01:07.799Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -4854,5 +4865,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T04:00:41.571Z"
+  "updated_at": "2026-12-02T04:01:07.799Z"
 }
