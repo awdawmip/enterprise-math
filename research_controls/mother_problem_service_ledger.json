@@ -1,5 +1,6 @@
 {
   "active_run_by_worker": {
+    "6aca187128148191bc105970e7e1e7cf": "a544ba41-ee5c-832c-b0c9-a7b29c26e642",
     "6adb18415ee4819092680958855e79c9": "e31d53a6-2b64-8320-a171-bbd1c7264ef0"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -61,7 +62,7 @@
       "started_slots": 2
     },
     "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 338.218,
       "served_slots": 1,
       "started_slots": 1
@@ -459,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 332,
+  "revision": 333,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3660,6 +3661,29 @@
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
+    "a544ba41-ee5c-832c-b0c9-a7b29c26e642": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T07:04:03.180Z",
+      "run_id": "a544ba41-ee5c-832c-b0c9-a7b29c26e642",
+      "run_identity_ref": "automations.peek current in_progress 2026-12-02T07:00:00Z started 07:01:12.854126Z chat_ref null; own recovery r1-a544ba41-recovery-read",
+      "selection": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/2b0567d947a66e94b15f18153e5211fc5601f9e9/research_notes/portable_direct/2026-12-02_r2_r1160a_cross_power_linear_pareto_filter_01fb0470.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting rederivation from durable permitted materials"
+      },
+      "selection_seed": "7ea2352badc56367b500eb60599f8f57",
+      "service_score_before": 1,
+      "source_role": "TASK_RESEARCH",
+      "state": "RESERVED",
+      "worker_id": "6aca187128148191bc105970e7e1e7cf",
+      "worker_role": "RESEARCHER"
+    },
     "a63e0ca7-8774-832a-a2b4-7961f8cd3192": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T05:10:08.070Z",
@@ -5827,5 +5851,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T07:00:17.947Z"
+  "updated_at": "2026-12-02T07:04:03.180Z"
 }
