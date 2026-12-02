@@ -1,6 +1,7 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "b45cd349-aee0-8323-b64f-cc1ddbc73762",
+    "6aca191dbd7c8191a2ba3714fcc5be7d": "f3b99a06-30d0-8320-b5f7-d7213a21cba5",
     "6adb18415ee4819092680958855e79c9": "cb17c2dc-30e8-832d-842f-0d12e1ba2951"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -128,7 +129,7 @@
       "started_slots": 1
     },
     "MP-OAI028-GAUSSIAN-PRIME-WALKS": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 193.515,
       "served_slots": 1,
       "started_slots": 1
@@ -460,7 +461,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 358,
+  "revision": 359,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5892,6 +5893,29 @@
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
+    "f3b99a06-30d0-8320-b5f7-d7213a21cba5": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T08:07:51.242Z",
+      "run_id": "f3b99a06-30d0-8320-b5f7-d7213a21cba5",
+      "run_identity_ref": "automations.peek current in_progress; scheduled 2026-12-02T08:10:00Z; started 08:06:12.949150Z; chat_ref null",
+      "selection": {
+        "author_ref": "ChatGPT independent informed portable researcher, worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run f3b99a06-30d0-8320-b5f7-d7213a21cba5; native identity unconfirmed",
+        "frontier_ref": "584c6fbb724eadcf049ac2d25e0595df51a81c73:research_notes/portable_direct/OAI028_VOLTAGE_LIFT_EXACT_GAUSSIAN_COMPONENT_100_20261201_4fa59d5e.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
+        "source_permission_ref": "Current user instruction; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent permitted work, no protected task or owner adopted"
+      },
+      "selection_seed": "n6lgxoji4wp-stxewajtyd-2cxmcvq0546-vfm5lvi6i5i",
+      "service_score_before": 1,
+      "source_role": null,
+      "state": "RESERVED",
+      "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
+      "worker_role": "RESEARCHER"
+    },
     "f43088be-165c-8333-9608-18d652d4b7c5": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T03:10:58.119Z",
@@ -6225,5 +6249,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T08:06:53.585Z"
+  "updated_at": "2026-12-02T08:07:51.242Z"
 }
