@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "9f5b2506-68dc-832f-91e2-12e0383be2b4",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "ab58719a-a0dc-8326-a03c-8a751fb55e26",
     "6adb18415ee4819092680958855e79c9": "c265d99a-4454-832e-96da-26df07f11865"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -21,9 +20,9 @@
       "started_slots": 3
     },
     "EM-1162-DISCRETE-ROTATION-SPECTRUM": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 974.301,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1262.058,
+      "served_slots": 3,
       "started_slots": 3
     },
     "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 564,
+  "revision": 565,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -6051,6 +6050,7 @@
     "ab58719a-a0dc-8326-a03c-8a751fb55e26": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T18:08:07.401Z",
+      "ended_at": "2026-12-02T18:02:55.158Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c / own RA-F4BCAF5C06964965C91555CF",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/90b33b175ed376984c1d8b5e5ae987f9ae1713bf/research_notes/portable_direct/1162_ONHOUR_COLOURED_SUBDIVISION_FIFTEEN_MODE_20261202_474bae36.md",
@@ -6058,9 +6058,21 @@
         "mother_problem_id": "EM-1162-DISCRETE-ROTATION-SPECTRUM",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; non-overwriting independent rederivation or bounded review of a saved portable unit; no formal task ownership"
       },
+      "finish_evidence": {
+        "activity_status": "Own RA-F4BCAF5C06964965C91555CF event dvr-1162-sharp-13-ab58719a appended and full readback at 6aa760555a63c3885a1b719db102dbb65aaad394; observation sidecar pending VERIFY_EM_PUBLICATION",
+        "boundary_note": "No protected run or new native mutation; no formal Task, Result, independent decisive review, or parent closure. New science stopped after source save. Current queue read dvr-queue-ab58719a SUCCEEDED; no new dispatch claim.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/88af910a334e568d0a096717dda129261fa03ad7/research_notes/driver/2026-12-03_1162_two_colour_13_state_sharp_ab58719a.md",
+        "outcome": "AUTHOR_PROOF / EXACT_MODULAR_CERTIFICATE / 13-coordinate exact state and sharp local continuous dimension; not formally reviewed or admitted",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/88af910a334e568d0a096717dda129261fa03ad7/research_notes/driver/2026-12-03_1162_two_colour_13_state_sharp_ab58719a.md blob c6cf8ca0a6aa4f03a82be3a8a7f82e2c83c5f9e4 SHA256 479b7a531a1c122385eaa00958effa687e090fc74089f033ec55ec61947322b6; full immutable readback and saved BigInt checker replay: 169/169 matching derivative entries, nonzero determinant 676010 mod 1000003",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-1162-DISCRETE-ROTATION-SPECTRUM",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 287.757,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T17:57:44.112Z",
       "run_id": "ab58719a-a0dc-8326-a03c-8a751fb55e26",
@@ -6077,7 +6089,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T17:58:07.401Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -9333,5 +9345,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T18:02:39.498Z"
+  "updated_at": "2026-12-02T18:02:55.158Z"
 }
