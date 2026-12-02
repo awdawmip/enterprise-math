@@ -329,7 +329,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 515.56,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-RH-APPLICATIONS-WEIGHTED-20261122": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 462,
+  "revision": 463,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2727,6 +2727,14 @@
     },
     "5d5ad6ea-7d58-8331-afdd-7b622eca7c90": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T13:19:26.712Z",
+      "execution": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 5d5ad6ea-7d58-8331-afdd-7b622eca7c90; native identity unconfirmed",
+        "frontier_ref": "0c8e02cb59a81372797da934b45169e4ab1df01e:research_notes/portable_direct/2026-12-02_r1_rf_priced_preparation_phase_boundary_b45cd349.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
+        "source_permission_ref": "Current explicit user instruction; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent work on previously durably saved scientific notes, no protected task or review adopted"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
       "nominal_seconds": 600,
@@ -2734,6 +2742,7 @@
       "reserved_at": "2026-12-02T13:09:09.953Z",
       "run_id": "5d5ad6ea-7d58-8331-afdd-7b622eca7c90",
       "run_identity_ref": "automations.peek in_progress, scheduled 2026-12-02T13:10:00Z, started 13:06:22.306972Z, chat_ref null",
+      "save_by_at": "2026-12-02T13:17:26.712Z",
       "selection": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 5d5ad6ea-7d58-8331-afdd-7b622eca7c90; native identity unconfirmed",
         "frontier_ref": "0c8e02cb59a81372797da934b45169e4ab1df01e:research_notes/portable_direct/2026-12-02_r1_rf_priced_preparation_phase_boundary_b45cd349.md",
@@ -2744,7 +2753,8 @@
       "selection_seed": "ob5aezmuk3-awwz0jiypvb-if3b09fw2qc-lqsjgnk9rf",
       "service_score_before": 2,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T13:09:26.712Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -7803,5 +7813,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T13:09:09.953Z"
+  "updated_at": "2026-12-02T13:09:26.712Z"
 }
