@@ -112,7 +112,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 325.299,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "MP-OAI003-QUASI-RIEMANN": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 328,
+  "revision": 329,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1786,6 +1786,15 @@
     },
     "53978b38-f2d0-832e-8756-04be6995f9fc": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T07:01:34.937Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
+        "frontier_ref": "9718c7841065082e10ca147c14469ba90a7547a7:research_notes/portable_direct/P021_ONHOUR_FINE_WITNESS_COUPLING_GAP_20261202_76213efa.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting reproduction, no formal task authority; own recovery r6-53978b38-recovery-read no run/upload/unknown writes; active owner query RUNNING; no shared task-state mutation",
+        "unit": "Independent symbolic and finite combinatorial reproduction/extension of P021 fine-witness layered joins; original frozen inputs and previous author retained, no native claim"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
       "nominal_seconds": 600,
@@ -1793,6 +1802,7 @@
       "reserved_at": "2026-12-02T06:51:17.317Z",
       "run_id": "53978b38-f2d0-832e-8756-04be6995f9fc",
       "run_identity_ref": "automations.peek in_progress 2026-12-02T06:50:00Z started 2026-12-02T06:47:44.176992Z; chat_ref null",
+      "save_by_at": "2026-12-02T06:59:34.937Z",
       "selection": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "9718c7841065082e10ca147c14469ba90a7547a7:research_notes/portable_direct/P021_ONHOUR_FINE_WITNESS_COUPLING_GAP_20261202_76213efa.md",
@@ -1803,7 +1813,8 @@
       "selection_seed": "37cbcc36e9cd8c00baf6b074d130d0cc",
       "service_score_before": 1,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T06:51:34.937Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -5771,5 +5782,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T06:51:17.317Z"
+  "updated_at": "2026-12-02T06:51:34.937Z"
 }
