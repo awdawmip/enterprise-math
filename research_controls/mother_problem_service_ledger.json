@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "e9bf8a74-4e94-8333-a89c-b19ad22e87b7",
     "6adb18415ee4819092680958855e79c9": "ef609641-7658-8332-84b0-951466354566"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -428,9 +427,9 @@
       "started_slots": 1
     },
     "PO-X6-UPPER-STRUCTURE-20260906": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 513.674,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 847.717,
+      "served_slots": 2,
       "started_slots": 2
     },
     "POINCARE-BRC-RECOGNITION-20260909": {
@@ -454,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 274,
+  "revision": 275,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4542,6 +4541,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T04:06:41.842Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-e9bf8a74-own-recovery no runs/uploads/unknown mutations",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/56064794d962b806c856730b005eda9893385e51/research_notes/portable_direct/2026-12-02_r2_r11_two_tick_delay_phase_front_01903507.md",
@@ -4550,9 +4550,19 @@
         "scope": "Independent exact symbolic proof about R11 positive typed BRC transition; no new non-BRC model computation; frozen source unchanged; own recovery no protected run; no Task/CLAIM/Result.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting study of saved lawful evidence, exact scope checked before start"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "28dc6703f3058b3e193769ecd03a34ddee46e13c:research_notes/portable_direct/2026-12-02_r1_r11_arbitrary_delay_maxplus_orbit_e9bf8a74.md",
+        "outcome": "MODEL_CONDITIONAL_EXACT_SYMBOLIC_PROOF / NOT_REVIEWED / NATIVE_BRC_TRAJECTORY_NOT_RUN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable science body readback identical, blob 1d5767ba703fc82d06312a0db00761f04f1a6f1a; SHA256 14ce4050198cb1832ee886a5896e0324cc0fd38bfbca0d829dc9252a9a19fabd; Activity f57855247ef9714847419fd4734caa97c0f73e60 readback identical (strict observation audit pending); account journal ae50b99d70cbd7d2c2aa143f984e9383913a0db4 readback identical; owner inventory INV-767b555399337b3c03be959921d8a891 SUCCEEDED no LEASED rows; own recovery no pending request, run or upload; portable only, no protected run.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 334.043,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T04:00:41.571Z",
       "run_id": "e9bf8a74-4e94-8333-a89c-b19ad22e87b7",
@@ -4569,7 +4579,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T04:01:07.799Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -4903,5 +4913,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T04:06:02.832Z"
+  "updated_at": "2026-12-02T04:06:41.842Z"
 }
