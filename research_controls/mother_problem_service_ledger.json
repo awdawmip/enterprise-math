@@ -324,7 +324,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 477.833,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS": {
       "inflight_slots": 0,
@@ -461,7 +461,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 443,
+  "revision": 444,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3055,6 +3055,14 @@
     },
     "695bbd77-520c-8326-8ecf-69b52082388d": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T12:20:06.213Z",
+      "execution": {
+        "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 695bbd77-520c-8326-8ecf-69b52082388d; native identity unconfirmed",
+        "frontier_ref": "b25e7a8caeb818af390b750a4ebf62e5d47fceb1:research_notes/portable_direct/2026-12-02_r6_r5_split_band_canonical_state_rectangle_bounds.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124",
+        "source_permission_ref": "Current user authorized informed independent research; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; map 51842a3067fec563317976519dafad3ec07da564; no protected task adopted"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124",
       "nominal_seconds": 600,
@@ -3062,6 +3070,7 @@
       "reserved_at": "2026-12-02T12:09:55.660Z",
       "run_id": "695bbd77-520c-8326-8ecf-69b52082388d",
       "run_identity_ref": "automations.peek in_progress, scheduled 2026-12-02T12:10:00Z, started 12:07:31.461540Z, chat_ref null",
+      "save_by_at": "2026-12-02T12:18:06.213Z",
       "selection": {
         "author_ref": "ChatGPT informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; run 695bbd77-520c-8326-8ecf-69b52082388d; native identity unconfirmed",
         "frontier_ref": "b25e7a8caeb818af390b750a4ebf62e5d47fceb1:research_notes/portable_direct/2026-12-02_r6_r5_split_band_canonical_state_rectangle_bounds.md",
@@ -3072,7 +3081,8 @@
       "selection_seed": "505lu9j8yz-ajvppe34de-nqudt2onvtr-rdjtp10wn5b",
       "service_score_before": 1,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T12:10:06.213Z",
+      "state": "STARTED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -7521,5 +7531,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T12:09:55.660Z"
+  "updated_at": "2026-12-02T12:10:06.213Z"
 }
