@@ -1,7 +1,6 @@
 {
   "active_run_by_worker": {
     "6aca187128148191bc105970e7e1e7cf": "266dc278-01e8-8322-a957-4e13ca0945eb",
-    "6accd3a16ca88191a9d5cfd8e9334c62": "b3da221d-8c04-832d-a40a-a5623b4bea4f",
     "6adb18415ee4819092680958855e79c9": "322ff23d-4484-8331-bd7c-271f03a27e2a"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -129,9 +128,9 @@
       "started_slots": 2
     },
     "MP-OAI028-GAUSSIAN-PRIME-WALKS": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 665.0409999999999,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 964.1479999999999,
+      "served_slots": 3,
       "started_slots": 3
     },
     "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 501,
+  "revision": 502,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5620,6 +5619,7 @@
     "b3da221d-8c04-832d-a40a-a5623b4bea4f": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T15:12:18.342Z",
+      "ended_at": "2026-12-02T15:07:17.449Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E own informed Driver lane; shared prior exposure disclosed",
         "frontier_ref": "0cff90d40d0b72b493b183f0e9af3affea3f298e:research_notes/portable_direct/2026-12-02_r2_oai028_d2_dual_strip_f3b99a06.md",
@@ -5627,9 +5627,21 @@
         "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; saved scientific frontier from shared service ledger; informed portable rederivation, no formal task ownership; user authorization"
       },
+      "finish_evidence": {
+        "activity_status": "Associated own RA-F4BCAF5C06964965C91555CF at cd4d9781453161312e55e5b1537d531699e33886; machine observation VERIFY_EM_PUBLICATION",
+        "boundary_note": "External Gaussian-prime graph proof conditional on prior W=400 strip and 720 exception certificate, not fully replayed; 3072 translated-square tests and new exact bound independently replayed. No native CLAIM, review or Result; no protected new execution or new task.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/95230b4046df2e394b40285063c0ff2889f8ce43/research_notes/driver/2026-12-02_oai028_dual_cell_uniform_row_sieve_b3da221d.md",
+        "outcome": "QUANTITATIVE_DUAL_CELL_CONTAINMENT_AND_UNIFORM_SHIFTED_ROW_SIEVE_STRICT_COMPONENT_BOUND_IMPROVEMENT",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/95230b4046df2e394b40285063c0ff2889f8ce43/research_notes/driver/2026-12-02_oai028_dual_cell_uniform_row_sieve_b3da221d.md blob 3c511c667c34c2b70742579b6726484656cd8bcd sha256 ba6fe4ef530015bd1b43472eeefef6f27809ec59328d690af0ab759173477455; full immutable readback and exact BigInt replay identical",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 299.107,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T15:02:05.114Z",
       "run_id": "b3da221d-8c04-832d-a40a-a5623b4bea4f",
@@ -5646,7 +5658,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T15:02:18.342Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -8391,5 +8403,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:06:24.491Z"
+  "updated_at": "2026-12-02T15:07:17.449Z"
 }
