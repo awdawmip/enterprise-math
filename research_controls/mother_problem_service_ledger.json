@@ -136,7 +136,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 537.242,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "MP-OAI116-NONCOMMUTATIVE-HITTING": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 385,
+  "revision": 386,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1244,6 +1244,15 @@
     },
     "277abdfb-2d98-832e-879e-ef1e4aa14c7d": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T09:31:48.798Z",
+      "execution": {
+        "author_ref": "ChatGPT portable TASK_RESEARCH, worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "c5f57fcc93416b58e96ddfd845b1d72488835795:research_notes/portable_direct/OAI090_ONHOUR_HEX_SHELL_THETA_TAIL_20261201.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY",
+        "scope": "Independent portable analytic continuation of the saved external triangular lattice theta estimates, no formal Task, CLAIM or native experiment",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed work, no protected Task mutation"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY",
       "nominal_seconds": 600,
@@ -1251,6 +1260,7 @@
       "reserved_at": "2026-12-02T09:21:36.907Z",
       "run_id": "277abdfb-2d98-832e-879e-ef1e4aa14c7d",
       "run_identity_ref": "automations.peek current in_progress scheduled 2026-12-02T09:20:00Z started 09:20:20.463993Z chat_ref=null; preceding own portable slot YIELDED, no native mutation; current owner read pending",
+      "save_by_at": "2026-12-02T09:29:48.798Z",
       "selection": {
         "author_ref": "ChatGPT portable TASK_RESEARCH, worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "c5f57fcc93416b58e96ddfd845b1d72488835795:research_notes/portable_direct/OAI090_ONHOUR_HEX_SHELL_THETA_TAIL_20261201.md",
@@ -1261,7 +1271,8 @@
       "selection_seed": "277abdfb-p9ddjkcjom-et2x8sof4cj",
       "service_score_before": 1,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T09:21:48.798Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -6633,5 +6644,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T09:21:36.907Z"
+  "updated_at": "2026-12-02T09:21:48.798Z"
 }
