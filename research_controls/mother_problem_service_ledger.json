@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "76326513-b93c-8329-bfb0-cf86927ca147"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -283,9 +281,9 @@
       "started_slots": 3
     },
     "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 615.615,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 935.3620000000001,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 671,
+  "revision": 672,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -4840,6 +4838,7 @@
     "76326513-b93c-8329-bfb0-cf86927ca147": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T23:17:22.785Z",
+      "ended_at": "2026-12-02T23:12:42.532Z",
       "execution": {
         "author_ref": "ChatGPT informed PORTABLE researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; platform run 76326513-b93c-8329-bfb0-cf86927ca147; native SID unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/a50d78dec3482160c86cf9b642311eea8f17669b/research_notes/portable_direct/2026-12-02_r6_q30_partial_cube_n28_collision_e48ebb52.md",
@@ -4847,9 +4846,20 @@
         "mother_problem_id": "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
         "source_permission_ref": "Current user independent research authorization; docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; no protected publication/CLAIM or review authority"
       },
+      "finish_evidence": {
+        "boundary_note": "131957 exact distinct packets in ternary-decorated simple cubic kernel family at n<=27, inherited n28 collision; all-n two-branch sector rederived. Two code executions agree on reported counts and collision list. No native scientific experiment or independent review. Owner inventory read r2-76326513-owner-read QUEUED last observed 23:12:26Z; preserve original request. No protected execution or pending mutation. Activity association pending. Next: four-branch multigraph kernels with arbitrary path lengths.",
+        "frontier_checkpoint_ref": "a4b8478519c3becdf18b94b2fb6e967546a24c3e:research_notes/portable_direct/2026-12-03_r2_q30_small_cubic_census_76326513.md",
+        "outcome": "PARTIAL / EXACT_FINITE_AUTHOR_CHECK AND ANALYTIC_REDERIVATION / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable exact readbacks: proof blob 878d4758b8acda60087d912c19d74a06223579c5; code b24d4d4a51c1d2ee2af79d189226085050fbd22e blob fb004a9a1e8d3c6a70b79eb6016d8f25dd11e264; output def05c313e655f1248a494738eeba1e816285e99 blob 67a44e3d52ad5d4f417eb807eaf1b90c6c6c915d; journal 86e0a2022f9a52d9656c194fec17c39aee1bac57 blob b2c7d5c5a2e0ae1ecf649dba32415f7d71f965a9.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 319.747,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T23:07:07.935Z",
       "run_id": "76326513-b93c-8329-bfb0-cf86927ca147",
@@ -4866,7 +4876,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T23:07:22.785Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -10937,5 +10947,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T23:07:52.655Z"
+  "updated_at": "2026-12-02T23:12:42.532Z"
 }
