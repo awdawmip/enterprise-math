@@ -142,7 +142,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 626.9549999999999,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "MP-OAI142-PRIME-FIELD-FACTORIZATION": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 556,
+  "revision": 557,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2826,6 +2826,14 @@
     },
     "542b2a26-d7e0-8331-ac91-5bcfd0c0d9e6": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T17:59:53.428Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/bba6551b4f0a9039bf7fbfd8f5c58a888a7c9920/research_notes/driver/2026-12-02_oai116_recursive_swap_all_order_detection.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; informed independent study, no formal Task right"
+      },
       "inventory_snapshot_id": "INV-f00ada344ca45c79e257c80c063e398a",
       "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
       "nominal_seconds": 600,
@@ -2833,6 +2841,7 @@
       "reserved_at": "2026-12-02T17:49:38.377Z",
       "run_id": "542b2a26-d7e0-8331-ac91-5bcfd0c0d9e6",
       "run_identity_ref": "automations.peek verified in_progress scheduled 2026-12-02T17:50:00Z started 17:45:16.156825Z chat_ref null",
+      "save_by_at": "2026-12-02T17:57:53.428Z",
       "selection": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/bba6551b4f0a9039bf7fbfd8f5c58a888a7c9920/research_notes/driver/2026-12-02_oai116_recursive_swap_all_order_detection.md",
@@ -2843,7 +2852,8 @@
       "selection_seed": "ba30d2ba9bff45b9bcaaf87f797841f1fc4d2fc68c374bca6cb11736f34a4a1f",
       "service_score_before": 2,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T17:49:53.428Z",
+      "state": "STARTED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -9210,5 +9220,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T17:49:38.377Z"
+  "updated_at": "2026-12-02T17:49:53.428Z"
 }
