@@ -108,7 +108,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 321.492,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION": {
       "inflight_slots": 0,
@@ -455,7 +455,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 233,
+  "revision": 234,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3306,9 +3306,17 @@
     },
     "b6e012fe-8438-8328-a10f-c2c22137c0bc": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T02:17:10.447Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "EM-DVR-DEBB5E, original managed Driver lane; portable author-side computation",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/684754b69d1767a4c38b6c56af3fa2d0a43cc62c/research_returns/A3_A4_GENERATED_SUPPORT_QUOTIENT_INTERPOLATION_RETURN_20260830.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc and user current portable scope; independent, non-overwriting, not a formal review or fresh claim"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
       "nominal_seconds": 600,
@@ -3316,6 +3324,7 @@
       "reserved_at": "2026-12-02T02:06:59.029Z",
       "run_id": "b6e012fe-8438-8328-a10f-c2c22137c0bc",
       "run_identity_ref": "automations.peek in_progress, scheduled_for 2026-12-02T02:00:00Z, started_at 02:03:35.588405Z, chat_ref null",
+      "save_by_at": "2026-12-02T02:15:10.447Z",
       "selection": {
         "author_ref": "EM-DVR-DEBB5E, original managed Driver lane; portable author-side computation",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/684754b69d1767a4c38b6c56af3fa2d0a43cc62c/research_returns/A3_A4_GENERATED_SUPPORT_QUOTIENT_INTERPOLATION_RETURN_20260830.md",
@@ -3326,7 +3335,8 @@
       "selection_seed": "f56137a3b10a7f5a080cd491c998696c052e5e6e757759232acaad403f480e3d",
       "service_score_before": 1,
       "source_role": "RESEARCH_DRIVER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T02:07:10.447Z",
+      "state": "STARTED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -4248,5 +4258,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:06:59.029Z"
+  "updated_at": "2026-12-02T02:07:10.447Z"
 }
