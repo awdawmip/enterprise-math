@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "9449fdde-9f08-832e-a024-51f8622a8bf7",
     "6adb18415ee4819092680958855e79c9": "cf6c9193-57c4-832a-8875-ecc83f667df7"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -116,9 +115,9 @@
       "started_slots": 2
     },
     "MP-OAI003-QUASI-RIEMANN": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 516.409,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 800.88,
+      "served_slots": 2,
       "started_slots": 2
     },
     "MP-OAI023-CUBIC-GAUSS": {
@@ -460,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 376,
+  "revision": 377,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3598,6 +3597,7 @@
     "9449fdde-9f08-832e-a024-51f8622a8bf7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T09:08:17.141Z",
+      "ended_at": "2026-12-02T09:03:01.612Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-9449fdde-own-recovery",
         "frontier_ref": "dbfeb2587e7d4b496b3913870cd47ce274a3facd:research_notes/portable_direct/OAI003_PRINCIPAL_RESIDUAL_EULER_COORDINATES_20261201_587c8bce.md",
@@ -3605,9 +3605,19 @@
         "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@blob:15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting mathematical continuation/reproduction of durable portable frontier"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "81690fe9877109947a6f8d1cd5ece0a835947e3e:research_notes/portable_direct/2026-12-02_r1_oai003_euler_necklace_9449fdde.md",
+        "outcome": "AUTHOR_PROVED_CONDITIONAL_ON_FROZEN_LOCAL_FORMULA; principal residual sharp absolute boundary 5/13, finite necklace channel meromorphic continuation to >1/3, uniform principal-slot remainder O(Q^-9/4); 681 exact assertions with immutable replay; MOTHER OPEN, NOT_REVIEWED; external analytic arithmetic, no native BRC execution",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable science readback matched blob c614e2d35aea3d7f4645c0c98027e0b332cc4208 SHA256 ae04263ccb4754dbbe54884e52268dcde9ac9858d541fc69dedfdcac0f3a2594. Checker 81a6757dc6a631aa51c3e0173d9cf9557138ac9a blob 66f5474443301d0398f52b33f4607d0d766ecba9 full readback and replay identical, 681 assertions. Own Activity 32ef84af8e5191b5f5ae6ec4d36fbf6bda3280f0 blob fd7ec23301dacdc795e575f42817141cd9ab0494 readback exact count 202, event r1-oai003-euler-necklace-9449fdde, strict audit VERIFY_EM_PUBLICATION. GK journal dd53e3bef76826026a2543cd7bc9e77e3d067488 full readback exact. Own recovery r1-9449fdde-own-recovery returned prior requests all SUCCEEDED, runs/uploads empty; no protected run or formal mutation. Owner inventory r1-9449fdde-owner-inventory SUCCEEDED snapshot INV-fa149576472f1f2594e37bfd06f5b647, 552 total, 0 LEASED.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 284.471,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T08:58:08.894Z",
       "run_id": "9449fdde-9f08-832e-a024-51f8622a8bf7",
@@ -3624,7 +3634,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T08:58:17.141Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -6495,5 +6505,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T09:00:55.172Z"
+  "updated_at": "2026-12-02T09:03:01.612Z"
 }
