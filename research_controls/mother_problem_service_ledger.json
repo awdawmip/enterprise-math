@@ -244,7 +244,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 698.63,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830": {
       "inflight_slots": 0,
@@ -459,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 508,
+  "revision": 509,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1334,6 +1334,14 @@
     },
     "237f5b36-ed34-8322-873f-a1441473541b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T15:32:45.545Z",
+      "execution": {
+        "author_ref": "TASK_RESEARCH portable worker 6aca19ad73b48191855f3936035e18f4",
+        "frontier_ref": "ebe21287a4bbffdde1353986762038c7d3f32d53:research_notes/portable_direct/BORSUK_R6_AXIS_ASYMMETRIC_WITNESS_20261202_8d1d42ed.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md (blob verified this turn); independent non-overwriting work only"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902",
       "nominal_seconds": 600,
@@ -1341,6 +1349,7 @@
       "reserved_at": "2026-12-02T15:22:34.528Z",
       "run_id": "237f5b36-ed34-8322-873f-a1441473541b",
       "run_identity_ref": "Verified platform run observation 2026-12-02T15:20:00Z in_progress",
+      "save_by_at": "2026-12-02T15:30:45.545Z",
       "selection": {
         "author_ref": "TASK_RESEARCH portable worker 6aca19ad73b48191855f3936035e18f4",
         "frontier_ref": "ebe21287a4bbffdde1353986762038c7d3f32d53:research_notes/portable_direct/BORSUK_R6_AXIS_ASYMMETRIC_WITNESS_20261202_8d1d42ed.md",
@@ -1351,7 +1360,8 @@
       "selection_seed": "f3e59c1d7308b6a42fae7d039c12be88",
       "service_score_before": 2,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T15:22:45.545Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -8492,5 +8502,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:22:34.528Z"
+  "updated_at": "2026-12-02T15:22:45.545Z"
 }
