@@ -168,7 +168,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 1122.551,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "MP-R3-X6-FIXED-MAP-BITS": {
       "inflight_slots": 0,
@@ -461,7 +461,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 563,
+  "revision": 564,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5698,6 +5698,14 @@
     },
     "9f5b2506-68dc-832f-91e2-12e0383be2b4": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T18:12:39.498Z",
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-9f5b2506-own-recovery",
+        "frontier_ref": "18b5153965656d6bb44bd89b02fb2390ff8169a4:research_notes/portable_direct/X6_K6_ONHOUR_PREFIX32_WIDTH4_REPAIR_LOWER_BOUND_20261202_10999c0e.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "MP-R2-X6-K6",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting study only, no formal task authority"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "MP-R2-X6-K6",
       "nominal_seconds": 600,
@@ -5705,6 +5713,7 @@
       "reserved_at": "2026-12-02T18:02:27.337Z",
       "run_id": "9f5b2506-68dc-832f-91e2-12e0383be2b4",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T18:00:00Z started_at 2026-12-02T18:00:35.634528Z chat_ref null",
+      "save_by_at": "2026-12-02T18:10:39.498Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-9f5b2506-own-recovery",
         "frontier_ref": "18b5153965656d6bb44bd89b02fb2390ff8169a4:research_notes/portable_direct/X6_K6_ONHOUR_PREFIX32_WIDTH4_REPAIR_LOWER_BOUND_20261202_10999c0e.md",
@@ -5715,7 +5724,8 @@
       "selection_seed": "56aaaf1f92be325ccc31295ce9be6119",
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T18:02:39.498Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -9323,5 +9333,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T18:02:27.337Z"
+  "updated_at": "2026-12-02T18:02:39.498Z"
 }
