@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "0eeaedbd-8728-8332-904c-6039bf5b0b3e",
     "6aca1ac514408191a3ac482c59f5b7c5": "c396895b-6dd4-8320-b9a0-2a00c700fbb6",
     "6adb18415ee4819092680958855e79c9": "4f42c810-e278-8325-940b-a6c5c15bcc44"
   },
@@ -417,9 +416,9 @@
       "started_slots": 2
     },
     "PO-QFT-NATIVE-APPROX-SAMPLING-20260927": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 286.307,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 542.369,
+      "served_slots": 2,
       "started_slots": 2
     },
     "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 417,
+  "revision": 418,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -807,6 +806,7 @@
     "0eeaedbd-8728-8332-904c-6039bf5b0b3e": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T11:06:58.859Z",
+      "ended_at": "2026-12-02T11:01:14.921Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-0eeaedbd-recovery",
         "frontier_ref": "86022c1ee4de09a9c9055f4c6806a5d35459edfc:research_notes/directed_recovery/20260927_C6438C/qft_row_queries/point_queries/MASS_WEIGHTED_APPROXIMATION_BOUND.md; current driver qft.md",
@@ -815,9 +815,19 @@
         "scope": "Independent symbolic certificate analysis; no new non-BRC scientific numerical operations or native attribution, no formal Task/CLAIM/Result. Owner query original pending; own recovery clear.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md@15c4b2a909baa5042adf95818751a99a4dca84bc; independent informed study only, no protected Task/CLAIM, exact source scope checked before start"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "38ec566fd01376d93bd963b9376d33ecad367b1d:research_notes/portable_direct/2026-12-02_r1_qft_normalized_gram_completion_0eeaedbd.md",
+        "outcome": "AUTHOR_SYMBOLIC_NORMALIZED_GRAM_COMPLETION_SHARP_TRIANGLE_MINIMAX_AND_TV_ORDERED_FEEDBACK_HOLONOMY; NOT_REVIEWED; NO_NEW_NATIVE_BRC_EXECUTION",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable science text readback matched; blob 8ed6d494767d2e990a4bd1a7e52b0b2c91c1e84d SHA256 749d2d128ba2203960ee86d8eaf56b1e2f648ab93c580a2d45ad4f0a24f4fe42; journal 7047671d1c4c1ee50d533fcec16bb5abf5998cf0 and Activity d76989e3f4c8f9a4b85d4b0725b4579d20b35db3 full readbacks matched. Activity strict observation audit pending VERIFY_EM_PUBLICATION. Own recovery r1-0eeaedbd-recovery no runs/uploads/pending mutations; owner receipt r1-0eeaedbd-active-owner SUCCEEDED inventory INV-267ba3fc435f3445b8ad38b24969d067 552 tasks no LEASED rows as of 10:56:58Z. No formal protected run created. Symbolic proof only.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-QFT-NATIVE-APPROX-SAMPLING-20260927",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 256.062,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T10:56:39.599Z",
       "run_id": "0eeaedbd-8728-8332-904c-6039bf5b0b3e",
@@ -834,7 +844,7 @@
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T10:56:58.859Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -7124,5 +7134,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T11:00:59.384Z"
+  "updated_at": "2026-12-02T11:01:14.921Z"
 }
