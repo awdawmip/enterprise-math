@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "d6f491c3-1548-8331-960e-3bdb70f63208",
     "6aca1a0cb1208191aec55f332c71ea1c": "6b35cdd4-f474-832b-aadf-90a3bed2b698"
   },
   "created_at": "2026-12-01T11:33:21Z",
@@ -290,9 +289,9 @@
       "started_slots": 1
     },
     "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 291.025,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 716.693,
+      "served_slots": 2,
       "started_slots": 2
     },
     "OBJ-POWER-RESEARCH-TRANSFER-20261124": {
@@ -454,7 +453,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 244,
+  "revision": 245,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3848,6 +3847,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T02:28:23.799Z",
       "execution": {
         "author_ref": "ChatGPT portable TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native researcher identity unconfirmed",
         "frontier_ref": "a57a5c3b54b7b6ce80f1e10d059caebc18d167bd:research_notes/portable_direct/P11_CORE98_LABELLED_COVER_DECK_CERTIFICATES_20261202_c3457c42.md",
@@ -3856,9 +3856,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; current MOTHER_PROBLEM_EQUAL_SHARE.md blob 84c549947d2f3d832a92509481be8d28c32481ed; independent non-overwriting continuation of durable informed research only; preserve frozen pins and any scientific restrictions",
         "unit": "Independent mathematical continuation or exact recheck of saved P11 labelled cover deck certificates; no formal Task or native claim"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "3ff4a7f6e26f0a2c04f98db593cd1c78ed6c74a6:research_notes/portable_direct/P11_CORE98_RATIONAL_KUMMER_CHARACTER_CERTIFICATE_20261202_d6f491c3.md",
+        "outcome": "PARTIAL / AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_COEFFICIENT_CHECK / NOT_REVIEWED: rational Kummer characters and degree-four test; 27 coefficient assertions checked and saved code rerun; actual mixed bit and rank unknown",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full readback 14647 chars blob 05851e9e566f7e6de4901eb9545b70aebd67e1aa; extracted remote JS rerun 27 assertions zero failures; current owner and exact Task reads SUCCEEDED; independent PORTABLE no native protected run or claim, Activity association pending.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-c98c3d57c6c274594ee053db6ea9af50",
       "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 425.668,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T02:21:02.595Z",
       "run_id": "d6f491c3-1548-8331-960e-3bdb70f63208",
@@ -3875,7 +3885,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T02:21:18.131Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "RESEARCHER"
     },
@@ -4417,5 +4427,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T02:27:52.879Z"
+  "updated_at": "2026-12-02T02:28:23.799Z"
 }
