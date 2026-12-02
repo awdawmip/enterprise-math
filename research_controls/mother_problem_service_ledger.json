@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6adb18415ee4819092680958855e79c9": "c265d99a-4454-832e-96da-26df07f11865"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -91,9 +89,9 @@
       "started_slots": 2
     },
     "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 4065.8940000000002,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 4606.657,
+      "served_slots": 3,
       "started_slots": 3
     },
     "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 566,
+  "revision": 567,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -7062,6 +7060,7 @@
     "c265d99a-4454-832e-96da-26df07f11865": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T18:11:06.871Z",
+      "ended_at": "2026-12-02T18:10:07.634Z",
       "execution": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a; last successful recovery #7166; #7167 pending read-only, prior YIELDED and release #6801 verified; independent PORTABLE only",
         "frontier_ref": "4865ff715dd9a07762281aa1d59d9f483b0c2e78:research_notes/driver/2026-12-02_portfolio_e37119/hodge.md",
@@ -7070,9 +7069,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; docs/MOTHER_PROBLEM_EQUAL_SHARE.md; current user authorization for independent published-source reproduction, no role-bound Task/review mutation; source mapped and header verified",
         "unit": "Independent reproduction and refinement of the published classical Weil-sixfold first-order graph-support obstruction; no native claim, algebraicity admission or independent formal review."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "cdbd68c84d63c44fd0b704b67aae20ac22cae908:research_notes/portable_direct/2026-12-03_onhour_hodge_trace_support_c265d99a.md",
+        "outcome": "PARTIAL AUTHOR_PROVED: normalized trace support obstruction, 16-packet rank >=7, Gaussian Gram norm residual; exact checks rerun; UNREVIEWED; 14-packet divisorial and derived multiple-degree cases open",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "immutable full readback blob 71e78cac61085cb6aa6bced385939c35d3e9338c SHA256 825460810b9cff7f2ceac553249b6be7837a3980980f01e98d6b90b3e29e72a9; exact checker rerun; Activity eb178575be058450102708233bd3847efefa8991 VERIFY_EM_PUBLICATION audit pending; GK journal 80631516cd275d66392866ad1154eae212f4e0d2 immutable readback; no formal run or unknown native mutation; #7167 pending read-only",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "PORTABLE_SOURCE_MAP:efac915c71a5450aaf342a510f24e6578d71394d",
       "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 540.763,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T18:00:50.107Z",
       "run_id": "c265d99a-4454-832e-96da-26df07f11865",
@@ -7089,7 +7098,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T18:01:06.871Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -9355,5 +9364,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T18:07:39.800Z"
+  "updated_at": "2026-12-02T18:10:07.634Z"
 }
