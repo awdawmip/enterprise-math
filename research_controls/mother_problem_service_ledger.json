@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6accd3a16ca88191a9d5cfd8e9334c62": "8a6e0f76-8120-832e-ac75-842077ee5105"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -91,9 +89,9 @@
       "started_slots": 2
     },
     "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 3931.076,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 4065.8940000000002,
+      "served_slots": 2,
       "started_slots": 2
     },
     "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 353,
+  "revision": 354,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3125,6 +3123,7 @@
     "8a6e0f76-8120-832e-ac75-842077ee5105": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T08:07:53.593Z",
+      "ended_at": "2026-12-02T08:00:08.411Z",
       "execution": {
         "author_ref": "EM-DVR-DEBB5E, original managed Driver; author of independent portable work, prior exposure disclosed",
         "frontier_ref": "ddcefa38dd1ab979f039bd980282cc08c7e6d7bc:research_notes/portable_direct/2026-12-02_r1_hodge_discriminant_recovery_9372a351.md",
@@ -3132,9 +3131,21 @@
         "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; current user-authorized independent non-overwriting reproduction of already saved science, no protected task or owner rights"
       },
+      "finish_evidence": {
+        "activity_status": "Associated, exact readback a4792fffe793dc966253554cdd1e223dc03620e5:research_activity_records/RA-F4BCAF5C06964965C91555CF.json; VERIFY_EM_PUBLICATION observation sidecar pending",
+        "boundary_note": "Portable written classical-geometry proof, no protected Task or native run opened; no new native mutation; no formal Result/Review, no H0M frozen input change; no further science unit begun.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/4e3ca7bb049b123b935c7b2cb168abdf514256d5/research_notes/driver/2026-12-02_hodge_minus7_split_eightfold_surface_contraction.md",
+        "outcome": "SCOPED_SPLIT_EIGHTFOLD_STABILIZATION_AND_ALGEBRAIC_WEIL_CONTRACTION_EQUIVALENCE_PROVED_UNREVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/4e3ca7bb049b123b935c7b2cb168abdf514256d5/research_notes/driver/2026-12-02_hodge_minus7_split_eightfold_surface_contraction.md blob d8b516b158f5cec006a697193eec3d5cd949bd01; exact full immutable readback verified; sha256 0792f2877031818cc61c4c5ff1857e8c668bd6423a4cb06aaab18da6e85a179c",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 134.818,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T07:57:43.388Z",
       "run_id": "8a6e0f76-8120-832e-ac75-842077ee5105",
@@ -3151,7 +3162,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCH_DRIVER",
       "started_at": "2026-12-02T07:57:53.593Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
       "worker_role": "RESEARCH_DRIVER"
     },
@@ -6145,5 +6156,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T07:57:53.593Z"
+  "updated_at": "2026-12-02T08:00:08.411Z"
 }
