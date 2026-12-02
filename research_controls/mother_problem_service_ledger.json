@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "6714c896-65c0-8321-9b8d-8f67e0cf41cb"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -67,9 +65,9 @@
       "started_slots": 1
     },
     "EM-PI-POWER-SPECTRAL-SELECTOR": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 492.495,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 872.172,
+      "served_slots": 2,
       "started_slots": 2
     },
     "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY": {
@@ -453,7 +451,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 269,
+  "revision": 270,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1982,6 +1980,7 @@
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "ended_at": "2026-12-02T03:55:10.633Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "awdawmip/enterprise-math@023db57a25fa015ecc1b6770396e867f4c7df8c3:research_notes/portable_direct/2026-12-01_r1_1195_phase_corrected_selector_and_arithmetic_residual.md",
@@ -1990,9 +1989,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md blob 15c4b2a909baa5042adf95818751a99a4dca84bc; independent non-overwriting research; exact scientific scope to be confirmed before start; own recovery r6-6714c896-recovery no runs/uploads/unknown; owner inventory read still running, independent portable only, no claim/review or protected output change",
         "unit": "Independent proof or reproducible calculation extending phase-corrected rank-five spectral selector and arithmetic residual; preserve frozen source and author EM-DIRECT-0C386E"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "6812fcbbf9e3d87549549beb04eb55775c342abc:research_notes/portable_direct/2026-12-02_r6_1195_mobius_selector_hidden_eichler_residual_6714c896.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / EXACT_FINITE_AUTHOR_CHECK / CONDITIONAL_MODULAR_TRANSPORT / LOCAL_NONIDENTIFIABILITY / PARTIAL / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Exact immutable full readback blob 62ef55ccc26589ff11682e6f023483712e25510e SHA256 066f94d842d4aec049c6fee47dca0a582b15b85c46e1645bf3b63499d9bf3406; Activity EM_REPRESENTED 0fc2e0c764a3432c44d59e9e92bf92c4c7de037b sidecar 82c919bd80ba642abe2553847b9d7c06fa5d4608 and journal 60a24f96b7d78454723b5bf59a0c71bc7cf33167 verified; own recovery no runs/uploads, LEASED inventory query SUCCEEDED empty, independent portable no protected run or pending write",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 379.677,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T03:48:30.073Z",
       "run_id": "6714c896-65c0-8321-9b8d-8f67e0cf41cb",
@@ -2009,7 +2018,7 @@
       "service_score_before": 1,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T03:48:50.956Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -4817,5 +4826,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T03:48:50.956Z"
+  "updated_at": "2026-12-02T03:55:10.633Z"
 }
