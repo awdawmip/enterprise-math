@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca191dbd7c8191a2ba3714fcc5be7d": "8967bcdc-1538-8324-8fa3-46672f678cf8"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -13,9 +11,9 @@
       "started_slots": 2
     },
     "COHERENT_BRC_WORKING_EXTENSION": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 589.548,
-      "served_slots": 1,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 981.585,
+      "served_slots": 2,
       "started_slots": 2
     },
     "EM-1162-DISCRETE-ROTATION-SPECTRUM": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 404,
+  "revision": 405,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3399,6 +3397,7 @@
     "8967bcdc-1538-8324-8fa3-46672f678cf8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T10:20:56.365Z",
+      "ended_at": "2026-12-02T10:17:28.402Z",
       "execution": {
         "author_ref": "ChatGPT independent informed portable researcher; worker 6aca191dbd7c8191a2ba3714fcc5be7d; actual platform run 8967bcdc-1538-8324-8fa3-46672f678cf8; native identity unconfirmed",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/f1e825f958e294c0883a3e69bd8cbf794a3c9c89/research_notes/portable_direct/CBRC_F7_ONHOUR_B31_CUTTING_PLANE_20261202_4044253b.md",
@@ -3406,9 +3405,21 @@
         "mother_problem_id": "COHERENT_BRC_WORKING_EXTENSION",
         "source_permission_ref": "Current user instruction and docs/PORTABLE_RESEARCH_PROTOCOL.md; independent informed portable science only, no protected Task or frozen Driver-review publication adopted."
       },
+      "finish_evidence": {
+        "activity_status": "Native identity and Activity association unconfirmed; no native CLAIM or protected mutation. Original owner query r2-8967bcdc-owner-read SUCCEEDED, LEASED filter empty.",
+        "boundary_note": "Proved e31=1/2 by explicit witness and complete exact original-row checks. No B32 unit opened; global minimax still open; no formal Task completion or independent review claimed.",
+        "frontier_checkpoint_ref": "e71c29df69b8d67e6309b89d5c57d3e0746f9516:research_notes/portable_direct/2026-12-02_r2_cbrc_f7_b31_exact_quarter_8967bcdc.md",
+        "outcome": "AUTHOR_PROVED / EXACT_FINITE_CHECK / B31_LOCAL_RESOLVED / NOT_REVIEWED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Proof blob 1d4c95eb6c6ee76eeaa850bef3ba66a5ec7d44e5 at e71c29df69b8d67e6309b89d5c57d3e0746f9516; full witness 853129519f80a09a5ceed18bd7eb3747614d5709 blob 9aea5066af6df68e769fc838afcf0371d9a776d3; immutable checker 616176e859f1d524b2330c91568bd32607f5e8ff blob 92e8b11eb00bf9f42ef279d0d5e3328f54021ca6 actually executed 15752961 rows zero violations; journal 054ade18078b15cbca65b80ce9ac23d9266b285e exact readback",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "COHERENT_BRC_WORKING_EXTENSION",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 392.037,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T10:10:43.311Z",
       "run_id": "8967bcdc-1538-8324-8fa3-46672f678cf8",
@@ -3425,7 +3436,7 @@
       "service_score_before": 1,
       "source_role": null,
       "started_at": "2026-12-02T10:10:56.365Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
     },
@@ -6916,5 +6927,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T10:14:37.065Z"
+  "updated_at": "2026-12-02T10:17:28.402Z"
 }
