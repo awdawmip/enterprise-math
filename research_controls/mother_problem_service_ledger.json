@@ -401,7 +401,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 0,
       "served_slots": 0,
-      "started_slots": 0
+      "started_slots": 1
     },
     "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93": {
       "inflight_slots": 1,
@@ -436,7 +436,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 210,
+  "revision": 211,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -2703,6 +2703,14 @@
     },
     "adb3107a-aea8-8321-8a95-69de3ab46f89": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T00:19:13.451Z",
+      "execution": {
+        "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a",
+        "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/20dcc098d02176e2de472c0517e44acfc348d9ca/research_artifacts/mcp/RS-QFT-MASS-WEIGHTED-APPROX-CERT-20260927/MCP-c618a61189764f23846a391a08518a1a/1a06d4a9e1e42dcf7744/_checkpoint.json",
+        "mode": "PORTABLE",
+        "mother_problem_id": "PO-QFT-NATIVE-APPROX-SAMPLING-20260927",
+        "source_permission_ref": "https://github.com/awdawmip/enterprise-math/blob/main/docs/PORTABLE_RESEARCH_PROTOCOL.md#环境或控制故障的处理"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "PO-QFT-NATIVE-APPROX-SAMPLING-20260927",
       "nominal_seconds": 600,
@@ -2710,6 +2718,7 @@
       "reserved_at": "2026-12-02T00:05:14.951Z",
       "run_id": "adb3107a-aea8-8321-8a95-69de3ab46f89",
       "run_identity_ref": "automations.peek in_progress; scheduled_for 2026-12-02T00:00:38Z; started_at 2026-12-02T00:02:59.669809Z; chat_ref null",
+      "save_by_at": "2026-12-02T00:17:13.451Z",
       "selection": {
         "author_ref": "EM-ENTERPRISE-9C9163 / MCP-de3e5bafb24f43f4a5e6285e7601676a",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7a19cc17df741f4f41277b9b60484009dccc4dd3/research_task_records/RS-QFT-MASS-WEIGHTED-APPROX-CERT-20260927/TP2-96E6EEEAE62D04B03180.json",
@@ -2720,7 +2729,8 @@
       "selection_seed": "adb3107a-0z1k4c9mg3y6h8s2v5",
       "service_score_before": 0,
       "source_role": "RESEARCHER",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T00:09:13.451Z",
+      "state": "STARTED",
       "worker_id": "6adb18415ee4819092680958855e79c9",
       "worker_role": "TASK_RESEARCH"
     },
@@ -3853,5 +3863,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T00:07:27.533Z"
+  "updated_at": "2026-12-02T00:09:13.451Z"
 }
