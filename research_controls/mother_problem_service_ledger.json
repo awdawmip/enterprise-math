@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca1ac514408191a3ac482c59f5b7c5": "76da98b6-3f50-8324-a417-93dd3b4f23dc"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -343,9 +341,9 @@
       "started_slots": 2
     },
     "OBJ-RH-COMPOSITE-ROAD-20260905": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 724.038,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1105.851,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 494,
+  "revision": 495,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -3621,6 +3619,7 @@
     "76da98b6-3f50-8324-a417-93dd3b4f23dc": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T15:05:16.942Z",
+      "ended_at": "2026-12-02T15:01:38.755Z",
       "execution": {
         "author_ref": "EM-DIRECT-780BBE / RA-0ABD84561C86E53067DB0322",
         "frontier_ref": "f9565b2befb37faf352387aedf7c95dd013bdc7d:research_notes/portable_direct/2026-12-02_onhour_rh_composite_road_all_subcritical_tilts_a2dc0fc1.md; e04b6ec3f661afee13bd62ba431d28d41d939bb5:research_notes/portable_direct/RH_COMPOSITE_ROAD_HALF_SHIFT_ALL_PASS_TAIL_20261202_ac655333.md",
@@ -3629,9 +3628,19 @@
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; own recovery r6-76da98b6-recovery empty runs/uploads, foreign owner query pending read-only; independent research only",
         "unit": "Independent analytic continuation of composite-road all-subcritical tilt and half-shift bounds; retain exact frozen road and assumptions."
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "dc114b6f94d23581cb50676e48de5fc2d7869475:research_notes/portable_direct/2026-12-02_r6_rh_half_shift_raw_exact_beta_energy_76da98b6.md",
+        "outcome": "AUTHOR_ANALYTIC_PROOF_CONDITIONAL_ON_RH / FLOATING_AUTHOR_DIAGNOSTIC / NOT_REVIEWED; exact raw half-shift beta scalar and quadratic expansion; no native run",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full text readback matched 12532 characters; blob 00b4e874c3c2e66135da5268da6e84d85adeb470; SHA256 11add05707b8afdff9bede108a83783032d265becb09397c076a8b4cb90d0339; Activity c610eaeac4ef5e27b31612b3a39aa1c17e57a1f3 verified; journal f3716745307b0e59a4c280d62928a6243805f52a verified; owner query SUCCEEDED no LEASED, own recovery no runs/uploads; no native CLAIM or release required.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
       "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-20260905",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 381.813,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T14:54:57.598Z",
       "run_id": "76da98b6-3f50-8324-a417-93dd3b4f23dc",
@@ -3648,7 +3657,7 @@
       "service_score_before": 2,
       "source_role": "RESEARCHER",
       "started_at": "2026-12-02T14:55:16.942Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca1ac514408191a3ac482c59f5b7c5",
       "worker_role": "RESEARCHER"
     },
@@ -8278,5 +8287,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T14:55:16.942Z"
+  "updated_at": "2026-12-02T15:01:38.755Z"
 }
