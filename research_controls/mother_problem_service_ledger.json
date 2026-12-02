@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "6accd3a16ca88191a9d5cfd8e9334c62": "2a93202e-8150-832f-b89a-5552f72afa4b"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -299,7 +301,7 @@
       "started_slots": 2
     },
     "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION": {
-      "inflight_slots": 0,
+      "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 865.175,
       "served_slots": 2,
       "started_slots": 2
@@ -457,7 +459,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 537,
+  "revision": 538,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1559,6 +1561,29 @@
       "state": "YIELDED",
       "worker_id": "6aca191dbd7c8191a2ba3714fcc5be7d",
       "worker_role": "RESEARCHER"
+    },
+    "2a93202e-8150-832f-b89a-5552f72afa4b": {
+      "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+      "mother_problem_id": "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-02T17:01:55.869Z",
+      "run_id": "2a93202e-8150-832f-b89a-5552f72afa4b",
+      "run_identity_ref": "automations.peek current in_progress; scheduled 2026-12-02T17:00:00Z started 16:59:14.356483Z; chat_ref=null",
+      "selection": {
+        "author_ref": "EM-DVR-DEBB5E / MCP-9b4714dc46b948afa4875a86c89c713c / RA-F4BCAF5C06964965C91555CF",
+        "frontier_ref": "e5617f3692e6d852769068093411d96c739dfda8:research_notes/portable_direct/2026-12-02_r2_power_exact_transition_4592c062.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; MOTHER_PROBLEM_EQUAL_SHARE.md; independent source-pinned rederivation or scoped correction of saved portable work only, no claim or adoption of reserved tasks"
+      },
+      "selection_seed": "dvr-2a93202e-sceoxw2n0l9",
+      "service_score_before": 2,
+      "source_role": "RESEARCH_DRIVER",
+      "state": "RESERVED",
+      "worker_id": "6accd3a16ca88191a9d5cfd8e9334c62",
+      "worker_role": "RESEARCH_DRIVER"
     },
     "2c0c5b72-f940-832c-a4e3-11a8e6d46dc1": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -8916,5 +8941,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T16:59:18.233Z"
+  "updated_at": "2026-12-02T17:01:55.869Z"
 }
