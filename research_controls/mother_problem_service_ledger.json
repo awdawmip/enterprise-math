@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "6aca19ad73b48191855f3936035e18f4": "3136d99a-29dc-832f-921c-5cd202e17ee7"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -67,9 +65,9 @@
       "started_slots": 2
     },
     "EM-PI-POWER-SPECTRAL-SELECTOR": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 872.172,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1235.9450000000002,
+      "served_slots": 3,
       "started_slots": 3
     },
     "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY": {
@@ -459,7 +457,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 572,
+  "revision": 573,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1846,6 +1844,7 @@
     "3136d99a-29dc-832f-921c-5cd202e17ee7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T18:31:12.278Z",
+      "ended_at": "2026-12-02T18:27:16.051Z",
       "execution": {
         "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "6812fcbbf9e3d87549549beb04eb55775c342abc:research_notes/portable_direct/2026-12-02_r6_1195_mobius_selector_hidden_eichler_residual_6714c896.md",
@@ -1853,9 +1852,20 @@
         "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting informed research only; no formal claim or review"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "9c6587fbe3401a41ae50d07a6cb979d6a7547ff4:research_notes/portable_direct/2026-12-02_1195_elliptic_stabilizer_regularization_and_orbit_rank_3136d99a.md",
+        "next_action": "Establish genuine modular rank-five family and actual dephased chart/period constants; test orbit-rank criterion at ramified CM point or arithmetic residuals at ordinary point.",
+        "outcome": "AUTHOR_ANALYTIC_PROOF / AUTHOR_EXACT_FINITE_CHECK / CONDITIONAL_LOCAL_MODULAR_HYPOTHESES / NOT_REVIEWED: ramified rank-five odd-selector indicial limits, exact minimal invariant orbit rank and explicit order-three fixture; 2450 exact orbit ranks, 200 group checks, zero failures; no native protected run",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Full immutable readback exact 17542 characters blob a1dd6e7ed67b0d3343f5d198a9c5fbe943292767; global journal 340d05f6c286442739aead86a6fd5823431a73ea verified. Owner receipt 3136d99a-owner-read SUCCEEDED INV-3651895e460ba5ed62a2d189dcdd4633 empty RUNNING filter. No formal claim, native execution or mutation. Activity association unconfirmed.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 363.773,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T18:21:01.176Z",
       "run_id": "3136d99a-29dc-832f-921c-5cd202e17ee7",
@@ -1872,7 +1882,7 @@
       "service_score_before": 2,
       "source_role": null,
       "started_at": "2026-12-02T18:21:12.278Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -9444,5 +9454,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T18:25:30.266Z"
+  "updated_at": "2026-12-02T18:27:16.051Z"
 }
