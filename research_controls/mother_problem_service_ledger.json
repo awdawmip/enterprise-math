@@ -1,6 +1,5 @@
 {
   "active_run_by_worker": {
-    "6aca187128148191bc105970e7e1e7cf": "266dc278-01e8-8322-a957-4e13ca0945eb",
     "6aca191dbd7c8191a2ba3714fcc5be7d": "fd496de1-6608-8333-893a-541afdccf09f",
     "6adb18415ee4819092680958855e79c9": "322ff23d-4484-8331-bd7c-271f03a27e2a"
   },
@@ -351,9 +350,9 @@
       "started_slots": 3
     },
     "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 878.389,
-      "served_slots": 2,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 1236.417,
+      "served_slots": 3,
       "started_slots": 3
     },
     "OBJ-RH-METHOD-HARVEST-20261121": {
@@ -461,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 504,
+  "revision": 505,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1337,6 +1336,7 @@
     "266dc278-01e8-8322-a957-4e13ca0945eb": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
       "deadline_at": "2026-12-02T15:14:14.253Z",
+      "ended_at": "2026-12-02T15:10:12.281Z",
       "execution": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4",
         "frontier_ref": "https://github.com/awdawmip/enterprise-math/blob/7fe2ca27c78d7e752df4a9fb013f85cd549a28c1/research_notes/portable_direct/2026-12-02_onhour_rh_composite_road_all_subcritical_tilts_a2dc0fc1.md",
@@ -1345,9 +1345,19 @@
         "scope": "Independent portable symbolic work on saved frontier; own session recovery verified empty runs/uploads and no unresolved mutation; owner inventory read in progress; no formal task/claim/review or foreign protected write.",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent reproduction of preserved public project scientific note; exact source scope to check before start"
       },
+      "finish_evidence": {
+        "frontier_checkpoint_ref": "90f825c1807aab4ab5e1f7fb152a4d27ebeb9e29:research_notes/portable_direct/2026-12-02_r1_rh_road_zero_collision_modulus_266dc278.md",
+        "outcome": "CONDITIONAL_ON_RH_AUTHOR_PROOF_POSITIVE_ZERO_COLLISION_MODULUS / exact algebra 65536 assertions replayed / NOT_REVIEWED / mother OPEN",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "Immutable full science readback exact, blob 9b496dd9b326b009dc50ca131ea5539bf745d38c SHA256 fe2031ac6e3f7dfba619041c9410353819d8d325458dc1a2cf6df9bf17c9ea95; embedded checker re-executed 4096 cases, 65536 inequalities, 0 failures; Activity 8ac23adaa0a0dc1c5e67d5b2f9d3b6ffa97902aa exact readback (strict audit VERIFY_EM_PUBLICATION), account journal d712596aaf7a0eccece4778e2809c111fbe49ea5 exact readback. Own recovery no runs/uploads/unresolved requests; owner inventory r1-266dc278-owner-inventory SUCCEEDED INV-705af83c0be02e82c68682a03151907d LEASED filter empty, 552 total as of 15:03:10.025297Z. No formal run, CLAIM, Result or review. First finish 409 rule validation timeout; current same blob read confirmed STARTED, recomputed same run.",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 358.028,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-02T15:03:54.422Z",
       "run_id": "266dc278-01e8-8322-a957-4e13ca0945eb",
@@ -1364,7 +1374,7 @@
       "service_score_before": 2,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-02T15:04:14.253Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -8437,5 +8447,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T15:08:48.693Z"
+  "updated_at": "2026-12-02T15:10:12.281Z"
 }
