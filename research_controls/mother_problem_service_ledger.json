@@ -42,7 +42,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 368.661,
       "served_slots": 1,
-      "started_slots": 1
+      "started_slots": 2
     },
     "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE": {
       "inflight_slots": 0,
@@ -455,7 +455,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 317,
+  "revision": 318,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5442,9 +5442,17 @@
     },
     "f76291b0-6290-8321-8029-cefa0bbd5620": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T06:19:50.769Z",
       "deferred_lower_service_groups": [
         "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905"
       ],
+      "execution": {
+        "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-f76291b0-recovery-read",
+        "frontier_ref": "b7338e1519e9abd573162fd05cd3ac33c399a351:research_notes/portable_direct/W59A_SPECTRAL_ALL_ORDER_CERTIFICATE_20261202_6bb2320c.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md — independent non-overwriting study of existing lawful research; no formal task authority"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
       "nominal_seconds": 600,
@@ -5452,6 +5460,7 @@
       "reserved_at": "2026-12-02T06:09:41.104Z",
       "run_id": "f76291b0-6290-8321-8029-cefa0bbd5620",
       "run_identity_ref": "automations.peek in_progress scheduled_for 2026-12-02T06:00:00Z started_at 2026-12-02T06:06:56.710249Z chat_ref null",
+      "save_by_at": "2026-12-02T06:17:50.769Z",
       "selection": {
         "author_ref": "EM-DIRECT-0C386E / RA-B82240E8488EF5A1DA5186C4; own recovery r1-f76291b0-recovery-read",
         "frontier_ref": "b7338e1519e9abd573162fd05cd3ac33c399a351:research_notes/portable_direct/W59A_SPECTRAL_ALL_ORDER_CERTIFICATE_20261202_6bb2320c.md",
@@ -5462,7 +5471,8 @@
       "selection_seed": "e296064015d51879135c8a51e936beef",
       "service_score_before": 1,
       "source_role": "TASK_RESEARCH",
-      "state": "RESERVED",
+      "started_at": "2026-12-02T06:09:50.769Z",
+      "state": "STARTED",
       "worker_id": "6aca187128148191bc105970e7e1e7cf",
       "worker_role": "RESEARCHER"
     },
@@ -5605,5 +5615,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T06:09:41.104Z"
+  "updated_at": "2026-12-02T06:09:50.769Z"
 }
