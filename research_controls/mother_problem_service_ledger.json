@@ -71,7 +71,7 @@
       "inflight_slots": 1,
       "observed_wall_elapsed_seconds": 872.172,
       "served_slots": 2,
-      "started_slots": 2
+      "started_slots": 3
     },
     "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY": {
       "inflight_slots": 0,
@@ -460,7 +460,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 570,
+  "revision": 571,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1846,6 +1846,14 @@
     },
     "3136d99a-29dc-832f-921c-5cd202e17ee7": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+      "deadline_at": "2026-12-02T18:31:12.278Z",
+      "execution": {
+        "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
+        "frontier_ref": "6812fcbbf9e3d87549549beb04eb55775c342abc:research_notes/portable_direct/2026-12-02_r6_1195_mobius_selector_hidden_eichler_residual_6714c896.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; independent non-overwriting informed research only; no formal claim or review"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
       "nominal_seconds": 600,
@@ -1853,6 +1861,7 @@
       "reserved_at": "2026-12-02T18:21:01.176Z",
       "run_id": "3136d99a-29dc-832f-921c-5cd202e17ee7",
       "run_identity_ref": "automations.peek in_progress, scheduled_for 2026-12-02T18:20:00Z, started_at 18:18:30.701043Z, chat_ref null; latest own ledger YIELDED; native owner read 3136d99a-owner-read in progress, no known own native claim/mutation; only independent portable",
+      "save_by_at": "2026-12-02T18:29:12.278Z",
       "selection": {
         "author_ref": "ChatGPT TASK_RESEARCH worker 6aca19ad73b48191855f3936035e18f4; native RA unconfirmed",
         "frontier_ref": "6812fcbbf9e3d87549549beb04eb55775c342abc:research_notes/portable_direct/2026-12-02_r6_1195_mobius_selector_hidden_eichler_residual_6714c896.md",
@@ -1863,7 +1872,8 @@
       "selection_seed": "55jyrcdkkq9-ln06uqiml2n-1n5xa9xnpb1-hqysm8yaj6n",
       "service_score_before": 2,
       "source_role": null,
-      "state": "RESERVED",
+      "started_at": "2026-12-02T18:21:12.278Z",
+      "state": "STARTED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
     },
@@ -9423,5 +9433,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-02T18:21:01.176Z"
+  "updated_at": "2026-12-02T18:21:12.278Z"
 }
