@@ -1,0 +1,48 @@
+{
+  "schema": "EM_R17_SPECTRAL_POWER_WINDOWS_V1",
+  "date_utc": "2026-12-03",
+  "author_branch": "finite_tail/spectral",
+  "scientific_predecessor": "enterprise-math@27c758e11b3d34d8da630223b6b36fbc382b5c97",
+  "scope": "Original G2 auxiliary scalar observer on fixed P000 / Heartbeat X6",
+  "status": "AUTHOR_PROOF_WITH_EXACT_FINITE_PARAMETER_CHECKS",
+  "formal_review": false,
+  "new_G_queries": 0,
+  "new_prime_queries": 0,
+  "new_zero_queries": 0,
+  "old_main_programs_executed": 0,
+  "new_results": [
+    "Every sufficiently large fixed power window has full deep-count exponent Lambda for integers and Lambda/4 for original grid occurrences under non-RH",
+    "Window-base depth threshold is Lambda*Theta; unattained critical edge is eventually empty under non-RH",
+    "Weighted squared observation errors with exponent v<Lambda*(2*Theta-1) preserve both deep-count exponents",
+    "Critical little-o squared error is insufficient in the unrestricted error class when Theta is unattained",
+    "Original Gaussian finite-packet minimum-eigenvalue cost can be replaced by the larger target Schur complement"
+  ],
+  "exact_certificate_status": "PASS_EXACT_RATIONAL_AND_BYTE_EXACT",
+  "parameter_cases": 74,
+  "auxiliary_rational_gram_vectors": 121,
+  "artifacts_sha256": {
+    "POWER_WINDOWS_DEEP_COUNTS_AND_ERROR_THRESHOLD.md": "d79d62d00a6400b30add6fdee4e3001f6739a4669a7b9198219d031214832483",
+    "TARGETED_GRAM_CERTIFICATE.md": "30468a8bc0487344b95df4b7242a123382864161be1aae4eedaeb397d7a2d109",
+    "certify_power_window_parameters.py": "9416946a1890c35b99d99ba2cbf683d0612a0dd6301561d2f50082f6f3145cc2",
+    "power_window_certificate.json": "88b9658af17bbd320a232d2e97b74406c4c94a388dc846c2e9b455b442edc2eb",
+    "AUTHOR_CROSSCHECK_SUMMABLE_P_MOMENTS.md": "1c79a73ed8286a12dfac75e5a054e6a55d1465f30996718126682c70aeabce38",
+    "AUTHOR_CROSSCHECK_TWO_BOX.md": "1ae258b59cd02e88c2af742e3e15bfb5201e1953f8467aaf3a5d4940bdd52696",
+    "crosscheck_two_box_algebra.py": "b4ae01feba614a4b0fbe792a02b3f07654aa96667b700a6a099515b41f7f0313",
+    "two_box_author_algebra_check.json": "815bd45922e03ab8aac61d2466311b76af0590698f18ef7ab9320e1d8d4828d7",
+    "VALIDATION.md": "3d164cff85458967704a756adb46e9f2f075c5ed2466dd84b22f226fd0d5d074"
+  },
+  "author_crosscheck": {
+    "path": "../arithmetic/AUTHOR_CROSSCHECK_POWER_WINDOWS.md",
+    "sha256": "5297a6a4c7dc72c4994d5f2ae421bb838424c6029148d36a3ca4aecb46f88f0e",
+    "status": "PASS_AUTHOR_TARGETED_ANALYTIC_CHECK",
+    "formal_review": false
+  },
+  "auxiliary_two_box_check": {
+    "status": "PASS_AUTHOR_EXACT_AND_TOY_CHECKS",
+    "integrated_hat_cases": 54,
+    "naive_convolution_prefixes": 4,
+    "toy_function_queries": 7,
+    "new_prime_sieves": 0,
+    "actual_G_queries": 0
+  }
+}
