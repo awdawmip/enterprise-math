@@ -1,0 +1,608 @@
+{
+  "schema": "EM_POSITIVE_BOX_INTEGER_DP_UNNORMALIZED_WITNESS_V1",
+  "status": "PASS",
+  "scientific_predecessor": "enterprise-math@c613a8406ae602098475ec5e7b92d95db848271c",
+  "arithmetic": "Python int and Fraction; finite logarithm and exponential series; outward rounding",
+  "script_sha256": "f6274d7beb87e8483be28c9fbb239c22f88c89e0415495b4aa7c4dd63500229e",
+  "small_discrete_crosscheck": {
+    "box_sizes": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "enumerated_tuples": 30,
+    "integer_counts": [
+      1,
+      3,
+      5,
+      6,
+      6,
+      5,
+      3,
+      1
+    ],
+    "operations": {
+      "coefficient_updates": 15,
+      "integer_additions": 8,
+      "integer_subtractions": 4,
+      "mesh_positions": 8,
+      "normalizing_integer_bits": 5,
+      "exact_mass_symmetry_first_second_moments": "PASS"
+    },
+    "status": "PASS"
+  },
+  "actual_prime_G_box_cases": [
+    {
+      "input_kind": "ACTUAL_ORDINARY_PRIME_ORIGINAL_G",
+      "y": 16,
+      "J": 1,
+      "delta": "1/16384",
+      "R_J": "9/8",
+      "physical_support": [
+        "16",
+        "18"
+      ],
+      "discrete_box_sizes": [
+        1930
+      ],
+      "subset_formula_cardinality_not_enumerated_for_this_DP": "2",
+      "positive_convolution": {
+        "coefficient_updates": 1930,
+        "integer_additions": 1,
+        "integer_subtractions": 0,
+        "mesh_positions": 1930,
+        "normalizing_integer_bits": 11,
+        "exact_mass_symmetry_first_second_moments": "PASS"
+      },
+      "coordinate_fixed_point_bits": 96,
+      "coordinate_absolute_error_upper": "0.0000000000000000000000009",
+      "coupling_physical_distance_upper": "0.0021972656250000000000009",
+      "certified_local_Lipschitz_upper": "0.5414017601866241071283191",
+      "certified_local_absolute_value_upper": "3.7610744005777636994078154",
+      "certified_local_G_strict_lower": "3.3434945495070538823535476",
+      "probability_density_upper": "0.5306366884814851078467869",
+      "original_affine_pieces_available": 9,
+      "integral_queries": [
+        {
+          "label": "full",
+          "physical_interval": [
+            "16",
+            "18"
+          ],
+          "continuous_box_integral": {
+            "lower": "3.6384309387844329820110486",
+            "upper": "3.6408101457383781074818285"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "3.6396205422614055447464384",
+            "upper": "3.6396205422614055447464386"
+          },
+          "certified_absolute_error_upper": "0.0011896034769725627353899",
+          "occupied_original_affine_pieces": 8,
+          "independent_continuous_formula": {
+            "lower": "3.6396916162498543414102130",
+            "upper": "3.6396916162498543414102132"
+          },
+          "reference_inclusion": "PASS"
+        },
+        {
+          "label": "left_half",
+          "physical_interval": [
+            "16",
+            "17"
+          ],
+          "continuous_box_integral": {
+            "lower": "1.8236689085669488713821854",
+            "upper": "1.8611299057269401690473954"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "1.8423994071469445202147903",
+            "upper": "1.8423994071469445202147905"
+          },
+          "certified_absolute_error_upper": "0.0187304985799956488326050",
+          "occupied_original_affine_pieces": 4,
+          "independent_continuous_formula": {
+            "lower": "1.8413240369917441493708694",
+            "upper": "1.8413240369917441493708696"
+          },
+          "reference_inclusion": "PASS"
+        },
+        {
+          "label": "middle_half",
+          "physical_interval": [
+            "33/2",
+            "35/2"
+          ],
+          "continuous_box_integral": {
+            "lower": "1.8367357298038003814279905",
+            "upper": "1.8741967269637916790932005"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "1.8554662283837960302605954",
+            "upper": "1.8554662283837960302605956"
+          },
+          "certified_absolute_error_upper": "0.0187304985799956488326050",
+          "occupied_original_affine_pieces": 4,
+          "independent_continuous_formula": {
+            "lower": "1.8557603678707861376888006",
+            "upper": "1.8557603678707861376888008"
+          },
+          "reference_inclusion": "PASS"
+        },
+        {
+          "label": "right_eighth",
+          "physical_interval": [
+            "71/4",
+            "18"
+          ],
+          "continuous_box_integral": {
+            "lower": "0.4131947904786144000775338",
+            "upper": "0.4506557876386056977427438"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "0.4319252890586100489101388",
+            "upper": "0.4319252890586100489101389"
+          },
+          "certified_absolute_error_upper": "0.0187304985799956488326050",
+          "occupied_original_affine_pieces": 1,
+          "independent_continuous_formula": {
+            "lower": "0.4322555563089299827230678",
+            "upper": "0.4322555563089299827230680"
+          },
+          "reference_inclusion": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "input_kind": "ACTUAL_ORDINARY_PRIME_ORIGINAL_G",
+      "y": 16,
+      "J": 2,
+      "delta": "1/16384",
+      "R_J": "75/64",
+      "physical_support": [
+        "16",
+        "75/4"
+      ],
+      "discrete_box_sizes": [
+        1930,
+        669
+      ],
+      "subset_formula_cardinality_not_enumerated_for_this_DP": "4",
+      "positive_convolution": {
+        "coefficient_updates": 4528,
+        "integer_additions": 1931,
+        "integer_subtractions": 1929,
+        "mesh_positions": 2598,
+        "normalizing_integer_bits": 21,
+        "exact_mass_symmetry_first_second_moments": "PASS"
+      },
+      "coordinate_fixed_point_bits": 96,
+      "coordinate_absolute_error_upper": "0.0000000000000000000000012",
+      "coupling_physical_distance_upper": "0.0045776367187500000000012",
+      "certified_local_Lipschitz_upper": "0.5414017601866241071283191",
+      "certified_local_absolute_value_upper": "3.7610744005777636994078154",
+      "certified_local_G_strict_lower": "3.3434945495070538823535476",
+      "probability_density_upper": "0.5306366884814851078467869",
+      "original_affine_pieces_available": 12,
+      "integral_queries": [
+        {
+          "label": "full",
+          "physical_interval": [
+            "16",
+            "75/4"
+          ],
+          "continuous_box_integral": {
+            "lower": "3.6460518623469913509490687",
+            "upper": "3.6510085435010436956798592"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "3.6485302029240175233144638",
+            "upper": "3.6485302029240175233144640"
+          },
+          "certified_absolute_error_upper": "0.0024783405770261723653952",
+          "occupied_original_affine_pieces": 11,
+          "independent_continuous_formula": {
+            "lower": "3.6485353767678338999054868",
+            "upper": "3.6485353767678338999054874"
+          },
+          "reference_inclusion": "PASS"
+        },
+        {
+          "label": "left_half",
+          "physical_interval": [
+            "16",
+            "139/8"
+          ],
+          "continuous_box_integral": {
+            "lower": "1.8983663579836522888272814",
+            "upper": "1.9764101020669674922964586"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "1.9373882300253098905618699",
+            "upper": "1.9373882300253098905618701"
+          },
+          "certified_absolute_error_upper": "0.0390218720416576017345886",
+          "occupied_original_affine_pieces": 6,
+          "independent_continuous_formula": {
+            "lower": "1.9364702950615765810226698",
+            "upper": "1.9364702950615765810226700"
+          },
+          "reference_inclusion": "PASS"
+        },
+        {
+          "label": "middle_half",
+          "physical_interval": [
+            "267/16",
+            "289/16"
+          ],
+          "continuous_box_integral": {
+            "lower": "2.4461163067483720013182506",
+            "upper": "2.5241600508316872047874278"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "2.4851381787900296030528391",
+            "upper": "2.4851381787900296030528393"
+          },
+          "certified_absolute_error_upper": "0.0390218720416576017345886",
+          "occupied_original_affine_pieces": 7,
+          "independent_continuous_formula": {
+            "lower": "2.4860412786967950151420003",
+            "upper": "2.4860412786967950151420006"
+          },
+          "reference_inclusion": "PASS"
+        },
+        {
+          "label": "right_eighth",
+          "physical_interval": [
+            "589/32",
+            "75/4"
+          ],
+          "continuous_box_integral": {
+            "lower": "0.0810987478799606482748538",
+            "upper": "0.1591424919632758517440310"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "0.1201206199216182500094424",
+            "upper": "0.1201206199216182500094425"
+          },
+          "certified_absolute_error_upper": "0.0390218720416576017345886",
+          "occupied_original_affine_pieces": 2,
+          "independent_continuous_formula": {
+            "lower": "0.1206923046473306071381322",
+            "upper": "0.1206923046473306071381325"
+          },
+          "reference_inclusion": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "input_kind": "ACTUAL_ORDINARY_PRIME_ORIGINAL_G",
+      "y": 512,
+      "J": 40,
+      "delta": "1/262144",
+      "R_J": "115595617893784851529128242320032167743304837025/91343852333181432387730302044767688728495783936",
+      "physical_support": [
+        "512",
+        "115595617893784851529128242320032167743304837025/178405961588244985132285746181186892047843328"
+      ],
+      "discrete_box_sizes": [
+        30877,
+        10702,
+        5406,
+        3257,
+        2176,
+        1556,
+        1168,
+        909,
+        728,
+        596,
+        497,
+        420,
+        360,
+        312,
+        273,
+        241,
+        215,
+        192,
+        173,
+        156,
+        142,
+        130,
+        119,
+        110,
+        101,
+        94,
+        87,
+        81,
+        76,
+        71,
+        67,
+        63,
+        59,
+        56,
+        53,
+        50,
+        47,
+        45,
+        43,
+        40
+      ],
+      "subset_formula_cardinality_not_enumerated_for_this_DP": "1099511627776",
+      "positive_convolution": {
+        "coefficient_updates": 2316697,
+        "integer_additions": 2254989,
+        "integer_subtractions": 2254949,
+        "mesh_positions": 61709,
+        "normalizing_integer_bits": 317,
+        "exact_mass_symmetry_first_second_moments": "PASS"
+      },
+      "coordinate_fixed_point_bits": 96,
+      "coordinate_absolute_error_upper": "0.0000000000000000000009543",
+      "coupling_physical_distance_upper": "0.1977343284145984589976747",
+      "certified_local_Lipschitz_upper": "0.1572799006904445134613023",
+      "certified_local_absolute_value_upper": "16.0597426084001543382682200",
+      "certified_local_G_strict_lower": "10.4099217017257424477097237",
+      "probability_density_upper": "0.0165823965150464096202121",
+      "original_affine_pieces_available": 544,
+      "integral_queries": [
+        {
+          "label": "full",
+          "physical_interval": [
+            "512",
+            "115595617893784851529128242320032167743304837025/178405961588244985132285746181186892047843328"
+          ],
+          "continuous_box_integral": {
+            "lower": "14.2654909432010750484049991",
+            "upper": "14.3276902142733546211013705"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "14.2965905787372148347531222",
+            "upper": "14.2965905787372148347532474"
+          },
+          "certified_absolute_error_upper": "0.0310996355361397863481232",
+          "occupied_original_affine_pieces": 544
+        },
+        {
+          "label": "left_half",
+          "physical_interval": [
+            "512",
+            "206939470226966283916858544364799856471800620961/356811923176489970264571492362373784095686656"
+          ],
+          "continuous_box_integral": {
+            "lower": "7.1859771698267767087614213",
+            "upper": "7.6694439224444784296276014"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "7.4277105461356275691944783",
+            "upper": "7.4277105461356275691945444"
+          },
+          "certified_absolute_error_upper": "0.2417333763088508604330571",
+          "occupied_original_affine_pieces": 272
+        },
+        {
+          "label": "middle_half",
+          "physical_interval": [
+            "389627174893329148692319148454335233928792188833/713623846352979940529142984724747568191373312",
+            "438130706014535986975115029004864191958410295011/713623846352979940529142984724747568191373312"
+          ],
+          "continuous_box_integral": {
+            "lower": "12.7047508422470608951863263",
+            "upper": "13.1882175948647626160525526"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "12.9464842185559117556193833",
+            "upper": "12.9464842185559117556194956"
+          },
+          "certified_absolute_error_upper": "0.2417333763088508604330571",
+          "occupied_original_affine_pieces": 273
+        },
+        {
+          "label": "right_eighth",
+          "physical_interval": [
+            "900513177589675393091627998284992862931629643111/1427247692705959881058285969449495136382746624",
+            "115595617893784851529128242320032167743304837025/178405961588244985132285746181186892047843328"
+          ],
+          "continuous_box_integral": {
+            "lower": "-0.2402662522047495726894128",
+            "upper": "0.2432005004129521481767013"
+          },
+          "discrete_positive_quadrature": {
+            "lower": "0.0014671241041012877436442",
+            "upper": "0.0014671241041012877436443"
+          },
+          "certified_absolute_error_upper": "0.2417333763088508604330571",
+          "occupied_original_affine_pieces": 69
+        }
+      ],
+      "status": "PASS"
+    }
+  ],
+  "unnormalized_witness": {
+    "input_kind": "SYNTHETIC_PIECEWISE_AFFINE_NOT_PRIME_G",
+    "function": "g(t)=abs(t-1087)-96",
+    "root_box_ratio": "9/8",
+    "root_interval": [
+      "1024",
+      "1152"
+    ],
+    "B_L_C": [
+      "48",
+      "1",
+      "3"
+    ],
+    "root_integral": {
+      "lower": "-64.2265138754979996376754852",
+      "upper": "-63.8390720488325355581676391"
+    },
+    "root_log_terms": 1,
+    "depth": 6,
+    "signed_integral_queries": 12,
+    "smallest_requested_absolute_width": "3/224",
+    "conditional_mass_divisions": 0,
+    "trace": [
+      {
+        "level": 1,
+        "parent_interval": [
+          "1024",
+          "1152"
+        ],
+        "absolute_width_requested": "3/7",
+        "left_root_measure_integral": {
+          "lower": "-33.4700281484404528997152585",
+          "upper": "-33.2821083797068482901446609"
+        },
+        "right_root_measure_integral": {
+          "lower": "-30.7564814814814814814814815",
+          "upper": "-30.5646242774566473988439306"
+        },
+        "log_terms_left_right": [
+          1,
+          1
+        ],
+        "chosen": "left",
+        "scaled_integral_propagated_upper": "-330/7"
+      },
+      {
+        "level": 2,
+        "parent_interval": [
+          "1024",
+          "1088"
+        ],
+        "absolute_width_requested": "3/14",
+        "left_root_measure_integral": {
+          "lower": "-12.8153846153846153846153847",
+          "upper": "-12.7801394559198027406119891"
+        },
+        "right_root_measure_integral": {
+          "lower": "-20.5427510122343746123716482",
+          "upper": "-20.5020187508504248174892151"
+        },
+        "log_terms_left_right": [
+          1,
+          1
+        ],
+        "chosen": "right",
+        "scaled_integral_propagated_upper": "-324/7"
+      },
+      {
+        "level": 3,
+        "parent_interval": [
+          "1056",
+          "1088"
+        ],
+        "absolute_width_requested": "3/28",
+        "left_root_measure_integral": {
+          "lower": "-9.3308270676691729323308271",
+          "upper": "-9.3176556421524159651290955"
+        },
+        "right_root_measure_integral": {
+          "lower": "-11.1991933386514586177949087",
+          "upper": "-11.1843644400861475103324705"
+        },
+        "log_terms_left_right": [
+          1,
+          1
+        ],
+        "chosen": "right",
+        "scaled_integral_propagated_upper": "-318/7"
+      },
+      {
+        "level": 4,
+        "parent_interval": [
+          "1072",
+          "1088"
+        ],
+        "absolute_width_requested": "3/56",
+        "left_root_measure_integral": {
+          "lower": "-5.3717472118959107806691450",
+          "upper": "-5.3652489299425471862810279"
+        },
+        "right_root_measure_integral": {
+          "lower": "-5.8260405711184200907118555",
+          "upper": "-5.8191155440845054794772653"
+        },
+        "log_terms_left_right": [
+          1,
+          1
+        ],
+        "chosen": "right",
+        "scaled_integral_propagated_upper": "-312/7"
+      },
+      {
+        "level": 5,
+        "parent_interval": [
+          "1080",
+          "1088"
+        ],
+        "absolute_width_requested": "3/112",
+        "left_root_measure_integral": {
+          "lower": "-2.8595194085027726432532348",
+          "upper": "-2.8561781808174198118205899"
+        },
+        "right_root_measure_integral": {
+          "lower": "-2.9663821590723974790185547",
+          "upper": "-2.9629373639965190649874908"
+        },
+        "log_terms_left_right": [
+          1,
+          1
+        ],
+        "chosen": "right",
+        "scaled_integral_propagated_upper": "-306/7"
+      },
+      {
+        "level": 6,
+        "parent_interval": [
+          "1084",
+          "1088"
+        ],
+        "absolute_width_requested": "3/224",
+        "left_root_measure_integral": {
+          "lower": "-1.4728110599078341013824885",
+          "upper": "-1.4711039966903519484670271"
+        },
+        "right_root_measure_integral": {
+          "lower": "-1.4935612251322845016740120",
+          "upper": "-1.4918333673159335785558917"
+        },
+        "log_terms_left_right": [
+          1,
+          1
+        ],
+        "chosen": "right",
+        "scaled_integral_propagated_upper": "-300/7"
+      }
+    ],
+    "final_interval": [
+      "1086",
+      "1088"
+    ],
+    "integer_witness": 1087,
+    "exact_g_at_witness": "-96",
+    "required_strict_upper": "-8",
+    "status": "PASS"
+  },
+  "costs": {
+    "new_prime_sieves": 1,
+    "complete_integer_source_prefix_upper": 2592,
+    "ordinary_prime_source_count": 377,
+    "ordered_prime_list_sha256": "bc489877776ac3ed77d9b1ad27050dc31d20631c6527b1521f72672e7fea2ff6",
+    "box_logarithm_inputs": 40,
+    "finite_log_series_evaluations_including_independent_checks": 592,
+    "finite_exp_series_evaluations": 3,
+    "DP_coefficient_updates": 2323155,
+    "internal_rational_coordinate_positions": 66237,
+    "actual_G_integral_queries": 12,
+    "actual_G_external_point_oracle_queries": 0,
+    "actual_G_affine_data_used": true,
+    "independent_low_box_continuous_integrals": 8,
+    "high_box_subset_terms_generated": 0,
+    "old_certificate_generations": 0,
+    "zeta_zero_queries": 0
+  },
+  "scope": "Finite positive-box evaluation for the original ordinary-prime G and a separately labeled synthetic negative-witness test; no unbounded sign or exception estimate is asserted by these computations",
+  "formal_status": "Author proof and exact finite check; not independent Review or formal Result"
+}

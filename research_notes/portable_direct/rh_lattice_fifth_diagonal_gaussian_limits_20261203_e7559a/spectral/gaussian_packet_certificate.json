@@ -1,0 +1,78 @@
+{
+  "status": "PASS_EXACT_RATIONAL",
+  "scope": "Gaussian packet proof constants and declared non-zeta model; no actual off-line zero or spectral packet computed",
+  "scientific_predecessor": "enterprise-math@c613a8406ae602098475ec5e7b92d95db848271c",
+  "arithmetic": "Python int and fractions.Fraction; exact sparse polynomial identities",
+  "symbolic_identities_checked": 4,
+  "C_star_check": {
+    "definition": "2+gamma_E-log(4*pi)",
+    "strict_rational_upper": "2626799728520242032585819492213258978616458891703225751/46509574634993891439872514657353566408607990154910104768",
+    "declared_simpler_upper": "1/16",
+    "pi_lower": "281476/89625",
+    "harmonic_number_terms": 100,
+    "positive_log_series": [
+      {
+        "argument": "2",
+        "terms": 10
+      },
+      {
+        "argument": "5/4",
+        "terms": 10
+      }
+    ],
+    "derived_gamma_squared_strict_lower": "15",
+    "derived_absolute_a_mass_strict_upper": "4/5"
+  },
+  "uniform_budget_constants": {
+    "P_over_sqrt_x_upper": "80",
+    "G_over_x_Theta_upper": "81",
+    "half_line_spectral_error": "81 exp(-q t)",
+    "modulated_error": "82 exp(-q t)",
+    "two_physical_tails": "162 exp(-3t)",
+    "M0_log_numerators": [
+      656,
+      24,
+      2592
+    ],
+    "integer_cumulative_root_error_strict_upper": 264
+  },
+  "non_zeta_example": {
+    "definition": "H(x)=(1/50)x^(3/4)cos(4 log x)+(1/2)sqrt(x)",
+    "beta0": "3/4",
+    "gamma0": "4",
+    "sigma": "5/8",
+    "epsilon": "1/2",
+    "h": "1/64",
+    "z_values": [
+      [
+        "513/4096",
+        "0"
+      ],
+      [
+        "-3583/4096",
+        "-257/32"
+      ]
+    ],
+    "Gram_strict_lower": "1/28",
+    "B0_safe_lower": "1/600",
+    "M0_safe_upper": 64,
+    "energy_exponent_exact": "1/2",
+    "positive_exp_polynomials": [
+      {
+        "argument": 16,
+        "degree": 40
+      },
+      {
+        "argument": 15,
+        "degree": 40
+      }
+    ],
+    "integer_rounding_threshold_also_paid": true
+  },
+  "new_source_prefix_prime_logarithms": 0,
+  "constant_logarithm_series": 2,
+  "new_G_queries": 0,
+  "new_zeta_zero_queries": 0,
+  "script_sha256": "c7e89f34a740a9dbd7e8368e219a8809d55f2162389b771613bb257eb06185b0",
+  "formal_status": "Author proof and finite exact check; not an independent Formal Review or new formal Result"
+}

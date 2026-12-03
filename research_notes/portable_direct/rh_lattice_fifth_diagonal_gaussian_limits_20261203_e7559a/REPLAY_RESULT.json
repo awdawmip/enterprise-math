@@ -1,0 +1,178 @@
+{
+  "schema": "EM_R16_UNIFIED_REPLAY_V1",
+  "status": "PASS",
+  "frozen_dependency_count": 14,
+  "frozen_dependencies": [
+    {
+      "path": "REPORT.md",
+      "sha256": "fc2ee33e8e14cb6c476a095846ed2664c9387aa9164fde050f91effd495fa1af",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "arithmetic/certify_divisor_projection.py",
+      "sha256": "afe93077f54029db467e6d51f3309eeecc974503bfdb6fba023c1f710b0f3202",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "arithmetic/divisor_projection_certificate.json",
+      "sha256": "50e5a5f2b2a8c4eb8c41ef1bd2a4ed60dee1fce3fa5e7d78f098f1c4f6df1c42",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "arithmetic/GRAM_AND_OPTIMAL_DIVISOR_BACKGROUND.md",
+      "sha256": "69e046d8c55436cba591779b08ff4601e45fe88a19925a0bfb30ece7ae66d9a6",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "arithmetic/UNATTAINED_EDGE_DEPTH_AND_DENSITY.md",
+      "sha256": "a9056cc951d12cbad2a34a6305f3a0ec05d3f5e20e13fba2eb1fec2c25d1f3d0",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "gram/gram_energy_certificate.json",
+      "sha256": "4577e2b22a01317c35e03be47e588e7e55236d56548498fafa813d6610f25120",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "BACKGROUND_AND_INVERSE_WITNESSES.md",
+      "sha256": "cf5c00fb59462104d67eb0b80b8646ff40ac7f91a6fc9503be24ef919d04236a",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_density_tail_arbitrary_power_sampling_20261201/REPORT.md",
+      "sha256": "33b016603bc6390099e5bc79d57c288339e19a47ddcc2a83071eb29f73c6db35",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_density_tail_arbitrary_power_sampling_20261201/sampling/ORIGINAL_KERNEL_ARBITRARY_POWER_SAMPLING.md",
+      "sha256": "388a29c087a43587eb7422cf3286ba873c18b6ff6d1bb7c217c6bb9f707e554b",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_density_tail_arbitrary_power_sampling_20261201/sampling/arbitrary_power_grid_certificate.json",
+      "sha256": "97077d9f4465844ea7dba77341d537de70fc8b05f283ee0eec5dfc90e1fa0b07",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_density_tail_arbitrary_power_sampling_20261201/recovered_round13/FINITE_POSITIVE_SMOOTHING_RETURN.md",
+      "sha256": "03793aee0576dbbff1f8a41d3809514a7c9c5c699caaa351af5eaa18975e014b",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_density_tail_arbitrary_power_sampling_20261201/recovered_round13/finite_return_inputs.json",
+      "sha256": "da3616c8b3fb15a698dbc51e8240464535c90d1d8f33ed52994c429c4be16eac",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_density_tail_arbitrary_power_sampling_20261201/previous/riemann_finite_height_sign_exception_counts_20261130/SPECTRAL_EXPONENT_AND_EXCEPTION_COUNTS.md",
+      "sha256": "1ba98a6d0bf04605ac0e051608a434bc8e4d4a3990994c2ce544ebb8cdf1b5d3",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_density_tail_arbitrary_power_sampling_20261201/previous/riemann_finite_height_sign_exception_counts_20261130/previous/riemann_single_kernel_bias_convex_fiber_20261130/previous/riemann_harmonic_bridges_sparse_anchors_20261129/previous/riemann_block_means_green_anchor_cost_20261128/previous/riemann_directed_dyadic_integer_return_20261128/previous/riemann_sparse_lengths_canonical_return_20261126/prior/riemann_coherent_tail_interval_spectrum_20261126/prior/riemann_three_thickness_green_macro_20261126/prior/riemann_calibrated_green_sparse_20261126/prior/riemann_signed_green_thickness_phase_20261124/prior/riemann_native_residual_growth_20261124/prior/riemann_matching_isotonic_anchors_20261124/prior/riemann_directed_local_20261124/prior/riemann_cumulative_haar_20261123/dependencies/certify_fast_harmonic_energy.py",
+      "sha256": "d1c3201cfe08d770d3b7de48548b7ab575860c984fa823ce9e9ba42765be1377",
+      "status": "VERIFIED"
+    }
+  ],
+  "certificate_count": 4,
+  "certificates": [
+    {
+      "generator": "arithmetic/certify_lattice_energy.py",
+      "generator_sha256": "65127e7f0e67af1e2e5d16d9d8e7656044c37334bb8b2f68394639646ccf3c92",
+      "certificate": "arithmetic/lattice_energy_certificate.json",
+      "certificate_sha256": "f16285b507df2df473e604e4f1e2376d05f7f8983beb5f903eadaa049c13fb9b",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "gram/divisor_gram.py",
+      "generator_sha256": "3dfe700325b8d1d06310b9896a5936d8b0c82f3fcb7f7a1bf1bcb0d661e612f9",
+      "certificate": "gram/divisor_gram_certificate.json",
+      "certificate_sha256": "4e0ee0cd3e3a24ed492b16edcbdbae3a3f647ffd4c3bd4e1480439af19a1935b",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "sampling/certify_positive_box_dp.py",
+      "generator_sha256": "f6274d7beb87e8483be28c9fbb239c22f88c89e0415495b4aa7c4dd63500229e",
+      "certificate": "sampling/positive_box_dp_certificate.json",
+      "certificate_sha256": "d0cbbca0f7de87cd066884af098ef64bcad6aa0f9c0e1819c09b59ba54772476",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "spectral/certify_gaussian_constants.py",
+      "generator_sha256": "c7e89f34a740a9dbd7e8368e219a8809d55f2162389b771613bb257eb06185b0",
+      "certificate": "spectral/gaussian_packet_certificate.json",
+      "certificate_sha256": "1cc4db4de87913e1de1657b813a1777fd620b16fa9f522f9d5ccc52b1a5c77de",
+      "comparison": "BYTE_EXACT"
+    }
+  ],
+  "cross_branch_bindings": {
+    "shared_divisor_R_cases_in_twelve_windows": 4,
+    "large_sieve_normalization": "J_R/180 -> pi^2/80 < 1/8",
+    "all_twelve_J_R_fees": "EXACT_RATIONAL_EQUALITY",
+    "predecessor_energy_and_diagonal_overlaps": 24,
+    "independent_scaled_integer_backgrounds": 24,
+    "three_fee_comparisons": 36,
+    "root_triangle_checks": 12,
+    "low_box_continuous_formula_inclusions": 8,
+    "gaussian_cumulative_integer_root_error": 264
+  },
+  "this_replay_execution_cost": {
+    "finite_divisor_Gram": {
+      "prime_sieve_upper": 32768,
+      "prime_sieves": 1,
+      "prime_log_intervals_including_import_log2": 3512,
+      "atanh_terms": 100,
+      "mu_phi_sieve_limit": 93,
+      "harmonic_prefix_terms": 32768,
+      "affine_segments": 32760,
+      "diagonal_integrals": 57318,
+      "closed_integer_node_occurrences": 8202,
+      "helper_initialization_harmonic_prefixes": [
+        256,
+        256
+      ],
+      "helper_initialization_Bernoulli_max_order": 48,
+      "archived_main_programs_executed": 0
+    },
+    "rational_lattice": {
+      "bernoulli_value_equalities": 414,
+      "coefficient_sets": 9,
+      "distinct_frequencies_checked": 4562,
+      "mu_phi_sieve_limit": 128,
+      "new_G_queries": 0,
+      "new_prime_logarithms": 0,
+      "new_zero_queries": 0,
+      "ramanujan_value_equalities": 581,
+      "regular_equations": 259
+    },
+    "positive_box_integration": {
+      "new_prime_sieves": 1,
+      "complete_integer_source_prefix_upper": 2592,
+      "ordinary_prime_source_count": 377,
+      "ordered_prime_list_sha256": "bc489877776ac3ed77d9b1ad27050dc31d20631c6527b1521f72672e7fea2ff6",
+      "box_logarithm_inputs": 40,
+      "finite_log_series_evaluations_including_independent_checks": 592,
+      "finite_exp_series_evaluations": 3,
+      "DP_coefficient_updates": 2323155,
+      "internal_rational_coordinate_positions": 66237,
+      "actual_G_integral_queries": 12,
+      "actual_G_external_point_oracle_queries": 0,
+      "actual_G_affine_data_used": true,
+      "independent_low_box_continuous_integrals": 8,
+      "high_box_subset_terms_generated": 0,
+      "old_certificate_generations": 0,
+      "zeta_zero_queries": 0
+    },
+    "gaussian_constants": {
+      "symbolic_identities": 4,
+      "harmonic_number_terms": 100,
+      "constant_log_series": 2,
+      "positive_exp_polynomials": 2,
+      "declared_non_zeta_Gram_models": 1
+    },
+    "old_main_programs_executed": 0,
+    "new_zeta_zero_evaluations": 0,
+    "note": "This replay is one additional actual execution of each new generator; initial generation and any documented author checks are separate executions."
+  },
+  "scope": "Finite byte-exact regeneration and input bindings. Infinite results rely on the written proofs and cited theorems. The witness test and spectral model are declared synthetic. No independent Formal Review or new formal Result."
+}
