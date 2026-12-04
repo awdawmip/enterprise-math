@@ -1,0 +1,27 @@
+{
+  "source": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
+  "path": "research_driver_followup.py",
+  "blob": "e99664b756c31075adfa5ea0f7d89bf63057f57d",
+  "excerpts": [
+    {
+      "lines": "130–145",
+      "source": "\ndef packet_id(\n    review_id: str, decision: str, task_publication_ids: list[str], *,\n    supersedes_packet_id: str | None = None,\n) -> str:\n    payload = {\n        \"review_id\": review_id,\n        \"decision\": decision,\n        \"task_publication_ids\": sorted(task_publication_ids),\n    }\n    if supersedes_packet_id is not None:\n        payload[\"supersedes_packet_id\"] = supersedes_packet_id\n    return \"DFU-\" + hashlib.sha256(\n        json.dumps(payload, separators=(\",\", \":\"), sort_keys=True).encode(\"utf-8\")\n    ).hexdigest()[:20].upper()\n"
+    },
+    {
+      "lines": "1000–1040",
+      "source": "def _existing_published_task_pins(\n    review: dict[str, Any], rows: list[dict[str, Any]],\n    gates: dict[str, dict[str, Any]], parent: str, root: Path, *,\n    bound_at: str, current_publication_required: bool = False,\n) -> list[dict[str, str]]:\n    \"\"\"Reference the single-review destination without publishing another Task.\n\n    This is distinct from exact-set synthesis integration. The existing Task's\n    lineage, publisher, current owner and completion state are never rewritten.\n    \"\"\"\n    # Original immutable review records predating the typed authority-kind field\n    # carry the same canonical REVIEW_SCHEMA but have no review_authority_kind.\n    # Retain their exact evidence while never accepting a synthesis in this route.\n    if (review.get(\"record_schema\") != result_impl.REVIEW_SCHEMA\n            or review.get(\"review_authority_kind\") not in {None, \"IMMUTABLE_REVIEW\"}\n            or review.get(\"disposition\") != \"ACCEPTED\"\n            or review.get(\"destination_class\") != \"FOLLOWUP_TASK\"):\n        raise DriverFollowupError(\"existing published Task requires one operational ACCEPTED/FOLLOWUP_TASK review\")\n    if len(rows) != 1:\n        raise DriverFollowupError(\"existing published Task requires one exact destination reference\")\n    row = rows[0]\n    reference = f\"{row['task_id']}/{row['publication_id']}\"\n    if review.get(\"destination_ref_or_none\") != reference:\n        raise DriverFollowupError(\"existing Task differs from the exact accepted review destination\")\n    publication = publication_map(root).get(row[\"publication_id\"])\n    if (publication is None or publication.get(\"task_id\") != row[\"task_id\"]\n            or publication.get(\"parent_objective_id\") != parent\n            or publication.get(\"publisher_role\") != \"RESEARCH_DRIVER\"):\n        raise DriverFollowupError(\"existing destination must be the exact Driver-published Task in the reviewed parent\")\n    if current_publication_required:\n        current = research_task_records.current_records(root).get(row[\"task_id\"])\n        if current is None or current.get(\"publication_id\") != row[\"publication_id\"]:\n            raise DriverFollowupError(\"existing destination is not the operational Task publication\")\n    if _parse_time(publication.get(\"published_at\"), \"published_at\") > _parse_time(bound_at, \"bound_at\"):\n        raise DriverFollowupError(\"existing Task publication postdates its binding\")\n    relative = research_task_records.record_path(root, row[\"task_id\"], row[\"publication_id\"]).relative_to(root).as_posix()\n    path = root / relative\n    if not path.is_file():\n        raise DriverFollowupError(\"existing Task raw publication is unavailable\")\n    raw = _load(path)\n    for field in (\"task_id\", \"publication_id\", \"parent_objective_id\", \"publisher_role\", \"publisher_id\","
+    },
+    {
+      "lines": "1268–1281",
+      "source": "    if decision == EXISTING_TASK_DECISION:\n        if publisher is None:\n            raise DriverFollowupError(\"existing published Task binding requires an authenticated current publisher\")\n        if (terminal_scope is not None or portfolio_continuation is not None\n                or current_destination_continuation is not None):\n            raise DriverFollowupError(\"existing published Task binding is not Task/parent closure or destination succession\")\n        value.update(\n            task_publications=[], existing_task_publications=rows,\n            existing_task_pins=_existing_published_task_pins(\n                review, rows, gates, parent, root, bound_at=created_at,\n                current_publication_required=True),\n            task_completion_granted=False, parent_completion_granted=False, parent_final_granted=False,\n        )\n    if decision == TASK_SCOPE_DECISION:"
+    },
+    {
+      "lines": "1525–1528",
+      "source": "    identity_kwargs = {\"supersedes_packet_id\": previous_pin[\"packet_id\"]} if previous_pin else {}\n    expected_id = packet_id(review_id, str(decision), [row[\"publication_id\"] for row in rows], **identity_kwargs)\n    if packet.get(\"packet_id\") != expected_id:\n        raise DriverFollowupError(\"follow-up packet_id mismatch\")"
+    }
+  ],
+  "checked_paths": {
+    "research_driver_followups/DR-289F116DBE89C6FA1339/DFU-36E48CE0A0F1C456EFA1.json": 404,
+    "research_driver_followups/DR-289F116DBE89C6FA1339/DFU-E541D30D3C2266293ADB.json": 404
+  }
+}
