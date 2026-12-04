@@ -1,0 +1,105 @@
+{
+  "schema": "EM_RESIDUAL_TOOLKIT_TASKSET_V1",
+  "taskset_id": "RESIDUAL-TOOLKIT-20261204-7F8477",
+  "source_commit": "76f3978dffc2cc46e390a122c6549fa7eb591ed6",
+  "requested_date": "2026-12-04",
+  "timezone": "Asia/Hong_Kong",
+  "user_direction": "你来出任务集",
+  "publisher_id": "EM-DIRECT-7F8477",
+  "publisher_role": "RESEARCHER",
+  "new_task_ids": [
+    "RS-RST-EXACT-QUADRATIC-REPAIR-20261204",
+    "RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204"
+  ],
+  "new_task_count": 2,
+  "workpackages": [
+    {
+      "id": "W1",
+      "title": "完整二次修正与余核",
+      "task_id": "RS-RST-EXACT-QUADRATIC-REPAIR-20261204",
+      "relation": "NEW_INTEGRATION_TASK",
+      "hard_dependencies": []
+    },
+    {
+      "id": "W2",
+      "title": "有限有理证书适配",
+      "task_id": "RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204",
+      "relation": "NEW_INTEGRATION_TASK",
+      "hard_dependencies": []
+    },
+    {
+      "id": "W3",
+      "title": "目标误差传播",
+      "task_id": "RS-GBRC-R1-POSITIVE-STABILITY",
+      "relation": "EXISTING_TASK_WORKPACKAGE",
+      "preserve_original_dependencies": true
+    },
+    {
+      "id": "W4",
+      "title": "共同主项双界与代价",
+      "task_id": "RS-RH-METHOD-TRANSFER-20261121",
+      "relation": "EXISTING_TASK_WORKPACKAGE",
+      "preserve_original_dependencies": true
+    },
+    {
+      "id": "W5",
+      "title": "有限盒核表达转换",
+      "task_id": "RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204",
+      "relation": "OPTIONAL_BACKEND_OF_W2",
+      "separate_claim": false
+    },
+    {
+      "id": "W6",
+      "title": "未来观察补全",
+      "task_id": "RS-COGENTIC-OBSERVATION-COMPLETION-COST-20261126",
+      "relation": "EXISTING_TASK_WORKPACKAGE",
+      "related_task_ids": [
+        "RS-BRC-X6-OBSERVER-CLOSURE-20261003"
+      ]
+    },
+    {
+      "id": "W7",
+      "title": "真实候选后验认证",
+      "task_id": "RS-NS-BRC-CERTIFIED-REFERENCE-ENGINE-20260917",
+      "relation": "EXISTING_TASK_WORKPACKAGE",
+      "preserve_original_dependencies": true
+    }
+  ],
+  "new_tasks_parent_objective_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+  "new_tasks_parent_objective_generation_id": "OG-7AE66316D7566C519AE0",
+  "new_tasks_effective_priority": "P2",
+  "new_tasks_effective_leverage": "MEDIUM",
+  "research_execution_started": false,
+  "mathematical_acceptance_granted": false,
+  "existing_task_generations_modified": false,
+  "allocation_change": "APPEND_TWO_TASK_ASSIGNMENTS_TO_EXISTING_MOTHER_ONLY",
+  "allocation_snapshot_counts_recomputed": false,
+  "new_publications": [
+    {
+      "task_id": "RS-RST-EXACT-QUADRATIC-REPAIR-20261204",
+      "publication_id": "TP2-F7D7144C17BB18584A9E",
+      "publication_generation": 1,
+      "taskbook_path": "research_tasks/RS-RST-EXACT-QUADRATIC-REPAIR-20261204.md",
+      "taskbook_blob_sha1": "sha1:20f40d290557cf6b6f91c827e3075a1e59a768dd",
+      "parent_objective_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+      "parent_objective_generation_id": "OG-7AE66316D7566C519AE0",
+      "effective_priority": "P2",
+      "effective_leverage": "MEDIUM",
+      "record_path": "research_task_records/RS-RST-EXACT-QUADRATIC-REPAIR-20261204/TP2-F7D7144C17BB18584A9E.json"
+    },
+    {
+      "task_id": "RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204",
+      "publication_id": "TP2-667E42D395EDB9CA8B6B",
+      "publication_generation": 1,
+      "taskbook_path": "research_tasks/RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204.md",
+      "taskbook_blob_sha1": "sha1:162c03e8b354daea12445af4ad330049f79a379d",
+      "parent_objective_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+      "parent_objective_generation_id": "OG-7AE66316D7566C519AE0",
+      "effective_priority": "P2",
+      "effective_leverage": "MEDIUM",
+      "record_path": "research_task_records/RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204/TP2-667E42D395EDB9CA8B6B.json"
+    }
+  ],
+  "preflight_scope": "TWO_FRESH_TASK_PUBLICATIONS_AND_TWO_EXISTING_MOTHER_BINDINGS",
+  "published_at_recorded": "2026-12-04T10:52:06.224305+00:00"
+}

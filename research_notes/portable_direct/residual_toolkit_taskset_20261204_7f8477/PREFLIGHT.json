@@ -1,0 +1,98 @@
+{
+  "schema": "EM_TASKSET_EQUIVALENT_PREFLIGHT_V1",
+  "status": "PASSED_FOR_EXACT_CANDIDATE_BYTES",
+  "source_commit": "76f3978dffc2cc46e390a122c6549fa7eb591ed6",
+  "scope": "TWO_FRESH_TASK_PUBLICATIONS_AND_TWO_EXISTING_MOTHER_BINDINGS",
+  "checked_at": "2026-12-04T10:52:06.224305+00:00",
+  "route": "REMOTE_MANUAL_TRANSPORT_WITH_CURRENT_SOURCE_EQUIVALENT_PREFLIGHT",
+  "full_canonical_cli_attempt": "ImportError: research_driver_followup_fault_isolation unavailable in selective local snapshot; no CLI publication performed",
+  "whole_repository_bootstrap_audit": "NOT_RUN_NOT_CLAIMED",
+  "source_validators": [
+    {
+      "path": "tools/research_taskbook.py",
+      "sha": "18ad84a4413c1feec7c1513bbf97b73da2c2b9ba",
+      "source_commit": "76f3978dffc2cc46e390a122c6549fa7eb591ed6"
+    },
+    {
+      "path": "tools/research_task_records.py",
+      "sha": "e94b3d9dfa41020c5fcfbd816678dc5501b82c9c",
+      "source_commit": "76f3978dffc2cc46e390a122c6549fa7eb591ed6"
+    },
+    {
+      "path": "control_plane/research_task_records_impl.py",
+      "sha": "9b516247bbe32dae3408b322605896a27df233c8",
+      "source_commit": "76f3978dffc2cc46e390a122c6549fa7eb591ed6"
+    },
+    {
+      "path": "control_plane/research_read_view.py",
+      "sha": "55ddac84da77d7aeeb85ea38a6eb2dfbce1ca4bb",
+      "source_commit": "76f3978dffc2cc46e390a122c6549fa7eb591ed6"
+    },
+    {
+      "path": "control_plane/research_control_bootstrap.py",
+      "sha": "8143df5b67597062a7ab112405b3e0e19599019e",
+      "source_commit": "76f3978dffc2cc46e390a122c6549fa7eb591ed6"
+    },
+    {
+      "path": "research_taskbook_contract.json",
+      "sha": "d81ddae0d37d95dd00f253abb9b92be39d31f20f",
+      "source_commit": "76f3978dffc2cc46e390a122c6549fa7eb591ed6"
+    },
+    {
+      "path": "research_task_publication_contract_v2.json",
+      "sha": "4074798bbd1a9e1383b577d0fc160b173df65420",
+      "source_commit": "76f3978dffc2cc46e390a122c6549fa7eb591ed6"
+    },
+    {
+      "path": "research_objective_contract.json",
+      "sha": "8ea2ddf9c7592eace7ff01f41bb305b66470731f",
+      "source_commit": "76f3978dffc2cc46e390a122c6549fa7eb591ed6"
+    },
+    {
+      "path": "research_role_policy.json",
+      "sha": "fc2805f08f1a21c89e18fea816ab236a57696f54",
+      "source_commit": "76f3978dffc2cc46e390a122c6549fa7eb591ed6"
+    }
+  ],
+  "actual_checks": [
+    "own live Researcher custody and Source registration",
+    "fresh task ID and path absence at immutable Source",
+    "no affected publication fork/resolution/quarantine",
+    "OPEN objective generation/head/selection receipt exact binding",
+    "source-backed INTEGRATION semantics and scoped dedup audit",
+    "unchanged current facade prepare and actual taskbook dispatch audit",
+    "unchanged facade build_record and strict candidate record audit",
+    "exact taskbook Git blob and semantic metadata preservation",
+    "two mother bindings only; existing assignment/group/snapshot data unchanged"
+  ],
+  "candidate_publications": [
+    {
+      "task_id": "RS-RST-EXACT-QUADRATIC-REPAIR-20261204",
+      "publication_id": "TP2-F7D7144C17BB18584A9E",
+      "publication_generation": 1,
+      "taskbook_path": "research_tasks/RS-RST-EXACT-QUADRATIC-REPAIR-20261204.md",
+      "taskbook_blob_sha1": "sha1:20f40d290557cf6b6f91c827e3075a1e59a768dd",
+      "parent_objective_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+      "parent_objective_generation_id": "OG-7AE66316D7566C519AE0",
+      "effective_priority": "P2",
+      "effective_leverage": "MEDIUM",
+      "record_path": "research_task_records/RS-RST-EXACT-QUADRATIC-REPAIR-20261204/TP2-F7D7144C17BB18584A9E.json"
+    },
+    {
+      "task_id": "RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204",
+      "publication_id": "TP2-667E42D395EDB9CA8B6B",
+      "publication_generation": 1,
+      "taskbook_path": "research_tasks/RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204.md",
+      "taskbook_blob_sha1": "sha1:162c03e8b354daea12445af4ad330049f79a379d",
+      "parent_objective_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+      "parent_objective_generation_id": "OG-7AE66316D7566C519AE0",
+      "effective_priority": "P2",
+      "effective_leverage": "MEDIUM",
+      "record_path": "research_task_records/RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204/TP2-667E42D395EDB9CA8B6B.json"
+    }
+  ],
+  "objective_record_sha256": "sha256:5d35f889d3fdf01c80d6a9e547161be4b1b2e1f7c10d060b2c4519f2860bf6c1",
+  "remote_write_required": "atomic non-force CAS of complete taskbook+record+bindings; immutable readback required",
+  "execution_granted": false,
+  "mathematical_acceptance_granted": false
+}
