@@ -1,8 +1,8 @@
 {
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_ALLOCATION_MAP_V1",
-  "source_commit": "6df18f157078b50ced895842d3f6cd9d98f973a0",
-  "inventory_snapshot_id": "INV-144638dce192fe2d2be53f2b2d3fcc2e",
-  "as_of": "2026-12-04T15:27:18.607633+00:00",
+  "source_commit": "acfc0021d4983ac5e68999da12264fd7a663f2e5",
+  "inventory_snapshot_id": "INV-16afe11b5c0cf7eb0f3197d181417a88",
+  "as_of": "2026-12-04T15:52:24.483432+00:00",
   "authority": "RESOURCE_ALLOCATION_ONLY_NOT_OBJECTIVE_TASK_CLAIM_OR_MATHEMATICAL_AUTHORITY",
   "mapping_report_path": "research_notes/control_audits/2026-12-01_equal_mother_f8fa80/mother_problem_mapping.md",
   "mapping_audit_baseline": {
@@ -35,72 +35,134 @@
     }
   },
   "current_inventory_evidence": {
+    "source_commit": "acfc0021d4983ac5e68999da12264fd7a663f2e5",
+    "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
     "all_tasks": {
-      "initial_request_id": "e37119-r36-postfix-all",
-      "snapshot_id": "INV-144638dce192fe2d2be53f2b2d3fcc2e",
-      "as_of": "2026-12-04T15:27:18.607633+00:00",
+      "initial_request_id": "e37119-r36-activated-all",
+      "snapshot_id": "INV-16afe11b5c0cf7eb0f3197d181417a88",
+      "as_of": "2026-12-04T15:52:24.483432+00:00",
       "pages": 6,
       "unique_tasks_returned": 554
     },
     "needs_dispatch": {
-      "initial_request_id": "e37119-r36-postfix-pending",
-      "snapshot_id": "INV-119c65caff93b59c3ffacd8ec2d9b1dc",
-      "as_of": "2026-12-04T15:29:25.219596+00:00",
+      "initial_request_id": "e37119-r36-activated-pending",
+      "snapshot_id": "INV-18b4562b28be8082dcadf465bfa4a35d",
+      "as_of": "2026-12-04T15:50:35.788499+00:00",
       "pages": 4,
-      "unique_tasks_returned": 351
+      "unique_tasks_returned": 350
     },
     "dispatch_counts": {
+      "AWAITING_REVIEW": 1,
       "BLOCKED": 38,
       "COMPLETE": 145,
       "DORMANT": 20,
-      "NEEDS_DISPATCH": 351
+      "NEEDS_DISPATCH": 350
     },
-    "publication_pair_match": "All 351 NEEDS_DISPATCH task and publication pairs matched the account assignments. All native row fields matched the filtered full inventory.",
-    "source_verification": "351 publication records and their 351 taskbook blobs, 25 objective heads and their 25 hash-bound selected generation records at source_commit. Counted distinct paths.",
+    "native_release_activation": {
+      "release": "em-native-frozen-review-a9f134b17e95c226",
+      "activation": "inv-8c0u12gwiu",
+      "activation_status": "ACTIVATED",
+      "status_verified_at": "2026-12-04T23:48:55+08:00",
+      "current_control_source_at_activation": "acfc0021d4983ac5e68999da12264fd7a663f2e5",
+      "reviewed_execution_code_source": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
+      "earlier_execution_code": "377d036316e10ade56d6c555358cd394e73a6e90"
+    },
+    "publication_pair_match": "Every native NEEDS_DISPATCH task and publication pair matched its assignment and every row matched the full inventory. The one additional registry binding is the exact publication now in native AWAITING_REVIEW.",
+    "source_verification": "All 351 registered publication records and their 351 taskbook blobs, 25 objective heads and their 25 hash-bound selected generation records at source_commit. Candidate fields in counts cover only current native NEEDS_DISPATCH publications; assignment_registry_counts includes the designated review publication.",
     "source_routing_overlay": {
-      "source_commit": "6df18f157078b50ced895842d3f6cd9d98f973a0",
-      "native_pending_publication_pairs": 351,
-      "source_review_only_among_native_pending": 1,
+      "source_commit": "acfc0021d4983ac5e68999da12264fd7a663f2e5",
+      "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
+      "native_pending_publication_pairs": 350,
+      "source_review_only_among_native_pending": 0,
       "native_pending_pairs_outside_this_review_only_gate": 350,
+      "native_awaiting_review_publications": 1,
       "task_id": "RS-A3-A4-GENERATED-SUPPORT",
       "publication_id": "TP2-A60A8F985112CCF96B3B",
-      "scope": "The reviewed native runner still lists this exact publication as NEEDS_DISPATCH. The current Source routes it to the designated Driver review. The other 350 pairs retain their individual role, ownership and prerequisite gates.",
-      "native_execution_code_sha": "377d036316e10ade56d6c555358cd394e73a6e90",
       "exact_task_read": {
-        "request_id": "e37119-r36-postfix-a3a4",
-        "observed_at": "2026-12-04T15:31:39.678116+00:00",
+        "request_id": "e37119-r36-activated-a3a4",
+        "observed_at": "2026-12-04T15:50:05.067722+00:00",
         "native_state": "FROZEN_RETURN",
-        "native_dispatch_state": "NEEDS_DISPATCH",
+        "native_dispatch_state": "AWAITING_REVIEW",
         "publication_evidence_status": "LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW",
         "execution_authorized": false
-      }
-    },
-    "previous_observation": {
-      "source_commit": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
-      "all_tasks": {
-        "initial_request_id": "e37119-r36-20261204-all",
-        "snapshot_id": "INV-0017e2c4e3648346218f546e1445e1d2",
-        "as_of": "2026-12-04T15:14:49.968350+00:00",
-        "pages": 6,
-        "unique_tasks_returned": 554
       },
-      "needs_dispatch": {
-        "initial_request_id": "e37119-r36-20261204-pending",
-        "snapshot_id": "INV-154443ab67751f466027277ee7793943",
-        "as_of": "2026-12-04T15:12:43.829764+00:00",
-        "pages": 4,
-        "unique_tasks_returned": 351
+      "native_continuation": {
+        "action": "LEGACY_BRANCH_RESULT_INTAKE_REQUIRED",
+        "execution_authorized": false,
+        "required_role": "CONTROL_PLANE_MAINTENANCE",
+        "requires_current_role_authorization": true,
+        "requires_predecessor_contact": false
+      },
+      "publication_next_action": "Driver review the existing frozen PR #955 handoff at 684754b69d1767a4c38b6c56af3fa2d0a43cc62c, resolve any narrowly identified review clarification, and record an explicit accepted, returned, or deferred disposition under the current contract. Preserve the delivered frontier; do not dispatch it as a fresh research claim. A new research successor requires its own concrete trigger and publication.",
+      "scope": "Native intake for this exact frozen handoff requires control-plane maintenance. Its publication assigns the disposition of the existing PR to the designated Driver. The publication-bound marker preserves the review gate for older inventories. Execution authorization remains false."
+    },
+    "observations_before_activation": [
+      {
+        "source_commit": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
+        "native_execution_code_sha": "377d036316e10ade56d6c555358cd394e73a6e90",
+        "all_tasks": {
+          "initial_request_id": "e37119-r36-20261204-all",
+          "snapshot_id": "INV-0017e2c4e3648346218f546e1445e1d2",
+          "as_of": "2026-12-04T15:14:49.968350+00:00",
+          "pages": 6,
+          "unique_tasks_returned": 554
+        },
+        "needs_dispatch": {
+          "initial_request_id": "e37119-r36-20261204-pending",
+          "snapshot_id": "INV-154443ab67751f466027277ee7793943",
+          "as_of": "2026-12-04T15:12:43.829764+00:00",
+          "pages": 4,
+          "unique_tasks_returned": 351
+        },
+        "dispatch_counts": {
+          "BLOCKED": 38,
+          "COMPLETE": 145,
+          "DORMANT": 20,
+          "NEEDS_DISPATCH": 351
+        }
+      },
+      {
+        "source_commit": "6df18f157078b50ced895842d3f6cd9d98f973a0",
+        "native_execution_code_sha": "377d036316e10ade56d6c555358cd394e73a6e90",
+        "all_tasks": {
+          "initial_request_id": "e37119-r36-postfix-all",
+          "snapshot_id": "INV-144638dce192fe2d2be53f2b2d3fcc2e",
+          "as_of": "2026-12-04T15:27:18.607633+00:00",
+          "pages": 6,
+          "unique_tasks_returned": 554
+        },
+        "needs_dispatch": {
+          "initial_request_id": "e37119-r36-postfix-pending",
+          "snapshot_id": "INV-119c65caff93b59c3ffacd8ec2d9b1dc",
+          "as_of": "2026-12-04T15:29:25.219596+00:00",
+          "pages": 4,
+          "unique_tasks_returned": 351
+        },
+        "dispatch_counts": {
+          "BLOCKED": 38,
+          "COMPLETE": 145,
+          "DORMANT": 20,
+          "NEEDS_DISPATCH": 351
+        },
+        "exact_task_read": {
+          "request_id": "e37119-r36-postfix-a3a4",
+          "observed_at": "2026-12-04T15:31:39.678116+00:00",
+          "native_state": "FROZEN_RETURN",
+          "native_dispatch_state": "NEEDS_DISPATCH",
+          "publication_evidence_status": "LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW",
+          "execution_authorized": false
+        }
       }
-    }
+    ]
   },
   "counts": {
     "canonical_tasks_total": 554,
-    "candidate_tasks": 351,
-    "research_candidates": 325,
+    "candidate_tasks": 350,
+    "research_candidates": 324,
     "governance_candidates": 26,
-    "explicit_parent_labels": 70,
+    "explicit_parent_labels": 69,
     "tasks_with_formal_head_parent": 137,
-    "tasks_with_legacy_parent": 214,
+    "tasks_with_legacy_parent": 213,
     "formal_objective_heads": 25,
     "formal_open_objectives": 21,
     "formal_closed_objectives": 4,
@@ -115,6 +177,16 @@
     "cross_parent_task_references_preserved": 16,
     "outside_candidate_parent_task_references": 31,
     "verified_source_files": 752
+  },
+  "assignment_registry_counts": {
+    "publications": 351,
+    "research": 325,
+    "governance": 26,
+    "explicit_parent_labels": 70,
+    "with_formal_head_parent": 137,
+    "with_legacy_parent": 214,
+    "cross_parent_task_references": 16,
+    "distinct_outside_parent_tasks": 31
   },
   "groups": [
     {
@@ -1264,10 +1336,10 @@
       "recheck_after": "2026-12-03T00:30:00Z",
       "recovery_condition": "Authorized Driver checks objective-level remaining review obligations and exact current scoped continuation or disposition; do not repeat six-row comparison or historical accepted replication; re-enable only on actual executable evidence.",
       "last_recheck": {
-        "as_of": "2026-12-04T15:27:18.607633+00:00",
-        "source_commit": "6df18f157078b50ced895842d3f6cd9d98f973a0",
-        "inventory_snapshot_id": "INV-144638dce192fe2d2be53f2b2d3fcc2e",
-        "pending_inventory_snapshot_id": "INV-119c65caff93b59c3ffacd8ec2d9b1dc",
+        "as_of": "2026-12-04T15:52:24.483432+00:00",
+        "source_commit": "acfc0021d4983ac5e68999da12264fd7a663f2e5",
+        "inventory_snapshot_id": "INV-16afe11b5c0cf7eb0f3197d181417a88",
+        "pending_inventory_snapshot_id": "INV-18b4562b28be8082dcadf465bfa4a35d",
         "matching_pending_publications": 0,
         "finding": "The first-generation objective remains OPEN. The current generation-2 child TP2-0B9541A191FE5231A19B has a terminal accepted audit and no new in-scope scientific unit was established. The historical review points to superseded TP2-39ACFC69F85D8661CFBF, while the existing-task follow-up path requires a current publication. The first review and the current terminal archive keep their original scopes.",
         "control_action": "The control maintainer and authorized Driver can test succession-aware follow-up binding for this exact old destination and reconcile the original objective. The external prime-power fiber calculation does not reopen the six-row audit. The recorded prior recheck deadline remains overdue; no new official deadline was observed.",
