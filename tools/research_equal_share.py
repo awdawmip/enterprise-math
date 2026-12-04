@@ -239,7 +239,8 @@ def _candidates(allocation_map, inventory, request, groups):
         if not task.get("publication_id"):
             continue
         review_only = "LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW"
-        if (task.get("review_required_for_research_continuation") is True
+        if (assignment.get("review_only_publication_id") == task["publication_id"]
+                or task.get("review_required_for_research_continuation") is True
                 or task.get("evidence_status") == review_only
                 or (task.get("continuation") or {}).get("evidence_status") == review_only):
             diagnostics["review_only_tasks"].append(task_id)
@@ -300,6 +301,9 @@ def _execution(execution, run, allocation_map):
         nonempty(execution.get("publication_id"), "current publication_id")
         require(not assignment.get("publication_id") or assignment["publication_id"] == execution["publication_id"],
                 "new publication requires a current authoritative allocation mapping")
+        if run["state"] == "RESERVED":
+            require(assignment.get("review_only_publication_id") != execution["publication_id"],
+                    "review-only publication cannot start a canonical research task")
         nonempty(execution.get("authorization_receipt_ref"), "genuine current native authorization receipt")
     elif mode == "PORTABLE":
         for field in ("frontier_ref", "source_permission_ref", "author_ref"):

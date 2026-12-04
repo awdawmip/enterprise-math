@@ -244,6 +244,58 @@ class SlotTests(unittest.TestCase):
         self.assertEqual(none["next_action"], "NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER")
         self.assertFalse(none["commit_required"])
 
+    def test_compact_inventory_review_routing_is_bound_to_publication(self):
+        task = next(t for t in self.inventory["tasks"] if t["task_id"] == "B0")
+        task.update(state="FROZEN_RETURN", continuation={"required_role": "RESEARCHER"})
+        inventory = {"tasks": [task]}
+        request = self.request()
+        # This is a reservation made before the shared map recorded the freeze.
+        reserved = self.commit("reserve", request, inventory=inventory)
+        self.assertEqual("B0", reserved["exact_task_id"])
+        assignment = self.mapping["task_assignments"]["B0"]
+        assignment["review_only_publication_id"] = task["publication_id"]
+        remaining = self.request("another-run", "another-worker")
+        denied = self.calculate("reserve", remaining, inventory=inventory)
+        self.assertEqual(["B0"], denied["diagnostics"]["review_only_tasks"])
+        self.assertFalse(denied["commit_required"])
+        start = {**request, "reservation_cas_verified": True, "execution": {
+            "mode": "CANONICAL_TASK", "task_id": "B0", "publication_id": task["publication_id"],
+            "authorization_receipt_ref": "test:given-receipt"}}
+        self.calculate("start", start, expect_error="review-only publication")
+
+        portable = {"mother_problem_id": "B", "frontier_ref": "test:independent-frontier",
+                    "source_permission_ref": "test:portable-authority", "author_ref": "test:author"}
+        review = {"mother_problem_id": "B", "result_ref": "test:frozen-result",
+                  "driver_authorization_receipt_ref": "test:driver-authority", "author_ref": "test:driver"}
+        for mode, field, evidence in (("PORTABLE", "portable_candidates", portable),
+                                      ("REVIEW", "review_candidates", review)):
+            candidate = {**remaining, field: [evidence]}
+            if mode == "REVIEW":
+                candidate.update(worker_role="RESEARCH_DRIVER", source_role="RESEARCH_DRIVER")
+            plan = self.calculate("reserve", candidate, inventory=inventory)
+            self.assertEqual(mode, plan["execution_mode"])
+            self.assertEqual("B", plan["mother_problem_id"])
+            self.assertFalse(plan["execution_authorized"])
+
+        task["publication_id"] = "PUB-B0-SUCCESSOR"
+        stale = self.calculate("reserve", remaining, inventory=inventory)
+        self.assertEqual(["B0"], stale["diagnostics"]["stale_mapping_tasks"])
+        assignment["publication_id"] = task["publication_id"]
+        successor = self.calculate("reserve", remaining, inventory=inventory)
+        self.assertEqual("B0", successor["exact_task_id"])
+        self.assertEqual("CANONICAL_TASK", successor["execution_mode"])
+        self.assertEqual([], successor["diagnostics"]["review_only_tasks"])
+
+    def test_review_only_map_marker_does_not_rewrite_started_slot(self):
+        task = next(t for t in self.inventory["tasks"] if t["task_id"] == "B0")
+        request = self.request()
+        reserved = self.commit("reserve", request, inventory={"tasks": [task]})
+        _, started = self.start(request, reserved)
+        self.mapping["task_assignments"]["B0"]["review_only_publication_id"] = task["publication_id"]
+        retry = self.calculate("start", started)
+        self.assertEqual("STARTED", retry["state"])
+        self.assertFalse(retry["commit_required"])
+
     def test_source_blocking_is_explicit_and_reentry_keeps_debt(self):
         mapping = copy.deepcopy(self.mapping)
         for group in mapping["groups"]:

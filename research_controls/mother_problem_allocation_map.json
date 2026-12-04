@@ -1,17 +1,105 @@
 {
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_ALLOCATION_MAP_V1",
-  "source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
-  "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
-  "as_of": "2026-12-01T11:20:18.156885+00:00",
+  "source_commit": "6df18f157078b50ced895842d3f6cd9d98f973a0",
+  "inventory_snapshot_id": "INV-144638dce192fe2d2be53f2b2d3fcc2e",
+  "as_of": "2026-12-04T15:27:18.607633+00:00",
   "authority": "RESOURCE_ALLOCATION_ONLY_NOT_OBJECTIVE_TASK_CLAIM_OR_MATHEMATICAL_AUTHORITY",
   "mapping_report_path": "research_notes/control_audits/2026-12-01_equal_mother_f8fa80/mother_problem_mapping.md",
+  "mapping_audit_baseline": {
+    "source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
+    "inventory_snapshot_id": "INV-3184faea89d7947d4f2a0f813b7c0007",
+    "as_of": "2026-12-01T11:20:18.156885+00:00",
+    "mapping_report_path": "research_notes/control_audits/2026-12-01_equal_mother_f8fa80/mother_problem_mapping.md",
+    "counts": {
+      "canonical_tasks_total": 552,
+      "candidate_tasks": 349,
+      "research_candidates": 323,
+      "governance_candidates": 26,
+      "explicit_parent_labels": 70,
+      "tasks_with_formal_head_parent": 135,
+      "tasks_with_legacy_parent": 214,
+      "formal_objective_heads": 25,
+      "formal_open_objectives": 21,
+      "formal_closed_objectives": 4,
+      "formal_open_scientific": 16,
+      "formal_open_governance": 5,
+      "scientific_accounts_total": 78,
+      "scientific_accounts_available": 75,
+      "scientific_accounts_temporarily_unavailable": 3,
+      "governance_accounts": 7,
+      "task_mapping_missing": 0,
+      "portable_worker_mappings": 9,
+      "cross_parent_task_references_preserved": 16,
+      "outside_candidate_parent_task_references": 31,
+      "verified_source_files": 435
+    }
+  },
+  "current_inventory_evidence": {
+    "all_tasks": {
+      "initial_request_id": "e37119-r36-postfix-all",
+      "snapshot_id": "INV-144638dce192fe2d2be53f2b2d3fcc2e",
+      "as_of": "2026-12-04T15:27:18.607633+00:00",
+      "pages": 6,
+      "unique_tasks_returned": 554
+    },
+    "needs_dispatch": {
+      "initial_request_id": "e37119-r36-postfix-pending",
+      "snapshot_id": "INV-119c65caff93b59c3ffacd8ec2d9b1dc",
+      "as_of": "2026-12-04T15:29:25.219596+00:00",
+      "pages": 4,
+      "unique_tasks_returned": 351
+    },
+    "dispatch_counts": {
+      "BLOCKED": 38,
+      "COMPLETE": 145,
+      "DORMANT": 20,
+      "NEEDS_DISPATCH": 351
+    },
+    "publication_pair_match": "All 351 NEEDS_DISPATCH task and publication pairs matched the account assignments. All native row fields matched the filtered full inventory.",
+    "source_verification": "351 publication records and their 351 taskbook blobs, 25 objective heads and their 25 hash-bound selected generation records at source_commit. Counted distinct paths.",
+    "source_routing_overlay": {
+      "source_commit": "6df18f157078b50ced895842d3f6cd9d98f973a0",
+      "native_pending_publication_pairs": 351,
+      "source_review_only_among_native_pending": 1,
+      "native_pending_pairs_outside_this_review_only_gate": 350,
+      "task_id": "RS-A3-A4-GENERATED-SUPPORT",
+      "publication_id": "TP2-A60A8F985112CCF96B3B",
+      "scope": "The reviewed native runner still lists this exact publication as NEEDS_DISPATCH. The current Source routes it to the designated Driver review. The other 350 pairs retain their individual role, ownership and prerequisite gates.",
+      "native_execution_code_sha": "377d036316e10ade56d6c555358cd394e73a6e90",
+      "exact_task_read": {
+        "request_id": "e37119-r36-postfix-a3a4",
+        "observed_at": "2026-12-04T15:31:39.678116+00:00",
+        "native_state": "FROZEN_RETURN",
+        "native_dispatch_state": "NEEDS_DISPATCH",
+        "publication_evidence_status": "LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW",
+        "execution_authorized": false
+      }
+    },
+    "previous_observation": {
+      "source_commit": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
+      "all_tasks": {
+        "initial_request_id": "e37119-r36-20261204-all",
+        "snapshot_id": "INV-0017e2c4e3648346218f546e1445e1d2",
+        "as_of": "2026-12-04T15:14:49.968350+00:00",
+        "pages": 6,
+        "unique_tasks_returned": 554
+      },
+      "needs_dispatch": {
+        "initial_request_id": "e37119-r36-20261204-pending",
+        "snapshot_id": "INV-154443ab67751f466027277ee7793943",
+        "as_of": "2026-12-04T15:12:43.829764+00:00",
+        "pages": 4,
+        "unique_tasks_returned": 351
+      }
+    }
+  },
   "counts": {
-    "canonical_tasks_total": 552,
-    "candidate_tasks": 349,
-    "research_candidates": 323,
+    "canonical_tasks_total": 554,
+    "candidate_tasks": 351,
+    "research_candidates": 325,
     "governance_candidates": 26,
     "explicit_parent_labels": 70,
-    "tasks_with_formal_head_parent": 135,
+    "tasks_with_formal_head_parent": 137,
     "tasks_with_legacy_parent": 214,
     "formal_objective_heads": 25,
     "formal_open_objectives": 21,
@@ -19,14 +107,14 @@
     "formal_open_scientific": 16,
     "formal_open_governance": 5,
     "scientific_accounts_total": 78,
-    "scientific_accounts_available": 75,
-    "scientific_accounts_temporarily_unavailable": 3,
+    "scientific_accounts_available": 77,
+    "scientific_accounts_temporarily_unavailable": 1,
     "governance_accounts": 7,
     "task_mapping_missing": 0,
     "portable_worker_mappings": 9,
     "cross_parent_task_references_preserved": 16,
     "outside_candidate_parent_task_references": 31,
-    "verified_source_files": 435
+    "verified_source_files": 752
   },
   "groups": [
     {
@@ -633,17 +721,38 @@
       "title": "Factor-blind square-shell to multiplicative-shell localization and fully paid search bridge",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
-      "available_for_budget": false,
-      "availability_reason": "RECHECK_CONFIRMED_COMPLETED_CHILD; original exact task receipt backlog-equalshare-20261201-1235-factor-exact SUCCEEDED at 12:41:43Z: RS-FACTOR-BLIND-QR-CRT-PREFIX-INDEX-COST TP2-F3369CF79B942BBC9DAB DONE/COMPLETE, no active claim, ACCEPTED DR-A1CDCEE97F3295286EE6. RR-79DED8D7DF67EEB5FB57 preserves exact QR/CRT rank/select and paid negative boundary; taskbook pending-publication prose is stale. OPEN parent remains, S1/S2/S3 unproved; no distinct executable scoped unit yet verified. Do not replay completed lists or infer automatic successor. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
+      "available_for_budget": true,
+      "availability_reason": "DISTINCT_PORTABLE_UNIT_READY. The open parent and public input permit the bounded independent unit described below. Original children retain their terminal reviews. A new worker must obtain a real scheduled budget reservation and use its own author identity and source permissions.",
       "evidence": [
         "research_objective_heads/OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE.json",
         "https://github.com/awdawmip/enterprise-math/blob/59d7bb7ffe1ec727418b8ff7ea98ff0d4b5953b2/research_objective_records/OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE/OG-15318E228599F6A76626.json",
         "https://github.com/awdawmip/enterprise-math/blob/67b5e531c597375c40b31f252e1468ecf11a8444/research_tasks/FACTOR_BLIND_QR_CRT_PREFIX_INDEX_COST_20261013.md",
         "https://github.com/awdawmip/enterprise-math/blob/33fe608e15a079a32a345ffdd704369f821e0fb4/research_result_records/RS-FACTOR-BLIND-QR-CRT-PREFIX-INDEX-COST/RR-79DED8D7DF67EEB5FB57.json",
-        "https://github.com/awdawmip/enterprise-math/blob/33fe608e15a079a32a345ffdd704369f821e0fb4/research_result_reviews/RR-79DED8D7DF67EEB5FB57/DR-A1CDCEE97F3295286EE6.json"
+        "https://github.com/awdawmip/enterprise-math/blob/33fe608e15a079a32a345ffdd704369f821e0fb4/research_result_reviews/RR-79DED8D7DF67EEB5FB57/DR-A1CDCEE97F3295286EE6.json",
+        "research_notes/portfolio/2026-12-04_r36/holds/factor.md",
+        "research_notes/portfolio/2026-12-04_r36/holds/source.json",
+        "research_notes/portfolio/2026-12-04_r36/holds/check.py",
+        "docs/PORTABLE_RESEARCH_PROTOCOL.md",
+        "research_resource_allocation_policy.json"
       ],
-      "recheck_after": "2026-12-03T00:30:00Z",
-      "recovery_condition": "Locate or coordinate a genuinely distinct, source-authorized bounded unit within original OPEN mother, e.g. exact rank-only/select-only or compressed representation outside frozen paid obstruction, with public-N-only scope and matched cost; verify nonduplication, owner and actual authority. Do not automatically publish a broad successor."
+      "recheck_after": null,
+      "recovery_condition": "If this precise continuation is consumed or ceases to be executable, reconcile the durable frontier and this same account before selecting another unit.",
+      "portable_frontier": {
+        "mode": "INDEPENDENT_NONBLIND_PORTABLE",
+        "unit": "PUBLIC_N_RANK_ONLY_PAID_BIT_COST",
+        "parent_generation": "OG-15318E228599F6A76626",
+        "source_commit_for_parent": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
+        "bounded_next_action_and_acceptance": "Use public odd N, a publicly factored odd M coprime to N, and the fixed QR marker from the frozen cost study. Compare a nonlinear rank-only representation with ordinary prefix tables on exactly the same query stream, with identical opportunity to reuse preprocessing. A finite first unit uses zero shift, half-open circular windows [start,start+length), M=225, N in {77,91,119,217}, and j=0..256 with start (43*j*j+19*j+7) mod M and length 1+((71*j+11) mod M). Report each exact interval count, stored bits, and setup and query bit costs for both methods; verify all returns by direct residue enumeration. Report any saving or its failure at this declared scope before considering a family of moduli. The proven translated linear-rank formula is input, not a hidden-factor predictor, a general nonlinear lower bound or an S1/S2/S3 conclusion. Private factors, verifier labels and midpoint/gap data are excluded.",
+        "native_claim_or_result_granted": false,
+        "previous_hold": {
+          "reason": "RECHECK_CONFIRMED_COMPLETED_CHILD; original exact task receipt backlog-equalshare-20261201-1235-factor-exact SUCCEEDED at 12:41:43Z: RS-FACTOR-BLIND-QR-CRT-PREFIX-INDEX-COST TP2-F3369CF79B942BBC9DAB DONE/COMPLETE, no active claim, ACCEPTED DR-A1CDCEE97F3295286EE6. RR-79DED8D7DF67EEB5FB57 preserves exact QR/CRT rank/select and paid negative boundary; taskbook pending-publication prose is stale. OPEN parent remains, S1/S2/S3 unproved; no distinct executable scoped unit yet verified. Do not replay completed lists or infer automatic successor. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
+          "recheck_after": "2026-12-03T00:30:00Z",
+          "recovery_condition": "Locate or coordinate a genuinely distinct, source-authorized bounded unit within original OPEN mother, e.g. exact rank-only/select-only or compressed representation outside frozen paid obstruction, with public-N-only scope and matched cost; verify nonduplication, owner and actual authority. Do not automatically publish a broad successor."
+        },
+        "frontier_ref": "5ebab46f2257ff539684d3e57faf5b4ed4a0bf96:research_notes/portfolio/2026-12-04_r36/holds/factor.md",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; research_objective_records/OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE/OG-15318E228599F6A76626.json @ 152fbe7fca3147669439bf2715a2d8bb648e4a90; preserve the informed public source, original terminal child and stated scope.",
+        "frontier_git_blob": "42166585ab1d1d877985d559ce96278be00dfc2a"
+      }
     },
     {
       "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
@@ -800,17 +909,38 @@
       "title": "首轮公开数学成果的有限证书与类型化吸收",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
-      "available_for_budget": false,
-      "availability_reason": "RECHECK_SOURCE_TERMINAL_REVIEW_FOUND; TP2-61D08EEA98B46ED15916 bound to this OPEN generation. RR-9FFBBB42790CCECD2FF8 SUCCESS records both fixed formal comparators actually passed; DR-9B722991A865BCD49B36 ACCEPTED/ARCHIVE terminal Source review. No remaining authorized comparator rerun per Result; the original read returned CONTROL_REQUEST_NOT_FOUND, and fresh exact read e37119-rotation12-recheck-family SUCCEEDED at 2026-12-02T13:33:15Z: Task DONE/COMPLETE with no active claim. Four pages of INV-1920b56621dd70bfe56e57125c8fa2d4 (as of 13:33:52Z) independently matched all 349 pending task/publication pairs to the allocation map; none maps to this parent. No separate executable unit within the narrow first-round family129 scope established. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
+      "available_for_budget": true,
+      "availability_reason": "DISTINCT_PORTABLE_UNIT_READY. The open parent and public input permit the bounded independent unit described below. Original children retain their terminal reviews. A new worker must obtain a real scheduled budget reservation and use its own author identity and source permissions.",
       "evidence": [
         "research_objective_heads/OBJ-PUBLIC-MATH-ABSORPTION-20261007.json",
         "https://github.com/awdawmip/enterprise-math/blob/59d7bb7ffe1ec727418b8ff7ea98ff0d4b5953b2/research_objective_records/OBJ-PUBLIC-MATH-ABSORPTION-20261007/OG-9C0E1497D407F544BF64.json",
         "https://github.com/awdawmip/enterprise-math/blob/33fe608e15a079a32a345ffdd704369f821e0fb4/research_task_records/RS-PUBLIC-MATH-129-REENTRY-SUMMARY-20261007/TP2-61D08EEA98B46ED15916.json",
         "https://github.com/awdawmip/enterprise-math/blob/33fe608e15a079a32a345ffdd704369f821e0fb4/research_result_records/RS-PUBLIC-MATH-129-REENTRY-SUMMARY-20261007/RR-9FFBBB42790CCECD2FF8.json",
-        "https://github.com/awdawmip/enterprise-math/blob/33fe608e15a079a32a345ffdd704369f821e0fb4/research_result_reviews/RR-9FFBBB42790CCECD2FF8/DR-9B722991A865BCD49B36.json"
+        "https://github.com/awdawmip/enterprise-math/blob/33fe608e15a079a32a345ffdd704369f821e0fb4/research_result_reviews/RR-9FFBBB42790CCECD2FF8/DR-9B722991A865BCD49B36.json",
+        "research_notes/portfolio/2026-12-04_r36/holds/family.md",
+        "research_notes/portfolio/2026-12-04_r36/holds/source.json",
+        "research_notes/portfolio/2026-12-04_r36/holds/check.py",
+        "docs/PORTABLE_RESEARCH_PROTOCOL.md",
+        "research_resource_allocation_policy.json"
       ],
-      "recheck_after": "2026-12-03T00:30:00Z",
-      "recovery_condition": "Restore on a distinct executable unit in the narrow original family129 scope, or record an authorized parent-level disposition. Keep the completed two-comparator result, the OPEN account with its earned priority, and separate accounting for the seven OAI mothers. The current exact child state is verified by e37119-rotation12-recheck-family."
+      "recheck_after": null,
+      "recovery_condition": "If this precise continuation is consumed or ceases to be executable, reconcile the durable frontier and this same account before selecting another unit.",
+      "portable_frontier": {
+        "mode": "INDEPENDENT_NONBLIND_PORTABLE",
+        "unit": "FAMILY129_SHARED_POSITIVE_AND_NEGATIVE_CERTIFICATE_COST",
+        "parent_generation": "OG-9C0E1497D407F544BF64",
+        "source_commit_for_parent": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
+        "bounded_next_action_and_acceptance": "For the publicly specified two-way fragment machines and named entry and exit ports in the original family129 interface, construct one shared certificate and verifier for all input rows. Include shared positive paths and closed negative/rejection certificates. Fix an explicit encoding and cost model, compare worst-case total bytes and checking time with separate row certificates, and verify the complete table by direct simulation on a finite stated family. Account for the two positive-acceptance channels separately. The newly proved first-exit and positive-acceptance crossing bounds are inputs. Neither accepted original comparator is rerun. Keep the seven later public-math mothers separate; no transfer of external theorem or native authority.",
+        "native_claim_or_result_granted": false,
+        "previous_hold": {
+          "reason": "RECHECK_SOURCE_TERMINAL_REVIEW_FOUND; TP2-61D08EEA98B46ED15916 bound to this OPEN generation. RR-9FFBBB42790CCECD2FF8 SUCCESS records both fixed formal comparators actually passed; DR-9B722991A865BCD49B36 ACCEPTED/ARCHIVE terminal Source review. No remaining authorized comparator rerun per Result; the original read returned CONTROL_REQUEST_NOT_FOUND, and fresh exact read e37119-rotation12-recheck-family SUCCEEDED at 2026-12-02T13:33:15Z: Task DONE/COMPLETE with no active claim. Four pages of INV-1920b56621dd70bfe56e57125c8fa2d4 (as of 13:33:52Z) independently matched all 349 pending task/publication pairs to the allocation map; none maps to this parent. No separate executable unit within the narrow first-round family129 scope established. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
+          "recheck_after": "2026-12-03T00:30:00Z",
+          "recovery_condition": "Restore on a distinct executable unit in the narrow original family129 scope, or record an authorized parent-level disposition. Keep the completed two-comparator result, the OPEN account with its earned priority, and separate accounting for the seven OAI mothers. The current exact child state is verified by e37119-rotation12-recheck-family."
+        },
+        "frontier_ref": "5ebab46f2257ff539684d3e57faf5b4ed4a0bf96:research_notes/portfolio/2026-12-04_r36/holds/family.md",
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; research_objective_records/OBJ-PUBLIC-MATH-ABSORPTION-20261007/OG-9C0E1497D407F544BF64.json @ 152fbe7fca3147669439bf2715a2d8bb648e4a90; preserve the informed public source, original terminal child and stated scope.",
+        "frontier_git_blob": "08a29c88ac9bb01b6610d54e866ffc6d19349c94"
+      }
     },
     {
       "mother_problem_id": "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE",
@@ -1132,7 +1262,21 @@
         "https://github.com/awdawmip/enterprise-math/blob/33fe608e15a079a32a345ffdd704369f821e0fb4/research_result_reviews/RR-2280B8F2EFAAD8463C92/DR-7EAFB91608E439734348.json"
       ],
       "recheck_after": "2026-12-03T00:30:00Z",
-      "recovery_condition": "Authorized Driver checks objective-level remaining review obligations and exact current scoped continuation or disposition; do not repeat six-row comparison or historical accepted replication; re-enable only on actual executable evidence."
+      "recovery_condition": "Authorized Driver checks objective-level remaining review obligations and exact current scoped continuation or disposition; do not repeat six-row comparison or historical accepted replication; re-enable only on actual executable evidence.",
+      "last_recheck": {
+        "as_of": "2026-12-04T15:27:18.607633+00:00",
+        "source_commit": "6df18f157078b50ced895842d3f6cd9d98f973a0",
+        "inventory_snapshot_id": "INV-144638dce192fe2d2be53f2b2d3fcc2e",
+        "pending_inventory_snapshot_id": "INV-119c65caff93b59c3ffacd8ec2d9b1dc",
+        "matching_pending_publications": 0,
+        "finding": "The first-generation objective remains OPEN. The current generation-2 child TP2-0B9541A191FE5231A19B has a terminal accepted audit and no new in-scope scientific unit was established. The historical review points to superseded TP2-39ACFC69F85D8661CFBF, while the existing-task follow-up path requires a current publication. The first review and the current terminal archive keep their original scopes.",
+        "control_action": "The control maintainer and authorized Driver can test succession-aware follow-up binding for this exact old destination and reconcile the original objective. The external prime-power fiber calculation does not reopen the six-row audit. The recorded prior recheck deadline remains overdue; no new official deadline was observed.",
+        "evidence": [
+          "research_notes/portfolio/2026-12-04_r36/holds/source.json",
+          "research_notes/portfolio/2026-12-04_r36/holds/filament_control.json",
+          "research_driver_followup.py"
+        ]
+      }
     },
     {
       "mother_problem_id": "RSA_COLLISION_COLLAPSE_PRACTICE_20260827",
@@ -1300,7 +1444,8 @@
       "status": "MAPPED",
       "kind": "RESEARCH",
       "publication_id": "TP2-A60A8F985112CCF96B3B",
-      "source_ref": "research_task_records/RS-A3-A4-GENERATED-SUPPORT/TP2-A60A8F985112CCF96B3B.json"
+      "source_ref": "research_task_records/RS-A3-A4-GENERATED-SUPPORT/TP2-A60A8F985112CCF96B3B.json",
+      "review_only_publication_id": "TP2-A60A8F985112CCF96B3B"
     },
     "RS-A3-SHELL-PARTIAL-MOVE-SCALE-COHERENCE-REVISION": {
       "mother_problem_id": "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION",

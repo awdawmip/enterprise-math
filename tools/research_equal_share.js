@@ -161,7 +161,8 @@ const ResearchEqualShare = (() => {
       const required = (task.continuation || {}).required_role;
       if (required && required !== sourceRole) { diagnostics.role_mismatch_tasks.push(task.task_id); continue; }
       if (!task.publication_id) continue;
-      if (task.review_required_for_research_continuation === true ||
+      if (assignment.review_only_publication_id === task.publication_id ||
+          task.review_required_for_research_continuation === true ||
           task.evidence_status === 'LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW' ||
           (task.continuation || {}).evidence_status === 'LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW') {
         diagnostics.review_only_tasks.push(task.task_id); continue;
@@ -204,6 +205,9 @@ const ResearchEqualShare = (() => {
       nonempty(execution.publication_id, 'current publication_id');
       require(!assignment.publication_id || assignment.publication_id === execution.publication_id,
         'new publication requires a current authoritative allocation mapping');
+      if (run.state === 'RESERVED')
+        require(assignment.review_only_publication_id !== execution.publication_id,
+          'review-only publication cannot start a canonical research task');
       nonempty(execution.authorization_receipt_ref, 'genuine current native authorization receipt');
     } else if (execution.mode === 'PORTABLE') {
       for (const field of ['frontier_ref','source_permission_ref','author_ref']) nonempty(execution[field], 'portable ' + field);
