@@ -137,6 +137,68 @@ class PublishedFrozenReturnStageTests(unittest.TestCase):
         self.assertEqual("temporary-fixture-claim", state["claim_id"])
         self.assertEqual([], state["ignored_events"])
 
+    def test_review_only_publication_routes_to_legacy_intake_and_rejects_claims(self):
+        from control_plane import research_continuation
+
+        self.original_meta["evidence_status"] = "LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW"
+        _, definition = self.publish("FROZEN_RETURN")
+        state = self.reduce(definition, [self.comment(definition)])
+        self.assertIsNone(state["claim_id"])
+        self.assertIn("review-only publication", state["ignored_events"][0]["reason"])
+        self.assertEqual("AWAITING_REVIEW", state["dispatch_state"])
+        self.assertTrue(state["review_required_for_research_continuation"])
+        self.assertIsNone(reducer.select_state([state], reducer.load_policy(self.root)))
+        route = research_continuation._route(state, result_available=False)
+        self.assertEqual("LEGACY_BRANCH_RESULT_INTAKE_REQUIRED", route["action"])
+        self.assertEqual("CONTROL_PLANE_MAINTENANCE", route["required_role"])
+        self.assertFalse(route["execution_authorized"])
+
+        candidate = self.comment(definition, continuation={
+            "schema": research_continuation.SCHEMA, "mode": "RESUME",
+        })
+        reduced = reducer.reduce_task(definition, [candidate], default_lease_minutes=120, now=NOW)
+        self.assertIsNone(reduced["claim_id"])
+        self.assertIn("review-only publication", reduced["ignored_events"][0]["reason"])
+
+    def test_review_only_publication_follows_operational_result_stage(self):
+        from control_plane import research_continuation
+
+        self.original_meta["evidence_status"] = "LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW"
+        _, definition = self.publish("FROZEN_RETURN")
+        state = self.reduce(definition)
+        superseded = self.reduce(definition, [self.comment(definition, kind="SUPERSEDE")])
+        self.assertEqual("COMPLETE", superseded["dispatch_state"])
+        result = {"result_id": "RR-TEMP", "publication_id": definition["publication_id"], "task_id": TASK_ID}
+
+        cases = (
+            ("AWAITING_DRIVER_REVIEW", None, "AWAITING_REVIEW"),
+            # An accepted review can still be waiting for its required follow-up.
+            ("AWAITING_DRIVER_REVIEW", "ACCEPTED", "AWAITING_REVIEW"),
+            ("RETURN_TO_EXECUTION", "RETURN_TO_OWNER", "AWAITING_TASK_CONTROL_CONTINUATION"),
+            ("ACCEPTED_RESULT_TASK_INCOMPLETE", "ACCEPTED", "AWAITING_TASK_CONTROL_CONTINUATION"),
+            # Parallel dispositions may have no single review authority record.
+            ("ACCEPTED_RESULT_TASK_INCOMPLETE", None, "AWAITING_TASK_CONTROL_CONTINUATION"),
+            ("TERMINAL", "ACCEPTED", "COMPLETE"),
+        )
+        for stage, disposition, expected in cases:
+            with self.subTest(stage=stage, disposition=disposition):
+                review = {"disposition": disposition} if disposition is not None else None
+                operational = {"state": stage, "result": result, "review": review}
+                current = dispatch._overlay_result_state(definition, state, self.root, operational)
+                self.assertEqual(expected, current["dispatch_state"])
+                self.assertEqual(disposition, current["driver_disposition"])
+                self.assertIsNone(current["claim_id"])
+                retired = dispatch._overlay_result_state(definition, superseded, self.root, operational)
+                self.assertEqual("COMPLETE", retired["dispatch_state"])
+                route = research_continuation._route(current, result_available=True)
+                self.assertFalse(route["execution_authorized"])
+                if expected != "COMPLETE":
+                    self.assertFalse(current["research_continuation_allowed"])
+                    self.assertFalse(current["task_completion_granted"])
+                    self.assertEqual("RESEARCH_DRIVER", route["required_role"])
+                if expected == "AWAITING_TASK_CONTROL_CONTINUATION":
+                    self.assertEqual("RESOLVE_RECORDED_REVIEW_DISPOSITION", route["action"])
+
     def test_ordinary_handoff_keeps_fresh_and_typed_continuation_routes(self):
         # The preserved template carries an unresolved legacy handoff marker.
         # Establish an ordinary handoff through the typed current event contract.

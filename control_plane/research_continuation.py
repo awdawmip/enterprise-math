@@ -368,7 +368,9 @@ def _route(state: Mapping[str, Any], *, result_available: bool | None = None) ->
         else:
             role, action = "RESEARCH_DRIVER", "ACTIVATE_NEW_DRIVER_AND_REVIEW_FROZEN_RESULT"
     elif dispatch == "AWAITING_TASK_CONTROL_CONTINUATION":
-        role, action = "RESEARCH_DRIVER", "RESOLVE_ACCEPTED_RESULT_TASK_OBLIGATIONS"
+        role = "RESEARCH_DRIVER"
+        action = ("RESOLVE_RECORDED_REVIEW_DISPOSITION" if state.get("review_exclusive_publication")
+                  else "RESOLVE_ACCEPTED_RESULT_TASK_OBLIGATIONS")
     elif dispatch == "LEASED":
         role, action = "RESEARCHER", "VERIFY_LIVENESS_THEN_PREPARE_EXPLICIT_TAKEOVER"
     elif dispatch == "NEEDS_DISPATCH":

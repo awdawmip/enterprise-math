@@ -631,10 +631,19 @@ def _overlay_result_state(
     value["result_id"] = result.get("result_id")
     value["result_record_path"] = result.get("_record_path")
     value["review_status"] = ("NOT_REVIEWED" if review is None else str(review.get("disposition") or "RECORDED"))
-    value["review_required_for_research_continuation"] = False
     value["driver_disposition"] = review.get("disposition") if review else None
     value["review_id"] = review.get("review_id") if review else None
     if result_state["state"] in {"AWAITING_DRIVER_REVIEW", "ACCEPTED_RESULT_TASK_INCOMPLETE", "RETURN_TO_EXECUTION"}:
+        if state.get("review_exclusive_publication"):
+            value["research_continuation_allowed"] = False
+            if state["dispatch_state"] == "AWAITING_REVIEW":
+                value["task_completion_granted"] = False
+                # A pending follow-up can already have a review. A parallel
+                # disposition can be resolved without any single review record.
+                if result_state["state"] != "AWAITING_DRIVER_REVIEW":
+                    value["dispatch_state"] = "AWAITING_TASK_CONTROL_CONTINUATION"
+            return value
+        value["review_required_for_research_continuation"] = False
         value["research_continuation_allowed"] = True
         value["task_completion_granted"] = False
         value["result_continuation"] = copy.deepcopy(result_state.get("result_continuation"))
@@ -646,6 +655,7 @@ def _overlay_result_state(
         value["next_action"] = "Continue the scientific frontier; review and follow-up are recorded separately and do not block research."
         return value
     if result_state["state"] == "TERMINAL":
+        value["review_required_for_research_continuation"] = False
         value["state"] = "DONE"
         value["dispatch_state"] = "COMPLETE"
         value["claim_id"] = None

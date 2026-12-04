@@ -392,6 +392,13 @@ def reduce_task(
     now: datetime,
 ) -> dict[str, Any]:
     state = state_from_task(task)
+    # This typed, publication-scoped return assigns disposition to its Driver.
+    # Ordinary frozen returns remain eligible for scientific continuation.
+    review_only = (task.get("kind") == "RESEARCH"
+                   and task.get("base_state") == "FROZEN_RETURN"
+                   and task.get("evidence_status") == "LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW")
+    if review_only:
+        state["review_exclusive_publication"] = True
     from tools.research_fair_selection import trace_availability, trace_claim
     trace_at = task.get("publication_published_at") or task.get("last_progress_at") or "1970-01-01T00:00:00+00:00"
     trace_comment = 0
@@ -461,6 +468,9 @@ def reduce_task(
             continue
 
         if kind == "CLAIM":
+            if review_only:
+                ignore(state, index, "review-only publication requires Driver disposition; research needs a successor publication")
+                continue
             if scope_obligation is not None and at >= LEGACY_HANDOFF_SCOPE_CUTOVER and event.get("continuation") is None:
                 ignore(state, index, "CLAIM requires reconciliation of the unresolved legacy handoff scope")
                 continue
@@ -697,10 +707,10 @@ def reduce_task(
         state["dispatch_state"] = "COMPLETE"
     elif state["state"] == "BLOCKED" and complete_hard_block(state.get("hard_block")):
         state["dispatch_state"] = "BLOCKED"
-    elif state["state"] == "FROZEN_RETURN":
-        state["dispatch_state"] = "NEEDS_DISPATCH"
+    elif state["state"] == "FROZEN_RETURN" or (review_only and state["state"] in {"READY", "HANDOFF_READY"}):
+        state["dispatch_state"] = "AWAITING_REVIEW" if review_only else "NEEDS_DISPATCH"
         state["review_status"] = "NOT_REVIEWED"
-        state["review_required_for_research_continuation"] = False
+        state["review_required_for_research_continuation"] = review_only
     elif state.get("claim_id"):
         state["dispatch_state"] = "LEASED"
     elif state["state"] in {"READY", "HANDOFF_READY"}:
