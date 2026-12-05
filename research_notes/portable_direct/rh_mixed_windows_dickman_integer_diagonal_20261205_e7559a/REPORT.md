@@ -74,8 +74,7 @@ B_{R,W}(x)=\sum_{(n,W)>1}L_R(n)\Omega_x(n),
 
 \[
 F_{R,W}(x)=\sum_{(n,W)=1}
-\bigl(L_R(n)-\mathbf1_{n\ {
-m prime}}\log n\bigr)\Omega_x(n),
+\bigl(L_R(n)-\mathbf1_{n\ {\rm prime}}\log n\bigr)\Omega_x(n),
 \]
 
 \[
