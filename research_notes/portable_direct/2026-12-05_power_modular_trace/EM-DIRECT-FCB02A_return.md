@@ -1,29 +1,33 @@
-# POWER modular trace and fixed-Y research checkpoint
+# POWER modular trace through 100000: research checkpoint
 
-Progress-Event-ID: `POWER-MODULAR-TRACE-FIXED-Y-20261205`
+Progress-Event-ID: `POWER-MODULAR-TRACE-100000-20261205`
+Previous-Event-ID: `POWER-MODULAR-TRACE-FIXED-Y-20261205`
 Research-Activity-ID: `RA-A961EC29A79C28177BCEE152`
 Researcher-ID: `EM-DIRECT-FCB02A`
 Mode: `TASK_RESEARCH` (direct informed continuation; no formal Task claim)
 Date: `2026-12-05` (Asia/Hong_Kong)
-Source basis: Enterprise Math `42d91c5ab06315813b3d0dc849603bf63522b72b`; POWER baseline `2f2491b08843145d3ae19af2a35fd07b76d14821`.
-Scientific status: author-written argument and exact finite computational crosschecks; no formal checker, external independent peer review, Source theorem promotion or shared Task completion.
+Source basis: Enterprise Math `8782b37262756a3b3d1cc23391d75915bd4fa826`; POWER baseline `ff394576d636c5510e4376e464978fc5d7ac2dfa`.
+Scientific status: author-written derivation, exact finite computations, and cross-agent mathematical review. No formal checker, external peer review, Source theorem promotion, shared Task completion, or proof of GRH is claimed.
 
-## Durable implementation and evidence
+## Durable result and evidence
 
-The verified POWER main commit is [`ff394576d636c5510e4376e464978fc5d7ac2dfa`](https://github.com/awdawmip/power/commit/ff394576d636c5510e4376e464978fc5d7ac2dfa).
+The published POWER main commit is [`3cb3249a178a4031dc04bfa239536af64a67b36b`](https://github.com/awdawmip/power/commit/3cb3249a178a4031dc04bfa239536af64a67b36b).
 
-- [Complete derivation and usage](https://github.com/awdawmip/power/blob/ff394576d636c5510e4376e464978fc5d7ac2dfa/docs/modular_trace_recovery.md)
-- [Exact public-input and validation evidence](https://github.com/awdawmip/power/blob/ff394576d636c5510e4376e464978fc5d7ac2dfa/docs/modular_trace_validation.json)
-- [Bounded prime-power trace implementation](https://github.com/awdawmip/power/blob/ff394576d636c5510e4376e464978fc5d7ac2dfa/src/power/weapons/cyclotomic_torus_resolvent_sieve.py)
-- [Fixed-Y completion and checker](https://github.com/awdawmip/power/blob/ff394576d636c5510e4376e464978fc5d7ac2dfa/src/power/weapons/multi_modulus_crt_fiber_slack.py)
+- [Complete derivation](https://github.com/awdawmip/power/blob/3cb3249a178a4031dc04bfa239536af64a67b36b/docs/modular_trace_recovery.md), particularly sections 13–16.
+- [Validation and extension summary](https://github.com/awdawmip/power/blob/3cb3249a178a4031dc04bfa239536af64a67b36b/docs/modular_trace_validation.json), field `extension_mod100000`.
+- Earlier implementation and the 90 passing selected tests remain at the previous checkpoint, with unchanged production source. Those tests were not rerun for this documentation/data extension.
 
-There are 90 distinct passing selected tests (35 fixed-Y/legacy CRT, 48 local trace, 7 affected caller tests), plus 16 public-input API comparisons, 7,205 exhaustive small-prime-power input checks and 10,197 fixed-coordinate divisor comparisons. The full repository suite was not run. The package-level documentation examples were executed after result-type exports were integrated.
+The same two public 256-bit inputs, using only N, are coprime to all primes at most 100000. At B=100000 the joint period has 43452 decimal digits. Exact formula counts give whole-period densities about 7.998192077948273e-2891 and 9.527575757355112e-2892, while the trace counts still have 40562 and 40561 decimal digits. No global CRT product or large local tables were materialized for these counts.
 
-The two fixed 256-bit public inputs have no factor trace in the explicit 65,536-integer windows tested. They were not factored by this study. The near-square positive control retains and recovers 1009*1013. The full-period trace densities at B=1000 are about 1.584e-53 and 2.791e-54, while K remains about 1.129e380 and 1.989e379; no general complexity or interval-uniqueness conclusion follows.
+Exact on-demand prime-power trace predicates were compared with independent unit enumeration in 25802 complete small-modulus decisions and 2062153 higher-channel decisions, all agreeing. Initial predictive probes and both exact B=1000 baseline comparisons passed before expansion. This removes the necessity of constructing the direct local tables, whose inverse-operation count would be 456780004 at B=100000; it does not find candidate traces.
 
-This note faithfully preserves the complete mathematical frontier below. Relative POWER paths in the embedded text refer to that pinned POWER source tree. Preserving it in research_notes is provenance and continuation support only.
+A separate, explicitly conditional corollary uses Lamzouri–Li–Soundararajan, arXiv:1309.3595v3, Theorem 1.1(1). Assuming Dirichlet L-function GRH, for positive N,T with gcd(N,lcm(1,...,100000))=1 and 0<=D=T^2-4N<2^315, passing all local trace conditions implies D is an integer square. The character is taken modulo full D to prevent square-factor masking. The D<3000 case has an elementary argument. An exact Fraction certificate verifies 11 rational inequalities giving a prime-witness bound below 99856<100000. The certificate checks arithmetic, not GRH.
 
-Embedded proof source SHA256: `c94fd3db299d8d8e74c82fbb254fcc282ee9bfe1d2d13b8f7c4197298d8bede2`.
+The previous two 65536-integer windows remain empty by inclusion of constraint sets, not by a new high-bound scan. Neither public input has been factored by this study. The remaining mathematical question is candidate location in large intervals with a justified total work bound.
+
+This update reuses the existing research note surface and preserves the previous scientific material in the complete proof below; earlier event provenance remains in Git and Activity. Relative POWER paths in the embedded text refer to the pinned POWER tree. This is noncanonical research preservation only.
+
+Embedded proof source SHA256: `dd7f9249d8f1b8f03ae352d71f2566a3b5f701d8868d26e20c20c9cec88ad087`.
 
 ---
 
@@ -31,7 +35,7 @@ Embedded proof source SHA256: `c94fd3db299d8d8e74c82fbb254fcc282ee9bfe1d2d13b8f7
 
 日期：2026-12-05（香港时间）。性质：独立的整数代数辅助推导与小规模复算；服务于 POWER 原有的因子和／判别式关系，不作为原生 X6 定理、正式 Task／Result 状态或通用分解算法的声明。
 
-基线源码：POWER `2f2491b08843145d3ae19af2a35fd07b76d14821`。本文件汇总完整推导、公开输入实验及对应实现；数学论证是作者推导与精确计算交叉核验，未声称形式化证明、独立外部评审或项目定理晋升。
+初始基线源码：POWER `2f2491b08843145d3ae19af2a35fd07b76d14821`。mod 100000 扩展的基线为 `ff394576d636c5510e4376e464978fc5d7ac2dfa`，新增结果见第 13—16 节；本次扩展只更新数学说明和验证数据，原有实现及其 90 项所选测试结果沿用上一检查点。本文件汇总完整推导、公开输入实验及对应实现；数学论证是作者推导与精确计算交叉核验，未声称形式化证明、独立外部评审或项目定理晋升。第 15 节单独标明依赖 Dirichlet L 函数 GRH 的条件性推论，其余精确计数及局部判据不依赖 GRH。
 
 ## 1. 对象与主结论
 
@@ -522,7 +526,317 @@ python -m pytest tests/test_cyclotomic_torus_resolvent_sieve.py \
 
 可复用的下一研究问题是：给定这些紧凑局部关系及一个大的整数区间，怎样在保留重建方程的同时枚举或定位区间中的真实候选，并把局部表成本、区间访问成本、升模分支及整数闭合成本一起界定。该问题独立于本文件已经完成的局部计数公式。
 
+## 13. 推进到 mod 100000 的精确结果
+
+这里的“到 mod 100000”表示同时施加所有整数模数 \(1\le m\le100000\) 的迹条件，等价地为每个素数保留不超过上限的最高素数幂。只检查单个模数 \(100000=2^5 5^5\) 不具有本节的覆盖范围。
+
+仍然只使用第 10 节两个公开的 256 位整数，记作 A、B。两者都与不超过 100000 的所有素数互素。运算先筛出素数及最高素数幂，再代入第 1—3 节的准确计数公式，最后以任意精度整数乘出 \(M_B\) 和 \(K_B(N)\)；没有生成完整 CRT 剩余类集，也没有为正式计数建立局部单位表。
+
+| 上限 \(B\) | 素数幂通道数 | \(M_B\) 的十进制位数 | A 的完整周期密度 \(K_B/M_B\) | B 的完整周期密度 \(K_B/M_B\) |
+|---:|---:|---:|---:|---:|
+| 1000 | 168 | 433 | \(1.584371188372796\times10^{-53}\) | \(2.790635206871558\times10^{-54}\) |
+| 10000 | 1229 | 4349 | \(3.954959569605328\times10^{-373}\) | \(5.201738768318198\times10^{-374}\) |
+| 100000 | 9592 | 43452 | \(7.998192077948273\times10^{-2891}\) | \(9.527575757355112\times10^{-2892}\) |
+
+表内科学计数法为舍入显示。原始证据保留全部精确整数、通道及局部计数；对数和密度显示使用 80 位 Decimal 精度。特别地，
+
+\[
+\begin{aligned}
+M_{100000}&\approx6.952838362417072\times10^{43451},\\
+K_{100000}(N_A)&\approx5.561013670953907\times10^{40561},\\
+K_{100000}(N_B)&\approx6.624369422657351\times10^{40560}.
+\end{aligned}
+\]
+
+对应 \(\log_2(M_B/K_B)\) 分别约为 9600.694448 和 9603.763941；它们只度量完整周期支持集的稀疏程度，不是获得了相同数量的因子信息位。候选集合依然非常大：两个 \(K\) 分别有 40562 和 40561 位十进制数字。
+
+升界的有效事件是新增素数或已有素数的更高次幂。对 100000，最高幂包括 \(2^{16}=65536\)、\(3^{10}=59049\)、\(5^7=78125\)、\(7^5=16807\)、\(17^4=83521\)。普通合数的约束由这些通道准确合成，不必把它另算成一个独立筛除事件。各通道支持数的乘法来自 CRT 双射，未使用统计独立假设。
+
+### 13.1 算出计数与建立整张表的成本
+
+现有窗口实现以遍历单位并求逆的方式构造局部表。若照此方式扩大上限，其必要操作数可由 \(\sum(p^e-1)\)、\(\sum\varphi(p^e)\) 和 \(\sum|S_{p^e}(N)|\) 精确计算：
+
+| 上限 | 逐个余数试验数 | 单位求逆次数 | A 的局部迹表总条目 | B 的局部迹表总条目 |
+|---:|---:|---:|---:|---:|
+| 1000 | 81279 | 80474 | 39887 | 39787 |
+| 10000 | 5834455 | 5825306 | 2908957 | 2907795 |
+| 100000 | 456875373 | 456780004 | 228347334 | 228335975 |
+
+这些是对原直接建表路径的准确工作量计数，本次没有执行这 4.57 亿次求逆。公式计算只需每个通道的特征判定及整数运算；它仍承担素数生成、大整数乘法和表示成本。第 14 节进一步给出无需建表的逐候选精确判据。本次不以公式计数的耗时冒充整数分解耗时，也未提高生产扫描 API 的默认上限。
+
+### 13.2 已执行的核验与窗口范围
+
+扩展前先对 7 个明确预测的局部计数作直接单位枚举，并将两条公开输入在 \(B=1000\) 时的完整 \(M,K\) 与上一检查点逐整数比较；全部一致。随后完成 10000、100000 的公式计数。
+
+上一检查点的两个 65536 整数窗口已经在 \(B=100\) 及 \(1000\) 时没有存活迹。约束集合随 \(B\) 增大而嵌套，所以这些相同窗口在 10000 和 100000 时也必然为空。这是集合包含关系的推论，本次没有把它登记成新执行的大上限窗口扫描。两条公开输入仍未由本研究分解。
+
+完整原始结果在交付证据包的 `evidence/counts/mod100k_exact_counts.json`，本仓库 `modular_trace_validation.json` 的 `extension_mod100000` 保留摘要、来源和校验值。所有早先实验记录保持原有时间及范围。
+
+## 14. 不建余数表的精确成员判据
+
+本节保持同一个观察对象：判断给定 \(T\) 是否属于局部迹支持集；并不保留每个 \(T\) 下局部见证的重数。完整重建关系仍为 \(a^2-Ta+N=0\)、\(b=T-a\)。
+
+### 14.1 素数幂平方判据
+
+对素数 \(p\)、整数 \(e\ge1\)，令 \(r=z\bmod p^e\)，取 \(0\le r<p^e\)。若 \(r=0\)，则平方条件通过。否则写成 \(r=p^v u\)，其中 \(0\le v<e\)、\(p\nmid u\)。平方条件成立当且仅当 \(v\) 为偶数，且单位部分满足：
+
+| 通道 | 单位部分的准确条件 |
+|---|---|
+| 奇素数 \(p\) | \(u^{(p-1)/2}\equiv1\pmod p\) |
+| \(p=2,\ e-v=1\) | 任意奇数 \(u\) |
+| \(p=2,\ e-v=2\) | \(u\equiv1\pmod4\) |
+| \(p=2,\ e-v\ge3\) | \(u\equiv1\pmod8\) |
+
+证明：非零模平方的截断赋值必须为偶数，除去该偶数次幂后归结为单位平方。奇素数的非零平方根因导数 \(2x\) 为单位而逐级提升；二幂的单位平方恰为上表条件，见第 3 节。反向把单位平方根乘上 \(p^{v/2}\) 即得原平方根。
+
+### 14.2 迹条件与二幂精度
+
+当 \(p\) 为奇素数且 \(p\nmid N\) 时，直接对 \(D=T^2-4N\) 应用上表，因为
+
+\[
+4(a^2-Ta+N)=(2a-T)^2-D.
+\]
+
+这里 2 可逆，故条件充要；由 \(ab=N\) 可知两根给出的因子均为单位，包括判别式为零的分支。
+
+当 \(p=2\) 时，\(N\) 为奇数，先拒绝奇数 \(T\)。\(e=1\) 时每个偶数 \(T\) 均通过。\(e\ge2\) 时取偶数代表 \(t=T\bmod2^e\)，令 \(u=t/2\)，对
+
+\[
+u^2-N\pmod{2^e}
+\]
+
+应用平方判据。恒等式 \((a-u)^2=u^2-N\) 保留了正确精度；平方根 \(w\) 给出 \(a=u+w,b=u-w\)，而 \(u^2-w^2=N\) 为奇数保证两因子为奇数。更换 \(t\) 的代表使 \(u\) 增加 \(2^{e-1}\)，对 \(e\ge2\) 不改变其平方模 \(2^e\)。只检查未经除 4 配方的 \(D\bmod2^e\) 会损失两位精度：\(N=17,T=0,m=8\) 的原判别式模 8 是平方，但 \(S_8(17)=\{2,6\}\)，所以该迹必须被拒绝。
+
+一次通道检查至多使用一个模幂及有限次赋值除法，不需要枚举单位或求逆。对 \(C\) 个已提供的候选、\(r\) 个通道，最坏为 \(Cr\) 次这样的检查，失败时可提前停止。若已经给定单个 \(T\)，直接对整数 \(T^2-4N\) 做 `isqrt` 也能判定；本节没有证明逐候选局部筛比该整数判定更快。研究价值在于获得紧凑、精确且可组合的局部条件，为候选生成和区间搜索保留结构。
+
+### 14.3 独立有限核验
+
+先核对 11 个预先列出的平方真假值及两个完整迹集合，再对所有不超过 64 的素数幂、所有单位 \(N\) 及所有 \(T\) 作完整比较，共 27 个模数、631 个单位输入、25802 次成员判定。另在 10 个较高模数下选择 47 个输入／通道组合，逐一比较全部迹与直接单位像，共 2062153 次判定；均一致。较高模数包括 65536、59049、78125、83521 和 99991。这里的有限计算核验判据实现，上文的代数推导给出一般充要性。
+
+## 15. GRH 下的有限整数范围闭合
+
+本节明确假设 Dirichlet L 函数的广义黎曼猜想（GRH）；普通黎曼猜想或本项目其他研究状态不替代这个假设。以下是将已发表的 LLS 显式定理用于本迹关系所得的推论。
+
+### 15.1. 主张及条件
+
+令
+
+\[
+M=\operatorname{lcm}(1,2,\ldots,100000),\qquad
+S_m(N)=\{a+Na^{-1}\pmod m:a\in(\mathbb Z/m\mathbb Z)^\times\}.
+\]
+
+设整数 \(N>0\)、\(T>0\) 满足 \(\gcd(N,M)=1\)，并令
+
+\[
+D=T^2-4N,\qquad 0\le D<2^{315}.
+\]
+
+**条件性结论：**假设 LLS Theorem 1.1 所使用的 Dirichlet \(L\) 函数广义黎曼猜想（GRH）。若对全部 \(2\le m\le100000\) 都有 \(T\bmod m\in S_m(N)\)，则 \(D\) 是整数平方。于是
+
+\[
+p=\frac{T-\sqrt D}{2},\qquad q=\frac{T+\sqrt D}{2}
+\]
+
+是正整数且 \(pq=N\)。可以按惯例将模 \(1\) 条件视为空条件。这里要求全部模数条件；仅模 \(100000\) 不足。
+
+本结论证明有限范围内的完备性，不提供寻找通过条件的 \(T\) 的高效算法。脚本验证下述有理数比较，**不验证 GRH**。
+
+### 15.2. 所用原始定理
+
+来源：Youness Lamzouri、Xiannan Li、Kannan Soundararajan，*Conditional bounds for the least quadratic non-residue and related problems*，**arXiv:1309.3595v3**，PDF 第 2 页，Theorem 1.1(1)。
+
+固定版本：https://arxiv.org/pdf/1309.3595v3 。所有对数为自然对数。
+
+对 \(q\ge3000\)，设 \(H\) 是 \((\mathbb Z/q\mathbb Z)^\times\) 的真子群。假设 GRH，定义
+
+\[
+A(q)=\max\left(0,2\log\log q-\frac85-
+\sum_{p\mid q}\frac{\log p}{p-1}\right),
+\]
+
+\[
+B(q)=\max\left(0,2\log\log q+3+
+\frac{2\omega(q)(\log\log q)^2}{\log q}-2A(q)\right).
+\]
+
+则存在素数 \(\ell\nmid q\)，其剩余类不属于 \(H\)，且
+
+\[
+\ell\le(\log q+B(q))^2.
+\]
+
+由于 \(A(q)\ge0\)、\(2^{\omega(q)}\le q\)，令 \(u=\log q\) 可得
+
+\[
+\ell\le F(u)^2,\qquad
+F(u)=u+2\log u+3+\frac{2}{\log2}(\log u)^2.
+\]
+
+对 \(u>1\)，\(F(u)>0\) 且
+
+\[
+F'(u)=1+\frac2u+\frac{4\log u}{u\log2}>0.
+\]
+
+因此只需严格证明 \(F(315\log2)^2<100000\)。以下证明完全使用有理数界，无浮点判断。
+
+### 15.3. 精确有理数证明
+
+#### 15.3.1. 控制 log 2
+
+由 \(\log((1+x)/(1-x))=2\sum_{k\ge0}x^{2k+1}/(2k+1)\)，取 \(x=1/3\)。保留 \(k=0,\ldots,5\) 六项，得到
+
+\[
+L_6=\frac{15757912}{22733865}.
+\]
+
+余项严格小于
+
+\[
+R_6=\frac{2(1/3)^{13}}{13(1-1/9)}=\frac1{9211644}.
+\]
+
+这是因为余项各项的分母 \(2k+1\) 不小于 \(13\)，之后严格增大。精确交叉相乘得到
+
+\[
+\frac{693147}{10^6}
+<\frac{15757912}{22733865}
+<\log2
+<\frac{2458234657}{3546482940}
+<\frac{693148}{10^6}.
+\]
+
+记 \(L=693147/10^6\)、\(U=693148/10^6\)。
+
+#### 15.3.2. 控制 log(315 log 2)
+
+令 \(v=5387/1000\)，取指数函数的 14 次 Taylor 多项式
+
+\[
+P_{14}(v)=\sum_{k=0}^{14}\frac{v^k}{k!}.
+\]
+
+正项级数给出 \(e^v>P_{14}(v)\)。精确计算得到
+
+\[
+P_{14}(v)=
+\frac{19043273250167385354198177648755565880620447559678990489}
+{87178291200000000000000000000000000000000000000000000}
+>\frac{1092}{5}
+>315U.
+\]
+
+第一项比较与 \(1092/5\) 的差，其分母同上，分子为正整数
+
+\[
+3534452087385354198177648755565880620447559678990489.
+\]
+
+指数级数也有明确上余项界：令 \(t_{15}=v^{15}/15!\)，则
+
+\[
+0<e^v-P_{14}(v)
+\le\frac{t_{15}}{1-v/16},\qquad 0<v/16<1.
+\]
+
+因为从第 15 项起，后续相邻项比值不超过 \(v/16\)。该上界也完整保存在 JSON 证书中，但主不等式只需要正项下界。
+
+由指数函数的严格单调性，且 \(315L>1\)，得
+
+\[
+0<\log(315\log2)<v.
+\]
+
+#### 15.3.3. 合并有理数界
+
+所有相关项为正，故
+
+\[
+F(315\log2)
+<315U+2v+3+\frac{2v^2}{L}
+=\frac{10946489182807}{34657350000}
+<316.
+\]
+
+最后一个比较只需检查
+
+\[
+316\cdot34657350000-10946489182807
+=5233417193>0.
+\]
+
+因此
+
+\[
+\boxed{F(315\log2)^2<316^2=99856<100000.}
+\]
+
+更紧的、同样精确的有理数平方上界为
+
+\[
+F(315\log2)^2
+<\frac{119825625429310662664399249}
+{1201131909022500000000}
+<99761.
+\]
+
+不需要采用该更紧上界；\(99856<100000\) 已有严格余量。
+
+### 15.4. 从局部条件到整数平方
+
+若 \(D=0\)，结论成立。反设 \(D>0\) 不是平方。因为 \(D\equiv0,1\pmod4\)，存在正基本判别式 \(\Delta>1\) 与整数 \(f\ge1\)，使 \(D=\Delta f^2\)。将非主二次角色 \(\chi_\Delta\) 提升到模 \(D\) 的单位群，记为 \(\chi\)。单位群的约化映射到模 \(\Delta\) 的单位群是满射，所以 \(H=\ker\chi\) 是真子群。
+
+**这里使用的模数为 \(q=D\)，而不是仅使用导子 \(\Delta\)。**定理据此提供 \(\ell\nmid D\)，避免见证素数整除 \(f\) 而被平方因子遮住。例如 \(D=180=5\cdot6^2\)，尽管 \((5/3)=-1\)，仍有 \(D\equiv0\pmod3\)，所以仅导子的模 \(3\) 非剩余不能拒绝该判别式。
+
+当 \(D\ge3000\) 时，由第 2、3 节及 \(D<2^{315}\)，GRH 保证存在素数 \(\ell<100000\)，满足 \(\ell\nmid D\)、\(\chi(\ell)=-1\)。
+
+当 \(D<3000\) 时，无需 GRH 或数表：非主角色有一个单位代表元 \(1\le a<D\) 满足 \(\chi(a)=-1\)。分解 \(a\) 后，必有素因子 \(\ell\mid a\) 满足 \(\chi(\ell)=-1\)，且 \(\ell\nmid D\)、\(\ell<D<3000\)。
+
+又因 \(\gcd(N,M)=1\)，\(N\) 是奇数；模 \(2\) 的迹条件强制 \(T\) 为偶数，故 \(4\mid D\)。因此上述 \(\ell\nmid D\) 自动是奇素数，并且
+
+\[
+\chi(\ell)=\left(\frac\Delta\ell\right)
+=\left(\frac D\ell\right)=-1.
+\]
+
+但通过模 \(\ell\) 的迹条件意味着存在单位 \(a\)，使
+
+\[
+D=T^2-4N
+\equiv(a+Na^{-1})^2-4N
+=(a-Na^{-1})^2\pmod\ell,
+\]
+
+与上述非剩余结论矛盾。故 \(D\) 必为平方。由于 \(D\equiv T^2\pmod4\)，\(\sqrt D\) 与 \(T\) 同奇偶，且 \(N>0\)、\(T>0\) 保证 \(0\le\sqrt D<T\)，因子公式产生正整数。
+
+### 15.5 因子范围与证书边界
+
+若另外要求 \(N>1\)、\(T<N+1\)，得到的正整数因子对必为非平凡因子对。对于显式限定的 \(T<2^{129}\) 区间，有 \(D<2^{258}<2^{315}\)，因此完全包含在上述条件范围内。如果目标的两个因子均小于 \(2^{128}\)，其和确实小于 \(2^{129}\)；仅知道 \(N\) 为 256 位不能自动作此推断。
+
+精确证书脚本 `evidence/character/conditional_bound.py` 使用 Python 标准库 `fractions.Fraction`，实际完成 11 项精确比较。完整截断值、余项界、正差与文件校验值在 `conditional_bound_certificate.json` 中；该证书证明本推论所需的数值常数，不验证 GRH，也不代替所引定理和角色论证的数学审查。更小上限或更大判别式是否可用更精细界成立，是独立问题；这里未宣称 315 位是最优边界。
+
+## 16. 固定模上限的范围与下一数学问题
+
+任何固定 \(B\) 都不能对无界整数普遍排除局部假阳性。令 \(M=\operatorname{lcm}(1,\ldots,B)\)，取
+
+\[
+N=3M^2-1,\qquad T=4M.
+\]
+
+则 \(\gcd(N,M)=1\)，且对每个 \(m\le B\) 有 \(N\equiv-1,T\equiv0\pmod m\)。单位见证 \(a=1,b=-1\) 保证所有迹条件通过。然而
+
+\[
+D=T^2-4N=4(M^2+1)
+\]
+
+不是整数平方，因为 \(M^2<M^2+1<(M+1)^2\)。这里是一般正整数 \(N\) 的反例族，未断言 \(3M^2-1\) 总是半素数；它说明固定上限必须配合明确的整数大小范围。
+
+对本轮工作，已经完成的是到 100000 的准确周期计数、无需建表的局部成员判据，以及第 15 节明确假设下的有限范围闭合。下一实质问题是：能否利用这些关系直接定位给定大区间中的候选 \(T\)，并证明访问节点数、提升分支数和整数重建的总成本。完整周期密度很小，或在一个范围内局部条件已经充分，都不能代替这个候选提取步骤。
+
 ## 参考
+
+- [Lamzouri–Li–Soundararajan, Conditional bounds for the least quadratic non-residue and related problems, arXiv:1309.3595v3](https://arxiv.org/abs/1309.3595)：第 15 节使用修正版 PDF 第 2 页 Theorem 1.1(1)；[实际核对的 PDF](https://arxiv.org/pdf/1309.3595)。GRH 是该部分明确的额外假设。
 
 - [Stanford / Ben Lynn: Chinese Remainder Theorem](https://crypto.stanford.edu/pbc/notes/numbertheory/crt.html)：CRT 及素数幂合成的基本背景。
 - 本文的素数幂计数、二幂边界、固定坐标判据及反例均在正文给出推导；有限控制不代替所陈述的证明。
