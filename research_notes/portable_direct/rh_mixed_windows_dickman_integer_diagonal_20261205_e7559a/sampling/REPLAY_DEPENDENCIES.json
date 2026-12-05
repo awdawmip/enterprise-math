@@ -1,0 +1,64 @@
+{
+  "schema": "EM_R19_SAMPLING_REPLAY_DEPENDENCIES_V1",
+  "scientific_predecessor_source": "af0218b25025eb39067149b57be151848086709d",
+  "entry": "sampling/certify_integral_negative_budget.py",
+  "arguments": {
+    "--previous": "previous/round18",
+    "--round17": "previous/round17",
+    "--output": "chosen output path"
+  },
+  "runtime_input_files": [
+    {
+      "argument": "--previous",
+      "path": "sampling/three_box_positive_cubic_certificate.json",
+      "sha256": "139c1f75c5b1e742a73c56270d3aaec3d0f46c1f5a7dc536d14fe6d714848ad1",
+      "use": "12 saved actual original-G integral upper endpoints, exact physical endpoints, inherited bounds and source-cost receipts"
+    },
+    {
+      "argument": "--round17",
+      "path": "sampling/two_box_hat_certificate.json",
+      "sha256": "f51a70cac880ea4144ac31a360cf910d810ea3558d4423ad7944624be8337ee4",
+      "use": "17 saved synthetic integral upper endpoints and exact physical endpoints; no final point-value information consumed"
+    }
+  ],
+  "mathematical_dependencies_not_executed": [
+    {
+      "path": "previous/round16/sampling/POSITIVE_BOX_DP_AND_UNNORMALIZED_WITNESS.md",
+      "sha256": "6bfbda400ac9cc6352463856837fe043dfb3570cf0493e625e5bf9c3bf17bb95",
+      "use": "Finite positive box probability, density upper 1/(t log(9/8))<9/t, original-G global Lipschitz constant48 and all original source definitions; original predecessor dependencies remain inherited"
+    }
+  ],
+  "local_bound_files": [
+    {
+      "path": "sampling/CERTIFIED_INTEGRALS_TO_INTEGER_NEGATIVE_BUDGETS.md",
+      "sha256": "04f77a2bbf75ca4c4b0a9bb9605236de358bffdd688baf5b5c4ea9c71f07e91b"
+    },
+    {
+      "path": "sampling/integral_negative_budget.py",
+      "sha256": "f154e32befc2dd89b01af28c0bc1beff050469e88ec08d89a2ed0f43888f8147"
+    },
+    {
+      "path": "sampling/certify_integral_negative_budget.py",
+      "sha256": "d6092cc3757220da161ba6c0816514b27fd5c05e4171390fc00bc5cfc11d05dd"
+    },
+    {
+      "path": "sampling/integral_negative_budget_certificate.json",
+      "sha256": "47d6e71c456df2739e0607410aec68308fdc3fd9399abe8dd74d5d8016a49271"
+    }
+  ],
+  "new_source_generation": {
+    "prime_sieves": 0,
+    "prime_logarithms": 0,
+    "original_G_values": 0,
+    "source_prefixes": 0,
+    "old_integral_queries": 0,
+    "old_main_program_executions": 0
+  },
+  "inherited_actual_source_costs": {
+    "complete_integer_source_prefix_upper": 2592,
+    "ordinary_prime_source_count": 377,
+    "recomputed_here": false
+  },
+  "portability": "Output embeds only fixed relative labels, no runtime absolute paths or timestamps.",
+  "scope": "Exact certificate postprocessing; this file does not claim a new execution of old main programs or a formal independent Review."
+}
