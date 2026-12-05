@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "direct_piece_moments": 3,
+    "first_coefficient_slope": true,
+    "generator_coefficients": 3,
+    "generator_identity": true,
+    "projection_identities": 2
+  },
+  "costs": {
+    "certified_prime_logarithms": 0,
+    "new_original_G_queries": 0,
+    "new_prime_sieves": 0,
+    "new_zero_queries": 0,
+    "old_main_programs_executed": 0,
+    "symbolic_definite_integrals": 6
+  },
+  "first_shape_coefficient": "2*c*log(2) - 4*h*log(2)/3 - 10*log(2)**2/3 + 4*log(2)/3",
+  "input": "original omega(v)=2-2/v on[1,2],4/v-1 on[2,4]",
+  "moment_generator": "(2*2**s - 2)*(2**(s + 1) - 1)/(s*(s + 1))",
+  "moment_generator_series": "-5*s**2*log(2)**2 + 2*s**2*log(2) + 13*s**2*log(2)**3/3 - 2*s*log(2) + 5*s*log(2)**2 + 2*log(2)",
+  "moments": [
+    "2*log(2)",
+    "-2*log(2) + 5*log(2)**2",
+    "-10*log(2)**2 + 4*log(2) + 26*log(2)**3/3"
+  ],
+  "orthogonal_defect": "(u*w - vpf**2)/u",
+  "program_sha256": "04dcf6567c59e2b612870bfa7081c35a3e14b265fd91b13d5ba55d3411e29af7",
+  "runtime": {
+    "python": "3.12.16",
+    "sympy": "1.14.0"
+  },
+  "scope": "Finite symbolic checks; infinite-parameter statements are proved separately.",
+  "status": "PASS"
+}

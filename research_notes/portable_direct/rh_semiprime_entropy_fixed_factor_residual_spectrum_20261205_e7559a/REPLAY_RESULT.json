@@ -1,0 +1,177 @@
+{
+  "schema": "EM_R21_UNIFIED_REPLAY_V1",
+  "status": "PASS",
+  "frozen_dependency_count": 10,
+  "frozen_dependencies": [
+    {
+      "path": "diagonal/DICKMAN_SECOND_ORDER_AND_TRUE_SOURCE_CONSTANTS.md",
+      "sha256": "ab52dc148f9b10ba7ebadda2e8dc5b15814bc82c62eae5e3c943e420150a327f",
+      "scope_used": "actual Dickman second term and constants",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "sampling/POSITIVE_WINDOW_INTEGER_ENERGY_TRANSFER.md",
+      "sha256": "a88da3dc6f5fdd3d8f30484efeea7c3829d991e183b74221b924f5be733607c6",
+      "scope_used": "same-family mixed/full energy and diagonal integer errors",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "HARD_WINDOWS_AND_CUMULATIVE_ONE_SIDED_ENERGY.md",
+      "sha256": "c071e37e17c6e15877ef08b3a09e978fb98a0c2fd203626c8332a0a82f2cb757",
+      "scope_used": "previous original cumulative sum/integral constant",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_mixed_windows_dickman_integer_diagonal_20261205/arithmetic/POSITIVE_WINDOW_CORRELATION_CRITERION.md",
+      "sha256": "aa79f0d74b742ce8e4bd15569c23efb319775f3a142c824e2d51bfd048b29abf",
+      "scope_used": "same positive-window diagonal before constant evaluation",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_mixed_windows_dickman_integer_diagonal_20261205/previous/riemann_joint_wheel_period_mass_three_box_20261205/diagonal/ROUGH_SQUARE_MEAN_AND_RETAINED_DIAGONAL.md",
+      "sha256": "946b73e1b00b1cea8d021a78e80f578a14f363a2af38f07c93f7a42b4aa51bfc",
+      "scope_used": "uniform rough squared source mean and growing-wheel periodic error",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_mixed_windows_dickman_integer_diagonal_20261205/previous/riemann_joint_wheel_period_mass_three_box_20261205/previous/riemann_composite_blocks_power_windows_two_box_20261203/previous/riemann_lattice_fifth_diagonal_gaussian_limits_20261203/previous/riemann_divisor_gram_critical_height_20261201/previous/riemann_density_tail_arbitrary_power_sampling_20261201/previous/riemann_finite_height_sign_exception_counts_20261130/previous/riemann_single_kernel_bias_convex_fiber_20261130/PRIME_SQUARE_BIAS_AND_SIGN_CRITERION.md",
+      "sha256": "536b459fc6d5f5de54df55d78973c0a26d5bc4724a051c45c4fa069b2edb1210",
+      "scope_used": "absolute RH Fourier series, exact spectral mass, inherited cumulative coefficient",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_mixed_windows_dickman_integer_diagonal_20261205/previous/riemann_joint_wheel_period_mass_three_box_20261205/previous/riemann_composite_blocks_power_windows_two_box_20261203/previous/riemann_lattice_fifth_diagonal_gaussian_limits_20261203/previous/riemann_divisor_gram_critical_height_20261201/previous/riemann_density_tail_arbitrary_power_sampling_20261201/previous/riemann_finite_height_sign_exception_counts_20261130/previous/riemann_single_kernel_bias_convex_fiber_20261130/prime_bias_constants_certificate.json",
+      "sha256": "4df1492d99051c6fc30568359d4787299f16960a42c036ea24684a514167ccb8",
+      "scope_used": "frozen C_T > 1/4 and delta_* > 0 enclosures",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_mixed_windows_dickman_integer_diagonal_20261205/previous/riemann_joint_wheel_period_mass_three_box_20261205/previous/riemann_composite_blocks_power_windows_two_box_20261203/previous/riemann_lattice_fifth_diagonal_gaussian_limits_20261203/spectral/GAUSSIAN_PACKETS_AND_FULL_CUMULATIVE_EXPONENTS.md",
+      "sha256": "9459e334106982a33987ad5a088f8b6b1c25b4cad1be86c8b0bb19f5dd85d724",
+      "scope_used": "frozen C_* < 1/16 and exclusion of zero frequency",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "arithmetic/ROUGH_ALMOST_PRIME_SIGNS_AND_POSITIVE_BLOCK.md",
+      "sha256": "5a97c1be9f19cf17bd4f7de54b4a6e55e0b939f1fe5796687861eadf76bfe7df",
+      "scope_used": "true divisor weights and ordinary-prime amplitude",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_mixed_windows_dickman_integer_diagonal_20261205/diagonal/PRIMORIAL_DICKMAN_DISPERSION.md",
+      "sha256": "c6d3c526df6911a4e8a0af5d38bf1ce241d6728e4ad47e3238bfc0060aba126e",
+      "scope_used": "frozen Axler logarithmic prime sum and Dickman input",
+      "status": "VERIFIED"
+    }
+  ],
+  "certificate_count": 4,
+  "certificates": [
+    {
+      "generator": "replay.py:semiprime_probe",
+      "generator_sha256": "5be00ff7602bb8b76c0db7e778ecdc9d3114e7f201e39ea978177be99dfd37bf",
+      "certificate": "minimal_probe.json",
+      "certificate_sha256": "e12a9e4aeb0eeb4c736b55aad5454090c6949861b512b052ca9d59b1d5d01618",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "arithmetic/certify_fixed_factor_cancellation.py",
+      "generator_sha256": "d17241792de13aab2076f28f67b7cd547c7e3146e04eef480b7c90b5c686219c",
+      "certificate": "arithmetic/fixed_factor_cancellation_certificate.json",
+      "certificate_sha256": "f99099039c73446c50c7c07da96ea53ca7e863c301c0428baabef8e3d2b9cf4b",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "joint/certify_joint_residual.py",
+      "generator_sha256": "04dcf6567c59e2b612870bfa7081c35a3e14b265fd91b13d5ba55d3411e29af7",
+      "certificate": "joint/joint_residual_certificate.json",
+      "certificate_sha256": "e379e2684653b4eeb31636ecda2e2c0f6862092523d684a287ef9209e38d21a1",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "diagonal/diagonal_moments.py",
+      "generator_sha256": "96329b3b9483e2848e1cccca9ba53158b6c11fa3a68cf2e1fd4423ee1a15838f",
+      "certificate": "diagonal/diagonal_window_certificate.json",
+      "certificate_sha256": "bb17574b81e546e8462901d10852b330fe4508237a0f874b92b6897eb4661991",
+      "comparison": "BYTE_EXACT"
+    }
+  ],
+  "proof_bindings": [
+    {
+      "path": "FULL_SEMIPRIME_ENTROPY_AND_SIGNED_BLOCKS.md",
+      "sha256": "e72e6584df2d0e2f826a23405175a394e4edb12bfc808c57d5e4bc9638b85aad"
+    },
+    {
+      "path": "arithmetic/FIXED_FACTOR_CANCELLATION.md",
+      "sha256": "a15e3ee51d995e7b0bed54952dd7d3bc9938d85d86c91298218fba7855a9e361"
+    },
+    {
+      "path": "joint/ALL_ORDER_CENTERING_AND_JOINT_RESIDUAL.md",
+      "sha256": "01083b354cbb8a0e415d45b326776048d340ce3bd0a4e970c341d378944d5fd2"
+    },
+    {
+      "path": "diagonal/SAME_WINDOW_CENTERING_AND_DYADIC_SPECTRAL_MEAN.md",
+      "sha256": "7cf149232a45aff4d6ff095fb0aa2feadd8dcd5a532274d563fbca93542cdced"
+    }
+  ],
+  "cross_branch_bindings": {
+    "semiprime_and_all_order_first_log_moment": "BYTE_IDENTICAL_SYMBOLIC_FORM",
+    "critical_four_factor_coprimality_cost": "5521/3600",
+    "three_actual_source_leading_vector_sum": "EXACT_ZERO",
+    "two_composite_mixed_blocks_sum": "EXACT_MINUS_2_LOG2_SQUARED_OVER_3",
+    "dyadic_partition_true_upper_and_lower_edges": "EXACT_RATIONAL"
+  },
+  "this_replay_cost": {
+    "root_probe_runs": 1,
+    "new_branch_main_programs_executed": 3,
+    "root_symbolic_definite_integral_calls": 6,
+    "root_source_mu_phi_entries": 17,
+    "arithmetic": {
+      "G_queries": 0,
+      "active_divisor_terms": 11,
+      "fixed_arithmetic_instances": 1,
+      "mobius_table_entries": 161,
+      "numerical_integrations": 0,
+      "predecessor_main_runs": 0,
+      "prime_factor_trial_divisions": 6,
+      "prime_log_evaluations": 0,
+      "ramanujan_terms": 161,
+      "rational_exponential_terms": 14,
+      "subset_terms": 11,
+      "totient_gcd_comparisons": 13041,
+      "totient_table_entries": 161,
+      "zero_queries": 0
+    },
+    "joint": {
+      "certified_prime_logarithms": 0,
+      "new_original_G_queries": 0,
+      "new_prime_sieves": 0,
+      "new_zero_queries": 0,
+      "old_main_programs_executed": 0,
+      "symbolic_definite_integrals": 6
+    },
+    "diagonal": {
+      "auxiliary_kernel_calls": 32,
+      "auxiliary_q_values": 16,
+      "certified_prime_log_series": 0,
+      "dyadic_partition_checks": 16,
+      "old_Dickman_integral_recomputations": 0,
+      "old_main_program_executions": 0,
+      "ordinary_G_queries": 0,
+      "prime_sieves": 0,
+      "symbolic_definite_integrals": 4,
+      "zero_queries": 0
+    },
+    "total_symbolic_definite_integral_calls": 16,
+    "new_ordinary_prime_G_queries": 0,
+    "new_prime_prefix_sieves": 0,
+    "new_certified_prime_logarithm_evaluations": 0,
+    "new_zero_queries": 0,
+    "archived_main_programs_executed": 0,
+    "Dickman_constant_integrals_recomputed": 0
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "sympy": "1.14.0"
+  },
+  "scope": "Four new finite evidence records replayed byte exactly. Infinite-parameter theorems rely on the written proofs and scoped author checks. No formal independent Review is claimed."
+}

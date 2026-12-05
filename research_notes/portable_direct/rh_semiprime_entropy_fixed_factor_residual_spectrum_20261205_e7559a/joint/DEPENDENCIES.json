@@ -1,0 +1,52 @@
+{
+  "schema": "EM_R21_JOINT_RESIDUAL_DEPENDENCIES_V1",
+  "scientific_predecessor": "97615c4bf1bcb59e2fd971c5eac726e1f0537b0c",
+  "entry": "joint/certify_joint_residual.py",
+  "arguments": {
+    "--output": "chosen JSON output path"
+  },
+  "runtime_input_files": [],
+  "mathematical_inputs": [
+    {
+      "path": "previous/round20/arithmetic/ROUGH_ALMOST_PRIME_SIGNS_AND_POSITIVE_BLOCK.md",
+      "sha256": "5a97c1be9f19cf17bd4f7de54b4a6e55e0b939f1fe5796687861eadf76bfe7df"
+    },
+    {
+      "path": "previous/round20/HARD_WINDOWS_AND_CUMULATIVE_ONE_SIDED_ENERGY.md",
+      "sha256": "c071e37e17c6e15877ef08b3a09e978fb98a0c2fd203626c8332a0a82f2cb757"
+    },
+    {
+      "path": "previous/round20/sampling/POSITIVE_WINDOW_INTEGER_ENERGY_TRANSFER.md",
+      "sha256": "a88da3dc6f5fdd3d8f30484efeea7c3829d991e183b74221b924f5be733607c6"
+    },
+    {
+      "path": "previous/round19/arithmetic/POSITIVE_WINDOW_CORRELATION_CRITERION.md",
+      "sha256": "aa79f0d74b742ce8e4bd15569c23efb319775f3a142c824e2d51bfd048b29abf"
+    }
+  ],
+  "external_primary_input": {
+    "url": "https://arxiv.org/pdf/2204.01980v2",
+    "location": "Corollary1.2, Table1 first row",
+    "use": "explicit unconditional theta remainder, no data extraction or zero query"
+  },
+  "entry_costs": {
+    "symbolic_definite_integral_calls": 6,
+    "new_G_queries": 0,
+    "new_prime_sieves": 0,
+    "old_main_executions": 0
+  },
+  "local_bindings": [
+    {
+      "path": "joint/ALL_ORDER_CENTERING_AND_JOINT_RESIDUAL.md",
+      "sha256": "01083b354cbb8a0e415d45b326776048d340ce3bd0a4e970c341d378944d5fd2"
+    },
+    {
+      "path": "joint/certify_joint_residual.py",
+      "sha256": "04dcf6567c59e2b612870bfa7081c35a3e14b265fd91b13d5ba55d3411e29af7"
+    },
+    {
+      "path": "joint/joint_residual_certificate.json",
+      "sha256": "e379e2684653b4eeb31636ecda2e2c0f6862092523d684a287ef9209e38d21a1"
+    }
+  ]
+}
