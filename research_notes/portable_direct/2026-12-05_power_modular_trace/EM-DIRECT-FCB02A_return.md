@@ -1,39 +1,34 @@
-# POWER exact trace interval extraction: research checkpoint
+# POWER minimal trace periods and implicit four-list streams: research checkpoint
 
-Progress-Event-ID: `POWER-TRACE-INTERVAL-EXTRACTION-20261205`
-Previous-Event-ID: `POWER-MODULAR-TRACE-100000-20261205`
-Research-Activity-ID: `RA-A961EC29A79C28177BCEE152`
+Progress-Event-ID: `POWER-TRACE-IMPLICIT-PERIOD-20261205`
+Recorded-UTC: `2026-12-05 09:17:24 UTC`
+Display-Timezone: `Asia/Hong_Kong`
 Researcher-ID: `EM-DIRECT-FCB02A`
+Research-Activity-ID: `RA-A961EC29A79C28177BCEE152`
 Mode: `TASK_RESEARCH` (direct informed continuation; no formal Task claim)
-Date: `2026-12-05` (Asia/Hong_Kong)
-Source basis: Enterprise Math `4ab164c9dcfd82943af05898dbefeb465a547a8a`; POWER baseline `3cb3249a178a4031dc04bfa239536af64a67b36b`.
-Scientific status: author-written argument, cross-agent mathematical and code review, exact finite computational checks. No formal checker, external peer review, theorem promotion or shared Task completion is claimed.
+Scientific baseline: `awdawmip/power@50e1d47511e1c1915f0f997c65de06798b395fdd`
+Published POWER source: `awdawmip/power@4c0b01d69e744f44ae79d51fb0c7f7c194609d3b`
+Source files: `docs/modular_trace_recovery.md`, `docs/modular_trace_validation.json`
+Source read: `awdawmip/enterprise-math@7a0b502172adca7532d5569fc15a219ff6a5769e`
+Global entry read: `awdawmip/chatgpt-global-knowledge@96374370808f82435e01f14c6f2b8ae1c5366af2`
 
-## Durable result and evidence
+## Checkpoint
 
-POWER published commit: [`50e1d47511e1c1915f0f997c65de06798b395fdd`](https://github.com/awdawmip/power/commit/50e1d47511e1c1915f0f997c65de06798b395fdd).
+This is the faithful source record for the new §§21–24 of the complete proof below. It preserves the previously established trace relation and the auxiliary arithmetic observer scope under the project foundations. Publication is research provenance, not Task closure, formal proof, external review, Working Truth or Foundation admission.
 
-- [Complete derivation](https://github.com/awdawmip/power/blob/50e1d47511e1c1915f0f997c65de06798b395fdd/docs/modular_trace_recovery.md), new sections 17–20.
-- [Validation and interval extension](https://github.com/awdawmip/power/blob/50e1d47511e1c1915f0f997c65de06798b395fdd/docs/modular_trace_validation.json), field `interval_extraction_extension`.
-- Production source and APIs remain unchanged. Earlier selected pytest results remain prior evidence and were not rerun for this documentation/data-only extension.
+The exact minimal additive period of every unit prime-power trace support is classified, including all low 2-adic exceptions. The CRT product of these periods gives an exact quotient preserving all integer trace candidates and every future additive membership query. Witness multiplicity is outside this Boolean observer.
 
-The study rigorously specializes POWER's existing CRT-idempotent and sorted-list interval mechanism in `multi_radix_carry_tree.py` to complete trace supports and arbitrary half-open integer intervals. Correctness covers negative starts, endpoint inclusion, carry/wrap and multiple periods. After table construction, bisect enumeration costs O(a log(b+1)+H), and a two-pointer version costs O(a+b+H). Count-only and selector-min queries avoid H-output cost. Local table construction, group CRT expansion, projection, sorting, integer bit lengths and final closure remain explicit costs.
+Four small CRT tables and heap-generated unreduced pair streams replace complete half-table materialization. Four wrap labels and the actual integer lift are retained. Exact count/minimum needs no output buffer; complete output has an unconditional active-window bound from the distinct-multiple spacing. All preprocessing, heap work, output, bit costs and external comparison storage are charged.
 
-Using the 11 highest prime powers through 32 gives M=144403552893600. The two public 256-bit inputs were each processed on an exact window of width 4294967296 starting at ceil(2 sqrt(N)). The generator emitted 86024 and 115818 candidates from half lists 96000/30184 and 34560/112896, with no full integer-window scan or complete two-half Cartesian product. Both windows have no actual factor trace. A positive control N=1000003007000021 over [63245649,1136987473) emitted 18398 candidates and recovered T=1001000010, factors 1000003 and 1000000007.
+The unchanged public A/B windows and positive control retain their complete previous candidate hashes. After exact period reduction, emission steady logical-item counts are 973, 1233 and 907, compared with 126184, 147456 and 100845 old half-table entries; these are not RSS bytes. The online integer check again recovers only the hand-chosen positive control in these windows. The tested row-segment mask method is correct but costs more than the reference path. The source records the root's corrected positive-control period prediction and the actual finite evidence, not a retrospectively perfect probe history.
 
-Candidate generation and final mod-100000 filtering receive only public N and interval/selector parameters. Known control factors are used only in post-calculation acceptance. The higher prime-power precision of already-used primes is rechecked. The two empty cases stop exactly after clearing at 97^2 and 89^2; the control's unique survivor passes all 9592 channels and receives unconditional integer verification.
+The complete source/evidence bundle is named `20261205_power_trace_implicit_period_v1.zip`; its immutable Drive mirror and byte verification are recorded separately at delivery. Production `src/` is unchanged. No scheduler, formal Task or other person's state is modified.
 
-The same candidate lists were regenerated, matched to their saved SHA256, and independently subjected to direct integer-square/parity/product closure. All three factor results and square-trace sets agree with the modular-filter pipeline. Direct closure was faster in this one observed comparison; no repeated benchmark or general speed theorem is claimed. This finite interval result does not require GRH. The earlier GRH-conditional finite discriminant theorem remains separately labeled in the embedded proof.
+## Remaining mathematical question
 
-A structural result bounds complete explicit two-half architectures: for unit N, every prime-power trace support has at least m/48 members. With r distinct primes, M>=(r+1)!, so K>=M*48^(-r)=M^(1-o(1)). Thus fully materialized halves require a+b>=2 sqrt(K)=M^(1/2-o(1)). For M>=W this forces W^(1/2-o(1)) table entries; for M<W, complete selector output has H>=floor(W/M)K>=(W/2)*48^(-r)=W^(1-o(1)). The combined barrier applies to complete half-table construction and complete candidate emission with pointwise post-filtering, not to every CRT/factorization method, count-only/min queries, first-factor early-stopping runs, or implicit block constraints.
+Reduce the number of visited implicit half-pair sums by certified interval or joint-relation block skips, while preserving exact coverage, four wrap/lift labels and integer reconstruction. The current four-list method reduces storage; pair-product time remains.
 
-New checks include 8 predefined prototype interval controls, 4 additional period checks, 61 complete local supports, three independent width-65536 comparisons, and a separate 1312-interval comparison of bisect and two-pointer algorithms (2624 comparisons). An additional reviewer checked 8 endpoint/period controls. These are bounded checks with distinct scopes, not a generalized success rate. Neither public 256-bit input has been factored.
-
-This existing note surface preserves the complete mathematical frontier below, while old event versions remain in Git and Activity. Relative POWER paths refer to the pinned tree. Noncanonical source preservation supplies no formal mathematical or control-plane promotion.
-
-Embedded proof SHA256: `28022b59210f9158c46b8fb091f9ffdef767ea426dbf8c462ccf9e76bca203fc`.
-
----
+## Complete accumulated scientific note
 
 # 局部因子和关系的精确计数与 CRT 合成
 
@@ -1357,3 +1352,334 @@ H\ge W\exp[-O(\log W/\log\log W)]=W^{1-o(1)}.
 
 - [Stanford / Ben Lynn: Chinese Remainder Theorem](https://crypto.stanford.edu/pbc/notes/numbertheory/crt.html)：CRT 及素数幂合成的基本背景。
 - 本文的素数幂计数、二幂边界、固定坐标判据及反例均在正文给出推导；有限控制不代替所陈述的证明。
+
+## 21. 精确最小周期：哪些高次模数确实增加信息
+
+本次延续的基线为 POWER `50e1d47511e1c1915f0f997c65de06798b395fdd`。以下结论仍作用于第 1 节声明的整数代数辅助观察：布尔迹支持与不同整数迹的计数。完整恢复关系始终保留为 \(a^2-Ta+N=0,\ b=T-a\)。本次未改动生产源码；原型、完整数据和补充证明位于证据包 `evidence/interval_blocks/`。这里的压缩不把局部因子见证的重数或来源等同于布尔支持。
+
+### 21.1 对所有后续加法都精确的商
+
+对 \(S\subseteq\mathbb Z/m\mathbb Z\)，定义加法稳定子
+
+\[
+H(S)=\{h:S+h=S\}.
+\]
+
+这是一个子群。两个剩余类 \(x,y\) 对每个未来加法上下文 \(z\) 都有相同的支持判定，当且仅当
+
+\[
+\forall z,\quad \mathbf1_S(x+z)=\mathbf1_S(y+z)
+\quad\Longleftrightarrow\quad y-x\in H(S).
+\]
+
+证明只需令 \(w=x+z\)。因此相应的精确观察商是 \((\mathbb Z/m\mathbb Z)/H(S)\)。若最小正周期为 \(d\)，则 \(d\mid m\)，商有 \(d\) 个可区分状态。这个状态数不要求程序存储 \(d\) 个显式表项：一个模 \(d\) 的整数只需 \(O(\log d)\) 位，紧凑算术谓词仍可直接判定。
+
+### 21.2 奇素数幂的完整分类
+
+令 \(p\) 为奇素数，\(p\nmid N\)，\(e\ge1\)。迹支持的最小正加法周期为
+
+\[
+\boxed{
+d_{p^e}(N)=
+\begin{cases}
+p,&(N\mid p)=-1,\\
+p^e,&(N\mid p)=1.
+\end{cases}}
+\]
+
+第一种情形中，\(T^2-4N\) 在模 \(p\) 下永不为零。单位是否为平方完全由模 \(p\) 的判定决定，非零平方根逐位唯一提升。因此
+
+\[
+S_{p^e}(N)=\{t:t\bmod p\in S_p(N)\}.
+\]
+
+又因 \(|S_p(N)|=(p+(N\mid p))/2\) 非零且小于 \(p\)，它不能在素数阶加法群中被非零平移保持，最小周期恰为 \(p\)。这给出了高幂在当前观察下的精确重复证明。
+
+第二种情形中，取 \(r^2\equiv N\pmod{p^e}\)。在 \(T_0=2r\) 处，判别式为零；移到 \(T_0+kp^{e-1}\) 后，
+
+\[
+D(T_0+kp^{e-1})\equiv4rk\,p^{e-1}\pmod{p^e}.
+\]
+
+若 \(e\) 为偶数，其赋值 \(e-1\) 为奇数，故非零 \(k\) 导致非平方。若 \(e\ge3\) 为奇数，取 \(rk\) 为模 \(p\) 非平方，同样失败。任何非平凡加法稳定子都包含全部顶位平移 \(kp^{e-1}\)，故稳定子只能平凡。\(e=1\) 已由素数阶论证覆盖。高精度真正保留的信息集中在这些奇异迹附近。
+
+### 21.3 二幂的完整分类及低阶例外
+
+对奇数 \(N\)，下表给出 \(S_{2^e}(N)\) 的最小正周期。
+
+| 指数 | \(N\equiv1\pmod8\) | \(N\equiv3\pmod8\) | \(N\equiv5\pmod8\) | \(N\equiv7\pmod8\) |
+|---|---:|---:|---:|---:|
+| \(e=1\) | 2 | 2 | 2 | 2 |
+| \(e=2\) | 4 | 4 | 4 | 4 |
+| \(e=3\) | 4 | 8 | 4 | 8 |
+| \(e=4\) | 16 | 8 | 16 | 8 |
+| \(e=5\) | 16 | 8 | 32 | 8 |
+| \(e\ge6\) | \(2^e\) | 8 | 32 | 8 |
+
+这里 \(N\equiv1\pmod8\) 的 \(16\to32\) 阶段确实不增加布尔判定信息；再到 \(64\) 时完整精度重新变得必要。不能把一个低阶重复外推到所有高阶。
+
+证明使用第 14 节的准确判据：\(T\) 必须为偶数；写 \(T=2h\)，则 \(h^2-N\) 必须是模 \(2^e\) 的平方。\(h\) 的两个代表相差 \(2^{e-1}\)，当 \(e\ge2\) 时平方值模 \(2^e\) 不变。低阶 \(e\le3\) 可直接从奇单位平方求得表中支持。
+
+若 \(N\equiv3,7\pmod8\)，奇 \(h\) 给出赋值 1 而失败；偶 \(h\) 则要求奇单位 \(h^2-N\equiv1\pmod8\)。因此所有 \(e\ge3\) 分别恰为 \(T\equiv4\pmod8\) 或 \(T\equiv0\pmod8\)，最小周期为 8。
+
+若 \(N\equiv5\pmod8\)，\(h\) 必须为奇数且 \(v_2(h^2-N)=2\)。当 \(e\ge5\)，条件等价于
+
+\[
+h^2\equiv N+4\pmod{32}.
+\]
+
+它在 \(h\) 上有周期 16，在 \(T\) 上有周期 32；平移 \(T\mapsto T+16\) 使 \(h\mapsto h+8\)，将除去 \(2^2\) 后的单位从模 8 的 1 变成 5，故 16 不是周期，32 最小。\(e=4\) 用模 16 的同一论证，最小 \(T\) 周期为 16。
+
+若 \(N\equiv1\pmod8\)，\(e=4,5\) 都恰要求 \(h^2\equiv N\pmod{16}\)，所以最小 \(T\) 周期都是 16。对偶数 \(e\ge6\)，取 \(h=s\) 且 \(s^2\equiv N\pmod{2^e}\)；平移 \(T\) 的顶位 \(2^{e-1}\) 使判别式变成赋值 \(e-1\) 的非平方。对奇数 \(e\ge7\)，取
+
+\[
+h=s+2^{e-4}t,\qquad t\text{ 为奇数},
+\]
+
+使
+
+\[
+\frac{h^2-N}{2^{e-3}}\equiv st+2^{e-5}t^2\equiv1\pmod8.
+\]
+
+\(e=7\) 取 \(st\equiv5\pmod8\)，\(e\ge9\) 取 \(st\equiv1\pmod8\) 即可。此时判别式赋值为偶数 \(e-3\)，原迹通过；顶位平移使上式右边增加 \(4h\equiv4\pmod8\)，变成 5 而失败。任何非平凡稳定子都含该顶位平移，故 \(e\ge6\) 的最小周期是完整 \(2^e\)。
+
+### 21.4 联合最小周期与 mod 100000 的实际数值
+
+对互素最高素数幂 \(m_i\)，令 \(M=\prod_i m_i\)，\(d=\prod_i d_{m_i}(N)\)。CRT 将非空联合支持识别为局部支持的乘积；乘积被平移保持，当且仅当每个局部支持被相应平移保持。于是
+
+\[
+\boxed{d\text{ 是 }S_M(N)\text{ 的最小正周期}.}
+\]
+
+上述各局部商也都恰为对应低精度的迹支持，故对所有整数 \(T\) 有
+
+\[
+\boxed{T\bmod M\in S_M(N)\iff T\bmod d\in S_d(N).}
+\]
+
+每个缩周期剩余类在原周期中有 \(M/d\) 个提升。因此若原支持数为 \(K\)，
+
+\[
+K_{\rm eff}=K\frac dM,\qquad \frac{K_{\rm eff}}d=\frac KM.
+\]
+
+密度保持，给定整数窗口内的候选集合完全保持；去掉的是表示中的重复。它保留所有未来加法判定，却不声称保留局部有序因子见证。
+
+对 \(B=100000\) 的两个公开输入，原 \(M=\operatorname{lcm}(1,\ldots,B)\) 均为 144344 位；精确公式计算给出：
+
+| 输入 | 缩周期二进制位数 | 缩周期十进制位数 | \(K_{\rm eff}\) 二进制位数 | \(K_{\rm eff}\) 十进制位数 | \(\log_2(M/d)\) 近似值 | 被缩小的通道 |
+|---|---:|---:|---:|---:|---:|---:|
+| A | 144050 | 43364 | 134450 | 40474 | 294.148440776 | 37 |
+| B | 144120 | 43385 | 134516 | 40494 | 224.302134797 | 29 |
+
+这里只计算素数幂、局部计数和大整数乘积，未构造这些巨大的完整支持表。八组 \(B=32,1000,10000,100000\) 的精确整数及所有变化通道保存在 `math/effective_period_counts.json`。筛出素数、欧拉判别、乘积位运算均属于实际前处理成本。第 19 节的显式完整半表成本界也仍适用于有效周期 \(d\)，因为它仍是互素素数幂的乘积。
+
+## 22. 四张小表与隐式半和流
+
+### 22.1 目标与精确表示
+
+现在解决上一轮尚未解决的一点：完整半表可以不存下来。
+
+将选定通道分成四组，组模数 \(m_1,m_2,m_3,m_4\) 两两互素，\(M=\prod_i m_i\)。每组保存完整支持 \(A_i\)，大小 \(n_i\)。允许空组，此时 \(m_i=1,A_i=\{0\}\)。对非空组定义 CRT 投影
+
+\[
+e_i=\frac{M}{m_i}\left(\left(\frac M{m_i}\right)^{-1}\bmod m_i\right),
+\quad X_i=\{e_i x\bmod M:x\in A_i\},
+\]
+
+将每张 \(X_i\subset[0,M)\) 小表排序。定义未取模的半和
+
+\[
+u=x_1+x_2,\qquad v=x_3+x_4,
+\quad P=m_1m_2,\ Q=m_3m_4,
+\quad a=n_1n_2,\ b=n_3n_4.
+\]
+
+四元组到 \((u+v)\bmod M\) 是双射：模各 \(m_i\) 的投影恢复原坐标。两个不同左配对不能具有相同模 \(M\) 的半和；右边同理。因此两侧未取模半和也分别互异。又因 \(x_3,x_4\) 都是 \(P\) 的倍数，所有 \(v\) 都是互异的 \(P\) 倍数；左侧所有 \(u\) 是互异的 \(Q\) 倍数。
+
+四表、堆生成排序配对和属于既有的时空交换技术。本次将其用于当前 CRT 观察，具体证明四重回绕、整数提升、完整输出及队列间隔界。相关原始文献为 Schroeppel–Shamir, *A T=O(2^{n/2}), S=O(2^{n/4}) Algorithm for Certain NP-Complete Problems*, SIAM Journal on Computing 10(3), 456–464 (1981), DOI [10.1137/0210033](https://epubs.siam.org/doi/10.1137/0210033)。本次核对了出版者的书目信息与摘要；以下论证独立写明，不把原论文摘要当作本次 CRT 定理的证明。
+
+### 22.2 按需产生半和
+
+两张有序表 \(X,Y\) 的每行 \(x+Y\) 已排序。以较短表为行索引，用堆保存每行下一项；取出最小项后，只推进该行。这样得到全部 \(|X||Y|\) 个配对和的升序流，而不保存整张配对表。反向从每行末尾开始即得降序流。
+
+若两表大小为 \(r,s\)，堆有至多 \(\min(r,s)\) 条记录，完整产生一遍的成本为
+
+\[
+O(rs\log(\min(r,s)+1)).
+\]
+
+这个成本没有被记作常数：每个实际堆取出、插入都在实验数据中记录。
+
+### 22.3 必须保留四个回绕分支
+
+现在 \(0\le u,v<2M\)，故 \(0\le u+v<4M\)。对第 17 节区间弧 \(([c,d),h)\)，必须检查
+
+\[
+c+jM\le u+v<d+jM,\qquad j=0,1,2,3,
+\]
+
+并恢复
+
+\[
+\boxed{T=u+v+(h-j)M.}
+\]
+
+四元组的 CRT 双射、唯一实际回绕次数和互不相交的带提升弧，共同保证完整且无重复。宽度 \(W\le M\) 时最多两条弧、八个流遍历。负端点使用欧几里得除法；空区间与半开端点保持原语义。
+
+### 22.4 计数与最小候选：三条流即可
+
+对一个未取模目标区间 \([C,D)\)，升序访问 \(u\)。合法右侧窗口为 \([C-u,D-u)\)，两个端点都单调下降。用两条独立降序 \(v\) 流，分别消耗所有 \(v\ge C-u\) 与 \(v\ge D-u\) 的值。令尚未消耗的个数为 \(r_C,r_D\)，则行内合法个数准确等于 \(r_D-r_C\)。
+
+当这个差为正，下边界流最后越过的值恰是该行最小合法 \(v\)，由此得到该行最小和，再在所有弧／回绕分支中取最小实际整数。整个过程不存半表，也不存候选窗口。这里的最小值属于已选生成条件；后续额外条件或整数因子检验仍要另行应用。
+
+### 22.5 完整输出：严格有界的活动队列
+
+完整输出只需一个升序 \(u\) 流、一个降序 \(v\) 流和降序双端队列。对每个新 \(u\)：
+
+1. 先删除队首所有 \(v\ge D-u\) 的旧值。
+2. 从右侧流消耗所有 \(v\ge C-u\) 的新值；只有同时满足 \(v<D-u\) 才入队，过大的值直接丢弃。
+3. 队列内每项均输出一次，并使用实际提升公式恢复 \(T\)。
+
+两端点只下降，因此已丢弃的高值以后也不会需要；刚越过下界的新值正好补齐当前窗口。归纳得到：队列始终准确包含当前的全部合法右值。操作顺序保证暂存峰值也在窗口内，不能先把所有高值塞入再删除。
+
+因为不同 \(v\) 的间距至少为 \(P\)，宽度为 \(w=d-c\) 的半开窗口包含至多 \(\lceil w/P\rceil\) 个 \(v\)。于是
+
+\[
+\boxed{B_{\rm active}\le
+\min\left(b,\left\lceil\frac wP\right\rceil\right)
+\le\min\left(b,\left\lceil\frac WP\right\rceil\right).}
+\]
+
+这是整数间距给出的无条件界，不使用平均密度。每个 \(v\) 每遍最多消费、入队、出队各一次；反复遍历队列的每一步都对应实际输出，按输出数 \(H\) 计费。
+
+### 22.6 完整成本与长区间
+
+短区间输出成本为
+
+\[
+O\bigl(a\log(\min(n_1,n_2)+1)
++b\log(\min(n_3,n_4)+1)+H\bigr),
+\]
+
+含最多八遍的绝对常数。除四张表外，逻辑存储量为
+
+\[
+O\bigl(\min(n_1,n_2)+\min(n_3,n_4)
++\min(b,\lceil W/P\rceil)\bigr).
+\]
+
+计数／最小值用三堆，不用活动队列。若实际存在 \(n_i\asymp K^{1/4}\) 的分组，计数／最小值的存储降为 \(O(K^{1/4})\)，完整输出加上队列项。特别地，\(W\le P\) 时队列至多一项。时间仍在 \(K^{1/2}\) 配对和规模并带堆对数；不可分通道的大小也不保证总能取得平衡分组。
+
+当 \(W=qM+r\) 时，计数为 \(qK+H_{\rm tail}\)；最小值只需首个不超过一周期的区间。若要求完整输出且 \(q\ge1\)，直接四重迭代生成每个剩余类并发出其 \(q\) 个提升，成本 \(O(qK)\) 等于对应输出量的阶；尾段再用短区间算法。无需完整半表。
+
+前处理仍包括局部支持、四组内的逐次 CRT 合成、四次全局投影及排序。组内实际构造项数为 \(\sum_{i,t}n_{i,t}\)，另支付 \(\sum_i n_i\) 项的投影和排序。构造过程同时保留旧／新列表及局部支持，其临时内存另计，阶为 \(O(\sum_i n_i+\sum_{\rm local}|S_m|)\)。堆记录包含值和下标；CRT 值有 \(O(\log M)\) 位，提升值取决于区间端点位长。乘法、逆元、比较、模幂和整数平方根均按真实位长计费。
+
+输出未保证排序；在线整数核验可直接消费。实验中的额外比较消费者保存全部输出并排序，以重现旧候选哈希；这部分 \(O(H)\) 存储不属于流式提取器的界，也没有被宣称不存在于整个实验进程。
+
+## 23. 整块模约束：准确排除与已观察到的成本
+
+### 23.1 保留提升后的整块证书
+
+对旧两列表或新半和流中的一个固定弧、固定回绕分支，仍令 \(k=h-j\)。取配对块 \(U_I\times V_J\)，对与 \(N\) 互素的额外模数 \(q\)，定义
+
+\[
+X_q=U_I\bmod q,\quad Y_q=V_J\bmod q,
+\quad E_q=(X_q+Y_q+kM)\bmod q.
+\]
+
+若 \(E_q\cap S_q(N)=\varnothing\)，整块中没有任何合格配对。证明是每个实际迹的剩余类都在 \(E_q\) 中；再加区间限制只能删除配对。使用已证明的上包络也可安全排除。若 \(E_q\subseteq S_q(N)\)，则全块通过该通道；再由和的极值保证全块在区间内，可直接给计数增加 \(|U_I||V_J|\)。递归采用不交划分、只用准确排除、最终检查单点，就得到完整输出算法。
+
+分别存活的通道掩码可能对应不同见证。例如 \(N=1,M=15,U_I=\{5\},V_J=\{0,3\},k=0\) 的迹为 5、8。模 11 只有 8 存活；模 37 只有 5 存活。两通道单独都有见证，联合却为空。需要保留联合对应关系，或继续细分到可准确判定的块。
+
+### 23.2 粗掩码的饱和边界
+
+对任意循环群，包括合数模数，只要 \(|X|+|Y|>q\)，就有 \(X+Y=\mathbb Z/q\mathbb Z\)：任意 \(z\) 的集合 \(X\) 与 \(z-Y\) 总大小超过 \(q\)，必有交点。和掩码一旦全满，就与每个非空迹支持相交，该通道无法整块拒绝。这个结论说明此种粗掩码的限制；区间关系、更细分块或其他代数证书仍有各自的作用。
+
+### 23.3 实际行段树比较
+
+原型复用上一轮完整 \(U,V\)，在 \(V\) 的平衡段树节点保存模 37、41、43 的精确掩码。对每行的数值窗口，以平移后的 \(S_q(N)-u-kM\) 测试整个节点；交为空就拒绝，否则下降。
+
+| 输入 | 原候选 | 三额外通道后 | 被多叶块整体拒绝的配对 | 最大行长 | 最大拒绝块 | 新增掩码槽 |
+|---|---:|---:|---:|---:|---:|---:|
+| A | 86024 | 10835 | 32428 | 9 | 4 | 786432 |
+| B | 115818 | 13992 | 47788 | 9 | 4 | 786432 |
+| 正控制 | 18398 | 2245 | 1524 | 4 | 2 | 393216 |
+
+三个结果集合都与原连接后逐项应用相同三通道完全相等。正控制的整数因子仍被保留。三个树根在三个通道上都已覆盖全部剩余类，真正的拒绝发生在小节点。
+
+| 输入 | 块掩码检查 | 普通逐项谓词调用 | 建树秒 | 块查询秒 | 原连接＋同三通道秒 |
+|---|---:|---:|---:|---:|---:|
+| A | 176047 | 149151 | 0.167567 | 0.264225 | 0.064107 |
+| B | 238404 | 200732 | 0.177125 | 0.322764 | 0.082646 |
+| 正控制 | 32752 | 31918 | 0.071339 | 0.143784 | 0.059155 |
+
+这是本执行器上的实际观察，非重复控制基准；两边共同的选择器构造成本单独记录。即使只看操作／存储计数，新增代价也没有被整块排除抵消。因此这次表示没有实测收益，未继续放大窗口或调参。
+
+一般 \(q\) 位掩码的运算应按 \(O(\lceil q/w\rceil)\) 个机器字计费；不能把任意大掩码当作常数操作。段树有 \(O(b)\) 节点，多个通道的稠密掩码存储为 \(O(b\sum q)\) 位。对于一个有 \(H\) 个区间叶子的规范不交森林，完全展开不到 \(2H\) 个节点；固定字长小模数的最坏查询仍为 \(O(\log(b+1)+rH)\)，没有证明候选线性项的渐近消失。
+
+## 24. 相同大窗口的流式结果、验证及继续位置
+
+### 24.1 三种表示保留同一候选集合
+
+继续使用第 18 节的公开 A、B 及手选正控制，所有区间端点完全不变：A/B 宽度 \(2^{32}\)，正控制宽度 \(2^{30}\)，均从 \(\lceil2\sqrt N\rceil\) 开始。生成条件仍为全部模数不超过 32 的迹条件。
+
+四表先按原两半中的通道成员分别拆分；缩周期分支再准确替换重复精度并重新平衡同半内的两小组。所有通道的原支持都与低精度支持的完整拉回直接比较一致。
+
+| 输入 | 原完整两半表项 | 四表输出器稳态逻辑项 | 缩周期后输出器逻辑项 | 缩周期后四小表大小 | 原周期／新周期 | 候选数 |
+|---|---:|---:|---:|---|---:|---:|
+| A | 126184 | 1430 | 973 | 300, 80, 98, 308 | 4 | 86024 |
+| B | 147456 | 1569 | 1233 | 96, 360, 336, 168 | 2 | 115818 |
+| 正控制 | 100845 | 1321 | 907 | 270, 216, 75, 63 | 9 | 18398 |
+
+“输出器逻辑项”是四张投影表条目、两堆记录和观测到的活动队列峰值之和，另有常数个当前项／计数器。它不是 RSS 字节；一条堆记录也不等于一个标量对象。构造临时列表及外部哈希比较数组另计。缩周期后的计数／最小值三堆口径分别为 1062、1392、966 项。
+
+缩周期后的双堆峰值为 178、264、279，活动队列峰值为 9、9、4，真实队列界分别为 697、1223、30。完整输出各经历 174051、306988、249705 次半和流取出；原四表版本分别为 482497、448108、381671 次。准确删除周期重复也减少了这些实际工作。
+
+旧候选集合的排序 SHA256 在原四表和缩周期四表中均逐组匹配：
+
+- A：`bf014a7e2f8b1c0cc6c9b64fef439fa0711e9d32e58dbc058972b0e68b2d76a4`。
+- B：`2720c7c6647f1bb9302e29e2c2384ac07036f3e0e55a3bfda35fb0e44b255fdd`。
+- 正控制：`40f8522b3f1631382e8e2f7fb32be1694eb282e01731edddc97ec68e1661ae56`。
+
+另外独立的计数／最小值查询与完整输出逐项核对一致。在线整数核验恢复正控制的唯一迹和因子
+
+\[
+T=1001000010,\qquad
+1000003007000021=1000003\times1000000007.
+\]
+
+A/B 的这两个固定窗口中均未出现整数因子迹。因子期待值只进入结果后的断言，生成器与核验器输入仍只有 \(N\)、区间和模参数。没有重跑全部 mod 100000 过滤；本节的集合等价、窗口完整性及整数核验均不使用 GRH。
+
+### 24.2 时间与实际修正
+
+原四表输出阶段（含在线平方根与外部比较数组收集）分别观察到约 0.623、0.532、0.353 秒；缩周期后为约 0.246、0.377、0.248 秒。缩周期分支的构造阶段分别约 0.000559、0.000599、0.000749 秒。完整数据保留各次原始时间和操作数。这些可负担窗口中，原有显式表路径仍较快；本次明确获得的是更小的存储表示和删除重复后的配对和工作减少。
+
+保留一项实际预测修正：主作者起初从二幂通道不变，误推正控制整个生成周期不变，遗漏 \(N\equiv2\pmod3\) 的 \(27\to3\)。该规划断言失败后没有继续正控制计算。直接单位像给出
+
+\[
+S_{27}(N)=\{0,3,6,9,12,15,18,21,24\},\quad S_3(N)=\{0\}.
+\]
+
+经主作者另行核对，改为完整周期缩小 9 倍的明确预言，再执行同一正控制窗口，候选数、哈希和因子结果全部一致。此前 A/B 的部分尝试得到匹配哈希但未形成完整记录，重跑形成当前完整数据；不把这一过程描述成所有原预测一次通过。
+
+### 24.3 有意义的有限检查与来源
+
+四表实现先通过九项预写控制，包括 \(N=1\)、组模数 \((3,4,5,7)\)、区间 \([-20,10)\) 输出 \(\{-2,2\}\)，完整周期计数 24、最小值 2；另有确实强制使用 \(j=3\) 的一般 CRT 支持控制。随后 360 个区间的计数、最小值、输出、无重复和活动队列界全部与直接单位像及逐整数参考一致，覆盖负端点、空区间、回绕、半开边界与多周期。
+
+块／周期证明的十项预写控制通过后，2016 个块／区间／通道组合、6982 个小循环群和集检查、534 个奇素数幂全单位输入案例均匹配直接定义；二幂的 120 项主作者探索性观察单独保存，没有倒签为预写预测。行段树原型另有九项预写区间结果及 75 项完整小型比较。已有流算法的检查在仅新增周期适配器后按原执行哈希复用，新分支单独记录实际脚本版本与本次比较。
+
+完整补充论证及程序在包内：
+
+- `math/block_and_period_theorems.md`、`math/check_block_theorems.py`、`math/block_predictions.json`、`math/block_theorem_checks.json`、`math/two_adic_root_observations.json`、`math/effective_period_counts.json`。
+- `stream/four_list_stream_theorem.md`、`stream/four_list_stream.py`、`stream/four_list_checks.json`、`stream/four_list_study.json`。
+- `probe/trace_block_probe.py`、`probe/block_checks.json`、`probe/block_study.json`、`probe/block_summary.json`、`probe/README.md`。
+
+上述路径以 `evidence/interval_blocks/` 为根。所依赖的上一轮计数、区间提取脚本及全部相关证据随同一包提供。主作者提出并证明二幂最小周期、CRT 间距队列界与实际输出扩展，完成大计数与集成；三个子贡献分别完成块／周期证明检查、四表实现与实算、行段树实算。共享上下文下的作者交叉检查不宣称独立外部评审或形式化证明。
+
+### 24.4 已解决与尚待推进的数学点
+
+本次解决了完整半表的存储要求，给出精确的素数幂最小周期，并实际验证删除重复后仍能完整输出同一宽窗口。普通段树掩码的有限比较则表明，该表示在这里增加了成本。
+
+继续位置是四表配对和流的访问量：能否利用排序块的上下界、精确模关系或整数闭合条件，在保留四重回绕、区间提升和联合见证的前提下跳过连续的大段配对和，使实际访问数低于逐遍产生全部半和的规模？当前证据尚未回答这一点。候选集合、恢复关系、已有完整性与构造成本都应沿用，下一轮无需重做已完成的 mod 100000 全周期计数或段树扩容实验。
