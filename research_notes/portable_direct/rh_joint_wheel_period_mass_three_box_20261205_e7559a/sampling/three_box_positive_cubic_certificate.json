@@ -1,0 +1,653 @@
+{
+  "schema": "EM_THREE_CONTINUOUS_BOX_POSITIVE_CUBIC_V1",
+  "status": "PASS",
+  "scientific_predecessor": "enterprise-math@ff0bc590165c4e3859a48123c66cb1131a02ab4c",
+  "frozen_previous_files": [
+    {
+      "path": "previous/round17/sampling/two_box_hat.py",
+      "sha256": "cc57df0dfcc477c73b92f127e386447c71ab17e266ea6433fe2758e9f45c7633",
+      "status": "MATCH"
+    },
+    {
+      "path": "previous/round17/sampling/certify_two_box_hat_integrals.py",
+      "sha256": "71844b4ac74dcefa3eec87b837acf40bf549351337364955188d818b690c038e",
+      "status": "MATCH"
+    },
+    {
+      "path": "previous/round17/sampling/two_box_hat_certificate.json",
+      "sha256": "f51a70cac880ea4144ac31a360cf910d810ea3558d4423ad7944624be8337ee4",
+      "status": "MATCH"
+    },
+    {
+      "path": "previous/round16/sampling/certify_positive_box_dp.py",
+      "sha256": "f6274d7beb87e8483be28c9fbb239c22f88c89e0415495b4aa7c4dd63500229e",
+      "status": "MATCH"
+    },
+    {
+      "path": "previous/round16/sampling/positive_box_dp_certificate.json",
+      "sha256": "d0cbbca0f7de87cd066884af098ef64bcad6aa0f9c0e1819c09b59ba54772476",
+      "status": "MATCH"
+    },
+    {
+      "path": "previous/round16/sampling/POSITIVE_BOX_DP_AND_UNNORMALIZED_WITNESS.md",
+      "sha256": "6bfbda400ac9cc6352463856837fe043dfb3570cf0493e625e5bf9c3bf17bb95",
+      "status": "MATCH"
+    }
+  ],
+  "frozen_main_program_executions": 0,
+  "frozen_files_rechecked_unchanged": true,
+  "script_sha256": "b21edebc1997e6a581a541aff3bacd2c76f9f4b1ad26ef962442d036de4f5536",
+  "engine_sha256": "8c2fb6ff2cb330d490d1fda635d0cf6e7bb92ae7b2df7595c21880bbd859a7cc",
+  "arithmetic": "Python integers/Fraction, 96-bit outward fixed point, frozen finite log/exp tail helpers",
+  "new_task_probe": {
+    "predeclared_case": {
+      "q": "5/2",
+      "delta": "1/2"
+    },
+    "weights": {
+      "-2": "13/1440",
+      "-1": "227/1440",
+      "-1/2": "4/15",
+      "0": "2/15",
+      "1/2": "4/15",
+      "1": "227/1440",
+      "2": "13/1440"
+    },
+    "fourth_moments": {
+      "discrete_one_box": "51/80",
+      "continuous_one_box": "125/256",
+      "discrete_two_box": "463/640",
+      "continuous_two_box": "133/240"
+    },
+    "two_box_second_moment": "13/24",
+    "cartesian_tuples": 405,
+    "cartesian_equals_parity_convolution": true,
+    "independent_C21_hinge_cubic_error_cases": 42,
+    "status": "PASS"
+  },
+  "precision_guard": {
+    "requested_width": "1/1000000000000000000000000000000",
+    "exception": "ValueError",
+    "message": "Requested width is below the fixed tail-width/log-enclosure budget; increase width_bits and/or source precision.",
+    "integrator_or_exponential_expansion": 0,
+    "status": "PASS"
+  },
+  "actual_prime_G_cases": [
+    {
+      "input_kind": "ACTUAL_ORDINARY_PRIME_ORIGINAL_G",
+      "label": "original_G_J3_y16",
+      "y": 16,
+      "J": 3,
+      "physical_support": [
+        "16",
+        "1225/64"
+      ],
+      "continuous_boxes": 3,
+      "tail_boxes_quantized": 0,
+      "tail_width_bits": 44,
+      "coordinate_and_prefix_bits": 96,
+      "delta": "0",
+      "grid_bits": 0,
+      "grid_bits_tried": [],
+      "kernel_builds_including_grid_search": 0,
+      "rational_tail_widths": [],
+      "center_shift": "0",
+      "centered_grid_radius": 0,
+      "positive_cubic_DP": {
+        "coefficient_updates": 0,
+        "integer_additions": 0,
+        "integer_subtractions": 0,
+        "integer_multiplications": 0,
+        "mesh_positions": 1,
+        "positive_positions": 1,
+        "normalizing_integer_bits": 1,
+        "one_dimensional_integer_coefficients": 0,
+        "exact_mass_symmetry_mean_second_third_moments": "PASS",
+        "counting_scope": "Only coefficient recurrence and parity-prefix arithmetic; excludes normalization products, gcd, weight construction, mass/moment checks, prefixes and interval arithmetic."
+      },
+      "third_derivative_bound": "303494.8320897312911598066025134",
+      "three_box_thresholds_prepared": 8,
+      "thresholds_inside_source_support": 7,
+      "thresholds_below_source_support_clamped": 0,
+      "root_measure_integral_queries": 4,
+      "three_box_values_used": 4,
+      "eight_term_contributions_used": 23,
+      "error_payments": {
+        "tail_width_error": "0.0000000000000000000000000",
+        "third_order_quantization_error": "0.0000000000000000000000000",
+        "log_coordinate_error": "0.0000000000000000000000000",
+        "total_absolute_coupling_error": "0.0000000000000000000000000",
+        "numerical_source_prefix_width": "Retained separately in every integral interval."
+      },
+      "conditional_subinterval_mass_divisions": 0,
+      "queries": [
+        {
+          "label": "full",
+          "physical_interval": [
+            "16",
+            "1225/64"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "3.6366601273412904532077360",
+            "upper": "3.6366601273412904532080960"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000000003599",
+          "continuous_integral": {
+            "lower": "3.6366601273412904532077360",
+            "upper": "3.6366601273412904532080960"
+          },
+          "continuous_interval_width_upper": "0.0000000000000000000003599",
+          "requested_absolute_width": "1/500",
+          "independent_continuous_reference": {
+            "lower": "3.6366601273412904532079148",
+            "upper": "3.6366601273412904532079176"
+          },
+          "independent_reference_relation": "OVERLAP"
+        },
+        {
+          "label": "left_half",
+          "physical_interval": [
+            "16",
+            "2249/128"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "1.9781191750179746479120512",
+            "upper": "1.9781191750179746479121368"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000000000855",
+          "continuous_integral": {
+            "lower": "1.9781191750179746479120512",
+            "upper": "1.9781191750179746479121368"
+          },
+          "continuous_interval_width_upper": "0.0000000000000000000000855",
+          "requested_absolute_width": "1/500",
+          "independent_continuous_reference": {
+            "lower": "1.9781191750179746479120940",
+            "upper": "1.9781191750179746479120943"
+          },
+          "independent_reference_relation": "OVERLAP"
+        },
+        {
+          "label": "middle_half",
+          "physical_interval": [
+            "4297/256",
+            "4699/256"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "2.7289409721678832416944256",
+            "upper": "2.7289409721678832416946312"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000000002056",
+          "continuous_integral": {
+            "lower": "2.7289409721678832416944256",
+            "upper": "2.7289409721678832416946312"
+          },
+          "continuous_interval_width_upper": "0.0000000000000000000002056",
+          "requested_absolute_width": "1/500",
+          "independent_continuous_reference": {
+            "lower": "2.7289409721678832416945278",
+            "upper": "2.7289409721678832416945288"
+          },
+          "independent_reference_relation": "OVERLAP"
+        },
+        {
+          "label": "right_eighth",
+          "physical_interval": [
+            "9599/512",
+            "1225/64"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "0.0503892450450231339081869",
+            "upper": "0.0503892450450231339086391"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000000004522",
+          "continuous_integral": {
+            "lower": "0.0503892450450231339081869",
+            "upper": "0.0503892450450231339086391"
+          },
+          "continuous_interval_width_upper": "0.0000000000000000000004522",
+          "requested_absolute_width": "1/500",
+          "independent_continuous_reference": {
+            "lower": "0.0503892450450231339084123",
+            "upper": "0.0503892450450231339084134"
+          },
+          "independent_reference_relation": "OVERLAP"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "input_kind": "ACTUAL_ORDINARY_PRIME_ORIGINAL_G",
+      "label": "original_G_J4_y16",
+      "y": 16,
+      "J": 4,
+      "physical_support": [
+        "16",
+        "19845/1024"
+      ],
+      "continuous_boxes": 3,
+      "tail_boxes_quantized": 1,
+      "tail_width_bits": 44,
+      "coordinate_and_prefix_bits": 96,
+      "delta": "1/512",
+      "grid_bits": 9,
+      "grid_bits_tried": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "kernel_builds_including_grid_search": 6,
+      "rational_tail_widths": [
+        "218539282955/17592186044416"
+      ],
+      "center_shift": "218539282955/35184372088832",
+      "centered_grid_radius": 4,
+      "positive_cubic_DP": {
+        "coefficient_updates": 9,
+        "integer_additions": 23,
+        "integer_subtractions": 3,
+        "integer_multiplications": 22,
+        "mesh_positions": 9,
+        "positive_positions": 7,
+        "normalizing_integer_bits": 115,
+        "one_dimensional_integer_coefficients": 9,
+        "exact_mass_symmetry_mean_second_third_moments": "PASS",
+        "counting_scope": "Only coefficient recurrence and parity-prefix arithmetic; excludes normalization products, gcd, weight construction, mass/moment checks, prefixes and interval arithmetic."
+      },
+      "third_derivative_bound": "303494.8320897312911598066025134",
+      "three_box_thresholds_prepared": 56,
+      "thresholds_inside_source_support": 54,
+      "thresholds_below_source_support_clamped": 1,
+      "root_measure_integral_queries": 4,
+      "three_box_values_used": 28,
+      "eight_term_contributions_used": 178,
+      "error_payments": {
+        "tail_width_error": "0.0000000000003478562323573",
+        "third_order_quantization_error": "0.0006593346537046708158147",
+        "log_coordinate_error": "0.0000000000000000000000001",
+        "total_absolute_coupling_error": "0.0006593346540525270481720",
+        "numerical_source_prefix_width": "Retained separately in every integral interval."
+      },
+      "conditional_subinterval_mass_divisions": 0,
+      "queries": [
+        {
+          "label": "full",
+          "physical_interval": [
+            "16",
+            "19845/1024"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "3.6251022750323607433464549",
+            "upper": "3.6251022750323607433470208"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000000005658",
+          "continuous_integral": {
+            "lower": "3.6244429403783082162982829",
+            "upper": "3.6257616096864132703951927"
+          },
+          "continuous_interval_width_upper": "0.0013186693081050540969097",
+          "requested_absolute_width": "1/500",
+          "independent_continuous_reference": {
+            "lower": "3.6251041573670798782590553",
+            "upper": "3.6251041573670798782590765"
+          },
+          "independent_reference_relation": "CONTAINED"
+        },
+        {
+          "label": "left_half",
+          "physical_interval": [
+            "16",
+            "36229/2048"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "2.0007748632955503993635810",
+            "upper": "2.0007748632955503993637009"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000000001199",
+          "continuous_integral": {
+            "lower": "2.0001155286414978723154090",
+            "upper": "2.0014341979496029264118729"
+          },
+          "continuous_interval_width_upper": "0.0013186693081050540964638",
+          "requested_absolute_width": "1/500",
+          "independent_continuous_reference": {
+            "lower": "2.0007754650740917130800222",
+            "upper": "2.0007754650740917130800231"
+          },
+          "independent_reference_relation": "CONTAINED"
+        },
+        {
+          "label": "middle_half",
+          "physical_interval": [
+            "68997/4096",
+            "75919/4096"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "2.8520738230819162529351394",
+            "upper": "2.8520738230819162529354221"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000000002826",
+          "continuous_integral": {
+            "lower": "2.8514144884278637258869675",
+            "upper": "2.8527331577359687799835940"
+          },
+          "continuous_interval_width_upper": "0.0013186693081050540966265",
+          "requested_absolute_width": "1/500",
+          "independent_continuous_reference": {
+            "lower": "2.8520456644080218277418340",
+            "upper": "2.8520456644080218277418396"
+          },
+          "independent_reference_relation": "CONTAINED"
+        },
+        {
+          "label": "right_eighth",
+          "physical_interval": [
+            "155299/8192",
+            "19845/1024"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "0.0258012968820229685290847",
+            "upper": "0.0258012968820229685296918"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000000006071",
+          "continuous_integral": {
+            "lower": "0.0251419622279704414809128",
+            "upper": "0.0264606315360754955778637"
+          },
+          "continuous_interval_width_upper": "0.0013186693081050540969509",
+          "requested_absolute_width": "1/500",
+          "independent_continuous_reference": {
+            "lower": "0.0258089250254193041100537",
+            "upper": "0.0258089250254193041100635"
+          },
+          "independent_reference_relation": "CONTAINED"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "input_kind": "ACTUAL_ORDINARY_PRIME_ORIGINAL_G",
+      "label": "original_G_J40_y512",
+      "y": 512,
+      "J": 40,
+      "physical_support": [
+        "512",
+        "115595617893784851529128242320032167743304837025/178405961588244985132285746181186892047843328"
+      ],
+      "continuous_boxes": 3,
+      "tail_boxes_quantized": 37,
+      "tail_width_bits": 44,
+      "coordinate_and_prefix_bits": 96,
+      "delta": "1/2048",
+      "grid_bits": 11,
+      "grid_bits_tried": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "kernel_builds_including_grid_search": 296,
+      "rational_tail_widths": [
+        "218539282955/17592186044416",
+        "72997041531/8796093022208",
+        "26101242847/4398046511104",
+        "78361760053/17592186044416",
+        "30489087795/8796093022208",
+        "24399718897/8796093022208",
+        "4992109421/2199023255552",
+        "16643511157/8796093022208",
+        "28170039717/17592186044416",
+        "3018563625/2199023255552",
+        "10465311195/8796093022208",
+        "18315656047/17592186044416",
+        "8080931227/8796093022208",
+        "14366833011/17592186044416",
+        "12855087195/17592186044416",
+        "11570001103/17592186044416",
+        "5234212009/8796093022208",
+        "9517006477/17592186044416",
+        "8689645049/17592186044416",
+        "7965671879/17592186044416",
+        "7328550843/17592186044416",
+        "3382462269/8796093022208",
+        "3131954109/8796093022208",
+        "181767505/549755813888",
+        "676934977/2199023255552",
+        "631812461/2199023255552",
+        "2364223377/8796093022208",
+        "4432956063/17592186044416",
+        "4164323855/17592186044416",
+        "3919390913/17592186044416",
+        "461931155/2199023255552",
+        "872541717/4398046511104",
+        "3301526901/17592186044416",
+        "1563888887/8796093022208",
+        "370924055/2199023255552",
+        "2819034705/17592186044416",
+        "2681531297/17592186044416"
+      ],
+      "center_shift": "989432886937/35184372088832",
+      "centered_grid_radius": 110,
+      "positive_cubic_DP": {
+        "coefficient_updates": 5389,
+        "integer_additions": 22073,
+        "integer_subtractions": 879,
+        "integer_multiplications": 16904,
+        "mesh_positions": 221,
+        "positive_positions": 219,
+        "normalizing_integer_bits": 2846,
+        "one_dimensional_integer_coefficients": 257,
+        "exact_mass_symmetry_mean_second_third_moments": "PASS",
+        "counting_scope": "Only coefficient recurrence and parity-prefix arithmetic; excludes normalization products, gcd, weight construction, mass/moment checks, prefixes and interval arithmetic."
+      },
+      "third_derivative_bound": "1295919.2951864958968883391947011",
+      "three_box_thresholds_prepared": 1752,
+      "thresholds_inside_source_support": 1628,
+      "thresholds_below_source_support_clamped": 62,
+      "root_measure_integral_queries": 4,
+      "three_box_values_used": 876,
+      "eight_term_contributions_used": 5663,
+      "error_payments": {
+        "tail_width_error": "0.0000000002601961081070605",
+        "third_order_quantization_error": "0.0005963946224488389206307",
+        "log_coordinate_error": "0.0000000000000000000000016",
+        "total_absolute_coupling_error": "0.0005963948826449470276926",
+        "numerical_source_prefix_width": "Retained separately in every integral interval."
+      },
+      "conditional_subinterval_mass_divisions": 0,
+      "queries": [
+        {
+          "label": "full",
+          "physical_interval": [
+            "512",
+            "115595617893784851529128242320032167743304837025/178405961588244985132285746181186892047843328"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "14.2978503612679461367770694",
+            "upper": "14.2978503612679461369940734"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000002170039",
+          "continuous_integral": {
+            "lower": "14.2972539663853011897493768",
+            "upper": "14.2984467561505910840217659"
+          },
+          "continuous_interval_width_upper": "0.0011927897652898942723890",
+          "requested_absolute_width": "1/500",
+          "round17_continuous_integral": {
+            "lower": "14.2968897220524758840899541",
+            "upper": "14.2987810439528076788005000"
+          },
+          "strictly_narrower_and_compatible_with_round17": true
+        },
+        {
+          "label": "left_half",
+          "physical_interval": [
+            "512",
+            "206939470226966283916858544364799856471800620961/356811923176489970264571492362373784095686656"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "7.4244769059402600409150104",
+            "upper": "7.4244769059402600409523804"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000000373699",
+          "continuous_integral": {
+            "lower": "7.4238805110576150938873179",
+            "upper": "7.4250733008229049879800729"
+          },
+          "continuous_interval_width_upper": "0.0011927897652898940927550",
+          "requested_absolute_width": "1/500",
+          "round17_continuous_integral": {
+            "lower": "7.4235161755072963494445736",
+            "upper": "7.4254074974076281441467838"
+          },
+          "strictly_narrower_and_compatible_with_round17": true
+        },
+        {
+          "label": "middle_half",
+          "physical_interval": [
+            "389627174893329148692319148454335233928792188833/713623846352979940529142984724747568191373312",
+            "438130706014535986975115029004864191958410295011/713623846352979940529142984724747568191373312"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "12.9482797080551801431580370",
+            "upper": "12.9482797080551801432644690"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000001064320",
+          "continuous_integral": {
+            "lower": "12.9476833131725351961303444",
+            "upper": "12.9488761029378250902921615"
+          },
+          "continuous_interval_width_upper": "0.0011927897652898941618170",
+          "requested_absolute_width": "1/500",
+          "round17_continuous_integral": {
+            "lower": "12.9470613686300652379494050",
+            "upper": "12.9489526905303970326546800"
+          },
+          "strictly_narrower_and_compatible_with_round17": true
+        },
+        {
+          "label": "right_eighth",
+          "physical_interval": [
+            "900513177589675393091627998284992862931629643111/1427247692705959881058285969449495136382746624",
+            "115595617893784851529128242320032167743304837025/178405961588244985132285746181186892047843328"
+          ],
+          "positive_cubic_quadrature": {
+            "lower": "0.0014857596348592068822468",
+            "upper": "0.0014857596348592071406913"
+          },
+          "numerical_prefix_and_source_width_upper": "0.0000000000000000002584445",
+          "continuous_integral": {
+            "lower": "0.0008893647522142598545542",
+            "upper": "0.0020821545175041541683839"
+          },
+          "continuous_interval_width_upper": "0.0011927897652898943138296",
+          "requested_absolute_width": "1/500",
+          "round17_continuous_integral": {
+            "lower": "0.0005489044012464259631922",
+            "upper": "0.0024402263015782206759191"
+          },
+          "strictly_narrower_and_compatible_with_round17": true
+        }
+      ],
+      "status": "PASS"
+    }
+  ],
+  "prefix_tables": [
+    {
+      "label": "original_G_y16_J3_J4",
+      "physical_support": [
+        "16",
+        "19845/1024"
+      ],
+      "affine_segments": 14,
+      "Phi0_Phi1_boundary_pairs": 15,
+      "additional_cached_prefix_points": 67,
+      "local_absolute_value_upper": "3.7610744005777636994078154",
+      "local_Lipschitz_upper": "0.5414017601866241071283191",
+      "local_function_lower": "3.2604984773695791677905016",
+      "Phi1_convention": "integral G(t) log(t/a) dt/t, a = support left endpoint",
+      "fixed_point_bits": 96,
+      "Phi2_boundary_values": 15,
+      "Phi2_additional_cached_values": 67,
+      "Phi2_convention": "integral G(t) log(t/a)^2 dt/t; same original affine data"
+    },
+    {
+      "label": "original_G_y512_J40",
+      "physical_support": [
+        "512",
+        "115595617893784851529128242320032167743304837025/178405961588244985132285746181186892047843328"
+      ],
+      "affine_segments": 544,
+      "Phi0_Phi1_boundary_pairs": 545,
+      "additional_cached_prefix_points": 1632,
+      "local_absolute_value_upper": "16.0597426084001543382682200",
+      "local_Lipschitz_upper": "0.1572799006904445134613023",
+      "local_function_lower": "10.4099217017257424477097237",
+      "Phi1_convention": "integral G(t) log(t/a) dt/t, a = support left endpoint",
+      "fixed_point_bits": 96,
+      "Phi2_boundary_values": 545,
+      "Phi2_additional_cached_values": 1632,
+      "Phi2_convention": "integral G(t) log(t/a)^2 dt/t; same original affine data"
+    }
+  ],
+  "same_target_comparison": {
+    "J": 40,
+    "y": 512,
+    "requested_width": "1/500",
+    "round17_positions": 648,
+    "round18_positions": 221,
+    "round17_thresholds_prepared": 2592,
+    "round18_thresholds_prepared": 1752,
+    "round17_coefficient_updates": 21120,
+    "round18_coefficient_updates": 5389,
+    "round17_normalizer_bits": 2416,
+    "round18_normalizer_bits": 2846,
+    "round17_high_cached_scalar_prefix_intervals": 6240,
+    "round18_high_cached_scalar_prefix_intervals": 6531,
+    "all_four_intervals_strictly_narrower": true,
+    "round17_saved_certificate_read_only": true,
+    "qualification": "New third primitive and eight terms replace two primitives and four terms; fewer grid positions do not imply proportional total work reduction."
+  },
+  "costs": {
+    "new_prime_sieves": 1,
+    "complete_integer_source_prefix_upper": 2592,
+    "source_affine_requests": 558,
+    "synthetic_affine_requests": 0,
+    "new_prefix_tables": 2,
+    "new_prefix_segments": 558,
+    "new_prefix_evaluations": 1699,
+    "integral_queries": 0,
+    "two_box_values_used_in_queries": 0,
+    "four_term_contributions_used_in_queries": 0,
+    "Phi2_boundary_values": 560,
+    "Phi2_additional_values": 1699,
+    "three_box_integral_queries": 12,
+    "three_box_values_used": 908,
+    "eight_term_contributions_used": 5864,
+    "ordinary_prime_source_count": 377,
+    "ordered_prime_list_sha256": "bc489877776ac3ed77d9b1ad27050dc31d20631c6527b1521f72672e7fea2ff6",
+    "finite_log_series_evaluations_including_references": 2203,
+    "finite_exp_series_evaluations": 4,
+    "cached_rational_logarithm_inputs": 594,
+    "positive_cubic_coefficient_updates": 5398,
+    "kernel_constructions_including_grid_search": 302,
+    "probe_kernel_constructions": 9,
+    "internal_positive_grid_positions": 227,
+    "actual_G_external_point_oracle_queries": 0,
+    "actual_G_complete_source_and_affine_data_used": true,
+    "independent_J3_continuous_reference_queries": 4,
+    "independent_J4_continuous_reference_queries": 4,
+    "high_J_subset_terms_generated": 0,
+    "old_certificate_generations": 0,
+    "zeta_zero_queries": 0
+  },
+  "scope": "Positive cubic-exact grid evaluation of the same original-G finite positive-box integrals; no actual negative prime-G witness or unbounded prime estimate is asserted.",
+  "formal_status": "Author theorem and exact finite replay; no independent Review or formal Result."
+}
