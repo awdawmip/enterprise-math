@@ -1,0 +1,220 @@
+{
+  "task": "HXPI-20260916-01",
+  "publication": "TP2-8567245828F9BE60CCA8",
+  "source_audit": "a3db9c1b0e3b6bfe489cfb3c1ce5ab3ce090e522:research_notes/portable_direct/20261118_fair_queue_6b0fba/third/research_output/HXPI-20260916-01/claims.json",
+  "claims": [
+    {
+      "id": "C1",
+      "status": "DERIVATION_VERIFIED",
+      "quantifiers": "所有整数 s>=0",
+      "inputs_and_definitions": "轴坐标 q,r；h、H_s",
+      "claim": "L(s)=s²+s+1−2[s=1 mod 3]，s>=1 的壳按模三有三种系数",
+      "counterexample_or_boundary": "s=0 壳为1；s=1 新壳空。",
+      "reuse": "十一月 portable 原文证据等级；本轮不赋予独立审核状态",
+      "previous_evidence": [
+        "audit.md",
+        "checked.json#normal_coordinate_site_visits"
+      ]
+    },
+    {
+      "id": "C2",
+      "status": "DERIVATION_VERIFIED",
+      "quantifiers": "t>=1，素数 p|K",
+      "inputs_and_definitions": "m=4^t,x=2^t,K=m²−m+1",
+      "claim": "ord_p(x)=12；所有容量素因子为1 mod 12",
+      "counterexample_or_boundary": "m=64 容量合数；m=8 容量含3。",
+      "reuse": "十一月 portable 原文证据等级；本轮不赋予独立审核状态",
+      "previous_evidence": [
+        "audit.md",
+        "frozen:checkpoint.proved_derivations"
+      ]
+    },
+    {
+      "id": "C3",
+      "status": "DERIVATION_VERIFIED",
+      "quantifiers": "所有 m>=2",
+      "inputs_and_definitions": "W、A=mI-W、ell=(q+mr) mod K、h",
+      "claim": "核最短高度2m−1；H_{m−1}单射。除m=2 mod3外满射；例外仅缺±K/3",
+      "counterexample_or_boundary": "m=8 的像缺19,38，而 m=4 无遗漏。",
+      "reuse": "十一月 portable 原文证据等级；本轮不赋予独立审核状态",
+      "previous_evidence": [
+        "audit.md",
+        "checked.json#missing_classes_m8"
+      ]
+    },
+    {
+      "id": "C3b",
+      "status": "DERIVATION_VERIFIED",
+      "quantifiers": "所有 m=3a+1,a>=1",
+      "inputs_and_definitions": "旧周期、外层端口、ell、内边界",
+      "claim": "外层与内边界按ell双射；旧双端口构成单位差的完美匹配",
+      "counterexample_or_boundary": "m=4 有六个内边界顶点、三条配对边。",
+      "reuse": "十一月 portable 原文证据等级；本轮不赋予独立审核状态",
+      "previous_evidence": [
+        "audit.md",
+        "checked.json#port_matching_edges"
+      ]
+    },
+    {
+      "id": "C4",
+      "status": "DERIVATION_VERIFIED",
+      "quantifiers": "t>=1，h(q,r)=4^t",
+      "inputs_and_definitions": "Q、坐标gcd、双端口原身份",
+      "claim": "奇素因子 p|Q 皆为1 mod3，素Q必7 mod12，边界本原原身份数 (m−4)/2",
+      "counterexample_or_boundary": "m=4 边界本原身份为0。",
+      "reuse": "十一月 portable 原文证据等级；本轮不赋予独立审核状态",
+      "previous_evidence": [
+        "audit.md",
+        "frozen:checkpoint.local_checks"
+      ]
+    },
+    {
+      "id": "C4b",
+      "status": "FINITE_ONLY",
+      "quantifiers": "冻结源的5个给定尺度 m=256…65536",
+      "inputs_and_definitions": "原编码 n 与排出身份",
+      "claim": "原标签素数计数分别14,66,206,406,2427；本次重跑m=256",
+      "counterexample_or_boundary": "n=15029 为合数，Q=17971 为素数。",
+      "reuse": "十一月 portable 原文证据等级；本轮不赋予独立审核状态",
+      "previous_evidence": [
+        "audit.md",
+        "checked.json#original_prime_labels_m256"
+      ]
+    },
+    {
+      "id": "C5",
+      "status": "DERIVATION_VERIFIED",
+      "quantifiers": "整数 s→∞",
+      "inputs_and_definitions": "排除原点，V(s)，Möbius 反演，ζ(2)",
+      "claim": "内部本原密度趋于6/π²，误差项V−s²/ζ(2)=O(s log(2s))",
+      "counterexample_or_boundary": "边界本原比例趋于1/2。",
+      "reuse": "十一月 portable 原文证据等级；本轮不赋予独立审核状态",
+      "previous_evidence": [
+        "audit.md",
+        "frozen:checkpoint.finite_counts_m_K_visible_disk"
+      ]
+    },
+    {
+      "id": "C6",
+      "status": "CONDITIONAL",
+      "quantifiers": "在经典欧氏嵌入且正尺度 s→∞",
+      "inputs_and_definitions": "Q、判据 4Q≤s²、面积、共体积",
+      "claim": "圆/六边形的点数比趋于π/(2√3)",
+      "counterexample_or_boundary": "s=0 面积比未定义；A₂ 的欧氏读数不构成原生空间公理。",
+      "reuse": "十一月 portable 原文证据等级；本轮不赋予独立审核状态",
+      "previous_evidence": [
+        "audit.md",
+        "frozen:checkpoint.finite_counts_m_K_visible_disk"
+      ]
+    },
+    {
+      "id": "C7",
+      "status": "REJECTED",
+      "quantifiers": "尝试对任意m或任意原n推广",
+      "inputs_and_definitions": "K、ell、原标签、范数",
+      "claim": "H_{m−1} 对任意m满射；原标签素性等价于范数素性",
+      "counterexample_or_boundary": "缺类 m=8；m=256，15029/17971 素性相反。",
+      "reuse": "十一月 portable 原文证据等级；本轮不赋予独立审核状态",
+      "previous_evidence": [
+        "audit.md",
+        "checked.json#label_norm_opposite_primality_example"
+      ]
+    },
+    {
+      "id": "R39-C3a",
+      "status": "DERIVATION_VERIFIED",
+      "quantifiers": "m=3a+1, a整数≥1; 所有有序标签对",
+      "inputs_and_definitions": "固定 C1/C3 输入，A₂ 几何与规范代表 ρ，全文定义见 audit.md",
+      "claim": "七类加法进位，N0=(189a^4+126a^3+63a²+6a+4)/4，六方向等量",
+      "counterexample_or_boundary": "a=1 为97+6×12；m=8不属该截面",
+      "evidence": [
+        "audit.md",
+        "verify.py",
+        "checked.json"
+      ],
+      "verification_scope": "作者侧证明和枚举"
+    },
+    {
+      "id": "R39-C3b",
+      "status": "DERIVATION_VERIFIED",
+      "quantifiers": "全部上述标签对，S(q,r)=(q+r,-r)",
+      "inputs_and_definitions": "固定 C1/C3 输入，A₂ 几何与规范代表 ρ，全文定义见 audit.md",
+      "claim": "真实镜面加法缺陷在六个非零单位与零之间；可加恰当且仅当无进位",
+      "counterexample_or_boundary": "m=4: J(1)=1、J(2)=8，缺陷7",
+      "evidence": [
+        "audit.md",
+        "verify.py",
+        "checked.json"
+      ],
+      "verification_scope": "作者侧证明和枚举"
+    },
+    {
+      "id": "R39-C3c",
+      "status": "DERIVATION_VERIFIED",
+      "quantifiers": "每个模K的b,c；全H计数",
+      "inputs_and_definitions": "固定 C1/C3 输入，A₂ 几何与规范代表 ρ，全文定义见 audit.md",
+      "claim": "仿射符合数最多m且恰m+2种预测达界；线性符合数最多2floor(s/2)+1",
+      "counterexample_or_boundary": "允许复合容量与非单位b；最大符合率m/K趋零",
+      "evidence": [
+        "audit.md",
+        "verify.py",
+        "checked.json"
+      ],
+      "verification_scope": "作者侧证明和枚举"
+    },
+    {
+      "id": "R39-C3d",
+      "status": "DERIVATION_VERIFIED",
+      "quantifiers": "每个 m=3a+1 和整数 k≥1",
+      "inputs_and_definitions": "固定 C1/C3 输入，A₂ 几何与规范代表 ρ，全文定义见 audit.md",
+      "claim": "真实净进位不零而镜面总缺陷为零的最小元数是2m",
+      "counterexample_or_boundary": "k=2m 时显式进位(K,0)",
+      "evidence": [
+        "audit.md",
+        "verify.py",
+        "checked.json"
+      ],
+      "verification_scope": "作者侧证明和枚举"
+    },
+    {
+      "id": "R39-C3e",
+      "status": "DERIVATION_VERIFIED",
+      "quantifiers": "每个固定 k≥1，所有 a≥1",
+      "inputs_and_definitions": "固定 C1/C3 输入，A₂ 几何与规范代表 ρ，全文定义见 audit.md",
+      "claim": "零净进位元组数随 a 是2k次普通多项式，三元极限37/81",
+      "counterexample_or_boundary": "净量允许中间进位抵消",
+      "evidence": [
+        "audit.md",
+        "verify.py",
+        "checked.json"
+      ],
+      "verification_scope": "作者侧证明和枚举"
+    }
+  ],
+  "direct_consumers": {
+    "02": [
+      "C3",
+      "C3b",
+      "R39-C3a",
+      "R39-C3b",
+      "R39-C3c",
+      "R39-C3d",
+      "R39-C3e"
+    ],
+    "03": [
+      "C1",
+      "C3b",
+      "C4",
+      "C4b"
+    ],
+    "04": [
+      "C1",
+      "C5",
+      "C6"
+    ],
+    "05": [
+      "C2"
+    ]
+  },
+  "native_review": "PENDING; no independent reviewer or unblock action in this evidence"
+}
