@@ -1,0 +1,61 @@
+{
+  "branch": "a9f36797cefd2527eaaf9ce6a481e8ae2f280d02",
+  "owner_head": "edf3b750d7af87be0d8f4459d53972cd80c02317",
+  "first_result_time": "2026-08-28T06:49:32Z",
+  "task": "RS-SHOR-FAST-ROUGH-INTERVAL-GCD",
+  "publication": "TP2-C193F8CB279ADF29D4ED",
+  "result": "RR-9E2E2263B072F6819121",
+  "execution": "ER-B55AFFE878F086432061",
+  "author": "EM-SHOR-47F805",
+  "events": {
+    "CLAIM": {
+      "id": 5449273923,
+      "server_time": "2026-08-28T06:34:28Z"
+    },
+    "HANDOFF": {
+      "id": 5449392528,
+      "server_time": "2026-08-28T06:49:58Z"
+    }
+  },
+  "result_pin": {
+    "path": "research_result_records/RS-SHOR-FAST-ROUGH-INTERVAL-GCD/RR-9E2E2263B072F6819121.json",
+    "git_blob_sha1": "6da0206648b43af2c84b59374ada0b1b4acd0caa",
+    "sha256": "880af9239a9d43ec235412f7124cd4df4974e7e62b21532f3fce2e3a1d45c075",
+    "bytes": 3650
+  },
+  "execution_pin": {
+    "path": "research_execution_records/RS-SHOR-FAST-ROUGH-INTERVAL-GCD/ER-B55AFFE878F086432061.json",
+    "git_blob_sha1": "92f181b753cb41442d758a584d81391df6cda6ce",
+    "sha256": "a8e4a9c1c11e186d03ff0d682f663a6a4cda448d016987ee884618d5164c3e1c",
+    "bytes": 1109
+  },
+  "output_pins": [
+    {
+      "path": "research_returns/SHOR_FAST_ROUGH_INTERVAL_GCD_RETURN_20260828.md",
+      "git_blob_sha1": "afd51660abd2c9e1cc1553ce5eec37853754fb72",
+      "sha256": "06310d95e53bbad189d3e3a9b287d588544acb1a80cc3c6103fbe7877247defb",
+      "bytes": 16188,
+      "original_manifest_hash": "git_blob_sha1"
+    },
+    {
+      "path": "scripts/check_shor_fast_rough_interval_gcd.py",
+      "git_blob_sha1": "e767f439884a7eb0a7639df8ee0addbc6d95d1d2",
+      "sha256": "7c34f7e0acd87cf1f0fc74f1c772bfd7d61277d37748c476a36fe8719f620e8a",
+      "bytes": 5555,
+      "original_manifest_hash": "git_blob_sha1"
+    }
+  ],
+  "original_status": "UNRESOLVED_EXACT_FRONTIER",
+  "residue": "ROUGH_SEMIPRIME_B2_COARSE_LOCATOR",
+  "raw_audit": [
+    "execution-linked field mismatch: publication_id",
+    "return artifact missing",
+    "invalid terminal_verdict",
+    "invalid method_harvest",
+    "invalid independence_status",
+    "invalid source_exposure_status",
+    "output digest drift: research_returns/SHOR_FAST_ROUGH_INTERVAL_GCD_RETURN_20260828.md",
+    "output digest drift: scripts/check_shor_fast_rough_interval_gcd.py"
+  ],
+  "checker": "PASS generated_legal_cases=21477 rational_projector_checks=1280 square_multiplicity_guard=B3_p11_z22"
+}
