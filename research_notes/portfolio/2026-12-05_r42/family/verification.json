@@ -1,0 +1,108 @@
+{
+  "arbitrary_graphs": {
+    "graphs": 8474,
+    "same_cycle_pairs": 5965,
+    "start_answers": 404394,
+    "target_pairs": 81711,
+    "two_piece_pairs": 12114
+  },
+  "finite": {
+    "action_pairs_with_equal_packets": 442556,
+    "entries_cycle": 1825968,
+    "entries_exit": 2465304,
+    "entries_stop": 1242936,
+    "global_constructions": 48180,
+    "named_entrances": 5534208,
+    "no_selected_pivot": 358208,
+    "postselected_keys": 115440,
+    "raw_answers": 4381248,
+    "rebuilds_and_reversals": 692064,
+    "same_original_cycle_keys": 272,
+    "starting_on_selected_pivot": 230880,
+    "tables": 2417
+  },
+  "inverse": [
+    {
+      "case": "separated by singleton",
+      "packet_equal_for_masks_in_order": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "case": "invisible interior loop",
+      "packet_equal_for_masks_in_order": [
+        true,
+        true
+      ]
+    }
+  ],
+  "regression": [
+    {
+      "F": [],
+      "hits": [
+        false,
+        false
+      ],
+      "strict": [
+        false,
+        false
+      ],
+      "tags": [
+        [
+          7,
+          false
+        ],
+        [
+          6,
+          false
+        ]
+      ]
+    },
+    {
+      "F": [
+        1
+      ],
+      "hits": [
+        true,
+        true
+      ],
+      "strict": [
+        true,
+        true
+      ],
+      "tags": [
+        [
+          7,
+          false
+        ],
+        [
+          6,
+          true
+        ]
+      ]
+    }
+  ],
+  "sizes": [
+    {
+      "case": "single eligible key",
+      "eligible_keys": 1,
+      "global_index_bytes": 1726,
+      "n": 128,
+      "old_packet_bytes": 34,
+      "s": 1,
+      "sum_R41_index_bytes": 284
+    },
+    {
+      "case": "many eligible keys",
+      "eligible_keys": 128,
+      "global_index_bytes": 6999,
+      "n": 64,
+      "old_packet_bytes": 72,
+      "s": 4,
+      "sum_R41_index_bytes": 85060
+    }
+  ]
+}
