@@ -1,8 +1,8 @@
 {
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_ALLOCATION_MAP_V1",
-  "source_commit": "f40c9f9df0037cc0c7fe9b9d85cdf152343b08f8",
-  "inventory_snapshot_id": "INV-60b07987bca6fe67d6561b1e7ee7ae9e",
-  "as_of": "2026-12-05T03:07:51.269725+00:00",
+  "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
+  "inventory_snapshot_id": "INV-e109c0dcf182fd13208787d428775b68",
+  "as_of": "2026-12-05T03:24:36.608342+00:00",
   "authority": "RESOURCE_ALLOCATION_ONLY_NOT_OBJECTIVE_TASK_CLAIM_OR_MATHEMATICAL_AUTHORITY",
   "mapping_report_path": "research_notes/control_audits/2026-12-01_equal_mother_f8fa80/mother_problem_mapping.md",
   "mapping_audit_baseline": {
@@ -35,19 +35,19 @@
     }
   },
   "current_inventory_evidence": {
-    "source_commit": "f40c9f9df0037cc0c7fe9b9d85cdf152343b08f8",
+    "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
     "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
     "all_tasks": {
-      "initial_request_id": "codex-e37119-r48-all",
-      "snapshot_id": "INV-60b07987bca6fe67d6561b1e7ee7ae9e",
-      "as_of": "2026-12-05T03:07:51.269725+00:00",
+      "initial_request_id": "codex-e37119-r49-all",
+      "snapshot_id": "INV-e109c0dcf182fd13208787d428775b68",
+      "as_of": "2026-12-05T03:24:36.608342+00:00",
       "pages": 6,
       "unique_tasks_returned": 554
     },
     "needs_dispatch": {
-      "initial_request_id": "codex-e37119-r48-pending",
-      "snapshot_id": "INV-9585d3339749e12dfa9593fb266eb0bf",
-      "as_of": "2026-12-05T03:11:16.564821+00:00",
+      "initial_request_id": "codex-e37119-r49-pending",
+      "snapshot_id": "INV-3f3072ad3e50e2cd08cfe93ca6b6e36a",
+      "as_of": "2026-12-05T03:28:33.731704+00:00",
       "pages": 4,
       "unique_tasks_returned": 350
     },
@@ -332,11 +332,31 @@
       "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf"
     },
     "latest_verified_recheck": {
-      "source_commit": "f40c9f9df0037cc0c7fe9b9d85cdf152343b08f8",
+      "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
       "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
       "same_rows_and_fields_as_activation": false,
       "same_rows_and_fields_as_previous_verified_read": true,
       "full_and_pending": {
+        "all": {
+          "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
+          "snapshot_id": "INV-e109c0dcf182fd13208787d428775b68",
+          "as_of": "2026-12-05T03:24:36.608342+00:00",
+          "initial_request": "codex-e37119-r49-all",
+          "pages": 6,
+          "rows": 554,
+          "canonical_rows_sha256": "6e5acdf00098e2180bc11c2158dc726680d347622f947932608d7de162cf40d3"
+        },
+        "pending": {
+          "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
+          "snapshot_id": "INV-3f3072ad3e50e2cd08cfe93ca6b6e36a",
+          "as_of": "2026-12-05T03:28:33.731704+00:00",
+          "initial_request": "codex-e37119-r49-pending",
+          "pages": 4,
+          "rows": 350,
+          "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
+        }
+      },
+      "prior_full_and_pending": {
         "all": {
           "source_commit": "f40c9f9df0037cc0c7fe9b9d85cdf152343b08f8",
           "snapshot_id": "INV-60b07987bca6fe67d6561b1e7ee7ae9e",
@@ -351,26 +371,6 @@
           "snapshot_id": "INV-9585d3339749e12dfa9593fb266eb0bf",
           "as_of": "2026-12-05T03:11:16.564821+00:00",
           "initial_request": "codex-e37119-r48-pending",
-          "pages": 4,
-          "rows": 350,
-          "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
-        }
-      },
-      "prior_full_and_pending": {
-        "all": {
-          "source_commit": "849428e2f21cfce5e2f6a14da4e2db1caf2496b4",
-          "snapshot_id": "INV-96e119701667ea6c95ac0f0d5e6c7091",
-          "as_of": "2026-12-05T02:51:27.065144+00:00",
-          "initial_request": "codex-e37119-r47-all",
-          "pages": 6,
-          "rows": 554,
-          "canonical_rows_sha256": "6e5acdf00098e2180bc11c2158dc726680d347622f947932608d7de162cf40d3"
-        },
-        "pending": {
-          "source_commit": "849428e2f21cfce5e2f6a14da4e2db1caf2496b4",
-          "snapshot_id": "INV-15e045da77fe60b353926570118f8f45",
-          "as_of": "2026-12-05T02:55:11.613361+00:00",
-          "initial_request": "codex-e37119-r47-pending",
           "pages": 4,
           "rows": 350,
           "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
@@ -735,6 +735,54 @@
             "snapshot_id": "INV-01b94deb6491f097fb7586e1bd36ea30",
             "as_of": "2026-12-05T02:37:05.660061+00:00",
             "initial_request": "codex-e37119-r46-pending",
+            "pages": 4,
+            "rows": 350,
+            "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
+          }
+        },
+        "changed_task_fields": {},
+        "pending_rows_changed": false
+      },
+      {
+        "source_commit": "f40c9f9df0037cc0c7fe9b9d85cdf152343b08f8",
+        "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
+        "same_rows_and_fields_as_activation": false,
+        "same_rows_and_fields_as_previous_verified_read": true,
+        "full_and_pending": {
+          "all": {
+            "source_commit": "f40c9f9df0037cc0c7fe9b9d85cdf152343b08f8",
+            "snapshot_id": "INV-60b07987bca6fe67d6561b1e7ee7ae9e",
+            "as_of": "2026-12-05T03:07:51.269725+00:00",
+            "initial_request": "codex-e37119-r48-all",
+            "pages": 6,
+            "rows": 554,
+            "canonical_rows_sha256": "6e5acdf00098e2180bc11c2158dc726680d347622f947932608d7de162cf40d3"
+          },
+          "pending": {
+            "source_commit": "f40c9f9df0037cc0c7fe9b9d85cdf152343b08f8",
+            "snapshot_id": "INV-9585d3339749e12dfa9593fb266eb0bf",
+            "as_of": "2026-12-05T03:11:16.564821+00:00",
+            "initial_request": "codex-e37119-r48-pending",
+            "pages": 4,
+            "rows": 350,
+            "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
+          }
+        },
+        "prior_full_and_pending": {
+          "all": {
+            "source_commit": "849428e2f21cfce5e2f6a14da4e2db1caf2496b4",
+            "snapshot_id": "INV-96e119701667ea6c95ac0f0d5e6c7091",
+            "as_of": "2026-12-05T02:51:27.065144+00:00",
+            "initial_request": "codex-e37119-r47-all",
+            "pages": 6,
+            "rows": 554,
+            "canonical_rows_sha256": "6e5acdf00098e2180bc11c2158dc726680d347622f947932608d7de162cf40d3"
+          },
+          "pending": {
+            "source_commit": "849428e2f21cfce5e2f6a14da4e2db1caf2496b4",
+            "snapshot_id": "INV-15e045da77fe60b353926570118f8f45",
+            "as_of": "2026-12-05T02:55:11.613361+00:00",
+            "initial_request": "codex-e37119-r47-pending",
             "pages": 4,
             "rows": 350,
             "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
@@ -1125,7 +1173,8 @@
       "available_for_budget": true,
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
-        "research_task_records/RS-OAI7-142-A-20261007-6F2A81/TP2-09F4B82473C4DD17CDA3.json"
+        "research_task_records/RS-OAI7-142-A-20261007-6F2A81/TP2-09F4B82473C4DD17CDA3.json",
+        "research_notes/portfolio/2026-12-05_r49/jacobi/README.md"
       ],
       "recheck_after": null
     },
@@ -1433,7 +1482,10 @@
         "research_notes/portfolio/2026-12-05_r48/factor/README.md",
         "research_notes/portfolio/2026-12-05_r48/factor/finite.md",
         "research_notes/portfolio/2026-12-05_r48/factor/trace_classes.md",
-        "research_notes/portfolio/2026-12-05_r48/factor/trace_classes.py"
+        "research_notes/portfolio/2026-12-05_r48/factor/trace_classes.py",
+        "research_notes/portfolio/2026-12-05_r49/factor/README.md",
+        "research_notes/portfolio/2026-12-05_r49/factor/rate.md",
+        "research_notes/portfolio/2026-12-05_r49/factor/finite.md"
       ],
       "recheck_after": null,
       "recovery_condition": "If this precise continuation is consumed or ceases to be executable, reconcile the durable frontier and this same account before selecting another unit.",
@@ -1579,7 +1631,8 @@
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
         "research_task_records/RS-C77-RATIONAL-POSITIVE-RATIO-20261123/TP2-7352AE047A4BE2383892.json",
-        "https://github.com/awdawmip/enterprise-math/blob/bf9ec657b79e6813b1681be5b667f5c8aacb4a5f/research_notes/portable_direct/2026-12-03_r6_c77_curvature_lattice_collision_rate_1e8e51fc.md"
+        "https://github.com/awdawmip/enterprise-math/blob/bf9ec657b79e6813b1681be5b667f5c8aacb4a5f/research_notes/portable_direct/2026-12-03_r6_c77_curvature_lattice_collision_rate_1e8e51fc.md",
+        "research_notes/portfolio/2026-12-05_r49/c77/README.md"
       ],
       "recheck_after": null
     },
@@ -1737,7 +1790,9 @@
         "research_notes/portfolio/2026-12-05_r47/README.md",
         "research_notes/portfolio/2026-12-05_r47/family/README.md",
         "research_notes/portfolio/2026-12-05_r48/README.md",
-        "research_notes/portfolio/2026-12-05_r48/family/README.md"
+        "research_notes/portfolio/2026-12-05_r48/family/README.md",
+        "research_notes/portfolio/2026-12-05_r49/family/README.md",
+        "research_notes/portfolio/2026-12-05_r49/family/ordered.md"
       ],
       "recheck_after": null,
       "recovery_condition": "If this precise continuation is consumed or ceases to be executable, reconcile the durable frontier and this same account before selecting another unit.",
