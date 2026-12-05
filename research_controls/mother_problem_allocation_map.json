@@ -155,30 +155,57 @@
       }
     ],
     "latest_unchanged_recheck": {
-      "source_commit": "140a8e13beaaa6ae538a798af7fb140c76683271",
+      "source_commit": "42d91c5ab06315813b3d0dc849603bf63522b72b",
       "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
       "same_rows_and_fields_as_activation": true,
       "full_and_pending": {
         "all": {
-          "source_commit": "140a8e13beaaa6ae538a798af7fb140c76683271",
-          "snapshot_id": "INV-1cdc34c399db8436ee97fa9c51aec5be",
-          "as_of": "2026-12-04T16:00:51.152186+00:00",
-          "initial_request": "codex-e37119-r37-all",
+          "source_commit": "42d91c5ab06315813b3d0dc849603bf63522b72b",
+          "snapshot_id": "INV-a1288ff4db297c359608cc9344522205",
+          "as_of": "2026-12-04T23:53:57.195815+00:00",
+          "initial_request": "codex-e37119-r38-all",
           "pages": 6,
           "rows": 554,
           "canonical_rows_sha256": "bbd5d38c153f05f1d6f4350e0d9474059c735615f9f98bb352732b57ac7fccc8"
         },
         "pending": {
-          "source_commit": "140a8e13beaaa6ae538a798af7fb140c76683271",
-          "snapshot_id": "INV-3fc92326acf1576eaf75804b8d304d31",
-          "as_of": "2026-12-04T16:02:40.588124+00:00",
-          "initial_request": "codex-e37119-r37-pending",
+          "source_commit": "42d91c5ab06315813b3d0dc849603bf63522b72b",
+          "snapshot_id": "INV-6e9fd1f787e8fae098e560fcfa1e4575",
+          "as_of": "2026-12-04T23:52:02.975997+00:00",
+          "initial_request": "codex-e37119-r38-pending",
           "pages": 4,
           "rows": 350,
           "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
         }
       }
-    }
+    },
+    "previous_unchanged_rechecks": [
+      {
+        "source_commit": "140a8e13beaaa6ae538a798af7fb140c76683271",
+        "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
+        "same_rows_and_fields_as_activation": true,
+        "full_and_pending": {
+          "all": {
+            "source_commit": "140a8e13beaaa6ae538a798af7fb140c76683271",
+            "snapshot_id": "INV-1cdc34c399db8436ee97fa9c51aec5be",
+            "as_of": "2026-12-04T16:00:51.152186+00:00",
+            "initial_request": "codex-e37119-r37-all",
+            "pages": 6,
+            "rows": 554,
+            "canonical_rows_sha256": "bbd5d38c153f05f1d6f4350e0d9474059c735615f9f98bb352732b57ac7fccc8"
+          },
+          "pending": {
+            "source_commit": "140a8e13beaaa6ae538a798af7fb140c76683271",
+            "snapshot_id": "INV-3fc92326acf1576eaf75804b8d304d31",
+            "as_of": "2026-12-04T16:02:40.588124+00:00",
+            "initial_request": "codex-e37119-r37-pending",
+            "pages": 4,
+            "rows": 350,
+            "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
+          }
+        }
+      }
+    ]
   },
   "counts": {
     "canonical_tasks_total": 554,
@@ -832,33 +859,46 @@
         "docs/PORTABLE_RESEARCH_PROTOCOL.md",
         "research_resource_allocation_policy.json",
         "research_notes/portfolio/2026-12-05_r37/factor/README.md",
-        "research_notes/portfolio/2026-12-05_r37/reflection/README.md"
+        "research_notes/portfolio/2026-12-05_r37/reflection/README.md",
+        "research_notes/portfolio/2026-12-05_r38/README.md",
+        "research_notes/portfolio/2026-12-05_r38/factor/README.md"
       ],
       "recheck_after": null,
       "recovery_condition": "If this precise continuation is consumed or ceases to be executable, reconcile the durable frontier and this same account before selecting another unit.",
       "portable_frontier": {
         "mode": "INDEPENDENT_NONBLIND_PORTABLE",
-        "unit": "PUBLIC_QR_REFLECTED_RANK_COST",
+        "unit": "PUBLIC_QR_SPARSE_OCCURRENCE_LIST_COST",
         "parent_generation": "OG-15318E228599F6A76626",
         "source_commit_for_parent": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
-        "bounded_next_action_and_acceptance": "On the four admitted public inputs and the identical frozen-coordinate workload, apply the proved reflection fold to both ordinary prefix ranks and block ranks. Compare block lengths 2, 4, 8 and 16, charging the same ceil-sqrt computation, access to public T, header, directory construction, arithmetic, peak scratch bits and any shared table for both methods. Reproduce the 1,028 frozen answers by direct enumeration. Identify the observed space/query/setup Pareto choices, including a negative comparison if folding does not pay. No private factors, hidden labels, uncharged global lookup or claim about S1/S2/S3.",
+        "bounded_next_action_and_acceptance": "On the same four public N = 77, 91, 119, 217, M = 225, public periods and 257 frozen-t windows per input, encode the sorted positions of marked residues in a specified sparse occurrence list. Implement endpoint rank with binary search and count complete periods, wrap-around and reflection or coordinate conversion where used. Compare against the R38 ordinary prefix and block directories on precisely the same 1,028 answers. Charge setup and validation of the public parameters, occurrence construction, position widths, header and padding, comparisons, binary-search address arithmetic, reads, persistent and peak scratch bits and the common generator under the same paid operation model. Use direct enumeration for every window and report space/setup/query Pareto choices, including a loss when a sparse list is slower or larger. Use public inputs and the published periods throughout.",
         "native_claim_or_result_granted": false,
         "previous_hold": {
           "reason": "RECHECK_CONFIRMED_COMPLETED_CHILD; original exact task receipt backlog-equalshare-20261201-1235-factor-exact SUCCEEDED at 12:41:43Z: RS-FACTOR-BLIND-QR-CRT-PREFIX-INDEX-COST TP2-F3369CF79B942BBC9DAB DONE/COMPLETE, no active claim, ACCEPTED DR-A1CDCEE97F3295286EE6. RR-79DED8D7DF67EEB5FB57 preserves exact QR/CRT rank/select and paid negative boundary; taskbook pending-publication prose is stale. OPEN parent remains, S1/S2/S3 unproved; no distinct executable scoped unit yet verified. Do not replay completed lists or infer automatic successor. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
           "recheck_after": "2026-12-03T00:30:00Z",
           "recovery_condition": "Locate or coordinate a genuinely distinct, source-authorized bounded unit within original OPEN mother, e.g. exact rank-only/select-only or compressed representation outside frozen paid obstruction, with public-N-only scope and matched cost; verify nonduplication, owner and actual authority. Do not automatically publish a broad successor."
         },
-        "frontier_ref": "e95109ef81578cf3bd4b82e471dd36a6aea2a3ef:research_notes/portfolio/2026-12-05_r37/factor/README.md",
+        "frontier_ref": "fe5bdd5ba28121271ad4a24a1cbc30dfcd03be3f:research_notes/portfolio/2026-12-05_r38/factor/README.md",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; research_objective_records/OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE/OG-15318E228599F6A76626.json @ 152fbe7fca3147669439bf2715a2d8bb648e4a90; preserve the informed public source, original terminal child and stated scope.",
-        "frontier_git_blob": "1c2fabd6e183ddf1875864f11b4aa4346f4e4431",
+        "frontier_git_blob": "f57f89921e4e26d1e26471bf00e11e933c9a8ae1",
+        "earlier_completed_portable_units": [
+          {
+            "unit": "PUBLIC_N_RANK_ONLY_PAID_BIT_COST",
+            "specification_ref": "140a8e13beaaa6ae538a798af7fb140c76683271:research_controls/mother_problem_allocation_map.json",
+            "original_frontier_ref": "5ebab46f2257ff539684d3e57faf5b4ed4a0bf96:research_notes/portfolio/2026-12-04_r36/holds/factor.md",
+            "evidence_ref": "e95109ef81578cf3bd4b82e471dd36a6aea2a3ef:research_notes/portfolio/2026-12-05_r37/factor/README.md",
+            "evidence_git_blob": "1c2fabd6e183ddf1875864f11b4aa4346f4e4431",
+            "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
+          }
+        ],
         "previous_completed_portable_unit": {
-          "unit": "PUBLIC_N_RANK_ONLY_PAID_BIT_COST",
-          "specification_ref": "140a8e13beaaa6ae538a798af7fb140c76683271:research_controls/mother_problem_allocation_map.json",
-          "original_frontier_ref": "5ebab46f2257ff539684d3e57faf5b4ed4a0bf96:research_notes/portfolio/2026-12-04_r36/holds/factor.md",
-          "evidence_ref": "e95109ef81578cf3bd4b82e471dd36a6aea2a3ef:research_notes/portfolio/2026-12-05_r37/factor/README.md",
-          "evidence_git_blob": "1c2fabd6e183ddf1875864f11b4aa4346f4e4431",
+          "unit": "PUBLIC_QR_REFLECTED_RANK_COST",
+          "specification_ref": "42d91c5ab06315813b3d0dc849603bf63522b72b:research_controls/mother_problem_allocation_map.json",
+          "original_frontier_ref": "e95109ef81578cf3bd4b82e471dd36a6aea2a3ef:research_notes/portfolio/2026-12-05_r37/factor/README.md",
+          "evidence_ref": "fe5bdd5ba28121271ad4a24a1cbc30dfcd03be3f:research_notes/portfolio/2026-12-05_r38/factor/README.md",
+          "evidence_git_blob": "f57f89921e4e26d1e26471bf00e11e933c9a8ae1",
           "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
-        }
+        },
+        "successor_source_ref": "fe5bdd5ba28121271ad4a24a1cbc30dfcd03be3f:research_notes/portfolio/2026-12-05_r38/README.md"
       }
     },
     {
@@ -1029,33 +1069,47 @@
         "research_notes/portfolio/2026-12-04_r36/holds/check.py",
         "docs/PORTABLE_RESEARCH_PROTOCOL.md",
         "research_resource_allocation_policy.json",
-        "research_notes/portfolio/2026-12-05_r37/family/README.md"
+        "research_notes/portfolio/2026-12-05_r37/family/README.md",
+        "research_notes/portfolio/2026-12-05_r38/README.md",
+        "research_notes/portfolio/2026-12-05_r38/entry/README.md",
+        "research_notes/portfolio/2026-12-05_r38/family/README.md"
       ],
       "recheck_after": null,
       "recovery_condition": "If this precise continuation is consumed or ceases to be executable, reconcile the durable frontier and this same account before selecting another unit.",
       "portable_frontier": {
         "mode": "INDEPENDENT_NONBLIND_PORTABLE",
-        "unit": "FAMILY129_SINGLE_ACCEPTANCE_UPDATE",
+        "unit": "FAMILY129_SEQUENTIAL_ACCEPTANCE_EDITS",
         "parent_generation": "OG-9C0E1497D407F544BF64",
         "source_commit_for_parent": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
-        "bounded_next_action_and_acceptance": "Fix the R37 public partial deterministic two-way transition table and input word. Change membership of exactly one state in F. Starting with the verified old six-channel certificate, give an update verifier or an obstruction for reusing the exit proof and unaffected acceptance cells. Include terminals and nonaccepting cycles, count the dependency index, edit, verification time and encoded bytes, and compare against a full rebuild. Start with all s=1,2 two-symbol tables and words empty, a, ab and aba; check every entry and both acceptance channels by a literal oracle. Keep the original two formal comparators closed.",
+        "bounded_next_action_and_acceptance": "Keep the public deterministic partial transition table and word fixed and apply a sequence of edits to the current accepting set F, allowing insertion, deletion and reversal of an earlier edit. Use the R38 named-entry summary and its worst-case space bound as an entry-only comparator. Specify reusable indexing state for the full certificate and how it is maintained after each edit. After every edit export every internal H bit and the complete original six-channel certificate for all named entries, and compare byte-for-byte with a fresh static rebuild. Include empty words, undefined transitions and nonaccepting cycles. On the R38 s=1,2 two-symbol tables and words empty, a, ab and aba, exercise every ordered pair of toggles, including repeated toggles and both orders of distinct states. Account separately for preprocessing, maintained index bytes, update, verification and full export; exhibit when a rebuild is preferable or when the proposed reuse fails. The two original formal comparators retain their terminal outcomes.",
         "native_claim_or_result_granted": false,
         "previous_hold": {
           "reason": "RECHECK_SOURCE_TERMINAL_REVIEW_FOUND; TP2-61D08EEA98B46ED15916 bound to this OPEN generation. RR-9FFBBB42790CCECD2FF8 SUCCESS records both fixed formal comparators actually passed; DR-9B722991A865BCD49B36 ACCEPTED/ARCHIVE terminal Source review. No remaining authorized comparator rerun per Result; the original read returned CONTROL_REQUEST_NOT_FOUND, and fresh exact read e37119-rotation12-recheck-family SUCCEEDED at 2026-12-02T13:33:15Z: Task DONE/COMPLETE with no active claim. Four pages of INV-1920b56621dd70bfe56e57125c8fa2d4 (as of 13:33:52Z) independently matched all 349 pending task/publication pairs to the allocation map; none maps to this parent. No separate executable unit within the narrow first-round family129 scope established. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
           "recheck_after": "2026-12-03T00:30:00Z",
           "recovery_condition": "Restore on a distinct executable unit in the narrow original family129 scope, or record an authorized parent-level disposition. Keep the completed two-comparator result, the OPEN account with its earned priority, and separate accounting for the seven OAI mothers. The current exact child state is verified by e37119-rotation12-recheck-family."
         },
-        "frontier_ref": "e95109ef81578cf3bd4b82e471dd36a6aea2a3ef:research_notes/portfolio/2026-12-05_r37/family/README.md",
+        "frontier_ref": "fe5bdd5ba28121271ad4a24a1cbc30dfcd03be3f:research_notes/portfolio/2026-12-05_r38/family/README.md",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; research_objective_records/OBJ-PUBLIC-MATH-ABSORPTION-20261007/OG-9C0E1497D407F544BF64.json @ 152fbe7fca3147669439bf2715a2d8bb648e4a90; preserve the informed public source, original terminal child and stated scope.",
-        "frontier_git_blob": "520d6e3ec14d4dc3f17d8d06aa166e33aafb9981",
+        "frontier_git_blob": "1d94d395411fe340193900c23b866a1806c216f9",
+        "earlier_completed_portable_units": [
+          {
+            "unit": "FAMILY129_SHARED_POSITIVE_AND_NEGATIVE_CERTIFICATE_COST",
+            "specification_ref": "140a8e13beaaa6ae538a798af7fb140c76683271:research_controls/mother_problem_allocation_map.json",
+            "original_frontier_ref": "5ebab46f2257ff539684d3e57faf5b4ed4a0bf96:research_notes/portfolio/2026-12-04_r36/holds/family.md",
+            "evidence_ref": "e95109ef81578cf3bd4b82e471dd36a6aea2a3ef:research_notes/portfolio/2026-12-05_r37/family/README.md",
+            "evidence_git_blob": "520d6e3ec14d4dc3f17d8d06aa166e33aafb9981",
+            "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
+          }
+        ],
         "previous_completed_portable_unit": {
-          "unit": "FAMILY129_SHARED_POSITIVE_AND_NEGATIVE_CERTIFICATE_COST",
-          "specification_ref": "140a8e13beaaa6ae538a798af7fb140c76683271:research_controls/mother_problem_allocation_map.json",
-          "original_frontier_ref": "5ebab46f2257ff539684d3e57faf5b4ed4a0bf96:research_notes/portfolio/2026-12-04_r36/holds/family.md",
-          "evidence_ref": "e95109ef81578cf3bd4b82e471dd36a6aea2a3ef:research_notes/portfolio/2026-12-05_r37/family/README.md",
-          "evidence_git_blob": "520d6e3ec14d4dc3f17d8d06aa166e33aafb9981",
+          "unit": "FAMILY129_SINGLE_ACCEPTANCE_UPDATE",
+          "specification_ref": "42d91c5ab06315813b3d0dc849603bf63522b72b:research_controls/mother_problem_allocation_map.json",
+          "original_frontier_ref": "e95109ef81578cf3bd4b82e471dd36a6aea2a3ef:research_notes/portfolio/2026-12-05_r37/family/README.md",
+          "evidence_ref": "fe5bdd5ba28121271ad4a24a1cbc30dfcd03be3f:research_notes/portfolio/2026-12-05_r38/family/README.md",
+          "evidence_git_blob": "1d94d395411fe340193900c23b866a1806c216f9",
           "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
-        }
+        },
+        "successor_source_ref": "fe5bdd5ba28121271ad4a24a1cbc30dfcd03be3f:research_notes/portfolio/2026-12-05_r38/README.md"
       }
     },
     {
