@@ -1,0 +1,174 @@
+{
+  "schema": "EM_R20_UNIFIED_REPLAY_V1",
+  "status": "PASS",
+  "frozen_dependency_count": 12,
+  "frozen_dependencies": [
+    {
+      "path": "REPORT.md",
+      "sha256": "cbd4c2f9a76d64c28a0aa8d80f3adf2699ac5995cc1ebf49e37f6e2fb2c43002",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "sha256": "1a0f9d700874891e56fc5c318b96a58b6d418bf75c6776771bf3b6d1ff601e80",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "PACKAGE_MANIFEST.json",
+      "sha256": "2b3cfaa4eb04d5830beefb6b631e218835228e85d5b07c7032389bc6d82e5413",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "INTEGER_DIAGONALS_AND_ORIGINAL_CORRELATIONS.md",
+      "sha256": "fc2e8aa4e8e010c0de5bcdb528f4675a7bc14c9feeb86c226f4c6a6f59ec18fc",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "arithmetic/MIXED_CORRELATIONS_AND_FIRST_PRIMITIVE.md",
+      "sha256": "3aae9ecc802178dd9ab86c19912c9a4aaec41ede61f10e02d0f5f442d4ce73fe",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "arithmetic/POSITIVE_WINDOWS_AND_SECOND_PRIMITIVE.md",
+      "sha256": "56964575dda1c1fb57654e1892f5ce328919374ea4eb64e10c0a138fed3a66aa",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "arithmetic/POSITIVE_WINDOW_CORRELATION_CRITERION.md",
+      "sha256": "aa79f0d74b742ce8e4bd15569c23efb319775f3a142c824e2d51bfd048b29abf",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "diagonal/PRIMORIAL_DICKMAN_DISPERSION.md",
+      "sha256": "c6d3c526df6911a4e8a0af5d38bf1ce241d6728e4ad47e3238bfc0060aba126e",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "diagonal/dickman_dispersion_certificate.json",
+      "sha256": "5da318ff28280ff282f0e97cc655fd580dcd5f3b0d3e88b1b1bf6918437f3aa5",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_joint_wheel_period_mass_three_box_20261205/arithmetic/JOINT_WHEEL_FREQUENCIES.md",
+      "sha256": "6a80486bf4e8e5bbff5e15a106eefeba718c107df0e32ec1dd2f6b07f4c5df51",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_joint_wheel_period_mass_three_box_20261205/diagonal/ROUGH_SQUARE_MEAN_AND_RETAINED_DIAGONAL.md",
+      "sha256": "946b73e1b00b1cea8d021a78e80f578a14f363a2af38f07c93f7a42b4aa51bfc",
+      "status": "VERIFIED"
+    },
+    {
+      "path": "previous/riemann_joint_wheel_period_mass_three_box_20261205/POLYNOMIAL_WHEEL_AND_SUMMABLE_ERRORS.md",
+      "sha256": "5a323c7a6053b1e27fcfbb9e9c0236f978a6627e99513c44c567507efad09949",
+      "status": "VERIFIED"
+    }
+  ],
+  "certificate_count": 4,
+  "certificates": [
+    {
+      "generator": "replay.py:hard_window_probe",
+      "generator_sha256": "e9c3dcaee0dd6befb0d30c370ff3652e05cee80b1d1bcd16e7ec5121cbeb8d99",
+      "certificate": "minimal_probe.json",
+      "certificate_sha256": "9c8cd7d11a044fbdae5b16d7c99cf7af0e5beb3bbf251aaebc5ab259e4899feb",
+      "comparison": "BYTE_EXACT",
+      "additional_check": "Both one-sided Peano identities, exact symbolic"
+    },
+    {
+      "generator": "arithmetic/certify_rough_source_blocks.py",
+      "generator_sha256": "830cc863be2a7695dfba59230ec073ef2fb84f0aa3ba75f5bd9a9a37cfa3db27",
+      "certificate": "arithmetic/rough_source_blocks_certificate.json",
+      "certificate_sha256": "1a19640fb70881b9ace4f3ea687d118bab1e27a2532d9e7a7ec82ff2759d966c",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "diagonal/certify_second_order_structure.py",
+      "generator_sha256": "64f0d749cafbc3cc8118b65d374c58c618d4e3e54b4b641d3564486df79d97c0",
+      "certificate": "diagonal/second_order_structure_certificate.json",
+      "certificate_sha256": "068852fa4b329a2c87ca1adae0ee5e72d03403b8bb43f1557178e12134791028",
+      "comparison": "BYTE_EXACT"
+    },
+    {
+      "generator": "sampling/certify_positive_window_transfer.py",
+      "generator_sha256": "252987546ee61d4c8dd9629fad396e49de684cf5e94fd1529a1f2cedf79d7bd1",
+      "certificate": "sampling/positive_window_transfer_certificate.json",
+      "certificate_sha256": "9a0abaed3346f027db11d34d700e433fc0cf9fb8bf5e3d87dac564cab9f48521",
+      "comparison": "BYTE_EXACT"
+    }
+  ],
+  "proof_bindings": [
+    {
+      "path": "HARD_WINDOWS_AND_CUMULATIVE_ONE_SIDED_ENERGY.md",
+      "sha256": "c071e37e17c6e15877ef08b3a09e978fb98a0c2fd203626c8332a0a82f2cb757"
+    },
+    {
+      "path": "arithmetic/ROUGH_ALMOST_PRIME_SIGNS_AND_POSITIVE_BLOCK.md",
+      "sha256": "5a97c1be9f19cf17bd4f7de54b4a6e55e0b939f1fe5796687861eadf76bfe7df"
+    },
+    {
+      "path": "diagonal/DICKMAN_SECOND_ORDER_AND_TRUE_SOURCE_CONSTANTS.md",
+      "sha256": "ab52dc148f9b10ba7ebadda2e8dc5b15814bc82c62eae5e3c943e420150a327f"
+    },
+    {
+      "path": "sampling/POSITIVE_WINDOW_INTEGER_ENERGY_TRANSFER.md",
+      "sha256": "a88da3dc6f5fdd3d8f30484efeea7c3829d991e183b74221b924f5be733607c6"
+    }
+  ],
+  "cross_branch_bindings": {
+    "hard_and_positive_endpoint_conventions": "DISTINCT_AND_PAID",
+    "hard_one_sided_Peano_identities": "EXACT",
+    "hard_G_error_coefficient": "8836/3 < 3000",
+    "cumulative_integrable_quadrature_error": "WRITTEN_PROOF",
+    "actual_divisor_second_order_lower": "479/7200",
+    "fractional_positive_window_atoms": "EXACT",
+    "three_fixed_parameter_regimes": "EXACT_RATIONAL"
+  },
+  "this_replay_cost": {
+    "archived_main_programs_executed": 0,
+    "new_branch_main_programs_executed": 3,
+    "root_symbolic_definite_integral_calls": 6,
+    "root_original_unit_sources": [
+      4,
+      6
+    ],
+    "root_integer_positions": [
+      2,
+      3,
+      4
+    ],
+    "arithmetic": {
+      "G_queries": 0,
+      "mobius_table_entries": 11,
+      "new_source_instances": 1,
+      "numerical_integrations": 0,
+      "ordinary_prime_trial_checks": 1,
+      "predecessor_main_runs": 0,
+      "prime_log_evaluations": 0,
+      "totient_gcd_tests": 66,
+      "totient_table_entries": 11,
+      "zero_queries": 0
+    },
+    "diagonal": {
+      "Dickman_integrals_evaluated": 0,
+      "archived_main_programs_executed": 0,
+      "cumulant_product_updates": 36,
+      "distinct_ordered_divisor_pairs": 64,
+      "fixed_predecessor_files_read": 3,
+      "moment_coefficient_updates": 1344,
+      "new_ordinary_prime_G_queries": 0,
+      "new_prime_logarithms": 0,
+      "new_zeta_zero_queries": 0,
+      "pair_moment_evaluations": 128
+    },
+    "sampling_symbolic_definite_integral_calls": 17,
+    "new_ordinary_prime_G_queries": 0,
+    "new_ordinary_prime_prefix_sieves": 0,
+    "new_certified_prime_logarithm_evaluations": 0,
+    "Dickman_constant_integrals_recomputed": 0
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "sympy": "1.14.0"
+  },
+  "scope": "Four new finite evidence records replayed byte exactly. Analytic all-parameter theorems use the accompanying written proofs and scoped author checks; no formal independent Review is claimed."
+}

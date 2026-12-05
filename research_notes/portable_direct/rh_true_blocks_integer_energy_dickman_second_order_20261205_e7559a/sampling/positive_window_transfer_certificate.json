@@ -1,0 +1,69 @@
+{
+  "status": "PASS_EXACT_SYMBOLIC",
+  "predeclared_input": "X=2; g(x)=Omega_x(4); original positive chi",
+  "expanded_q_left": "-2*x**3 + 13*x**2 - 32*x + 38 - 22/x + 5/x**2",
+  "expanded_q_right": "x**3/16 - 17*x**2/16 + 7*x - 22 + 32/x - 16/x**2",
+  "continuous_energy": "-27/4 + 10*log(2)",
+  "integer_energy": "19/72",
+  "q_prime_jump_at_2": "-3/4",
+  "bernoulli_atom_contribution": "1/16",
+  "smooth_bernoulli_contribution": "1001/144 - 10*log(2)",
+  "integer_minus_continuous": "505/72 - 10*log(2)",
+  "two_endpoint_first_jets": "ZERO",
+  "bernoulli_identity": "EXACT",
+  "costs": {
+    "new_ordinary_prime_sources": 0,
+    "old_main_executions": 0,
+    "physical_sources": 1,
+    "affine_kernel_pieces": 2,
+    "integer_sample_positions": 4,
+    "bernoulli_smooth_segments": 3
+  },
+  "scope": "Single actual original-kernel source; not an actual prime G sign or energy measurement.",
+  "fractional_bilinear_probe": {
+    "status": "PASS_EXACT_SYMBOLIC",
+    "input": "X=2; Omega_x(3)*Omega_x(5); original positive chi",
+    "integer_pairing": "1/10",
+    "continuous_pairing": "-464*log(5)/15 - 382*log(3)/15 - 20651/2880 + 368*log(2)/3",
+    "integer_minus_continuous": "-368*log(2)/3 + 20939/2880 + 382*log(3)/15 + 464*log(5)/15",
+    "atoms": [
+      {
+        "location": "5/4",
+        "jump": "4/75",
+        "bernoulli_half": "-1/96",
+        "error_contribution": "1/1800"
+      },
+      {
+        "location": "3/2",
+        "jump": "-4/45",
+        "bernoulli_half": "-1/24",
+        "error_contribution": "-1/270"
+      },
+      {
+        "location": "5/2",
+        "jump": "-27/500",
+        "bernoulli_half": "-1/24",
+        "error_contribution": "-9/4000"
+      },
+      {
+        "location": "3",
+        "jump": "4/135",
+        "bernoulli_half": "1/12",
+        "error_contribution": "-1/405"
+      }
+    ],
+    "bernoulli_identity": "EXACT",
+    "endpoint_first_jets": "ZERO",
+    "costs": {
+      "physical_sources": 2,
+      "physical_pieces": 6,
+      "nonzero_physical_pieces": 4,
+      "integer_sample_positions": 4,
+      "new_ordinary_prime_sources": 0,
+      "old_main_executions": 0
+    },
+    "scope": "Fractional breakpoints and mixed original-source pairing, not actual prime G data."
+  },
+  "schema": "EM_R20_POSITIVE_WINDOW_TRANSFER_PROBE_V1",
+  "script_sha256": "252987546ee61d4c8dd9629fad396e49de684cf5e94fd1529a1f2cedf79d7bd1"
+}

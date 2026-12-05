@@ -1,0 +1,74 @@
+{
+  "schema": "EM_R20_POSITIVE_WINDOW_TRANSFER_DEPENDENCIES_V1",
+  "scientific_predecessor_source": "d2fc8b90e253be1a6e9740e826b3bbb4d9fa4ac4",
+  "entry": "sampling/certify_positive_window_transfer.py",
+  "arguments": {
+    "--output": "chosen output JSON path"
+  },
+  "runtime_input_files": [],
+  "runtime_dependencies": {
+    "python": "3",
+    "sympy_observed_version": "1.14.0",
+    "network_required": false
+  },
+  "mathematical_dependencies_not_executed": [
+    {
+      "path": "previous/round19/arithmetic/POSITIVE_WINDOWS_AND_SECOND_PRIMITIVE.md",
+      "sha256": "56964575dda1c1fb57654e1892f5ce328919374ea4eb64e10c0a138fed3a66aa",
+      "use": "Same positive chi, density-free window constants, continuous mixed230/250 and energy260/150 bounds; original theta(t)<=5t dependency remains inherited"
+    },
+    {
+      "path": "previous/round19/arithmetic/POSITIVE_WINDOW_CORRELATION_CRITERION.md",
+      "sha256": "aa79f0d74b742ce8e4bd15569c23efb319775f3a142c824e2d51bfd048b29abf",
+      "use": "Fixed R=X^(2/3), primorial cutoff log(X)/60, continuous actual correlation criterion and diagonal Dickman term"
+    },
+    {
+      "path": "previous/round19/INTEGER_DIAGONALS_AND_ORIGINAL_CORRELATIONS.md",
+      "sha256": "fc2e8aa4e8e010c0de5bcdb528f4675a7bc14c9feeb86c226f4c6a6f59ec18fc",
+      "use": "Original single-source kernel formulas and actual source-square covering argument"
+    },
+    {
+      "path": "previous/round18/diagonal/ROUGH_SQUARE_MEAN_AND_RETAINED_DIAGONAL.md",
+      "sha256": "946b73e1b00b1cea8d021a78e80f578a14f363a2af38f07c93f7a42b4aa51bfc",
+      "use": "Uniform actual smooth L_R source-square estimate and h_R upper bound; no old program executed"
+    }
+  ],
+  "local_bindings": [
+    {
+      "path": "sampling/POSITIVE_WINDOW_INTEGER_ENERGY_TRANSFER.md",
+      "sha256": "a88da3dc6f5fdd3d8f30484efeea7c3829d991e183b74221b924f5be733607c6"
+    },
+    {
+      "path": "sampling/certify_positive_window_transfer.py",
+      "sha256": "252987546ee61d4c8dd9629fad396e49de684cf5e94fd1529a1f2cedf79d7bd1"
+    },
+    {
+      "path": "sampling/positive_window_transfer_certificate.json",
+      "sha256": "9a0abaed3346f027db11d34d700e433fc0cf9fb8bf5e3d87dac564cab9f48521"
+    }
+  ],
+  "costs_per_final_entry": {
+    "old_main_executions": 0,
+    "new_prime_sieves": 0,
+    "new_G_values": 0,
+    "new_actual_source_prefixes": 0,
+    "unit_source_kernels_used": [
+      3,
+      4,
+      5
+    ],
+    "integer_positions_per_case": 4,
+    "case_count": 2,
+    "nonzero_bilinear_physical_pieces": 4,
+    "bilinear_physical_pieces_including_zero": 6,
+    "new_certified_prime_logarithm_evaluations": 0,
+    "formal_logarithm_symbols": [
+      "log(2)",
+      "log(3)",
+      "log(5)"
+    ],
+    "symbolic_definite_integral_calls": 17
+  },
+  "scope": "Exact symbolic one-source and fractional two-source identities, plus author theorem. No finite actual prime-G claim; asymptotic L_R source bounds remain mathematical dependencies rather than recomputed source data.",
+  "portability": "No runtime absolute path or timestamp in the certificate; predecessor labels in this manifest are fixed relative scientific labels."
+}
