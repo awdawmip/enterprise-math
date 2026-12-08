@@ -1,0 +1,50 @@
+{
+  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_REPLAY_V1",
+  "status": "PASS",
+  "scope": "Independent author replay of the x-adaptive cutoff note: algebra, c_S enclosure, and numerical constants only. The parent absolute error (2.5)/(3.3) is a frozen input; no parent generator, zero query, or network access is used.",
+  "input_snapshot": "12c62df3f960d71d716e2dd008f8c18075af845b",
+  "command": "python -B verify.py",
+  "exit_code": 0,
+  "all_checks_passed": true,
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 13413,
+      "sha256": "cf781f04215255de482a44ecd9bc6035ffcd8a1bb40965a0eedca705919dcf87"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 8520,
+      "sha256": "6223f915492c557a6c2092b7702cdbb8259ad866015cebc3af3f1f40939d600f"
+    },
+    {
+      "path": "verification_output.json",
+      "bytes": 2594,
+      "sha256": "72be120a9ba047b08b4290932797fd0889521a947fe1eb2f76c0bab3839caa23"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2990,
+      "sha256": "c91d97c0ff935bec20974a2210cbdaf10e60fb02a4aee0e9f85f01b31d00dadd"
+    },
+    {
+      "path": "AUTHOR_CHECKS.md",
+      "bytes": 4183,
+      "sha256": "db8d9696b57327afdb2fc04069cbc4dd76baa3da3430342fbfeffca8cca20d8c"
+    }
+  ],
+  "new_zero_queries": 0,
+  "new_original_G_queries": 0,
+  "parent_generators_executed": 0,
+  "network_access": false,
+  "certified_identities": {
+    "b_xi0_zero": true,
+    "delta_equals_7_over_24_minus_s_over_2": true,
+    "V_plus_3delta2_equals_M2": true,
+    "M1_minus_2A0M0_zero": true,
+    "Mstar_in_parent_bracket": true,
+    "Efixed_xi0_exceeds_Mstar": true
+  },
+  "conclusion": "Under the parent's frozen local inversion and absolute error, the x-adaptive cutoff R(x)=floor(e^{xi0} sqrt x) makes the centre-domain main term vanish, giving A(x)=O(x (log log x)^3 / log^2 x) and E_chi(A)=o(X/L^2). This is a different observable from the fixed-window family, so the parent's M_* lower bound is not contradicted.",
+  "review_status": "AUTHOR CHECK ONLY; NOT AN INDEPENDENT REVIEW; NOT FOUNDATION; NOT WORKING TRUTH"
+}

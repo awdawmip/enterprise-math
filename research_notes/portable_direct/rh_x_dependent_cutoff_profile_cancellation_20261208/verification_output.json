@@ -1,0 +1,66 @@
+{
+  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V1",
+  "scope": "independent algebra and numerical check; the parent asymptotic and its absolute error (2.5)/(3.3) are used as frozen inputs",
+  "prime_sieve_limit": 2000000,
+  "primes_found": 148933,
+  "cS_interval": {
+    "lower": "1.33258177588390744408280289900580201695725339098282340649387",
+    "upper": "1.33258953021865387256586904281664103350879011173028028874615",
+    "tail_bound": 7.754332746428483e-06,
+    "rounding_allowance": 1e-12
+  },
+  "decimal_values": {
+    "log2": "0.693147180559945309417232121458176568075500134360255254120680",
+    "xi0_mid": "-0.966151677351349021552795819088500815138646583406232779969160",
+    "xi0_interval": [
+      "-0.966155554518722235794328890993920323414414943779961221095300",
+      "-0.966147800183975807311262747183081306862878223032504338843020"
+    ],
+    "xi_star_mid": "-0.91124475373804303351084642502607919776756318289277181957549",
+    "xi_star_interval": [
+      "-0.91124863090541624775237949693149870604333154326650026070163",
+      "-0.91124087657066981926931335312065968949179482251904337844935"
+    ],
+    "delta": "-0.054906923613305988041949394062421617371083400513460960393670",
+    "V_chi": "0.045823173575921815167143786759689011888504174662025461274397",
+    "M2": "0.054867484357954071260725908562116576953689604126044637402284",
+    "Mstar": "0.0595707510972376387606012375802846040454750487976907257295050",
+    "Efixed_xi0": "0.0713284785612649439639683801799796094781258074111485623078599",
+    "M2_over_V": "1.19737416848807407358772011614522308448398963591048330716580",
+    "moment_residual": "0E-59"
+  },
+  "exact_identities_in_Q_s": {
+    "b_xi0_polynomial": [
+      "0"
+    ],
+    "b_xi0_cS_coefficient": "0",
+    "delta_polynomial": [
+      "7/24",
+      "-1/2"
+    ],
+    "delta_cS_coefficient": "0",
+    "V_plus_3delta2_minus_M2": [
+      "0"
+    ],
+    "M1_minus_2A0M0": [
+      "0"
+    ]
+  },
+  "checks": {
+    "cS_interval_contains_midpoint": true,
+    "b_xi0_cS_coefficient_zero": true,
+    "b_xi0_polynomial_zero": true,
+    "delta_cS_coefficient_zero": true,
+    "delta_polynomial_equals_target": true,
+    "V_plus_3delta2_equals_M2_exactly": true,
+    "moment_M1_minus_2A0M0_zero_exactly": true,
+    "moment_M1_minus_2A0M0_numerically_below_1e_minus_40": true,
+    "V_positive": true,
+    "M2_positive": true,
+    "Mstar_positive": true,
+    "Mstar_matches_parent_bracket": true,
+    "ratio_M2_over_V_greater_than_one": true,
+    "Efixed_exceeds_Mstar": true
+  },
+  "all_passed": true
+}
