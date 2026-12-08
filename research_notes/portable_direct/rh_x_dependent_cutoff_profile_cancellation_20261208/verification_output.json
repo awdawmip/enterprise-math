@@ -1,5 +1,5 @@
 {
-  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V1",
+  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V2",
   "scope": "independent algebra and numerical check; the parent asymptotic and its absolute error (2.5)/(3.3) are used as frozen inputs",
   "prime_sieve_limit": 2000000,
   "primes_found": 148933,
@@ -46,6 +46,78 @@
       "0"
     ]
   },
+  "new_moment": {
+    "N2_polynomial": [
+      "0",
+      "4",
+      "-10",
+      "26/3"
+    ],
+    "N2_value": "0.85427223362848914856130093853438793768290056118348946853792",
+    "N2_quadrature": 0.8542722336285022,
+    "N2_minus_2A0M1": [
+      "0",
+      "2",
+      "0",
+      "-23/6"
+    ],
+    "naive_coefficient": "-0.0902245199255280402137142687269720362300053967779388036326071"
+  },
+  "finite_scan": [
+    {
+      "x": 1000000,
+      "triples": 116813,
+      "count_over_x_over_L": 1.6138312348074806,
+      "count_ratio_to_J": 0.654061163638678,
+      "density_deficit_coefficient": 4.77932164615972,
+      "M0_over_x_over_L": 0.7470571875717068,
+      "M1_over_x_over_L": 0.5458070199767271,
+      "M2_over_x_over_L": 0.4583315750407516,
+      "S": -122.12727502244235,
+      "S_over_x_over_L": -0.0016872506574879588,
+      "S_over_x_over_L2": -0.023310229272457055
+    },
+    {
+      "x": 10000000,
+      "triples": 1080768,
+      "count_over_x_over_L": 1.741992200049492,
+      "count_ratio_to_J": 0.7060028464189384,
+      "density_deficit_coefficient": 4.738674242529035,
+      "M0_over_x_over_L": 0.8087612500154622,
+      "M1_over_x_over_L": 0.5903670430285852,
+      "M2_over_x_over_L": 0.4948908404445913,
+      "S": -1456.845456618501,
+      "S_over_x_over_L": -0.0023481574418441047,
+      "S_over_x_over_L2": -0.03784782625115288
+    },
+    {
+      "x": 100000000,
+      "triples": 10010621,
+      "count_over_x_over_L": 1.8440245348970519,
+      "count_ratio_to_J": 0.7473549941651229,
+      "density_deficit_coefficient": 4.653892994038255,
+      "M0_over_x_over_L": 0.8554420743245409,
+      "M1_over_x_over_L": 0.6248127659950325,
+      "M2_over_x_over_L": 0.5241032849431027,
+      "S": -11472.510629722326,
+      "S_over_x_over_L": -0.002113314556417149,
+      "S_over_x_over_L2": -0.038928692755307616
+    }
+  ],
+  "prime_block": [
+    {
+      "x": 1000000,
+      "P": -692663.9067635989,
+      "P_over_x": -0.6926639067635989,
+      "P_over_x_plus_s": 0.000483273796346384
+    },
+    {
+      "x": 10000000,
+      "P": -6928691.719939203,
+      "P_over_x": -0.6928691719939203,
+      "P_over_x_plus_s": 0.0002780085660250009
+    }
+  ],
   "checks": {
     "cS_interval_contains_midpoint": true,
     "b_xi0_cS_coefficient_zero": true,
@@ -60,7 +132,19 @@
     "Mstar_positive": true,
     "Mstar_matches_parent_bracket": true,
     "ratio_M2_over_V_greater_than_one": true,
-    "Efixed_exceeds_Mstar": true
+    "Efixed_exceeds_Mstar": true,
+    "N2_polynomial_identity": true,
+    "N2_minus_2A0M1_polynomial": true,
+    "N2_quadrature_matches_polynomial": true,
+    "naive_coefficient_value": true,
+    "finite_scan_reproduces_table": true,
+    "leading_cancellation_all_scales": true,
+    "density_ratio_increases": true,
+    "density_deficit_coefficient_stable": true,
+    "naive_gap_at_1e8_exceeds_0.04": true,
+    "prime_block_main_term_1e6": true,
+    "prime_block_main_term_1e7": true,
+    "prime_block_deviation_decreases": true
   },
   "all_passed": true
 }

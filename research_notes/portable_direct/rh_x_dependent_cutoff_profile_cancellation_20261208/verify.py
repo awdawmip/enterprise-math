@@ -47,8 +47,8 @@ class Poly:
             vals.pop()
         if not vals:
             vals = [Fraction(0)]
-        if len(vals) > 3:
-            raise ValueError("degree > 2 not supported")
+        if len(vals) > 4:
+            raise ValueError("degree > 3 not supported")
         self.c = vals
 
     def __add__(self, other):
@@ -76,10 +76,10 @@ class Poly:
 
     def __mul__(self, other):
         if isinstance(other, Poly):
-            out = [Fraction(0)] * min(3, len(self.c) + len(other.c) - 1)
+            out = [Fraction(0)] * min(4, len(self.c) + len(other.c) - 1)
             for i, a in enumerate(self.c):
                 for j, b in enumerate(other.c):
-                    if i + j < 3:
+                    if i + j < 4:
                         out[i + j] += a * b
             return Poly(out)
         return Poly([a * other for a in self.c])
@@ -114,6 +114,13 @@ DELTA_TARGET = Poly([Fraction(7, 24), Fraction(-1, 2)])
 M0_POLY = S * 2
 M1_POLY = S * S * 5 - S * 2
 MOMENT_IDENTITY = M1_POLY - (S * Fraction(5, 4) - Fraction(1, 2)) * 2 * M0_POLY
+
+# Exact second moment N_2 = int_1^4 Omega_1(u) (log u)^2 du.
+N2_POLY = S * S * S * Fraction(26, 3) - S * S * 10 + S * 4
+N2_TARGET = Poly([0, 4, -10, Fraction(26, 3)])
+# N_2 - 2 A_0 M_1 with 2 A_0 = (5/2)s - 1.
+NAIVE_DIFF = N2_POLY - (S * Fraction(5, 4) - Fraction(1, 2)) * 2 * M1_POLY
+NAIVE_DIFF_TARGET = Poly([0, 2, 0, Fraction(-23, 6)])
 
 # ---------- numerical enclosure of c_S ----------
 
@@ -158,6 +165,131 @@ M0_num = 2 * ln2
 M1_num = 5 * ln2 * ln2 - 2 * ln2
 moment_residual = M1_num - 2 * A0 * M0_num
 
+# Exact second moment and the naive density model d nu/du = J x / log n,
+# which predicts S(x) = -J (N_2 - 2 A_0 M_1) x / L^2 + O(x/L^3).
+N2_num = Decimal(26) / 3 * ln2 ** 3 - 10 * ln2 ** 2 + 4 * ln2
+naive_coef_num = -(PI ** 2 / 12) * (2 * ln2 - Decimal(23) / 6 * ln2 ** 3)
+
+
+def omega1(u: float) -> float:
+    if 1.0 < u <= 2.0:
+        return 2.0 - 2.0 / u
+    if 2.0 < u < 4.0:
+        return 4.0 / u - 1.0
+    return 0.0
+
+
+def simpson_n2(n: int = 200_000) -> float:
+    a, b = 1.0, 4.0
+    h = (b - a) / n
+    total = 0.0
+    for i in range(n + 1):
+        u = a + i * h
+        w = 1.0 if i in (0, n) else (4.0 if i % 2 else 2.0)
+        total += w * omega1(u) * math.log(u) ** 2
+    return total * h / 3.0
+
+
+def finite_scan(x: int) -> dict:
+    """Enumerate the centre-domain triples p1<p2<p3, p3^2<n in [x,4x).
+
+    This is the finite-x version of the measure used in (3.5).  It returns
+    S(x) = sum (log(n/x)-2A_0) Omega_1(n/x) together with the first three
+    moments and the raw triple count.
+    """
+    log_x = math.log(x)
+    limit = math.isqrt(4 * x) + 1
+    ps = primes_upto(limit)
+    logs = [math.log(p) for p in ps]
+    a0f = 1.25 * math.log(2.0) - 0.5
+    s_val = m0 = m1 = m2 = 0.0
+    count = 0
+    for i, p1 in enumerate(ps):
+        l1 = logs[i]
+        if p1 * p1 * p1 >= 4 * x:
+            break
+        for j in range(i + 1, len(ps)):
+            p2 = ps[j]
+            if p1 * p2 * p2 >= 4 * x:
+                break
+            l12 = l1 + logs[j]
+            for k in range(j + 1, len(ps)):
+                p3 = ps[k]
+                n = p1 * p2 * p3
+                if n < x:
+                    continue
+                if n >= 4 * x:
+                    break
+                if p3 * p3 >= n:
+                    continue
+                lu = l12 + logs[k] - log_x
+                w = omega1(n / x)
+                s_val += (lu - 2 * a0f) * w
+                m0 += w
+                m1 += w * lu
+                m2 += w * lu * lu
+                count += 1
+    j_const = math.pi ** 2 / 12.0
+    per_l = x / log_x
+    return {
+        "x": x,
+        "triples": count,
+        "count_over_x_over_L": count / per_l,
+        "count_ratio_to_J": count / per_l / (3.0 * j_const),
+        "density_deficit_coefficient": (1.0 - count / per_l / (3.0 * j_const)) * log_x,
+        "M0_over_x_over_L": m0 / per_l,
+        "M1_over_x_over_L": m1 / per_l,
+        "M2_over_x_over_L": m2 / per_l,
+        "S": s_val,
+        "S_over_x_over_L": s_val / per_l,
+        "S_over_x_over_L2": s_val / per_l * log_x,
+    }
+
+
+def prime_scan(x: int) -> dict:
+    """Prime block P(x)=sum (log R(x)+c_S-log p) Omega_1(p/x), R(x)=sqrt(x)e^{xi0}."""
+    log_x = math.log(x)
+    cs_float = float(cs_mid)
+    xi0f = 1.25 * math.log(2.0) - 0.5 - cs_float
+    log_r = 0.5 * log_x + xi0f
+    total = 0.0
+    for p in primes_upto(4 * x):
+        if p <= x:
+            continue
+        if p >= 4 * x:
+            break
+        total += (log_r + cs_float - math.log(p)) * omega1(p / x)
+    return {
+        "x": x,
+        "P": total,
+        "P_over_x": total / x,
+        "P_over_x_plus_s": total / x + math.log(2.0),
+    }
+
+
+PRIME_ROWS = [prime_scan(10**6), prime_scan(10**7)]
+
+N2_quad = simpson_n2()
+
+if len(sys.argv) == 3 and sys.argv[1] == "--scan":
+    extra_x = int(sys.argv[2])
+    extra_row = finite_scan(extra_x)
+    out_name = f"finite_scan_{extra_x}.json"
+    with open(out_name, "w", encoding="utf-8") as fh:
+        json.dump(extra_row, fh, indent=2)
+        fh.write("\n")
+    print(json.dumps(extra_row, indent=2))
+    sys.exit(0)
+
+FINITE_EXPECTED = [
+    {"x": 10**6, "triples": 116813, "S": -122.127275, "S_over_x_over_L2": -0.023310},
+    {"x": 10**7, "triples": 1080768, "S": -1456.845457, "S_over_x_over_L2": -0.037848},
+    {"x": 10**8, "triples": 10010621, "S": -11472.510630, "S_over_x_over_L2": -0.038929},
+]
+print("running finite centre-domain scans at 10^6, 10^7, 10^8 ...", flush=True)
+FINITE_ROWS = [finite_scan(row["x"]) for row in FINITE_EXPECTED]
+
+
 # ---------- assertions ----------
 
 checks = {
@@ -180,6 +312,36 @@ checks = {
     ),
     "ratio_M2_over_V_greater_than_one": ratio > 1,
     "Efixed_exceeds_Mstar": Efixed > Mstar,
+    "N2_polynomial_identity": (N2_POLY - N2_TARGET).is_zero(),
+    "N2_minus_2A0M1_polynomial": (NAIVE_DIFF - NAIVE_DIFF_TARGET).is_zero(),
+    "N2_quadrature_matches_polynomial": abs(float(N2_num) - N2_quad) < 1e-11,
+    "naive_coefficient_value": abs(float(naive_coef_num) + 0.09022451992552748)
+    < Decimal("1e-12"),
+    "finite_scan_reproduces_table": all(
+        row["triples"] == exp["triples"]
+        and abs(row["S"] - exp["S"]) < 1e-2
+        and abs(row["S_over_x_over_L2"] - exp["S_over_x_over_L2"]) < 2e-6
+        for row, exp in zip(FINITE_ROWS, FINITE_EXPECTED)
+    ),
+    "leading_cancellation_all_scales": all(
+        abs(row["S_over_x_over_L"]) < 0.01 for row in FINITE_ROWS
+    ),
+    "density_ratio_increases": (
+        FINITE_ROWS[0]["count_ratio_to_J"]
+        < FINITE_ROWS[1]["count_ratio_to_J"]
+        < FINITE_ROWS[2]["count_ratio_to_J"]
+    ),
+    "density_deficit_coefficient_stable": all(
+        4.5 < row["density_deficit_coefficient"] < 4.9 for row in FINITE_ROWS[1:]
+    ),
+    "naive_gap_at_1e8_exceeds_0.04": abs(
+        FINITE_ROWS[-1]["S_over_x_over_L2"] - float(naive_coef_num)
+    )
+    > 0.04,
+    "prime_block_main_term_1e6": abs(PRIME_ROWS[0]["P_over_x_plus_s"]) < 1e-3,
+    "prime_block_main_term_1e7": abs(PRIME_ROWS[1]["P_over_x_plus_s"]) < 1e-3,
+    "prime_block_deviation_decreases": abs(PRIME_ROWS[1]["P_over_x_plus_s"])
+    < abs(PRIME_ROWS[0]["P_over_x_plus_s"]),
 }
 
 print(f"primes <= {P}: {len(primes)}")
@@ -195,6 +357,20 @@ print(f"M_*        = {Mstar}")
 print(f"Efixed(xi0)= {Efixed}")
 print(f"M2/V_chi   = {ratio}")
 print(f"M1 - 2A0 M0 = {moment_residual}")
+print(f"N_2        = {N2_num}   (quadrature {N2_quad:.15f})")
+print(f"naive coef = {naive_coef_num}")
+for row in FINITE_ROWS:
+    print(
+        f"  x=10^{round(math.log10(row['x']))}: triples={row['triples']} "
+        f"S/(x/L)={row['S_over_x_over_L']:+.8f} "
+        f"S/(x/L^2)={row['S_over_x_over_L2']:+.8f} "
+        f"c_eff={row['density_deficit_coefficient']:.4f}"
+    )
+for row in PRIME_ROWS:
+    print(
+        f"  prime x=10^{round(math.log10(row['x']))}: "
+        f"P/x={row['P_over_x']:.8f} P/x+s={row['P_over_x_plus_s']:+.3e}"
+    )
 
 ok = True
 for name, passed in checks.items():
@@ -202,7 +378,7 @@ for name, passed in checks.items():
     ok &= bool(passed)
 
 payload = {
-    "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V1",
+    "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V2",
     "scope": (
         "independent algebra and numerical check; the parent asymptotic "
         "and its absolute error (2.5)/(3.3) are used as frozen inputs"
@@ -237,6 +413,15 @@ payload = {
         "V_plus_3delta2_minus_M2": IDENTITY.as_list(),
         "M1_minus_2A0M0": MOMENT_IDENTITY.as_list(),
     },
+    "new_moment": {
+        "N2_polynomial": N2_POLY.as_list(),
+        "N2_value": str(N2_num),
+        "N2_quadrature": N2_quad,
+        "N2_minus_2A0M1": NAIVE_DIFF.as_list(),
+        "naive_coefficient": str(naive_coef_num),
+    },
+    "finite_scan": FINITE_ROWS,
+    "prime_block": PRIME_ROWS,
     "checks": checks,
     "all_passed": bool(ok),
 }

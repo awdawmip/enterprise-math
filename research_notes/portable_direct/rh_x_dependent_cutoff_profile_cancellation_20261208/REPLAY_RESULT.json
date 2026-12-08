@@ -1,7 +1,7 @@
 {
-  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_REPLAY_V1",
+  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_REPLAY_V2",
   "status": "PASS",
-  "scope": "Independent author replay of the x-adaptive cutoff note: algebra, c_S enclosure, and numerical constants only. The parent absolute error (2.5)/(3.3) is a frozen input; no parent generator, zero query, or network access is used.",
+  "scope": "Independent author replay of the x-adaptive cutoff note: algebra, c_S enclosure, numerical constants, the exact second moment N_2, and finite centre-domain scans at 10^6, 10^7, 10^8 (plus an optional 10^9 scan). The parent absolute error (2.5)/(3.3) and the shifted prime-block result (2.7) are frozen inputs; no parent generator, zero query, or network access is used.",
   "input_snapshot": "12c62df3f960d71d716e2dd008f8c18075af845b",
   "command": "python -B verify.py",
   "exit_code": 0,
@@ -9,30 +9,40 @@
   "files": [
     {
       "path": "REPORT.md",
-      "bytes": 13413,
-      "sha256": "cf781f04215255de482a44ecd9bc6035ffcd8a1bb40965a0eedca705919dcf87"
+      "bytes": 20574,
+      "sha256": "4519f51773f916d6e2e92d02aafcf24bb5b7cde21d43c0d03007b224a7c670af"
     },
     {
       "path": "verify.py",
-      "bytes": 8520,
-      "sha256": "6223f915492c557a6c2092b7702cdbb8259ad866015cebc3af3f1f40939d600f"
+      "bytes": 15110,
+      "sha256": "910f44cbb8f5b701181431f03e5bf08d05a7b1200da6ed56b032a3abe826675a"
     },
     {
       "path": "verification_output.json",
-      "bytes": 2594,
-      "sha256": "72be120a9ba047b08b4290932797fd0889521a947fe1eb2f76c0bab3839caa23"
+      "bytes": 5341,
+      "sha256": "0f76682224c077d14552256626ef1cd98de16782fb66628b4366f2e0480249be"
     },
     {
       "path": "README.md",
-      "bytes": 2990,
-      "sha256": "c91d97c0ff935bec20974a2210cbdaf10e60fb02a4aee0e9f85f01b31d00dadd"
+      "bytes": 3966,
+      "sha256": "19634cb82887aa7cd86eabffd3713a4d175312de73646505e077ee645c53d27a"
     },
     {
       "path": "AUTHOR_CHECKS.md",
-      "bytes": 4183,
-      "sha256": "db8d9696b57327afdb2fc04069cbc4dd76baa3da3430342fbfeffca8cca20d8c"
+      "bytes": 5597,
+      "sha256": "94ef5aa36322b2749c4c0d7b64af85bc7f1aaeb1470dff893a1281eea02dac1f"
+    },
+    {
+      "path": "finite_scan_1000000000.json",
+      "bytes": 437,
+      "sha256": "f799e19458bf4e5695c412da82357f717b6cdf5e0213dd38e3666fad0895f677"
     }
   ],
+  "extra_scan": {
+    "command": "python -B verify.py --scan 1000000000",
+    "artifact": "finite_scan_1000000000.json",
+    "note": "Optional fourth scale, about 4 minutes; it uses the same finite_scan function as the default replay."
+  },
   "new_zero_queries": 0,
   "new_original_G_queries": 0,
   "parent_generators_executed": 0,
@@ -43,8 +53,23 @@
     "V_plus_3delta2_equals_M2": true,
     "M1_minus_2A0M0_zero": true,
     "Mstar_in_parent_bracket": true,
-    "Efixed_xi0_exceeds_Mstar": true
+    "Efixed_xi0_exceeds_Mstar": true,
+    "N2_equals_26_over_3_s3_minus_10_s2_plus_4_s": true,
+    "naive_coefficient_minus_0_090224519925528": true,
+    "finite_leading_cancellation_all_scales": true,
+    "prime_block_main_term_minus_s": true
   },
-  "conclusion": "Under the parent's frozen local inversion and absolute error, the x-adaptive cutoff R(x)=floor(e^{xi0} sqrt x) makes the centre-domain main term vanish, giving A(x)=O(x (log log x)^3 / log^2 x) and E_chi(A)=o(X/L^2). This is a different observable from the fixed-window family, so the parent's M_* lower bound is not contradicted.",
+  "finite_scan_summary": {
+    "leading_cancellation": "|S|/(x/L) <= 0.0024 at x=10^6,10^7,10^8,10^9",
+    "density_deficit_coefficient": [4.7793, 4.7387, 4.6539, 4.5784],
+    "S_over_x_over_L2": [-0.02331023, -0.03784783, -0.03892869, -0.04929286],
+    "candidate_ratio": [0.258, 0.419, 0.431, 0.546],
+    "ten_to_nine": {
+      "S_over_x_over_L2": -0.04929285770764103,
+      "candidate_ratio": 0.546,
+      "density_deficit_coefficient": 4.5784
+    }
+  },
+  "conclusion": "Under the parent's frozen local inversion and absolute error, the x-adaptive cutoff R(x)=floor(e^{xi0} sqrt x) makes the centre-domain main term vanish, giving A(x)=O(x (log log x)^3 / log^2 x) and E_chi(A)=o(X/L^2). This is a different observable from the fixed-window family, so the parent's M_* lower bound is not contradicted. Appendix A adds the exact second moment N_2 and the candidate second coefficient -0.0902245...; the scans at 10^6..10^9 reach only 0.26..0.55 of that candidate, so it is recorded as undecided, not as a result. Appendix B uses the frozen shifted (2.7) to show P(x)=-sx+O(x/L), hence the joint energy E_chi(P+A) is still dominated by (3/4)s^2 X; the adaptive cutoff improves only the triprime block.",
   "review_status": "AUTHOR CHECK ONLY; NOT AN INDEPENDENT REVIEW; NOT FOUNDATION; NOT WORKING TRUTH"
 }

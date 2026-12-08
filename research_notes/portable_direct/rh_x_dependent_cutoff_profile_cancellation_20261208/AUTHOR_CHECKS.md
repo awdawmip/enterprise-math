@@ -46,22 +46,34 @@ Status: `AUTHOR CHECK / NOT INDEPENDENT REVIEW / NOT FOUNDATION`
 - 证据：§3–§4 的推导；`Efixed_exceeds_Mstar` 核对首项系数 \(M_2>V_\chi\)。
 - 性质：这是条件性结论，条件是父节点 (3.3) 的绝对误差对中心 \(x\in[X/2,2X]\) 一致。§3 的证明给出了这个一致性的逐项理由；本轮没有重写父节点的全部算术证明。
 
+### C7. 精确二阶矩与候选系数
+
+- 断言：\(N_2=\int_1^4\Omega_1(u)(\log u)^2du=\frac{26}{3}s^3-10s^2+4s=0.854272233628489\ldots\)；一阶密度模型给出 \(S(x)=-J(N_2-2A_0M_1)x/L^2=-0.090224519925528\ldots x/L^2\)。
+- 证据：`N2_polynomial_identity`、`N2_minus_2A0M1_polynomial`、`N2_quadrature_matches_polynomial`、`naive_coefficient_value`、`finite_scan_reproduces_table`；四个尺度的实测与候选之比为 \(0.258,0.419,0.431,0.546\)。
+- 边界：\(N_2\) 与候选系数是可复算的；但四个尺度只到候选的 \(0.26\)–\(0.55\)，且仍在漂移。C7 不把 \(-0.0902\) 登记为第二项，也不称其为已被排除；它是待判定候选。\(10^9\) 行由 `python -B verify.py --scan 1000000000` 生成。
+
+### C8. 素数组主项与联合能量
+
+- 断言：在中心 \(X=x\)，\(R(x)\) 与固定窗口 \(\xi=\xi_0\) 相同；由 `shifted` (2.7)，\(P(x)=-sx+O(x/L)\)，故 \(E_\chi(P+A)=\frac34s^2X+o(X)\)。
+- 证据：`prime_block_main_term_1e6`、`prime_block_main_term_1e7`、`prime_block_deviation_decreases`；数值 \(P/x=-0.69266391=-s+4.83\times10^{-4}\)（\(10^6\)）与 \(-0.69286917=-s+2.78\times10^{-4}\)（\(10^7\)）。
+- 性质：这是父节点 (2.7) 的直接使用，不是本轮新证明；交叉项界由 (3.4) 给出。
+
 ## 2. 复核顺序
 
 1. 阅读父节点 `REPORT.md` §七，确认固定窗口族定理的表述与 `M_*` 的定义。
 2. 阅读 `shifted/SHIFTED_CRITICAL_CUTOFF_AND_RESIDUAL_VARIANCE.md` (1.1)–(1.9)，确认 \(\xi_*\)、\(b(\xi)\)、\(V_\chi\)、\(M_2\) 与固定窗口限定。
 3. 阅读 `critical/CRITICAL_HALF_COMPLETE_TRIPRIMES.md` (2.2)–(3.3) 与 §5，确认局部反演、绝对误差和中心密度 \(J=\pi^2/12\)。
-4. 运行 `python -B verify.py`，确认全部 PASS 且 `verification_output.json` 写出。
+4. 运行 `python -B verify.py`，确认全部 PASS 且 `verification_output.json` 写出；可选运行 `python -B verify.py --scan 1000000000` 复算第四尺度。
 5. 检查 `REPLAY_RESULT.json` 中的文件摘要与 `verification_output.json` 的 `all_passed`。
 
 ## 3. 未做的检查
 
 - 没有重跑父节点的五个生成器，也没有运行它的统一 `replay.py`。
 - 没有查询任何非平凡零点或原 \(G\) 节点。
-- 没有证明自适应族的普通素数组 \(P(x)\) 或混合块的首项；§6 把它列为开放对象。
+- 没有重证自适应族的普通素数组 \(P(x)\) 或混合块；附录 B/C8 直接使用父节点 `shifted` (2.7)，混合块的下一阶没有计算。
 - 没有证明 (3.4) 的误差阶最优；它只是父节点绝对误差的直接平移。
 - 没有把本笔记登记为 Task、CLAIM、Result 或 Review。
 
 ## 4. 结论
 
-在父节点冻结输入与中心一致性的前提下，C1–C6 成立；本笔记的作者检查没有发现需要修改父节点固定族定理的地方。父节点的定理与本笔记的自适应族是两个不同的可观察对象，二者不矛盾。
+在父节点冻结输入与中心一致性的前提下，C1–C8 成立；本笔记的作者检查没有发现需要修改父节点固定族定理的地方。父节点的定理与本笔记的自适应族是两个不同的可观察对象，二者不矛盾。
