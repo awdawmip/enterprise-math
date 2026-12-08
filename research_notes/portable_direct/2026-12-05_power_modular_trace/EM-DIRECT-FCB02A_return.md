@@ -1,32 +1,36 @@
-# POWER minimal trace periods and implicit four-list streams: research checkpoint
+# POWER one-pass periodic trace streams: research checkpoint
 
-Progress-Event-ID: `POWER-TRACE-IMPLICIT-PERIOD-20261205`
-Recorded-UTC: `2026-12-05 09:17:24 UTC`
+Progress-Event-ID: `POWER-TRACE-PERIODIC-STREAM-20261208`
+Recorded-UTC: `2026-12-08 05:55:09 UTC`
 Display-Timezone: `Asia/Hong_Kong`
 Researcher-ID: `EM-DIRECT-FCB02A`
 Research-Activity-ID: `RA-A961EC29A79C28177BCEE152`
 Mode: `TASK_RESEARCH` (direct informed continuation; no formal Task claim)
-Scientific baseline: `awdawmip/power@50e1d47511e1c1915f0f997c65de06798b395fdd`
-Published POWER source: `awdawmip/power@4c0b01d69e744f44ae79d51fb0c7f7c194609d3b`
+Scientific parent: `awdawmip/power@4c0b01d69e744f44ae79d51fb0c7f7c194609d3b`
+Current upstream read: `awdawmip/power@20a0538ad44b2a2fa32043ad302a0c8d9a3fcba8`
+Publication parent: `awdawmip/power@7d5f5c594423aab222888d0955d4b44536a4cf4e`
+Published POWER source: `awdawmip/power@7804e182b564f29b807a3e11491f3be1b6d2de6e`
 Source files: `docs/modular_trace_recovery.md`, `docs/modular_trace_validation.json`
-Source read: `awdawmip/enterprise-math@7a0b502172adca7532d5569fc15a219ff6a5769e`
-Global entry read: `awdawmip/chatgpt-global-knowledge@96374370808f82435e01f14c6f2b8ae1c5366af2`
+Source read: `awdawmip/enterprise-math@d86ea9df60c89d61487431deef55a5b41b1dc442`
+Global entry read: `awdawmip/chatgpt-global-knowledge@bc3421b1edec963984317065867f44351ee461ec`
 
 ## Checkpoint
 
-This is the faithful source record for the new §§21–24 of the complete proof below. It preserves the previously established trace relation and the auxiliary arithmetic observer scope under the project foundations. Publication is research provenance, not Task closure, formal proof, external review, Working Truth or Foundation admission.
+This faithfully records the new sections 25–28 of the complete accumulated scientific note below. The auxiliary integer trace observer, project foundations, full joint CRT relation, and exact integer factor reconstruction retain their declared scope. Publication is research provenance, not Task closure, formal proof, external review, Working Truth or Foundation admission.
 
-The exact minimal additive period of every unit prime-power trace support is classified, including all low 2-adic exceptions. The CRT product of these periods gives an exact quotient preserving all integer trace candidates and every future additive membership query. Witness multiplicity is outside this Boolean observer.
+A periodic pair-row merge generates canonical half residues and their exact integer lifts without complete half tables. One left-half pass replaces the repeated raw-wrap scans. The right stream is clipped to the global feasible band. For a short interval its actual length is less than two periods, so each right residue occurs at most twice; a stronger spacing-sensitive bound and the unchanged active-deque bound are proved. Initialization is one binary search per row, and canonical extrema are computed from row indices without hidden half-table enumeration.
 
-Four small CRT tables and heap-generated unreduced pair streams replace complete half-table materialization. Four wrap labels and the actual integer lift are retained. Exact count/minimum needs no output buffer; complete output has an unconditional active-window bound from the distinct-multiple spacing. All preprocessing, heap work, output, bit costs and external comparison storage are charged.
+On the unchanged reduced-period A/B/positive windows, actual half-pair visits fall from 174051/306988/249705 to 54188/91009/63045, while complete candidate counts, sorted hashes, minima and factor checks remain identical. New emission retained logical-item counts are 974/1233/907, not RSS bytes. The external comparison consumer separately retains all H outputs. A same-process one-run-per-path paired timing observation is saved with its fixed order and measured scope; it is not a general benchmark.
 
-The unchanged public A/B windows and positive control retain their complete previous candidate hashes. After exact period reduction, emission steady logical-item counts are 973, 1233 and 907, compared with 126184, 147456 and 100845 old half-table entries; these are not RSS bytes. The online integer check again recovers only the hand-chosen positive control in these windows. The tested row-segment mask method is correct but costs more than the reference path. The source records the root's corrected positive-control period prediction and the actual finite evidence, not a retrospectively perfect probe history.
+The proofs include a new periodic count/minimum construction, but the executed new implementation replaces emission only. The existing count/minimum interface is unchanged. The balanced K^(1/2) time exponent remains. No new full mod100000 candidate sweep or general blind factorization result is claimed. The previous positive-control period prediction correction remains in the accumulated note and evidence.
 
-The complete source/evidence bundle is named `20261205_power_trace_implicit_period_v1.zip`; its immutable Drive mirror and byte verification are recorded separately at delivery. Production `src/` is unchanged. No scheduler, formal Task or other person's state is modified.
+Contributions: root selected the frontier, integrated proofs and evidence, tightened the spacing bound and published; trace_skip_math derived the periodic-stream proof; trace_skip_probe extended the prototype and ran the affected comparisons; trace_skip_review independently counted rows without seeing the new implementation/results, then reviewed the new core under shared context. No team-wide ordering claim is made for the independent census versus the parallel prototype run.
+
+Only the existing POWER mathematical documentation/data files changed. The standalone research evidence bundle is `20261208_power_trace_periodic_stream_v1.zip`. It retains the verified historical Dec5 production-source snapshot as historical context; it does not label that snapshot as current Dec8 production code. Its current proof/data source pins and complete archive manifest identify the actual revisions. Mirror identity and complete-download byte verification are recorded separately at delivery.
 
 ## Remaining mathematical question
 
-Reduce the number of visited implicit half-pair sums by certified interval or joint-relation block skips, while preserving exact coverage, four wrap/lift labels and integer reconstruction. The current four-list method reduces storage; pair-product time remains.
+Can an unused local channel certify rejection or count entire periodic row segments before their internal half-pair values are visited, while preserving the same joint witness? Charge certificate construction, rank/update costs, actual skipped values and complete output equivalence. The previous concrete segment-mask configuration is a preserved negative result. Count/minimum's new periodic variant is proved and remains an optional implementation frontier.
 
 ## Complete accumulated scientific note
 
@@ -1683,3 +1687,189 @@ S_{27}(N)=\{0,3,6,9,12,15,18,21,24\},\quad S_3(N)=\{0\}.
 本次解决了完整半表的存储要求，给出精确的素数幂最小周期，并实际验证删除重复后仍能完整输出同一宽窗口。普通段树掩码的有限比较则表明，该表示在这里增加了成本。
 
 继续位置是四表配对和流的访问量：能否利用排序块的上下界、精确模关系或整数闭合条件，在保留四重回绕、区间提升和联合见证的前提下跳过连续的大段配对和，使实际访问数低于逐遍产生全部半和的规模？当前证据尚未回答这一点。候选集合、恢复关系、已有完整性与构造成本都应沿用，下一轮无需重做已完成的 mod 100000 全周期计数或段树扩容实验。
+
+## 25. 单遍周期半和流：从重复回卷扫描到隐式规范剩余
+
+日期：2026-12-08（香港时间）。本节至第 28 节继续第 21—24 节；数学基线为 POWER `4c0b01d69e744f44ae79d51fb0c7f7c194609d3b`。本轮读取主干 `20a0538ad44b2a2fa32043ad302a0c8d9a3fcba8` 时，前述证明与验证数据的 blob 均未改变。本轮仍是辅助整数／CRT 观察器的精确研究，不增加原生几何定理、正式 Task 或结果录用状态。
+
+### 25.1 固定对象与新问题
+
+沿用四个两两互素的组模数 \(m_1,\ldots,m_4\)，总模数 \(M=\prod_i m_i\)，及已经排序的 CRT 投影列表 \(X_i\subset[0,M)\)。空的**通道组**对应模数 1 与支持 \(\{0\}\)；若某组的支持本身为空，候选集为空，立即返回。设
+
+\[
+P=m_1m_2,\quad Q=m_3m_4,\quad
+a=|X_1||X_2|,\quad b=|X_3||X_4|,\quad K=ab.
+\]
+
+CRT 保证每个左半组对给出不同的模 \(M\) 剩余，每个右半组对也如此；左半规范剩余是 \(Q\) 的倍数，右半规范剩余是 \(P\) 的倍数。完整四组元组与完整支持中的模 \(M\) 剩余一一对应。
+
+第 22 节按未约减四和的回卷层 \(j=0,1,2,3\) 扫描。虽然不再储存完整半表，同一个半和仍可能在不同层被重复访问。本轮把回卷量放进行流的整数周期标签，使每个左半规范剩余只访问一次。
+
+### 25.2 任意整数窗口内的周期行流
+
+给定排序且无重复的 \(X,Y\subset[0,M)\) 和整数 \(A\le B\)，考虑带标签的多重集
+
+\[
+\mathcal P_{X,Y}(A,B)=
+\{(x+y+kM;x,y,k):x\in X,y\in Y,k\in\mathbb Z,
+ A\le x+y+kM<B\}.
+\]
+
+交换两列表，使行数 \(h=|X|\le n=|Y|\)。每个固定 \(x\) 的行按 \(Y\) 的顺序遍历，走到末尾时令 \(k\leftarrow k+1\)。由于 \(\max Y-\min Y<M\)，相邻周期仍严格递增。
+
+升序初始化：写 \(A-x=qM+t\)，其中 \(0\le t<M\)，以一次 `lower_bound(Y,t)` 找到首个索引 \(j\)。若 \(j=n\)，改成 \((j,q)=(0,q+1)\)。这就是该行首个不小于 \(A\) 的值；若已不小于 \(B\)，该行为空。
+
+降序初始化：写 \(B-1-x=qM+t\)，以 `upper_bound(Y,t)-1` 找到末个索引；若为 \(-1\)，改成 \((n-1,q-1)\)。这就是该行最后一个小于 \(B\) 的整数。这里的 \(B-1\) 使用整数域，负端点采用欧几里得除法。
+
+每行只把当前头部放进堆；弹出后只推进这一行。初始化成本为 \(O(h\log(n+1))\)，建堆为 \(O(h)\)，访问 \(z\) 个行元素的成本为 \(O(z\log(h+1))\)，附加存储为 \(O(h)\) 个堆记录。未访问的前后缀由二分直接跳过，不生成完整半表。任意列表可能产生相等值，此时按原标签保留重数；本研究的 CRT 半支持满足额外的唯一性条件。
+
+取 \([A,B)=[0,M)\)，每个原始列表对恰好出现一次，得到排序的规范半和流。直观上，这把 \(x+Y\) 在 \(M\) 处断开，将越界一段减去 \(M\) 后移到前面。每行仍只需一个堆项。
+
+每个规范行恰有 \(n\) 个点，因此首点索引与周期标签 \((j,q)\) 确定后，该行末点的逻辑索引为 \(j+n-1\)。一次整除与取余便得到末点；逐行取极值即可得 \(u_{\min},u_{\max}\)，不需要展开 \(a\) 个半和，也不需要第二次二分。
+
+## 26. 单遍完整枚举定理与实际成本
+
+### 26.1 精确裁剪与完整性
+
+设目标整数区间为 \([L,R)\)，\(0<W=R-L\le M\)。令
+
+\[
+U=\{(x_1+x_2)\bmod M\},\qquad
+V=\{(x_3+x_4)\bmod M\}.
+\]
+
+对于任何合法输出 \(T=u+v'\in[L,R)\)，其中 \(u\in U\)、\(v'\in V+M\mathbb Z\)，必有
+
+\[
+v'\in[A,B):=[L-u_{\max},\ R-u_{\min}).
+\]
+
+因此只需一条 \(U\) 的规范升序流和一条该区间内的右半周期降序流。右流直接由 \(X_3,X_4\) 生成，无需事先列出 \(V\)。
+
+对每个升序到达的 \(u\)，令 \(\mathrm{lo}=L-u\)、\(\mathrm{hi}=R-u\)，维护降序双端队列：
+
+1. 先删除队首所有不小于 \(\mathrm{hi}\) 的旧值。
+2. 从右流消费所有不小于 \(\mathrm{lo}\) 的值；只把小于 \(\mathrm{hi}\) 的值加入队尾，过大的值直接丢弃。
+3. 对队列内每个 \(v'\) 输出 \(T=u+v'\)。
+
+两端点随 \(u\) 单调下降。归纳可知每轮队列恰为 \((V+M\mathbb Z)\cap[\mathrm{lo},\mathrm{hi})\)：旧队列中不会存在低于新下界的值，过高的旧值已删除，新到达值降序补齐，未消费值都低于新下界。故枚举完整。
+
+CRT 使完整四组元组的模 \(M\) 像唯一；宽度不超过 \(M\) 的半开区间又至多容纳同一剩余的一次整数提升。因此输出不重复。
+
+### 26.2 回卷标签与联合关系
+
+若未约减半和分别为 \(u_{\rm raw}=u+e_U M\)、\(v_{\rm raw}=v+e_V M\)，周期流选取 \(v'=v+kM\)，则
+
+\[
+T=u+v'=u_{\rm raw}+v_{\rm raw}+(k-e_U-e_V)M.
+\]
+
+原来按层枚举的整数提升仍准确存在，只是由行内周期标签表示。给定输出 \(T\)，各组迹坐标由 \(T\bmod m_i\) 恢复，仍属于同一个联合 CRT 元组。这里保存的是 Boolean 迹支持，未保存最小周期商之前所有局部单位因子见证的重数。真正的整数因子仍由 \(T^2-4N\) 的精确平方检验及 \(a=(T-d)/2,\ b=(T+d)/2\) 核验。
+
+实现将 \(L=eM+c\)、\(0\le c<M\)，在 \([c,c+W)\) 中扫描，再加 \(eM\) 输出。堆键因此位于 \([-M,2M)\)，位数为 \(O(\log(M+1))\)；生成完整 \(T\)、判别式和整数平方根的较大位运算成本仍须另计。
+
+### 26.3 访问量与队列界
+
+右流被裁剪的长度为
+
+\[
+\ell=W+u_{\max}-u_{\min}<2M.
+\]
+
+所以每个右半剩余至多被访问两次，右流访问量 \(z\le2b\)。此结论不意味着只触及两个周期标签：长度小于 \(2M\) 的区间仍可能触及三个标签。
+
+更精确地，写 \(\ell=qM+r\)，\(0\le r<M\)，则 \(q\in\{0,1\}\)。一整周期贡献 \(b\) 个值，尾段既至多含 \(b\) 个不同剩余，又至多含 \(\lceil r/P\rceil\) 个 \(P\) 的倍数，故
+
+\[
+\boxed{z\le qb+\min\{b,\lceil r/P\rceil\}.}
+\]
+
+又因 \(U\subset Q\mathbb Z\cap[0,M)\)，有 \(u_{\max}-u_{\min}\le M-Q\)，从而也可使用较松的 \(z\le b+\min\{b,\lceil\max(0,W-Q)/P\rceil\}\)。这些界无需均匀分布假设。
+
+当前活动队列中的值都是不同的 \(P\) 的倍数，且宽度 \(W\le M\) 排除了同一剩余的两份周期副本。因此包括插入过程在内，始终有
+
+\[
+\boxed{|D|\le\min\{b,\lceil W/P\rceil\}.}
+\]
+
+先删除旧值、直接丢弃过高新值的顺序保证临时队列也满足该界。\(W=M\) 时仍成立，因为区间是半开的。
+
+记 \(h_U=\min(|X_1|,|X_2|)\)、\(n_U=\max(|X_1|,|X_2|)\)，右半同理。四张投影小表存在后，单遍提取的时间为
+
+\[
+O\bigl(h_U\log(n_U+1)+h_V\log(n_V+1)
+ +a\log(h_U+1)+z\log(h_V+1)+H\bigr),
+\]
+
+实际半和弹出次数恰为 \(a+z\)。存储包括四张小表、至多 \(h_U+h_V\) 个堆记录，以及上述活动队列。小表构造、CRT 投影和排序仍沿用已有成本。列表可交换左右方向，但本轮固定此前的分组与方向，便于同输入比较。
+
+### 26.4 计数、最小值与长窗口
+
+周期行的有符号秩函数可定义为
+
+\[
+C_x(t)=n\left\lfloor\frac{t-x}{M}\right\rfloor
+ +\#\{y\in Y:y<((t-x)\bmod M)\}.
+\]
+
+虽可能为负，差 \(C_x(B)-C_x(A)\) 恰为该行在 \([A,B)\) 内的点数。逐行两端二分即可求 \(z\)，不展开右半表。理论上，可使用两份右周期流分别追踪 \(\mathrm{lo}\)、\(\mathrm{hi}\)，以剩余元素计数之差求当前输出数，并以最后一个跨过下界的值求行最小值；总计至多 \(a+2z\) 次弹出，无需输出队列。
+
+本轮新执行代码仅替换完整枚举路径。计数／最小值接口仍保留第 22 节实现；小控制复用了该接口，固定大窗口的计数与最小值从新输出统计并与已存结果核对。上段是已推导的扩展算法，不是已经运行的新计数实现。
+
+一般宽度 \(W=qM+r\) 沿用已有全周期遍历：先对 \([L,L+qM)\) 输出 \(qK\) 个整数，再对余段使用新单遍方法。空区间、负 \(L\)、单点支持、模数 1 的空通道组都由同一整数公式处理。
+
+## 27. 同窗口精确比较与边界核验
+
+### 27.1 三个原输入与原窗口
+
+固定第 24 节的最小周期 B32 生成器、四组划分、左右方向、三个 \(N\) 和原窗口。本轮未扩大窗口，未执行新的全 mod 100000 候选过滤。
+
+| 输入 | 原半和访问次数 | 新左流访问 \(a\) | 新右流访问 \(z\) | 新总访问 | 减少比例 | 原、新候选数 |
+|---|---:|---:|---:|---:|---:|---:|
+| A | 174051 | 24000 | 30188 | 54188 | 68.8666% | 86024 |
+| B | 306988 | 34560 | 56449 | 91009 | 70.3542% | 115818 |
+| positive | 249705 | 58320 | 4725 | 63045 | 74.7522% | 18398 |
+
+访问指标包括真正执行的堆弹出，不把二分跳过的前缀计成已经访问。额外初始化分别为 178、264、279 次逐行二分；堆峰值也分别为 178、264、279 个记录。三种新候选排序后的 SHA256、最小值及整数因子检查与上轮完全一致。独立的逐行二分计数在未读取新实现和新计数的条件下得出同样的精确访问总数；并行团队的全局先后执行顺序不作额外声明。
+
+活动队列峰值为 10、9、4，证明给出的上界为 697、1223、30。四张小表、堆和活动队列相加的常驻逻辑条目数为 974、1233、907。A 比上轮多一个活动值，这是扫描顺序变化的真实成本。一个堆记录含多个字段，这些数字不是内存字节或 RSS；比较用外部消费者另外保存 \(H\) 个输出以排序计算散列。
+
+两项 256 位公开输入在这些有限窗口内仍未发现整数因子。正控制仍准确恢复
+
+\[
+1000003007000021=1000003\cdot1000000007,
+\qquad T=1001000010.
+\]
+
+正控制是原先选定的例子，不能作为一般半素数盲测成功率。
+
+### 27.2 同进程计时观察
+
+为区分新增行初始化成本与减少访问的实际影响，在同一进程中对相同的预建四列表、相同消费者，各执行一次旧路径和新路径，顺序固定为旧后新。计时包含流初始化、枚举、在线整数平方根和比较列表收集，不包含预建小表，也不包含最后的排序散列。
+
+| 输入 | 旧枚举与消费者（秒） | 新枚举与消费者（秒） | 本次耗时之比 |
+|---|---:|---:|---:|
+| A | 0.342326 | 0.150995 | 约 2.27 |
+| B | 0.434146 | 0.219339 | 约 1.98 |
+| positive | 0.299006 | 0.092588 | 约 3.23 |
+
+这些是每条路径每例一次的观察，存在执行顺序和环境影响，不是普遍速度定理。精确访问次数、完整候选一致性及复杂度证明是本轮的主要证据。原单次研究执行与历史计时也原样保留，未用新耗时覆盖旧证据。
+
+### 27.3 验证范围与实际源码版本
+
+新行流先通过 4 组手算条件的双向 8 项检查，以及 48 组有限多重集直接枚举；新的完整枚举路径通过原 9 组明确小例和 360 个有限区间的完整候选对照。数学推导者另有 7 个先声明的小控制；审查者用逐行计数核对 7 个边界控制，再对已声明输入检查实际新核心的 12 项操作。控制覆盖负端点、空区间、上端点排除、整周期、多个周期、三标签而每剩余至多两份、规范极值、队列界和完整 CRT 唯一性。
+
+这些是有限控制、作者证明和共享上下文下的交叉核验，不是形式化检查器或外部评审。审查未发现新增核心的未解决正确性问题。前一轮正控制周期预判的失败与修正继续保留；本轮没有把旧失败改写成成功预测。
+
+复算原型继续使用 `four_list_stream.py`，新增 `PeriodicPairStream` 并替换 `short_emit`，增加同输入配对观察入口。检查、首次研究执行和加入配对入口后的实际源码散列分别保留；最终源码 SHA256 为 `31445e5d64793acc4ecc91224c6d6c1826303cde0b4e4668aee114e9bafb6d5f`，同进程配对及核心审查对应这一最终版本。此前未变化的算法核心证据按实际范围复用，未将较早执行的散列伪改为最终版本。
+
+## 28. 对 mod 100000 路线的意义与下一步
+
+本轮把上一轮的节省存储推进到可精确核对的访问减少：规范剩余和整数周期标签能消除重复扫描，并在逐行初始化时跳过全局不可能区间。平衡情形的最坏时间仍为 \(O(K^{1/2}\log K+H)\)，其中 \(K\) 是所选完整 CRT 支持大小。最小周期化后的 mod 100000 支持计数依然巨大；本轮没有将那些集合整体物化或遍历，也没有证明一般分解的时间指数降低。
+
+本次读取的 POWER R90 校准材料还记录：192 位输入在人工提供真实因子高位的 Coppersmith／Howgrave–Graham 配置中，40 或 48 个已知高位的所测设置均失败，56 位在部分设置成功。该材料说明的是带真实高位输入的所测能力边界，不能据此声称盲分解已达到同样结果，也不能把有限失败当成普遍不可能定理。来源固定为 `20a0538ad44b2a2fa32043ad302a0c8d9a3fcba8:docs/round90_coppersmith_bound.json` 与 `docs/round90_coppersmith_nd.json`；本轮未重跑或改动这些并行工作。
+
+接下来的具体数学问题是：在单遍周期流中，能否利用尚未进入生成器的局部通道，构造保留同一联合见证的行段证书，在访问其内部半和之前跳过整段；或直接用秩函数对整块计数。评价需要同时计入证书构造、二分／更新、实际跳过数量及完整候选核验。第 23 节已显示逐行 segment-mask 的具体配置成本更高，继续扩大同类索引并没有现成的收益依据。
+
+本轮只更新现有研究证明与验证数据；生产 `src/`、正式任务所有权和调度保持各自实际状态。数学推导、程序输出、发布与 Activity 保存分别记录，不以持久化替代科学验证。
+
