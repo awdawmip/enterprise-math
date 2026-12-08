@@ -293,7 +293,10 @@ FINITE_ROWS = [finite_scan(row["x"]) for row in FINITE_EXPECTED]
 # ---------- binned density deficit (Appendix C) ----------
 
 J_NUM = math.pi ** 2 / 12.0
-BIN_FILES = [f"bin_deficit_{tag}_b32.json" for tag in ("1e6", "1e7", "1e8", "1e9")]
+# NAIVE_DIFF_TARGET = 2s - (23/6)s^3; evaluate it at s=log 2 independently
+# of the Decimal used for naive_coef_num.
+VAR_NUM = 2.0 * math.log(2.0) - (23.0 / 6.0) * math.log(2.0) ** 3
+BIN_FILES = [f"bin_deficit_{tag}_b32.json" for tag in ("1e6", "1e7", "1e8", "1e9", "1e10")]
 BIN_ROWS = []
 for path in BIN_FILES:
     with open(path, encoding="utf-8") as fh:
@@ -337,32 +340,52 @@ def bin_linear_fit(row: dict):
 
 
 def extrapolate_s(rows):
-    ls = [math.log(r["x"]) for r in rows]
+    """Unweighted S=a+b/L and S=a+b/L^2; residual-based formal error on a."""
+    ls = [r["log_x"] for r in rows]
     ys = [r["S_over_x_over_L2"] for r in rows]
+    n = len(ls)
 
     def fit(cols):
         m = len(cols)
-        A = [[sum(cols[i][k] * cols[j][k] for k in range(len(ls))) for j in range(m)] for i in range(m)]
-        rhs = [sum(ys[k] * cols[i][k] for k in range(len(ls))) for i in range(m)]
-        M = [A[i][:] + [rhs[i]] for i in range(m)]
+        A = [
+            [sum(cols[i][k] * cols[j][k] for k in range(n)) for j in range(m)]
+            for i in range(m)
+        ]
+        rhs = [sum(ys[k] * cols[i][k] for k in range(n)) for i in range(m)]
+        # Gauss-Jordan on [A | I | rhs] gives theta and (A^{-1})_{00}.
+        M = [
+            A[i][:] + [1.0 if i == j else 0.0 for j in range(m)] + [rhs[i]]
+            for i in range(m)
+        ]
         for c in range(m):
             p = max(range(c, m), key=lambda i: abs(M[i][c]))
             M[c], M[p] = M[p], M[c]
+            piv = M[c][c]
+            for j in range(2 * m + 1):
+                M[c][j] /= piv
             for i in range(m):
                 if i != c:
-                    f = M[i][c] / M[c][c]
-                    for j in range(c, m + 1):
-                        M[i][j] -= f * M[c][j]
-        return [M[i][m] / M[i][i] for i in range(m)]
+                    f = M[i][c]
+                    if f:
+                        for j in range(2 * m + 1):
+                            M[i][j] -= f * M[c][j]
+        theta = [M[i][2 * m] for i in range(m)]
+        chi2 = sum(
+            (ys[k] - sum(theta[i] * cols[i][k] for i in range(m))) ** 2
+            for k in range(n)
+        )
+        se0 = math.sqrt(M[0][m] * chi2 / (n - m))
+        return theta, se0
 
-    a1 = fit([[1.0] * 4, [1.0 / l for l in ls]])[0]
-    a2 = fit([[1.0] * 4, [1.0 / l ** 2 for l in ls]])[0]
-    return a1, a2
+    (a1, b1), se1 = fit([[1.0] * n, [1.0 / l for l in ls]])
+    (a2, _), se2 = fit([[1.0] * n, [1.0 / l ** 2 for l in ls]])
+    return a1, se1, a2, se2, b1
 
 
 BIN_FITS = [bin_linear_fit(r) for r in BIN_ROWS]
 BIN_C = [(1.0 - slope) * r["log_x"] for (_, slope), r in zip(BIN_FITS, BIN_ROWS)]
-BIN_A1, BIN_A2 = extrapolate_s(BIN_ROWS)
+BIN_A1, BIN_A1_SE, BIN_A2, BIN_A2_SE, BIN_B1 = extrapolate_s(BIN_ROWS)
+BIN_C_FIVE = -BIN_B1 / BIN_A1
 
 
 
@@ -434,12 +457,21 @@ checks = {
         BIN_ROWS[-1]["bins"][-1]["c_i"] - BIN_ROWS[-1]["bins"][0]["c_i"] > 0.5
     ),
     "bin_c_mean_decreases": all(
-        BIN_ROWS[i]["c_mean"] > BIN_ROWS[i + 1]["c_mean"] for i in range(3)
+        BIN_ROWS[i]["c_mean"] > BIN_ROWS[i + 1]["c_mean"] for i in range(4)
     ),
     "bin_slope_deficit_near_10": all(9.0 < c < 11.0 for c in BIN_C),
     "bin_extrapolation_brackets_naive": min(BIN_A1, BIN_A2)
     < float(naive_coef_num)
     < max(BIN_A1, BIN_A2),
+    "J_times_var_is_naive_coefficient": abs(
+        J_NUM * VAR_NUM + float(naive_coef_num)
+    )
+    < 1e-12,
+    "five_scale_L_intercept_near_candidate": abs(
+        BIN_A1 - float(naive_coef_num)
+    )
+    < 3.0 * BIN_A1_SE,
+    "five_scale_slope_gives_C_near_10": 8.0 < BIN_C_FIVE < 12.0,
 }
 
 print(f"primes <= {P}: {len(primes)}")
@@ -476,8 +508,12 @@ for row, (c0, slope), cval in zip(BIN_ROWS, BIN_FITS, BIN_C):
         f"fit c0={c0:.4f} slope={slope:.4f} (1-slope)L={cval:.3f}"
     )
 print(
-    f"  extrapolated S/(x/L^2): 1/L intercept {BIN_A1:+.6f}, "
-    f"1/L^2 intercept {BIN_A2:+.6f}, naive {naive_coef_num}"
+    f"  extrapolated S/(x/L^2): 1/L intercept {BIN_A1:+.6f} +/- {BIN_A1_SE:.6f}, "
+    f"1/L^2 intercept {BIN_A2:+.6f} +/- {BIN_A2_SE:.6f}, naive {naive_coef_num}"
+)
+print(
+    f"  five-scale S=a+b/L: C=-b/a={BIN_C_FIVE:+.4f}; "
+    f"J*Var={J_NUM * VAR_NUM:.12f}"
 )
 
 ok = True
@@ -486,7 +522,7 @@ for name, passed in checks.items():
     ok &= bool(passed)
 
 payload = {
-    "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V3",
+    "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V4",
     "scope": (
         "independent algebra and numerical check; the parent asymptotic "
         "and its absolute error (2.5)/(3.3) are used as frozen inputs"
@@ -540,7 +576,11 @@ payload = {
         "fit_slope": [slope for _, slope in BIN_FITS],
         "slope_deficit_times_L": BIN_C,
         "extrapolation_1_over_L": BIN_A1,
+        "extrapolation_1_over_L_se": BIN_A1_SE,
         "extrapolation_1_over_L2": BIN_A2,
+        "extrapolation_1_over_L2_se": BIN_A2_SE,
+        "five_scale_C_from_S_slope": BIN_C_FIVE,
+        "J_times_var": J_NUM * VAR_NUM,
     },
     "checks": checks,
     "all_passed": bool(ok),

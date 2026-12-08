@@ -1,5 +1,5 @@
 {
-  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V3",
+  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V4",
   "scope": "independent algebra and numerical check; the parent asymptotic and its absolute error (2.5)/(3.3) are used as frozen inputs",
   "prime_sieve_limit": 2000000,
   "primes_found": 148933,
@@ -123,40 +123,50 @@
       "bin_deficit_1e6_b32.json",
       "bin_deficit_1e7_b32.json",
       "bin_deficit_1e8_b32.json",
-      "bin_deficit_1e9_b32.json"
+      "bin_deficit_1e9_b32.json",
+      "bin_deficit_1e10_b32.json"
     ],
     "c_mean": [
       4.763462904879817,
       4.685098178049376,
       4.600226210150033,
-      4.52225718768829
+      4.52225718768829,
+      4.454021701546512
     ],
     "projection_over_S": [
       1.0048449015101952,
       1.0010977392668285,
       0.9968554995805148,
-      0.9977256511894188
+      0.9977256511894188,
+      0.9979480523891149
     ],
     "fit_c0": [
       4.523190406054668,
       4.429032059144621,
       4.2527595738111685,
-      4.140705810409341
+      4.140705810409341,
+      4.026779060213434
     ],
     "fit_slope": [
       0.2980719819721726,
       0.36572614158103184,
       0.4721458848065084,
-      0.5153573328562321
+      0.5153573328562321,
+      0.5842980383095784
     ],
     "slope_deficit_times_L": [
       9.697493943994386,
       10.223286718899326,
       9.723432135360767,
-      10.043378827147036
+      10.043378827147036,
+      9.571891401167466
     ],
-    "extrapolation_1_over_L": -0.0959234251623666,
-    "extrapolation_1_over_L2": -0.06665146305311898
+    "extrapolation_1_over_L": -0.09528342783285551,
+    "extrapolation_1_over_L_se": 0.007038285095448848,
+    "extrapolation_1_over_L2": -0.06772792471529175,
+    "extrapolation_1_over_L2_se": 0.00369048917758564,
+    "five_scale_C_from_S_slope": 10.273233612284065,
+    "J_times_var": 0.09022451992552813
   },
   "checks": {
     "cS_interval_contains_midpoint": true,
@@ -190,7 +200,10 @@
     "bin_c_shape_rises_at_1e9": true,
     "bin_c_mean_decreases": true,
     "bin_slope_deficit_near_10": true,
-    "bin_extrapolation_brackets_naive": true
+    "bin_extrapolation_brackets_naive": true,
+    "J_times_var_is_naive_coefficient": true,
+    "five_scale_L_intercept_near_candidate": true,
+    "five_scale_slope_gives_C_near_10": true
   },
   "all_passed": true
 }
