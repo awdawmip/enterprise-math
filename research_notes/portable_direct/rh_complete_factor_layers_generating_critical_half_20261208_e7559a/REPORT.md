@@ -37,8 +37,7 @@ Researcher-ID: EM-DIRECT-E7559A / TASK_RESEARCH
 原观察仍是
 \[
 G(x)=\sum_{n\ge1}\Omega_x(n)
--\sum_{p\ {
-m prime}}\Omega_x(p)\log p.
+-\sum_{p\ \mathrm{prime}}\Omega_x(p)\log p.
 \]
 全部整数与合数背景、普通素数、倒数权和真实端点均保留。
 
