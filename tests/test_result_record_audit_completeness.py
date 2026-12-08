@@ -178,6 +178,75 @@ class ResultAuditCompletenessTests(unittest.TestCase):
             self.assertEqual({}, records.execution_map(self.root))
         self.assertNotIn("execution_record_id", json.loads(execution_path.read_bytes()))
 
+    def test_global_audit_verified_artifact_digests_preserve_strict_findings(self):
+        returned = self.root / self.artifact_path
+        review_artifact = self.root / "review.md"
+        review_artifact.write_bytes(b"fixed Driver review artifact\n")
+        result_path = self.root / self.prefix
+        result_path.parent.mkdir(parents=True)
+        result_path.write_text(json.dumps(self.result), encoding="utf-8")
+        review_record = {
+            "_review_path": "review-record.json",
+            "record_schema": records.REVIEW_SCHEMA,
+            "review_id": "REVIEW-CHECK",
+            "result_id": self.result["result_id"],
+            "task_id": self.result["task_id"],
+            "publication_id": self.result["publication_id"],
+            "execution_record_id": self.execution["execution_record_id"],
+            "result_record_path": self.prefix,
+            "result_record_sha256": records._sha256(result_path),
+            "review_path": "review.md",
+            "review_blob_sha1": records._blob(review_artifact),
+            "review_sha256": records._sha256(review_artifact),
+            "disposition": "REQUEST_REPLICATION",
+            "destination_class": "REPLICATION",
+            "terminal": False,
+        }
+        selected = {
+            path: (records._blob(path), records._sha256(path))
+            for path in (returned, review_artifact, result_path)
+        }
+        seen = set()
+
+        def reader(path):
+            seen.add(path)
+            return selected.get(path)
+
+        raw = records.__dict__.get("_history_original_audit", records.audit)
+        with mock.patch.object(records, "execution_map", return_value={
+            self.execution["execution_record_id"]: self.execution,
+        }), mock.patch.object(records, "result_map", return_value={
+            self.result["result_id"]: self.result,
+        }), mock.patch.object(records, "iter_reviews", return_value=[review_record]):
+            self.assertEqual([], raw(self.root))
+            returned.unlink()
+            review_artifact.unlink()
+            with records.using_audit_artifact_digests(reader):
+                self.assertEqual([], raw(self.root))
+                self.assertEqual(
+                    self.errors(["return artifact missing", f"output missing: {self.artifact_path}"]),
+                    records.audit_result_record(self.result, self.execution, self.root),
+                )
+                result_path.write_bytes(b"different Result record pin\n")
+                selected[returned] = selected[returned][0], "sha256:" + "0" * 64
+                selected.pop(review_artifact)
+                self.assertEqual(
+                    self.errors([
+                        "return artifact SHA-256 drift",
+                        f"output digest drift: {self.artifact_path}",
+                    ]) + [
+                        "review-record.json: result record digest drift",
+                        "review-record.json: review artifact missing",
+                    ],
+                    raw(self.root),
+                )
+            self.assertEqual({returned, review_artifact}, seen)
+            self.assertEqual(
+                self.errors(["return artifact missing", f"output missing: {self.artifact_path}"])
+                + ["review-record.json: result record digest drift", "review-record.json: review artifact missing"],
+                raw(self.root),
+            )
+
     def test_exact_legacy_relation_reveals_remaining_checks_without_live_map_alias(self):
         expected = {
             "RR-1337737608BDE3D7E620": ["execution-linked field mismatch: taskbook_blob_sha1", "invalid method_harvest"],
