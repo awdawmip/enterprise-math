@@ -1,36 +1,34 @@
-# POWER one-pass periodic trace streams: research checkpoint
+# POWER exact gap seeks and complete trace-support family: research checkpoint
 
-Progress-Event-ID: `POWER-TRACE-PERIODIC-STREAM-20261208`
-Recorded-UTC: `2026-12-08 05:55:09 UTC`
+Progress-Event-ID: `POWER-TRACE-GAP-SEEK-20261208`
+Recorded-UTC: `2026-12-08 14:46:55 UTC`
 Display-Timezone: `Asia/Hong_Kong`
 Researcher-ID: `EM-DIRECT-FCB02A`
 Research-Activity-ID: `RA-A961EC29A79C28177BCEE152`
 Mode: `TASK_RESEARCH` (direct informed continuation; no formal Task claim)
-Scientific parent: `awdawmip/power@4c0b01d69e744f44ae79d51fb0c7f7c194609d3b`
-Current upstream read: `awdawmip/power@20a0538ad44b2a2fa32043ad302a0c8d9a3fcba8`
-Publication parent: `awdawmip/power@7d5f5c594423aab222888d0955d4b44536a4cf4e`
-Published POWER source: `awdawmip/power@7804e182b564f29b807a3e11491f3be1b6d2de6e`
+Scientific parent: `awdawmip/power@7804e182b564f29b807a3e11491f3be1b6d2de6e`
+Initial upstream read: `awdawmip/power@ac313a8159829180cd6285e9f0e9c3c3497feae4`
+Publication parent: `awdawmip/power@0eace711a739b87c2b5b65f488fca1de139e3200`
+Published POWER source: `awdawmip/power@788c94ee73e309f145ec10cf6cbe3cd3a230562e`
 Source files: `docs/modular_trace_recovery.md`, `docs/modular_trace_validation.json`
-Source read: `awdawmip/enterprise-math@d86ea9df60c89d61487431deef55a5b41b1dc442`
-Global entry read: `awdawmip/chatgpt-global-knowledge@bc3421b1edec963984317065867f44351ee461ec`
+Source read: `awdawmip/enterprise-math@0d7e8a42a2c80785a964fefc074ea99c581ead46`
+Global entry read: `awdawmip/chatgpt-global-knowledge@436c997081960a05581b93fd2d90573e3b180b19`
 
 ## Checkpoint
 
-This faithfully records the new sections 25–28 of the complete accumulated scientific note below. The auxiliary integer trace observer, project foundations, full joint CRT relation, and exact integer factor reconstruction retain their declared scope. Publication is research provenance, not Task closure, formal proof, external review, Working Truth or Foundation admission.
+This faithfully records new sections 29–33 of the complete accumulated scientific note below. It remains an auxiliary integer/Boolean trace observer with full joint CRT witnesses and exact integer factor reconstruction. Research publication and finite checks do not assert formal verification, Task closure, external review, Working Truth or Foundation admission.
 
-A periodic pair-row merge generates canonical half residues and their exact integer lifts without complete half tables. One left-half pass replaces the repeated raw-wrap scans. The right stream is clipped to the global feasible band. For a short interval its actual length is less than two periods, so each right residue occurs at most twice; a stronger spacing-sensitive bound and the unchanged active-deque bound are proved. Initialization is one binary search per row, and canonical extrema are computed from row indices without hidden half-table enumeration.
+Signed periodic row ranks permit exact clipped seeks in both directions. A high right tail can be discarded permanently; an empty active window permits the left stream to leap to its next possible pair. The exact difference in heap-row update events is K-r+E, where K counts discarded logical points, r counts productive row repairs, and E counts the terminal unvisited left tail. Binary-search comparisons, heap API mutations and head tests are recorded separately.
 
-On the unchanged reduced-period A/B/positive windows, actual half-pair visits fall from 174051/306988/249705 to 54188/91009/63045, while complete candidate counts, sorted hashes, minima and factor checks remain identical. New emission retained logical-item counts are 974/1233/907, not RSS bytes. The external comparison consumer separately retains all H outputs. A same-process one-run-per-path paired timing observation is saved with its fixed order and measured scope; it is not a general benchmark.
+On the same A/B/positive windows, outputs, complete sorted-list hashes, minima and factor results remain equal. Row updates are 54188→54188, 91009→91009 and 63045→62230. Same-process single parent-then-seek observations show no timing benefit. A cyclic-gap/row-spacing certificate proves why A and B cannot obtain interior multi-point savings from these seeks. The exact maximum gaps were computed by a separately charged offline census, not a free dispatcher.
 
-The proofs include a new periodic count/minimum construction, but the executed new implementation replaces emission only. The existing count/minimum interface is unchanged. The balanced K^(1/2) time exponent remains. No new full mod100000 candidate sweep or general blind factorization result is claimed. The previous positive-control period prediction correction remains in the accumulated note and evidence.
+A positive theorem uses the complete unit trace supports for fixed N=35 and moduli 13^e,17^e,8,1, with declared interval [12,13). With a=n1*n2 and h=min(n1,n2), the parent makes a+1 row updates and the seek version makes at most h+4. The old/new update ratio grows without bound with e. Executed e=1/e=2 controls give 64→11 and 8108→71 with exact output {12}; e=3 is formula-only. Input support construction, projection, sorting, integer bit cost and the already-given trace window remain explicit.
 
-Contributions: root selected the frontier, integrated proofs and evidence, tightened the spacing bound and published; trace_skip_math derived the periodic-stream proof; trace_skip_probe extended the prototype and ran the affected comparisons; trace_skip_review independently counted rows without seeing the new implementation/results, then reviewed the new core under shared context. No team-wide ordering claim is made for the independent census versus the parallel prototype run.
+The unused q=37,41,43 channels reject many actual pairs. However, the declared contiguous row-block envelope loses numeric pairing information: size-two joint envelopes reject only 54/86/0 right values, and size-four envelopes reject none on these windows. A strict cyclic density lemma explains the marginal-channel obstruction. The full-half and mask-index costs are offline diagnostic work, not streaming performance.
 
-Only the existing POWER mathematical documentation/data files changed. The standalone research evidence bundle is `20261208_power_trace_periodic_stream_v1.zip`. It retains the verified historical Dec5 production-source snapshot as historical context; it does not label that snapshot as current Dec8 production code. Its current proof/data source pins and complete archive manifest identify the actual revisions. Mirror identity and complete-download byte verification are recorded separately at delivery.
+New validation comprises 9 predeclared row controls, 16 repeated seek/pop multiset controls, 5 CRT controls, 6 mathematical row controls, an independent e=1 arithmetic construction, 4 structural controls, three complete fixed-window comparisons and two separately declared full-support controls. Prior 360-window evidence was reused unchanged. The final prototype and all actual earlier execution hashes are retained. Author proofs, finite computations and source review retain their respective scopes.
 
-## Remaining mathematical question
-
-Can an unused local channel certify rejection or count entire periodic row segments before their internal half-pair values are visited, while preserving the same joint witness? Charge certificate construction, rank/update costs, actual skipped values and complete output equivalence. The previous concrete segment-mask configuration is a preserved negative result. Count/minimum's new periodic variant is proved and remains an optional implementation frontier.
+The source change modifies only the accumulated research proof and validation data. Production code and count/minimum behavior remain unchanged. The next frontier is a cheaply certified long-row gap or a block certificate that retains narrow numeric-window unions and a common modular witness.
 
 ## Complete accumulated scientific note
 
@@ -1873,3 +1871,301 @@ C_x(t)=n\left\lfloor\frac{t-x}{M}\right\rfloor
 
 本轮只更新现有研究证明与验证数据；生产 `src/`、正式任务所有权和调度保持各自实际状态。数学推导、程序输出、发布与 Activity 保存分别记录，不以持久化替代科学验证。
 
+
+## 29. 精确空隙跳转：正确性与成本分开核算
+
+日期：2026-12-08（香港时间，晚间续研）。本轮科学基线为 POWER 7804e182b564f29b807a3e11491f3be1b6d2de6e，即第 25—28 节的单遍周期流；新读取主干 ac313a8159829180cd6285e9f0e9c3c3497feae4 时，这两份研究文件的 blob 未改变。以下仍在既定辅助整数／Boolean 迹观察器中工作，沿用完整联合 CRT 关系、确切整数提升和因子重建。
+
+### 29.1 周期行的精确 seek
+
+对排序行 \(x+Y+M\mathbb Z\)，设 \(n=|Y|\)，当前位置为 \(x+Y_j+qM\)，有符号行索引为 \(qn+j\)。定义
+
+\[
+R_x(t)=n\left\lfloor\frac{t-x}{M}\right\rfloor+
+\operatorname{lower\_bound}\bigl(Y,(t-x)\bmod M\bigr).
+\]
+
+升序 seek 至 \(t\)，首个保留值的行索引是 \(R_x(t)\)，删除的值严格小于 \(t\)；降序 seek 至 \(t\)，首个保留值的行索引是 \(R_x(t)-1\)，删除的值大于或等于 \(t\)。实际阈值先按方向截到有限流的端点，因此索引差只计算原流内被丢弃的点。
+
+从堆头检查是否违反阈值；每次只修复违反条件的那一行，用一次二分准确定位新索引，再替换或删除该堆头。各行严格有序，堆头已满足条件时其余所有行头也满足，因此返回后正好是原流满足新阈值的后缀。负端点、跨周期、阈值超出原有限区间、空流均由同一整数秩公式处理。
+
+这允许跨越整段行索引，但仍支付每个被触及行头的检查、二分和堆修复。二分也会比较列表中的坐标，不能把被跳过的所有坐标都说成完全未读取。
+
+### 29.2 两个安全跳转条件
+
+采用第 26 节的规范化目标 \([c,c+W)\)，左流 \(U\) 升序，右周期流降序。对当前 \(u\)，有效右窗口为
+
+\[
+[\mathrm{lo},\mathrm{hi})=[c-u,c+W-u).
+\]
+
+第一，右流中所有 \(v\ge\mathrm{hi}\) 对当前及以后的 \(u'\ge u\) 都过大，因为以后上界只会下降。故可直接 seek 到严格小于 \(\mathrm{hi}\) 的位置。
+
+第二，完成原有活动队列更新后，若队列为空，令未消费右流的最大值为 \(v_*\)。所有剩余右值都不超过它，于是任何
+
+\[
+u'<c-v_*
+\]
+
+都满足 \(u'+v<c\)，不可能产生输出。已删除或过高的旧右值对未来窗口也不会重新变得可行，故左流可安全 seek 至 \(c-v_*\)。若此时右流也为空，剩余左流全部可直接结束。
+
+活动队列非空时不使用第二个跳转条件。新算法保留原先的先删除、再插入顺序，原队列界
+
+\[
+|D|\le\min\{b,\lceil W/P\rceil\}
+\]
+
+与完整性、唯一输出、整数提升均继续成立。长窗口仍按完整周期和互不重叠的余段处理；本轮只扩展余段的枚举路径。
+
+### 29.3 真实的工作恒等式
+
+令 \(P_{\rm pop}\) 为普通 pop 次数，\(K\) 为通过 seek 丢弃的逻辑行元素总数，\(r\) 为 seek 真正修复的堆行头总数，\(E\) 为在右流和队列都为空后直接结束的左值数。对同一短窗口或长窗口的余段，旧单遍流的行头更新数为
+
+\[
+P_{\rm pop}+K+E,
+\]
+
+新算法的行头更新事件数为 \(P_{\rm pop}+r\)，故
+
+\[
+\boxed{
+\text{旧行头更新}-\text{新行头更新}=K-r+E.
+}
+\]
+
+\(K-r\) 才是 seek 内部避免的逐元素行头更新。若每次在一行里只跳过一个值，则 \(K=r\)，并没有减少这种更新事件；还会新增二分及阈值检查。
+
+“行头更新事件”与堆库 API 调用次数不同：普通 pop 通常后接一次 push，而 seek 可用一次 heapreplace 修复。两类指标在数据中分别记录；它们也都不等于 CPU 时间或精确比较次数。新原型记录了普通取出、普通插入、seek 替换／删除、二分、头部检查及跳段长度分布，没有用少量 pop 掩盖其他工作。
+
+若一次行修复丢弃 \(k_i\) 个值，全行二分版本额外支付 \(O(\log(n+1))\) 比较和 \(O(\log(h+1))\) 堆修复。一次后继探测或指数定位可以成为不同实现，但本轮执行的是明确记录的全行秩二分版本，未将未运行的优化计入结果。
+
+## 30. 何时内部跳转必然只能逐项处理
+
+### 30.1 周期间隙判据
+
+令 \(G_U,G_V\) 分别为两半规范支持的最大周期相邻间隙，\(\delta_U,\delta_V\) 为对应周期行内相邻元素距离的有效下界，包括行尾接下一周期的间隙。
+
+若
+
+\[
+\boxed{G_V\le W+\delta_U,}
+\]
+
+则每次内部左 seek 对一个受影响行最多丢弃一个值。证明如下：空窗口时，最大未消费右值为 \(v_*\)，它的周期后继 \(v^+\) 必在当前上界或以上，否则队列不空。于是
+
+\[
+(c-v_*)-u
+\le(v^+-v_*)-W
+\le G_V-W.
+\]
+
+当前 \(u\) 已弹出，所有待处理左行头严格大于它。若上式右边不超过 \(\delta_U\)，同一行在目标阈值之前便不可能再含两个待处理值。周期后继可以位于裁剪流外，仍可用于这个数学间隙界；无剩余右值时的终端结束另计为 \(E\)。
+
+类似地，若
+
+\[
+\boxed{G_U\le W+\delta_V,}
+\]
+
+则内部右 seek 每个受影响行至多丢弃一个值。普通左步进后，旧右头严格低于旧下界；左 leapfrog 后，新左值是首个达到阈值的 \(U\) 值。两种转移都给出整数过冲
+
+\[
+v-\mathrm{hi}\le G_U-W-1<\delta_V.
+\]
+
+因此一行的下一右值已经严格低于当前上界。升降方向的半开边界不同：升序的单点充分条件是 \(t-a\le\delta\)，降序则是 \(v-t<\delta\)，不能把后者的严格号改成不严格号。
+
+该判据解释的是逐行跳转中是否存在多点批量节省。它不排除不同堆实现的常数差异、其他证书或终端整段结束。
+
+### 30.2 原三个窗口的准确数据
+
+本轮离线结构诊断得到：
+
+| 输入 | \(G_U\) | \(G_V\) | \(\delta_U\) | \(\delta_V\) | \(W\) |
+|---|---:|---:|---:|---:|---:|
+| A | 12080437200 | 8826419448 | 15123958200 | 18602712128 | 4294967296 |
+| B | 24220904400 | 8758290996 | 16558141600 | 32333979600 | 4294967296 |
+| positive | 2259090900 | 17270967168 | 6079893600 | 47052314400 | 1073741824 |
+
+A、B 两个方向都满足上述判据；positive 只有左方向不满足。A 的右行需要实际最小周期间距；仅用粗格距 \(M/m_{\rm long}\) 不能得到同一证书。
+
+这些 \(G\) 是支付完整半支持诊断成本后取得的：规范半值数分别为 54184、91008、63045。本轮诊断物化了这些中等规模集合；也可以通过完整流遍历计算 \(G\)，但那仍有全遍历成本。这不是一个免费的运行时选择器。
+
+### 30.3 原固定窗口：正确但未取得净提速
+
+保留原输入、最小周期 B32 生成器、四组划分、方向及窗口，得到：
+
+| 输入 | 旧行头更新 | 新普通 pop | \(K\) | \(r\) | \(K-r\) | \(E\) | 新行头更新 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A | 54188 | 53023 | 1165 | 1165 | 0 | 0 | 54188 |
+| B | 91009 | 84658 | 6351 | 6351 | 0 | 0 | 91009 |
+| positive | 63045 | 24343 | 38699 | 37887 | 812 | 3 | 62230 |
+
+三个窗口的候选数量、排序全列表哈希、最小候选及因子结果与父版本全部吻合。positive 的普通 pop 数下降很大，但其新增 37887 次行修复，最终只减少 815 次行头更新。A、B 的 \(K-r=0\) 与上一小节的间隙证书一致。
+
+额外 seek 二分为 1165／6351／37887 次，seek 头部检查为 25363／41153／60908 次。堆 API 变更调用数从 108198／181754／125811 变为 107034／175427／86416；这反映 heapreplace 与 pop/push 的差别，仍须支付新增定位和检查。
+
+同进程、相同预建列表和消费者、每例按父版本后 seek 版本各一次的实际秒数为：
+
+| 输入 | 父单遍周期流 | 秩跳转原型 |
+|---|---:|---:|
+| A | 0.129297186 | 0.130061083 |
+| B | 0.192460538 | 0.208042837 |
+| positive | 0.070296429 | 0.082346410 |
+
+计时包含初始化、提取、在线整数平方根和输出收集，不含四列表构造、排序散列和事后结构诊断。此为带计数原型的固定顺序单次观察。本轮未预言这三个窗口必有加速，也未通过反复调参挑选较快的一次。
+
+## 31. 一个完整迹支持上的长空段族
+
+### 31.1 族的定义及唯一查询输出
+
+固定
+
+\[
+N=35,\qquad
+(m_1,m_2,m_3,m_4)=(13^e,17^e,8,1),\quad e\ge1,
+\]
+
+并取查询窗口 \([12,13)\)。所有列表都是所声明通道的完整单位迹支持；未人工删除其中元素。令 \(P=221^e\)、\(M=8P\)，
+
+\[
+n_1=|S_{13^e}(35)|,\quad n_2=|S_{17^e}(35)|,\quad
+a=n_1n_2,\quad h=\min(n_1,n_2),\quad n=\max(n_1,n_2).
+\]
+
+由于 \(35\equiv3\pmod8\)，有 \(S_8(35)=\{4\}\)，右半是单点，规范值为 \(4P=M/2\)。\(35\) 在模 13、17 下分别为平方 9、1，所以两奇素数幂通道的最小周期保持为 \(13^e,17^e\)。\(-35\) 在两素数下分别为平方 4、16，单位平方根逐级提升，故左右奇素数幂支持均含 0。
+
+左半规范支持 \(U\) 位于 \(8\mathbb Z\cap[0,M)\)，含 0，并关于取负模 \(M\) 对称。已有精确计数公式给出 \(n_1,n_2\) 均为奇数，因此 \(a\) 为奇数。\(M/2=4P\equiv4\pmod8\)，不属于 \(U\)。
+
+真正的整数迹 \(12=5+7\) 对所有这些通道都合法，因此
+
+\[
+u_*=M/2+12
+\]
+
+属于 \(U\)。在 \(M/2\) 与 \(u_*\) 之间，唯一可能的 8 格点为 \(M/2+4\)。它对应迹 \(T=4\)，而
+
+\[
+4^2-4\cdot35=-124\equiv6\pmod{13}
+\]
+
+为非平方，故被排除。因此 \(u_*\) 恰为 \(U\) 中第一个大于 \(M/2\) 的值。
+
+对称性遂给出
+
+\[
+\#\{u\in U:u<u_*\}=(a+1)/2.
+\]
+
+裁剪的右周期带内恰好只有 \(v'=-M/2\)，最终唯一输出为 \(T=u_*+v'=12\)。
+
+### 31.2 精确的行头更新界
+
+父单遍算法访问全部 \(a\) 个左值和一个右值，合计 \(a+1\) 次行头更新。
+
+新算法先取出 \(u=0\)，当前窗口为空，于是 seek 至 \(u_*\)。这一跳丢弃
+
+\[
+K=(a-1)/2
+\]
+
+个待处理左值，每行至多修复一次，故 \(r\le h\)。取出 \(u_*\) 和唯一右值后输出 12；再取出下一个左值，因左值间距至少 8 而窗口宽度为 1，活动值过期。右流已空，可以直接结束剩余
+
+\[
+E=(a-5)/2
+\]
+
+个左值。普通 pop 总计恰为 4，因此
+
+\[
+\boxed{
+\text{父行头更新}=a+1,\qquad
+\text{新行头更新}=4+r\le h+4.
+}
+\]
+
+四张输入表存在之后，父算法的比较成本上界为 \(O(a\log(h+1))\)；新查询的相应上界为
+
+\[
+O\bigl(h\log(n+1)+h\log(h+1)\bigr).
+\]
+
+从既有计数公式，\(n_1=\Theta(13^e)\)、\(n_2=\Theta(17^e)\)。旧、新行头更新数之比至少为 \((a+1)/(h+4)\)，随 \(e\) 无界增大。此结论针对固定 \(N=35\)、扩大所选模数、指定窗口的准确迹查询。四个局部支持的构造、投影、排序及整数位成本继续另计；声明的窗口已经给定，不包含寻找未知因子迹的成本。
+
+### 31.3 两个实际控制
+
+根在原三个窗口比较完成后给出上述族；支持大小和期望输出先单独保存，再执行 \(e=1,2\)：
+
+| \(e\) | 四组支持大小 | 父行头更新 | 新普通 pop | 行修复／二分 \(r\) | 新行头更新 | 输出 |
+|---|---|---:|---:|---:|---:|---|
+| 1 | 7,9,1,1 | 64 | 4 | 7 | 11 | \(\{12\}\) |
+| 2 | 67,121,1,1 | 8108 | 4 | 67 | 71 | \(\{12\}\) |
+
+两例的 \(K\) 分别为 31、4053，终端 \(E\) 为 29、4051，完全符合公式；整数重建都给出 \(35=5\cdot7\)。一次小控制计时为 0.000182141→0.000066103 秒、0.005859441→0.000296066 秒。它们用来辨别长行段机制，并与原固定大输入的实验分表记录。
+
+\(e=3\) 仅依已有公式得到 \(n_1=859,n_2=2041,a=1753219\)，没有运行该更大例子。一般 \(e\) 的结论来自上述证明，不依赖扩大有限压测。
+
+## 32. 未用局部通道的块证书：包络丢失了什么
+
+### 32.1 安全证书与联合见证
+
+继续测试先前使用的通道 37、41、43。对于同一右周期行的非空块 \(B\)，所有实际配对左值都位于
+
+\[
+U_B=U\cap[c-\max B,\ c+W-\min B).
+\]
+
+令 \(E_0\) 为目标整数的固定完整周期偏移。单通道的充分拒绝条件是
+
+\[
+\bigl((U_B\bmod q)+(B\bmod q)+E_0\bigr)
+\cap S_q(N)=\varnothing.
+\]
+
+上式的加法与交集均在 \(\mathbb Z/q\mathbb Z\) 中进行。更强的联合证书要求：不存在同一个 \((u,v)\in U_B\times B\) 同时通过三个通道。它保留同一配对，而非把三个通道各自的见证混合使用。
+
+这个包络仍放宽了数值条件：每个具体 \(v\) 的有效左窗口本来不同，合成宽区间后引入了许多 \(u+v\) 不在目标窗口的配对。联合模条件本身不能恢复这一被丢掉的数值耦合。
+
+对循环群中的集合 \(A,S\)，若 \(|A|+|S|>q\)，每个平移 \(A+t\) 必与 \(S\) 相交；否则不交子集的大小之和会超过群的大小。因此
+
+\[
+|U_B\bmod q|+|S_q(N)|>q
+\]
+
+严格阻止这个单通道包络拒绝任何非空块。该论证不要求 \(q\) 为素数；等号不足，已用明确反例检查。
+
+### 32.2 固定窗口的完整离线诊断
+
+三个原窗口中，完全不参与基础输出的 \(U\) 数为 333／496／41963，\(V'\) 数为 1098／6224／73。三个附加通道共同过滤后，候选仍与旧记录一致，为 10835／13992／2245；此时零度 \(U\) 增至 15123／22802／56110，零度 \(V'\) 为 20938／43900／2916。这些是完整配对计算后的诊断，不能当作可以免费取得的跳过信息。
+
+诊断按各原始右行的顺序分为连续的完整 2 点或 4 点块，末尾不足一块的部分不计入该块长统计。使用准确的 \(U_B\) 和完整左半索引，结果为：
+
+| 输入 | 2 点块总数 | 实际全部无效的块 | 单通道包络拒绝 | 同一配对联合包络拒绝 |
+|---|---:|---:|---:|---:|
+| A | 15092 | 7253 | 0 | 27 |
+| B | 28224 | 17068 | 0 | 43 |
+| positive | 2331 | 896 | 0 | 0 |
+
+| 输入 | 4 点块总数 | 实际全部无效的块 | 单通道包络拒绝 | 同一配对联合包络拒绝 |
+|---|---:|---:|---:|---:|
+| A | 7546 | 1738 | 0 | 0 |
+| B | 14112 | 5173 | 0 | 0 |
+| positive | 1134 | 180 | 0 | 0 |
+
+全部测试的 4 点块，在三个单通道上均满足严格密度障碍。2 点块的更强联合证书仅识别出 54／86／0 个右值，却支付 202350／395224／32065 次短路模条件检查。
+
+单点对照准确识别全部联合零度右值，说明这种块证书的损失来自扩宽数值包络，局部迹判据本身仍准确。结论限于声明的窗口、行块划分及包络证书；保留各个窄窗口并集或其他更精确联合结构的证书仍可研究。
+
+这份离线诊断明确物化完整半值与输出，并建立 196608／393216／393216 个掩码索引槽。此成本单独记录，不并入无完整半表提取器的空间优势，也未声称新的运行时间收益。
+
+## 33. 验证状态、当前选择与下一研究点
+
+新 seek 核心通过 9 个预先声明的行控制、16 个 seek/pop 交错的直接多重集控制、5 个 CRT 控制，以及原三个窗口和两项结构正控制的完整输出比较。数学侧另有小引理检查；结构诊断的 4 个预声明控制通过后才扩展到固定窗口。未重复旧的 360 窗口套件。
+
+原型最终源码 SHA256 为 be32bc7e27f1f72e7e26c9833636291497f38aab5e0ace92c844b17c25296df4，对应结构正控制的实际执行。较早 seek 检查和固定窗口执行保留各自真实源码散列；后续增加计数字段和结构控制入口没有改写旧执行记录。根及数学推导者按实际代码核对了秩边界和跳转条件。作者证明、有限复算和源码审阅各按自身范围记录。
+
+本轮得到的是有明确适用条件的精确跳段工具，以及原固定窗口缺乏内部批量收益的解释。当前三窗口有充分证据继续使用父单遍周期流作为已测较快的路径；长空段完整迹支持族则保留 seek 的明确数学用途。计数／最小值实现和生产源码未因本轮研究改变。
+
+本次读取的 POWER R94 吞吐记录，在 232 位 seed14 上实测 1800 秒内 256 条曲线，约 7.03 秒／曲线；记录中的合并样本为 6481 条曲线、6 次命中，预测成功率约为观测成功率的 2.11 倍，文档将该差异描述为统计上仍处边缘。这是该并行路线的观测记录，本轮未重跑其曲线或统计检验。来源固定为 ac313a8159829180cd6285e9f0e9c3c3497feae4:docs/INSTRUMENTED_CURVE_RATE_NOTE.md。
+
+下一步的精确问题有两项：一是在不先遍历完整半支持的情况下，以小表信息认证足够长的行内缺口，支付判别成本后选择 seek；二是为附加局部通道保留数值窄窗口的并集或更精确联合关系，避免把大量不可能配对放入宽包络。完整半表诊断提供方向证据，不能作为下一算法的免费预处理。
