@@ -58,6 +58,12 @@ Status: `AUTHOR CHECK / NOT INDEPENDENT REVIEW / NOT FOUNDATION`
 - 证据：`prime_block_main_term_1e6`、`prime_block_main_term_1e7`、`prime_block_deviation_decreases`；数值 \(P/x=-0.69266391=-s+4.83\times10^{-4}\)（\(10^6\)）与 \(-0.69286917=-s+2.78\times10^{-4}\)（\(10^7\)）。
 - 性质：这是父节点 (2.7) 的直接使用，不是本轮新证明；交叉项界由 (3.4) 给出。
 
+### C9. 分箱密度亏损与斜率缺口
+
+- 断言：按 (C.2) 从 \(M_0\) 分箱测得的 \(c(u)\) 在 \(10^9\) 从约 \(4.20\) 升到 \(4.84\)；分片常数模型 (C.3) 复现直接测得的 \(S\) 到 \(0.5\%\) 以内（四档比值为 \(1.0048,1.0011,0.9969,0.9977\)）。加权斜率 \(b\) 满足 \((1-b)L=9.70,10.22,9.72,10.04\)。
+- 证据：`bin_projection_matches_S`、`bin_totals_match_finite_scan`、`bin_c_shape_rises_at_1e9`、`bin_c_mean_decreases`、`bin_slope_deficit_near_10`、`bin_extrapolation_brackets_naive`；四个 JSON 为 `bin_deficit_1e6_b32.json`–`bin_deficit_1e9_b32.json`。
+- 边界：误差条是启发式 Poisson，不是严格置信区间；二次拟合 \(c_0+bv+dv^2\) 会使 \(b\) 移动约 \(\pm0.15\)、\((1-b)L\) 移动约 \(\pm2\)。\(10\) 没有解析来源，C9 只登记为待解释的数值目标。对 \(S/(x/L^2)\) 的 \(1/L\) 外推截距为 \(-0.0959\)，\(1/L^2\) 外推为 \(-0.0667\)，\(-0.0902\) 落在两者之间；因此 C7 的“未判定”状态不变。
+
 ## 2. 复核顺序
 
 1. 阅读父节点 `REPORT.md` §七，确认固定窗口族定理的表述与 `M_*` 的定义。

@@ -290,6 +290,82 @@ print("running finite centre-domain scans at 10^6, 10^7, 10^8 ...", flush=True)
 FINITE_ROWS = [finite_scan(row["x"]) for row in FINITE_EXPECTED]
 
 
+# ---------- binned density deficit (Appendix C) ----------
+
+J_NUM = math.pi ** 2 / 12.0
+BIN_FILES = [f"bin_deficit_{tag}_b32.json" for tag in ("1e6", "1e7", "1e8", "1e9")]
+BIN_ROWS = []
+for path in BIN_FILES:
+    with open(path, encoding="utf-8") as fh:
+        BIN_ROWS.append(json.load(fh))
+
+
+def omega1_sq_mass(a: float, b: float, n: int = 2000) -> float:
+    h = (b - a) / n
+    t = 0.0
+    for i in range(n + 1):
+        u = a + i * h
+        if u <= 1.0 or u >= 4.0:
+            w = 0.0
+        elif u <= 2.0:
+            w = 2.0 - 2.0 / u
+        else:
+            w = 4.0 / u - 1.0
+        t += (1 if i in (0, n) else (4 if i % 2 else 2)) * w * w
+    return t * h / 3.0
+
+
+def bin_linear_fit(row: dict):
+    """Weighted fit c(u)=c0+slope*log u; Poisson error from int Omega_1^2."""
+    L = row["log_x"]
+    jper = J_NUM * row["per_l"]
+    sw = sx = sy = sxx = sxy = 0.0
+    for b in row["bins"]:
+        mass = b["omega_mass"]
+        ratio = omega1_sq_mass(b["u_lo"], b["u_hi"]) / mass
+        sig = L * math.sqrt(ratio / (jper * mass))
+        w = 1.0 / sig ** 2
+        x = 0.5 * (b["v_lo"] + b["v_hi"])
+        y = b["c_i"]
+        sw += w
+        sx += w * x
+        sy += w * y
+        sxx += w * x * x
+        sxy += w * x * y
+    det = sw * sxx - sx * sx
+    return (sy * sxx - sx * sxy) / det, (sw * sxy - sx * sy) / det
+
+
+def extrapolate_s(rows):
+    ls = [math.log(r["x"]) for r in rows]
+    ys = [r["S_over_x_over_L2"] for r in rows]
+
+    def fit(cols):
+        m = len(cols)
+        A = [[sum(cols[i][k] * cols[j][k] for k in range(len(ls))) for j in range(m)] for i in range(m)]
+        rhs = [sum(ys[k] * cols[i][k] for k in range(len(ls))) for i in range(m)]
+        M = [A[i][:] + [rhs[i]] for i in range(m)]
+        for c in range(m):
+            p = max(range(c, m), key=lambda i: abs(M[i][c]))
+            M[c], M[p] = M[p], M[c]
+            for i in range(m):
+                if i != c:
+                    f = M[i][c] / M[c][c]
+                    for j in range(c, m + 1):
+                        M[i][j] -= f * M[c][j]
+        return [M[i][m] / M[i][i] for i in range(m)]
+
+    a1 = fit([[1.0] * 4, [1.0 / l for l in ls]])[0]
+    a2 = fit([[1.0] * 4, [1.0 / l ** 2 for l in ls]])[0]
+    return a1, a2
+
+
+BIN_FITS = [bin_linear_fit(r) for r in BIN_ROWS]
+BIN_C = [(1.0 - slope) * r["log_x"] for (_, slope), r in zip(BIN_FITS, BIN_ROWS)]
+BIN_A1, BIN_A2 = extrapolate_s(BIN_ROWS)
+
+
+
 # ---------- assertions ----------
 
 checks = {
@@ -342,6 +418,28 @@ checks = {
     "prime_block_main_term_1e7": abs(PRIME_ROWS[1]["P_over_x_plus_s"]) < 1e-3,
     "prime_block_deviation_decreases": abs(PRIME_ROWS[1]["P_over_x_plus_s"])
     < abs(PRIME_ROWS[0]["P_over_x_plus_s"]),
+    "bin_projection_matches_S": all(
+        abs(row["S_model_projection"] / row["S"] - 1.0) < 0.006 for row in BIN_ROWS
+    ),
+    "bin_totals_match_finite_scan": all(
+        abs(BIN_ROWS[i]["S"] - FINITE_ROWS[i]["S"]) < 1e-3
+        and abs(
+            BIN_ROWS[i]["M0"] / (BIN_ROWS[i]["x"] / BIN_ROWS[i]["log_x"])
+            - FINITE_ROWS[i]["M0_over_x_over_L"]
+        )
+        < 1e-6
+        for i in range(3)
+    ),
+    "bin_c_shape_rises_at_1e9": (
+        BIN_ROWS[-1]["bins"][-1]["c_i"] - BIN_ROWS[-1]["bins"][0]["c_i"] > 0.5
+    ),
+    "bin_c_mean_decreases": all(
+        BIN_ROWS[i]["c_mean"] > BIN_ROWS[i + 1]["c_mean"] for i in range(3)
+    ),
+    "bin_slope_deficit_near_10": all(9.0 < c < 11.0 for c in BIN_C),
+    "bin_extrapolation_brackets_naive": min(BIN_A1, BIN_A2)
+    < float(naive_coef_num)
+    < max(BIN_A1, BIN_A2),
 }
 
 print(f"primes <= {P}: {len(primes)}")
@@ -371,6 +469,16 @@ for row in PRIME_ROWS:
         f"  prime x=10^{round(math.log10(row['x']))}: "
         f"P/x={row['P_over_x']:.8f} P/x+s={row['P_over_x_plus_s']:+.3e}"
     )
+for row, (c0, slope), cval in zip(BIN_ROWS, BIN_FITS, BIN_C):
+    print(
+        f"  bins x=10^{round(math.log10(row['x']))}: c_mean={row['c_mean']:.4f} "
+        f"proj/S={row['S_model_projection']/row['S']:.5f} "
+        f"fit c0={c0:.4f} slope={slope:.4f} (1-slope)L={cval:.3f}"
+    )
+print(
+    f"  extrapolated S/(x/L^2): 1/L intercept {BIN_A1:+.6f}, "
+    f"1/L^2 intercept {BIN_A2:+.6f}, naive {naive_coef_num}"
+)
 
 ok = True
 for name, passed in checks.items():
@@ -378,7 +486,7 @@ for name, passed in checks.items():
     ok &= bool(passed)
 
 payload = {
-    "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V2",
+    "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V3",
     "scope": (
         "independent algebra and numerical check; the parent asymptotic "
         "and its absolute error (2.5)/(3.3) are used as frozen inputs"
@@ -422,6 +530,18 @@ payload = {
     },
     "finite_scan": FINITE_ROWS,
     "prime_block": PRIME_ROWS,
+    "binned_deficit": {
+        "files": BIN_FILES,
+        "c_mean": [row["c_mean"] for row in BIN_ROWS],
+        "projection_over_S": [
+            row["S_model_projection"] / row["S"] for row in BIN_ROWS
+        ],
+        "fit_c0": [c0 for c0, _ in BIN_FITS],
+        "fit_slope": [slope for _, slope in BIN_FITS],
+        "slope_deficit_times_L": BIN_C,
+        "extrapolation_1_over_L": BIN_A1,
+        "extrapolation_1_over_L2": BIN_A2,
+    },
     "checks": checks,
     "all_passed": bool(ok),
 }

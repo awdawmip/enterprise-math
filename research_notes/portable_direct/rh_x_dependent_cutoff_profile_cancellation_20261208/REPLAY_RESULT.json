@@ -1,47 +1,83 @@
 {
-  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_REPLAY_V2",
+  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_REPLAY_V3",
   "status": "PASS",
-  "scope": "Independent author replay of the x-adaptive cutoff note: algebra, c_S enclosure, numerical constants, the exact second moment N_2, and finite centre-domain scans at 10^6, 10^7, 10^8 (plus an optional 10^9 scan). The parent absolute error (2.5)/(3.3) and the shifted prime-block result (2.7) are frozen inputs; no parent generator, zero query, or network access is used.",
+  "scope": "Independent author replay of the x-adaptive cutoff note: algebra, c_S enclosure, numerical constants, the exact second moment N_2, finite centre-domain scans at 10^6, 10^7, 10^8 (plus an optional 10^9 scan), and the binned density deficit c(u) at four scales. The parent absolute error (2.5)/(3.3) and the shifted prime-block result (2.7) are frozen inputs; no parent generator, zero query, or network access is used.",
   "input_snapshot": "12c62df3f960d71d716e2dd008f8c18075af845b",
   "command": "python -B verify.py",
   "exit_code": 0,
   "all_checks_passed": true,
+  "checks_total": 32,
   "files": [
     {
       "path": "REPORT.md",
-      "bytes": 20574,
-      "sha256": "4519f51773f916d6e2e92d02aafcf24bb5b7cde21d43c0d03007b224a7c670af"
+      "bytes": 26812,
+      "sha256": "8a2ba82c18fb283cc76ec7517e0c4d0cad5f4e565041fb5145d2ba1bcb103b73"
     },
     {
       "path": "verify.py",
-      "bytes": 15110,
-      "sha256": "910f44cbb8f5b701181431f03e5bf08d05a7b1200da6ed56b032a3abe826675a"
+      "bytes": 19237,
+      "sha256": "c75df3fd953ec18a2d24e015554455670d1fb7f9ec504ca7a110381677e351f2"
     },
     {
       "path": "verification_output.json",
-      "bytes": 5341,
-      "sha256": "0f76682224c077d14552256626ef1cd98de16782fb66628b4366f2e0480249be"
+      "bytes": 6561,
+      "sha256": "a07f8ddc489013e11323dacb42ebd6bfbd814a66658d84905246ebbc2c791731"
     },
     {
       "path": "README.md",
-      "bytes": 3966,
-      "sha256": "19634cb82887aa7cd86eabffd3713a4d175312de73646505e077ee645c53d27a"
+      "bytes": 4813,
+      "sha256": "7eb72e1dc7cb469bfbb993498129e6e79813e5f4d78c4caa214616019873cb75"
     },
     {
       "path": "AUTHOR_CHECKS.md",
-      "bytes": 5597,
-      "sha256": "94ef5aa36322b2749c4c0d7b64af85bc7f1aaeb1470dff893a1281eea02dac1f"
+      "bytes": 6615,
+      "sha256": "d2f5298ec1560a96be9ed8f2a0a76056c054933e3a43099bb5e96d2e6cc21470"
     },
     {
       "path": "finite_scan_1000000000.json",
       "bytes": 437,
       "sha256": "f799e19458bf4e5695c412da82357f717b6cdf5e0213dd38e3666fad0895f677"
+    },
+    {
+      "path": "bin_deficit.py",
+      "bytes": 6000,
+      "sha256": "24bbcbb45eacaa0554bcc894846f5f27b790ad1010cf2f8e59571b043ea4aa13"
+    },
+    {
+      "path": "bin_deficit_1e6_b32.json",
+      "bytes": 14785,
+      "sha256": "b46d79d41fde859577ca4011926f236e680acdfb7bf1cc03808f10dd731a4f1d"
+    },
+    {
+      "path": "bin_deficit_1e7_b32.json",
+      "bytes": 14809,
+      "sha256": "81523d0c9d0cbd62fbce88c32741740e47d4f58f9632f7dd02462ce38f68e364"
+    },
+    {
+      "path": "bin_deficit_1e8_b32.json",
+      "bytes": 14860,
+      "sha256": "15af3fc997a73b9524c1f99050d8c303b724b76c438bad6822c0a174e507a399"
+    },
+    {
+      "path": "bin_deficit_1e9_b32.json",
+      "bytes": 14892,
+      "sha256": "6934753afa2d1822497ffaf3543363c11c4e8f1eb9d4c369fbda4f7f429113c9"
     }
   ],
   "extra_scan": {
     "command": "python -B verify.py --scan 1000000000",
     "artifact": "finite_scan_1000000000.json",
     "note": "Optional fourth scale, about 4 minutes; it uses the same finite_scan function as the default replay."
+  },
+  "extra_binned_scan": {
+    "command": "python -B bin_deficit.py <x> --nbins 32 --out bin_deficit_<tag>_b32.json",
+    "artifacts": [
+      "bin_deficit_1e6_b32.json",
+      "bin_deficit_1e7_b32.json",
+      "bin_deficit_1e8_b32.json",
+      "bin_deficit_1e9_b32.json"
+    ],
+    "note": "The four JSONs are committed; the default replay reads them and recomputes the piecewise-constant projection (C.3) without re-running the enumeration. Regenerating 10^9 takes about 5 minutes."
   },
   "new_zero_queries": 0,
   "new_original_G_queries": 0,
@@ -57,7 +93,9 @@
     "N2_equals_26_over_3_s3_minus_10_s2_plus_4_s": true,
     "naive_coefficient_minus_0_090224519925528": true,
     "finite_leading_cancellation_all_scales": true,
-    "prime_block_main_term_minus_s": true
+    "prime_block_main_term_minus_s": true,
+    "binned_1_L_model_reproduces_S": true,
+    "binned_c_shape_rises": true
   },
   "finite_scan_summary": {
     "leading_cancellation": "|S|/(x/L) <= 0.0024 at x=10^6,10^7,10^8,10^9",
@@ -70,6 +108,24 @@
       "density_deficit_coefficient": 4.5784
     }
   },
-  "conclusion": "Under the parent's frozen local inversion and absolute error, the x-adaptive cutoff R(x)=floor(e^{xi0} sqrt x) makes the centre-domain main term vanish, giving A(x)=O(x (log log x)^3 / log^2 x) and E_chi(A)=o(X/L^2). This is a different observable from the fixed-window family, so the parent's M_* lower bound is not contradicted. Appendix A adds the exact second moment N_2 and the candidate second coefficient -0.0902245...; the scans at 10^6..10^9 reach only 0.26..0.55 of that candidate, so it is recorded as undecided, not as a result. Appendix B uses the frozen shifted (2.7) to show P(x)=-sx+O(x/L), hence the joint energy E_chi(P+A) is still dominated by (3/4)s^2 X; the adaptive cutoff improves only the triprime block.",
+  "binned_deficit_summary": {
+    "bins": 32,
+    "c_mean": [4.76346, 4.68510, 4.60023, 4.52226],
+    "projection_over_S": [1.00484, 1.00110, 0.99686, 0.99773],
+    "fit_slope_log_u": [0.2981, 0.3657, 0.4721, 0.5154],
+    "slope_deficit_times_L": [9.697, 10.223, 9.723, 10.043],
+    "extrapolation_S_1_over_L": -0.095923,
+    "extrapolation_S_1_over_L2": -0.066651,
+    "naive_coefficient": -0.09022451992552748,
+    "shape_at_1e9": {
+      "u_1.1": 4.180,
+      "u_1.4": 4.289,
+      "u_2.0": 4.478,
+      "u_2.8": 4.681,
+      "u_4.0": 4.839
+    },
+    "note": "The Poisson error bars are heuristic; a quadratic fit in v=log u moves the slope by about +-0.15 and (1-b)L by about +-2. The value 10 has no analytic derivation yet and is recorded as a numerical target only."
+  },
+  "conclusion": "Under the parent's frozen local inversion and absolute error, the x-adaptive cutoff R(x)=floor(e^{xi0} sqrt x) makes the centre-domain main term vanish, giving A(x)=O(x (log log x)^3 / log^2 x) and E_chi(A)=o(X/L^2). This is a different observable from the fixed-window family, so the parent's M_* lower bound is not contradicted. Appendix A adds the exact second moment N_2 and the candidate second coefficient -0.0902245...; the scans at 10^6..10^9 reach only 0.26..0.55 of that candidate, so it is recorded as undecided, not as a result. Appendix B uses the frozen shifted (2.7) to show P(x)=-sx+O(x/L), hence the joint energy E_chi(P+A) is still dominated by (3/4)s^2 X. Appendix C measures c(u) bin by bin: it rises from about 4.2 to 4.8 at 10^9, the piecewise-constant model reproduces S to within 0.5%, and the fitted slope b satisfies (1-b)L ~ 9.7-10.2. The data are compatible with a slow 1-10/L approach to -0.0902, but four scales, non-monotone residuals, and quadratic-fit curvature are not a proof; the coefficient remains undecided.",
   "review_status": "AUTHOR CHECK ONLY; NOT AN INDEPENDENT REVIEW; NOT FOUNDATION; NOT WORKING TRUTH"
 }

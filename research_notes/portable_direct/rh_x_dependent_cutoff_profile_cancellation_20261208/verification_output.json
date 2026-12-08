@@ -1,5 +1,5 @@
 {
-  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V2",
+  "schema": "EM_RH_X_ADAPTIVE_CUTOFF_CHECK_V3",
   "scope": "independent algebra and numerical check; the parent asymptotic and its absolute error (2.5)/(3.3) are used as frozen inputs",
   "prime_sieve_limit": 2000000,
   "primes_found": 148933,
@@ -118,6 +118,46 @@
       "P_over_x_plus_s": 0.0002780085660250009
     }
   ],
+  "binned_deficit": {
+    "files": [
+      "bin_deficit_1e6_b32.json",
+      "bin_deficit_1e7_b32.json",
+      "bin_deficit_1e8_b32.json",
+      "bin_deficit_1e9_b32.json"
+    ],
+    "c_mean": [
+      4.763462904879817,
+      4.685098178049376,
+      4.600226210150033,
+      4.52225718768829
+    ],
+    "projection_over_S": [
+      1.0048449015101952,
+      1.0010977392668285,
+      0.9968554995805148,
+      0.9977256511894188
+    ],
+    "fit_c0": [
+      4.523190406054668,
+      4.429032059144621,
+      4.2527595738111685,
+      4.140705810409341
+    ],
+    "fit_slope": [
+      0.2980719819721726,
+      0.36572614158103184,
+      0.4721458848065084,
+      0.5153573328562321
+    ],
+    "slope_deficit_times_L": [
+      9.697493943994386,
+      10.223286718899326,
+      9.723432135360767,
+      10.043378827147036
+    ],
+    "extrapolation_1_over_L": -0.0959234251623666,
+    "extrapolation_1_over_L2": -0.06665146305311898
+  },
   "checks": {
     "cS_interval_contains_midpoint": true,
     "b_xi0_cS_coefficient_zero": true,
@@ -144,7 +184,13 @@
     "naive_gap_at_1e8_exceeds_0.04": true,
     "prime_block_main_term_1e6": true,
     "prime_block_main_term_1e7": true,
-    "prime_block_deviation_decreases": true
+    "prime_block_deviation_decreases": true,
+    "bin_projection_matches_S": true,
+    "bin_totals_match_finite_scan": true,
+    "bin_c_shape_rises_at_1e9": true,
+    "bin_c_mean_decreases": true,
+    "bin_slope_deficit_near_10": true,
+    "bin_extrapolation_brackets_naive": true
   },
   "all_passed": true
 }
