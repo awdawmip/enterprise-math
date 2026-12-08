@@ -1,0 +1,58 @@
+{
+  "schema": "EM_RST_REAL_QUADRATIC_ROUNDS_REPLAY_V1",
+  "status": "PASS",
+  "task": "RS-RST-EXACT-QUADRATIC-REPAIR-20261204",
+  "role": "INDEPENDENT_AUTHOR_CHECK_NOT_FORMAL_RESULT",
+  "command": "python -B verify.py",
+  "exit_code": 0,
+  "checks_total": 8,
+  "all_checks_passed": true,
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 4182,
+      "sha256": "dbe622d095545039af9165558fc847270c45d7c3caea46c91d481f28aa331cda"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 6097,
+      "sha256": "de1d4651c4e8906b2757611d24fc0b0817fed84fd2555fab49eaf7d33fd6c756"
+    },
+    {
+      "path": "verification_output.json",
+      "bytes": 7599,
+      "sha256": "cf7b21e462b85e94a2b94e5e69f49da3a7ad6c2799b97555f1479557a9529a95"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1139,
+      "sha256": "4563715741a328469853de33c1cb04e6172f5d846a01a24bc286c305bbc0a29f"
+    }
+  ],
+  "main_result": {
+    "X": 16,
+    "R": 3,
+    "wheel": 2,
+    "active_vectors": 55,
+    "nodes": 17,
+    "nonzero_offdiag_pairs": 1357,
+    "chosen_pair": {
+      "n0": 18,
+      "n1": 20,
+      "G": "-77/332928"
+    },
+    "rounds_exact_match": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "cross_nonzero_by_round": [
+      false,
+      true,
+      true,
+      true
+    ]
+  },
+  "review_status": "AUTHOR CHECK ONLY; NOT AN INDEPENDENT REVIEW; NOT FOUNDATION; NOT WORKING TRUTH"
+}
