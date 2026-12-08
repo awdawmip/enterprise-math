@@ -35,7 +35,7 @@ def omega1_sq_mass(a, b, n=2000):
 rows = []
 data = []
 for tag in TAGS:
-    with open(f"{NOTE}\\bin_deficit_{tag}_b32.json", encoding="utf-8") as fh:
+    with open(os.path.join(NOTE, f"bin_deficit_{tag}_b32.json"), encoding="utf-8") as fh:
         d = json.load(fh)
     rows.append(d)
     L = d["log_x"]

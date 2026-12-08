@@ -22,7 +22,9 @@ import math
 import sys
 from decimal import Decimal, getcontext
 from fractions import Fraction
+from pathlib import Path
 
+NOTE_DIR = Path(__file__).resolve().parent
 P = 2_000_000
 getcontext().prec = 60
 
@@ -275,7 +277,7 @@ if len(sys.argv) == 3 and sys.argv[1] == "--scan":
     extra_x = int(sys.argv[2])
     extra_row = finite_scan(extra_x)
     out_name = f"finite_scan_{extra_x}.json"
-    with open(out_name, "w", encoding="utf-8") as fh:
+    with open(out_name, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(extra_row, fh, indent=2)
         fh.write("\n")
     print(json.dumps(extra_row, indent=2))
@@ -299,7 +301,7 @@ VAR_NUM = 2.0 * math.log(2.0) - (23.0 / 6.0) * math.log(2.0) ** 3
 BIN_FILES = [f"bin_deficit_{tag}_b32.json" for tag in ("1e6", "1e7", "1e8", "1e9", "1e10")]
 BIN_ROWS = []
 for path in BIN_FILES:
-    with open(path, encoding="utf-8") as fh:
+    with (NOTE_DIR / path).open(encoding="utf-8") as fh:
         BIN_ROWS.append(json.load(fh))
 
 
@@ -453,7 +455,7 @@ checks = {
         < 1e-6
         for i in range(3)
     ),
-    "bin_c_shape_rises_at_1e9": (
+    "bin_c_shape_rises_at_1e10": (
         BIN_ROWS[-1]["bins"][-1]["c_i"] - BIN_ROWS[-1]["bins"][0]["c_i"] > 0.5
     ),
     "bin_c_mean_decreases": all(
@@ -586,7 +588,7 @@ payload = {
     "all_passed": bool(ok),
 }
 
-with open("verification_output.json", "w", encoding="utf-8") as fh:
+with open("verification_output.json", "w", encoding="utf-8", newline="\n") as fh:
     json.dump(payload, fh, indent=2, ensure_ascii=False)
     fh.write("\n")
 

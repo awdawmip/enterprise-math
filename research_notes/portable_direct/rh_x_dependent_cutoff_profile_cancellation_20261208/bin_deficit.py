@@ -164,7 +164,7 @@ if __name__ == "__main__":
     args = ap.parse_args()
     res = scan(args.x, args.nbins)
     out = args.out or f"bin_deficit_{args.x}.json"
-    with open(out, "w", encoding="utf-8") as fh:
+    with open(out, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(res, fh, indent=2)
         fh.write("\n")
     print(f"x={args.x} triples={res['triples']} c_mean={res['c_mean']:.6f}")

@@ -202,7 +202,7 @@ if __name__ == "__main__":
     th = [int(t) for t in args.thresholds.split(",")]
     res = scan(args.x, args.nbins, th)
     out = args.out or f"boundary_{args.x}.json"
-    with open(out, "w", encoding="utf-8") as fh:
+    with open(out, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(res, fh, indent=2)
         fh.write("\n")
     print(f"x={args.x} K(0)={res['K_zero']:.8f} J={J:.8f}")

@@ -36,7 +36,7 @@ if __name__ == "__main__":
     res["seed"] = args.seed
     res["set_size"] = len(ps)
     out = args.out or f"boundary_random_{args.x}.json"
-    with open(out, "w", encoding="utf-8") as fh:
+    with open(out, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(res, fh, indent=2)
         fh.write("\n")
     print(f"x={args.x} random set={len(ps)} total M0={res['total_M0']:.1f}")

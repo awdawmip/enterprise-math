@@ -50,7 +50,7 @@ Status: `AUTHOR CHECK / NOT INDEPENDENT REVIEW / NOT FOUNDATION`
 
 - 断言：\(N_2=\int_1^4\Omega_1(u)(\log u)^2du=\frac{26}{3}s^3-10s^2+4s=0.854272233628489\ldots\)；一阶密度模型给出 \(S(x)=-J(N_2-2A_0M_1)x/L^2=-0.090224519925528\ldots x/L^2\)。
 - 证据：`N2_polynomial_identity`、`N2_minus_2A0M1_polynomial`、`N2_quadrature_matches_polynomial`、`naive_coefficient_value`、`finite_scan_reproduces_table`、`J_times_var_is_naive_coefficient`、`five_scale_L_intercept_near_candidate`；五个尺度（\(10^6\)–\(10^{10}\)）的实测与候选之比为 \(0.258,0.419,0.431,0.546,0.583\)。
-- 边界：\(N_2\) 与候选系数是可复算的；原始比值只到 \(0.26\)–\(0.58\)，但这是有限尺度因子 \(1-C/L\)，不是极限证据的缺失。C7 不把 \(-0.0902\) 登记为第二项；由 C10，它是数据支持的极限候选，仍不登记为定理。\(10^9\) 行由 `python -B verify.py --scan 1000000000` 生成，\(10^{10}\) 数据来自 `bin_deficit_1e10_b32.json`。
+- 边界：\(N_2\) 与候选系数是可复算的；原始比值只到 \(0.26\)–\(0.58\)，五个比值可用 \(1-C/L\) 拟合。C7 不把 \(-0.0902\) 登记为第二项；由 C10，它是数据支持的极限候选，仍不登记为定理。\(10^9\) 行由 `python -B verify.py --scan 1000000000` 生成，\(10^{10}\) 数据来自 `bin_deficit_1e10_b32.json`。
 
 ### C8. 素数组主项与联合能量
 
@@ -61,20 +61,20 @@ Status: `AUTHOR CHECK / NOT INDEPENDENT REVIEW / NOT FOUNDATION`
 ### C9. 分箱密度亏损与斜率缺口
 
 - 断言：按 (C.2) 从 \(M_0\) 分箱测得的 \(c(u)\) 在 \(10^{10}\) 从约 \(4.03\) 升到 \(4.81\)；分片常数模型 (C.3) 复现直接测得的 \(S\) 到 \(0.5\%\) 以内（五档比值为 \(1.0048,1.0011,0.9969,0.9977,0.9979\)）。加权斜率 \(b\) 满足 \((1-b)L=9.70,10.22,9.72,10.04,9.57\)。
-- 证据：`bin_projection_matches_S`、`bin_totals_match_finite_scan`、`bin_c_shape_rises_at_1e9`、`bin_c_mean_decreases`、`bin_slope_deficit_near_10`、`bin_extrapolation_brackets_naive`；五个 JSON 为 `bin_deficit_1e6_b32.json`–`bin_deficit_1e10_b32.json`。
+- 证据：`bin_projection_matches_S`、`bin_totals_match_finite_scan`、`bin_c_shape_rises_at_1e10`、`bin_c_mean_decreases`、`bin_slope_deficit_near_10`、`bin_extrapolation_brackets_naive`；五个 JSON 为 `bin_deficit_1e6_b32.json`–`bin_deficit_1e10_b32.json`。
 - 边界：误差条是启发式 Poisson，不是严格置信区间；二次拟合 \(c_0+bv+dv^2\) 会使 \(b\) 移动约 \(\pm0.15\)、\((1-b)L\) 移动约 \(\pm2\)。\(10\) 没有解析来源，C9 只登记为待解释的数值目标。
 
 ### C10. 五尺度 \(S\) 外推与 \(S_\infty=-J\,{\rm Var}\)
 
-- 断言：\({\rm Var}=N_2-2A_0M_1=0.1096998618\ldots\)，故 \(-J\,{\rm Var}=-0.0902245199\ldots\) 正是 \(b\to1\) 时的极限；有限尺度 \(S(L)=-J\,{\rm Var}\,(1-C/L)\)。五档 \(S/(x/L^2)\) 作 \(S=a+b/L\) 回归得 \(a=-0.095283\pm0.007038\)、\(b=+0.978869\pm0.123459\)，候选距截距 \(-0.72\sigma\)，\(C=-b/a=10.273\)；固定 \(S_\infty\) 为候选时均值 \(C=9.82\)、残差均方根 \(0.0024\)（极限的 \(2.7\%\)）。自由极限斜率拟合给 \(b_\infty=1.115\pm0.059\)（按 \(\sqrt{\chi^2/{\rm dof}}\) 缩放），与 \(1\) 相差约 \(2\sigma\)，\(\operatorname{corr}(b_\infty,C)=0.999\)。
+- 结果：\({\rm Var}=N_2-2A_0M_1=0.1096998618\ldots\)。在线性亏损模型中，若斜率 \(b\to1\)，则归一化的 \(S\) 趋向 \(-J\,{\rm Var}=-0.0902245199\ldots\)。五个有限尺度可用 \(-J\,{\rm Var}\,(1-C/L)\) 拟合。五档 \(S/(x/L^2)\) 作 \(S=a+b/L\) 回归得 \(a=-0.095283\pm0.007038\)、\(b=+0.978869\pm0.123459\)，候选距截距 \(-0.72\sigma\)，\(C=-b/a=10.273\)；固定 \(S_\infty\) 为候选时均值 \(C=9.82\)、残差均方根 \(0.0024\)（极限的 \(2.7\%\)）。自由极限斜率拟合给 \(b_\infty=1.115\pm0.059\)（按 \(\sqrt{\chi^2/{\rm dof}}\) 缩放），与 \(1\) 相差约 \(2\sigma\)，\(\operatorname{corr}(b_\infty,C)=0.999\)。
 - 证据：`verify.py` 的 `naive_coefficient_value`、`bin_extrapolation_brackets_naive` 及五档 JSON；回归细节由 `fit_five.py`、`fit_joint.py`、`fit_binf.py` 复算。
-- 边界：外推只有五个点、\(1/L^2\) 曲率未定（二次拟合截距 \(-0.082673\)，\(1/L^2\) 拟合截距 \(-0.0677\)）；\(b_\infty=1\) 与数据相容但 AIC 轻微偏好 \(b_\infty>1\)。因此 C7 的“未判定”升级为“数据支持的极限候选”，仍不登记为定理。
+- 边界：外推只有五个点、\(1/L^2\) 曲率未定（二次拟合截距 \(-0.082673\)，\(1/L^2\) 拟合截距 \(-0.0677\)）；在这组启发式权重下，固定与自由极限斜率模型的 AIC 分别为 \(479.8\) 和 \(470.2\)。因此 C7 的“未判定”升级为“数据支持的极限候选”，仍不登记为定理。
 
-### C11. 小素数边界层被随机对照排除
+### C11. 小素数边界层的单尺度随机对照
 
-- 断言：修正 Jacobian 的 \(u=e^v\) 因子后，连续 \(K(a)\) 在 \(a=\log2/L\approx0.0376\) 给 \(K/J\approx0.908\)；但同阈值素数/随机集合的 \(M_0^{\rm prime}/M_0^{\rm random}\) 在 \(1e8\) 为 \(0.753,0.740,0.730,0.720,0.715,0.650,0.804,1.112\)（阈值 \(2\)–\(317\)），不随阈值升高趋近 \(1\)。边界层不能解释 \(c_0\)；且 \(c(u)\) 的常数部分在 (3.7) 的零积分中抵消，不影响候选极限。
+- 断言：修正 Jacobian 的 \(u=e^v\) 因子后，连续 \(K(a)\) 在 \(a=\log2/L\approx0.0376\) 给 \(K/J\approx0.908\)；但同阈值素数/随机集合的 \(M_0^{\rm prime}/M_0^{\rm random}\) 在 \(1e8\) 为 \(0.753,0.740,0.730,0.720,0.715,0.650,0.804,1.112\)（阈值 \(2\)–\(317\)），未呈现随阈值升高趋近 \(1\) 的趋势。该对照只检验小素数边界层作为 \(c_0\) 来源时在受测尺度与阈值上的预期。\(c(u)\) 的常数部分在 (3.7) 的零积分中抵消，不影响候选极限。
 - 证据：`boundary_scan.py`、`boundary_random.py`、`boundary_1e8_b16.json`、`boundary_random_1e8.json`。
-- 边界：这是负面诊断，不给出 \(c_0\) 的正向来源；\(10\) 仍开放。
+- 边界：其他尺度、阈值和边界项的贡献，以及 \(10\) 的解析来源，仍待确定。
 
 ## 2. 复核顺序
 

@@ -118,7 +118,7 @@ S = [r["S"] for r in rows]
 print()
 print("S = a + b/L:")
 a, b, sa, sb, s2 = fit_line(inv, S)
-print(f"  a={a:+.6f} +/- {sa:.6f}   b={b:+.6f} +/- {sb:.6f}   chi2/dof={s2:.3f}")
+print(f"  a={a:+.6f} +/- {sa:.6f}   b={b:+.6f} +/- {sb:.6f}   residual variance={s2:.6g}")
 print(f"  candidate {CAND:+.6f}; distance {(a - CAND) / sa:+.2f} sigma")
 print("S = a + b/L + c/L^2:")
 p = polyfit(inv, S, 2)
@@ -129,7 +129,7 @@ print(f"  a={p[0]:+.6f}  b={20.0 * p[1]:+.6f}  c={400.0 * p[2]:+.6f}")
 print()
 print("S = Sinf (1 - C/L):  Sinf = a, C = -b/a")
 print(f"  Sinf={a:+.6f}  C={-b / a:+.4f}")
-print(f"  first-principles C? 10 gives Sinf={-b / 10.0:+.6f}")
+print(f"  C=10 with fitted slope held fixed gives Sinf={-b / 10.0:+.6f}")
 
 print("S = a + b/L^2:")
 inv2 = [1.0 / r["L"] ** 2 for r in rows]
