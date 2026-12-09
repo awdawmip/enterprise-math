@@ -163,7 +163,20 @@ def audit(root: Path = ROOT) -> list[str]:
 def _canonical_transaction_audit(root: Path = ROOT) -> list[str]:
     """Use the exact pinned operational audit; retain raw history diagnostics."""
     from control_plane import check_result_review_binding_fault_isolated
+    from control_plane.research_read_view import immutable_source_view
 
+    marker = root / "EM_CONTINUATION_WRITE_SANDBOX.json"
+    try:
+        scope = json.loads(marker.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        scope = None
+    if (isinstance(scope, dict)
+            and scope.get("schema") == "ENTERPRISE_MATH_ISOLATED_WRITE_SANDBOX_V1"
+            and scope.get("isolated") is True):
+        # The hosted transaction has staged all candidate bytes before this
+        # read-only postcheck. Give these staged inputs a separate raw view.
+        with immutable_source_view(root, fresh=True):
+            return check_result_review_binding_fault_isolated.audit(root)
     return check_result_review_binding_fault_isolated.audit(root)
 
 
