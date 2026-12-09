@@ -205,3 +205,58 @@ Runtime on one core: v3 ~4 min, v4 ~3 min. Grid `700x24`, `9000` steps.
 
 No CLAIM, no Result, no Review requested. The project may dispose of this note
 as it sees fit.
+
+## Addendum 2026-12-10 — applying the "would an FFT do this?" criterion
+
+The author's criterion: a physical computer is pointless if a classical FFT can
+do the same job; it earns existence only when the classical cost is
+**exponential** and the device answers immediately. Applied here, it decides
+against the design, and the reason is structural rather than engineering.
+
+**Degrees of freedom.**
+
+    classical wave:  Q taps          -> 2Q real numbers        (linear)
+    quantum register: n qubits       -> 2 * 2^n real numbers   (exponential)
+
+A classical device cannot hold an exponentially large state; it must first
+build it, and building it is the exponential cost. The 17 us "instant" answer is
+instant because the Q phases are already fabricated into hardware.
+
+**Audit of this design against that criterion.**
+
+| N bits | Q=N^2 | classical FFT ops | taps required | wave "gain" |
+|---:|---:|---:|---:|---:|
+| 4 | 2^8 | 2^11 | 2^8 | 8x |
+| 8 | 2^16 | 2^20 | 2^16 | 16x |
+| 16 | 2^32 | 2^37 | 2^32 | 32x |
+| 256 | 2^512 | 2^521 | 2^512 | 512x |
+
+The gain column is exactly `log2(Q) = 2b`: a better constant, not a different
+complexity class. Hardware grows at the same exponential rate as the cost it
+replaces. **Verdict: not worth building.**
+
+**Three conditions a physical machine must meet.** (1) classical cost
+exponential in problem size, (2) hardware polynomial, (3) low-dimensional
+readout tolerant of the device's own noise. The acoustic core meets (1) but
+fails (2); an Ising machine meets (1)+(2) but fails (3) by returning
+approximate answers; boson sampling meets all three but requires genuine
+quantum resources; quantum Shor meets all three. The design that survives the
+criterion is the quantum one, which is the point.
+
+**A second, independent wall: factoring admits no approximation.** A
+factorisation answer is two exact integers — one wrong bit and the answer is
+simply wrong, with no partial credit. An analog device integrates noise,
+dispersion and loss continuously. The measured N=15 tolerance (30% tap
+amplitude error still resolved) tightens as `1/Q = 1/N^2`, i.e. quadratically,
+while the device grows linearly. Quantum evolution is unitary, hence exact in
+principle; that exactness is the property being borrowed, and a sound wave does
+not have it.
+
+**Consequence for the project's own work.** This note's positive result stands
+as a *physical validation of the interference logic* at N=15 — the PDE was
+integrated all the way to `15 = 3 x 5`. It does not stand as a factoring route.
+The project's existing D12 algebraic engine remains the only demonstrated
+bare-N route here, at poly(log N) field size, 256-bit verified.
+
+Reproduction of the audit: `scripts/physical_vs_fft_audit.py` in the companion
+working repository (not published here). No new claim.
