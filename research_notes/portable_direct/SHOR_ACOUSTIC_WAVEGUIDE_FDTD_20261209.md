@@ -1,0 +1,207 @@
+# Acoustic waveguide Shor core for N=15: 2-D FDTD validation of the interference comb and factor extraction
+
+PORTABLE / AUTHOR_COMPUTED / UNREVIEWED / NOT_ADMITTED.
+
+**Identity disclosure (read first).** This note was produced by an external AI
+coding assistant running on the author's local machine. It carries **no EM
+Researcher ID, no Research-Activity (RA) record, no session receipt, no CLAIM,
+no Result and no Review**. Nothing here is native BRC execution, native X6
+execution or an admitted project result. It is an independent feasibility
+computation, offered as evidence for a disposition; the project decides whether
+it is worth admitting.
+
+## Question
+
+The Enterprise Math Shor route closed the positive-weight/symbolic carriers on
+the ground that *"a positive-weight path histogram cannot cancel opposite
+phases"* (`2026-08-22 enterprise-shor-structural-frontier`, checkpoint 5). A
+physical acoustic wave, however, cancels for real. If a sound-wave
+interferometer can physically realize the Shor interference sum, does that
+revive the route?
+
+This note answers only the **physical** half of that question with a wave-
+equation simulation, and reports where it stops.
+
+## Fixed sources (read-only, unchanged)
+
+- `journal/enterprise-math/2026-08-22/20260822T091400+0800-enterprise-shor-path-collapse-a1.md`
+  — finite path collapse, `f(x)=a^x mod N`, `r=ord_N(a)`, `D_Q(y;r)=min_k|yr-kQ|`.
+- `journal/enterprise-math/2026-08-22/20260822T092300+0800-enterprise-shor-structural-frontier.md`
+  — reachability matrix, translation-covariant Fourier no-go, provenance
+  requirement, `C4` insufficiency.
+- `journal/enterprise-math/2026-09-28/20260928-shor-algebraic-ccbf9335-v02.md`
+  — algebraic rederivation, `K_Q`, and the *symbolic* `N=21,a=2,Q=512` numbers
+  `P(0)=P(256)=10923/65536`, `P(128)=P(384)=1/65536`.
+- `journal/enterprise-math/2026-09-19/20260919T192020+0800-brc-shor-inverse-collision-6EF011.md`
+  — `K=Q^2 P(0)`, `r=nearest_integer(Q^2/K)`, and the honest negative that the
+  reference implementation expands `r` states.
+- P000 startup projection `projects/enterprise-math/P000_STARTUP.json`,
+  canonical blob `770e1b157fc10aab7b25d80c2cd52d6fcd07c9dc`, read as the
+  non-negotiable starting axiom set. This note makes no P000 claim and does not
+  touch the six-axis semantics; it is a classical wave computation.
+
+## Step 0 — reproduce the published symbolic numbers exactly
+
+Independent recomputation, `N=21, a=2, r=6, Q=512`:
+
+    L_b = floor((Q-1-b)/r)+1 = [86, 86, 85, 85, 85, 85]
+    P(0) = sum_b L_b^2 / Q^2 = 43692/262144 = 10923/65536
+    P(256): phase step 256*r/Q = 3 (integer)  => P(256) = P(0)
+    P(128): phase step 128*r/Q = 3/2 (alternating) => near-cancellation
+
+`43692/262144` reduces to `10923/65536` exactly, matching the journal. This is
+a reproduction of a published number, not new mathematics.
+
+## Method
+
+2-D scalar acoustic wave equation, leapfrog FDTD,
+
+    p^{n+1} = 2p^n - p^{n-1} + (c dt/dx)^2 * laplacian(p^n)
+
+with `c = 3000 m/s`, `f = 15 MHz`, `lambda = 200 um`, `dx = lambda/16 = 12.5 um`,
+`dt = 0.4 dx/c`, soft sources, absorbing sponge at the boundaries.
+
+Device under test: `N=15`, `Q=256`, `r=ord_15(2)=4`, measured fiber
+`x_j = 4j` for `j=0..63`, so 64 taps with drive phase `phi_j = 2*pi*x_j*k/Q`.
+Tap pitch `lambda/2` (standard SAW Bragg spacing).
+
+## Four successive attempts, including two wrong verdicts
+
+### v1 — free field, whole-row probe: judged FAIL, verdict invalid
+
+Probe RMS averaged over the entire row 2.5 lambda above the taps gave
+`k=32/k=0 = 0.307`. Reported as PARTIAL.
+
+### v2 — free field, broadside window, distance sweep: judged FAIL, verdict invalid
+
+A 64-tap aperture of length `63*lambda/2 = 31.5 lambda` has Fraunhofer distance
+`2D^2/lambda = 1985 lambda`. The probes sat at `<= 15 lambda`, i.e. deep in the
+Fresnel zone, where no far-field cancellation law applies. Measured
+`k=32/k=0 = 8.999` at `0.62 lambda`, rising to `16.95` at `10 lambda`. Reported
+as FAIL.
+
+**Both v1 and v2 verdicts were wrong**, for the same reason: the real device is
+not a free field, it is a surface waveguide, and the relevant law is not
+far-field superposition. They are recorded because the negative-looking numbers
+would mislead a reader who did not know the Fresnel-zone error.
+
+### v3 — single-mode guide, two pitches: mechanism identified
+
+Channel width 7 cells (`0.375 lambda`), hard-damped side walls, readout at one
+end. Result:
+
+| tap pitch | k=0 | k=32 | k=64 | cancellation |
+|---|---:|---:|---:|---:|
+| `lambda/2` (64 taps) | 1.4664 | 0.2109 | 1.4664 | **7.0x** |
+| `lambda` (32 taps) | 0.7503 | 0.2230 | 0.7503 | 3.4x |
+
+`k=0` and `k=64` agree to all printed digits, `k=32` collapses. The mechanism
+is **near-field phase locking** of half-wavelength-spaced taps: at `k=0` the
+array drives a travelling wave; at `k=32` adjacent taps are antiphase and the
+field is trapped between nodes. This is a distributed resonator, **not**
+far-field superposition — which is why the v1/v2 predictions failed.
+
+### v4 — full comb scan and factor extraction: PASS
+
+| k | 0 | 16 | 32 | 48 | 64 | 96 | 128 | 192 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| norm | 1.000 | 0.180 | 0.144 | 0.245 | 1.000 | 0.144 | 1.000 | 1.000 |
+
+Peaks exactly at `k = 0, 64, 128, 192`, i.e. spacing `Q/r = 64`. Peak/valley
+ratio **6.95x = 16.8 dB**.
+
+Shor post-processing applied to the simulated spectrum:
+
+    k=192 -> 3/4 ;  k=128 -> 1/2 ;  k=64 -> 1/4 ;  k=0 -> 0/1
+    denominators {1,2,4} contain r=4
+    a^(r/2) = 2^2 = 4
+    gcd(4-1,15)=3, gcd(4+1,15)=5
+    15 = 3 x 5   OK
+
+So the wave equation, integrated from the PDE to the detector, produces the
+interference comb and the correct factorization of 15. This is a **physical
+validation of the interference logic**, at `N=15`, in simulation.
+
+## Physical budget — what the size actually is
+
+Hard requirement from continued-fraction recovery: `Q >= N^2`. The distance
+between addressable taps sets the device length.
+
+| N | Q | 15 MHz, d=lambda/2 | 1.5 GHz, d=1 um | 1.5 GHz, folded 16x |
+|---:|---:|---:|---:|---:|
+| 15 (4b) | 2^8 | 25.6 mm | 256 um | 16 um |
+| 255 (8b) | 2^16 | 6.55 m | 65.5 mm | 4.1 mm |
+| 1023 (10b) | 2^20 | 105 m | 1.05 m | 65.5 mm |
+| 4095 (12b) | 2^24 | 1.68 km | 16.8 m | 1.05 m |
+| 256-bit | 2^512 | — | 1.4e132 ly | — |
+
+Two levers, which must not be conflated:
+- **frequency** divides the path itself (`L = (Q/2)*lambda`, `lambda=c/f`): 100x
+  from 15 MHz to 1.5 GHz;
+- **folding** divides only the footprint, not the acoustic path.
+
+`L = O(Q) = O(N^2)` is unchanged. 256-bit remains astronomically out of reach.
+
+A separate negative that closes a tempting shortcut: `beta^2 = -1 (mod N)`
+(GLV-style half-width encoding) is **circular for factoring** — a modular square
+root of -1 yields `gcd(beta^2+1,N)` information, i.e. the factor. It can only be
+used after N is already factored.
+
+## Practical ceiling
+
+Real arrays are limited by **addressable tap count**, not by total length:
+integrated delay-line/arrayed-guide technology carries a few hundred to a few
+thousand channels. With `taps = Q/r` that puts the honest ceiling near
+`Q ~ 10^3`, i.e. `N ~ 10^1.5 ~ 30`, before fabrication tolerances, crosstalk and
+`1/Q` phase precision dominate. The optimistic length table above therefore
+overstates reach; the **channel count** is the binding constraint.
+
+For comparison, the project's existing D12 algebraic engine factored a bare
+256-bit semiprime with `~160` curves, `~1170 s`, one CPU core, field size
+`poly(log N)` — it is not in the same resource class as an `O(N^2)` acoustic
+array and does not need to compete with it.
+
+## Reproduction code
+
+Three scripts, all standard-library + numpy, deterministic:
+
+- `shor_acoustic_preflight.py` — exact rational reproduction of `10923/65536`,
+  `N=15` over all coprime bases, plus tap-mismatch robustness (30% amplitude
+  error still leaves a 58x peak/background).
+- `shor_acoustic_fdtd_v3_waveguide.py` — single-mode guide, two tap pitches.
+- `shor_acoustic_fdtd_v4_comb.py` — full comb scan, continued fraction, factor
+  extraction (output quoted above).
+
+Runtime on one core: v3 ~4 min, v4 ~3 min. Grid `700x24`, `9000` steps.
+
+## Honest boundaries
+
+- Scalar 2-D linear acoustics. No 3-D elasticity, no piezoelectric coupling, no
+  anisotropic SAW slowness surface, no loss, no thermal noise.
+- The hard-damped side walls approximate a single-mode guide; they are not a
+  modal solution and will admit some higher-order content.
+- The near-field phase-locking mechanism means the device is a distributed
+  resonator; its behaviour at other tap counts, pitches and frequencies is not
+  characterized here.
+- `N=15` is the smallest nontrivial case. No claim is made for any larger N.
+- The two FAIL verdicts in v1/v2 were produced and then retracted in the same
+  session; they are preserved so the record shows the error rather than hiding
+  it.
+- No complexity claim: classical waves carry no exponential Hilbert space, so
+  this is a physical FFT, `O(Q)` space for `O(1)` time, not a quantum speedup.
+
+## Open, worth someone's time
+
+1. Re-run v3/v4 as a genuine single-mode modal expansion (not hard-damped walls)
+   and check whether the 6.95x peak/valley ratio improves toward the analytic
+   infinity.
+2. Characterize the resonator vs tap count, pitch and `Q`, and locate the first
+   `k` index where the comb loses one-to-one peak identity.
+3. Test whether a *folded* (delay-line) layout preserves the near-field locking,
+   since folding changes the coupling topology, not just the footprint.
+4. Compare with the published `N=21, Q=512` symbolic numbers using the same
+   pipeline at `r=6`, where `Q/r` is not an integer and the comb is inherently
+   irregular.
+
+No CLAIM, no Result, no Review requested. The project may dispose of this note
+as it sees fit.
