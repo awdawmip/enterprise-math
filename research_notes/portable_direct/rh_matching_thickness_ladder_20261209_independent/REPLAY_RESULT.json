@@ -1,0 +1,121 @@
+{
+  "schema": "EM_RH_MATCHING_THICKNESS_LADDER_REPLAY_V1",
+  "status": "PASS",
+  "task": "RS-RH-MATCHING-PRECISION-TRADEOFF-20261122",
+  "role": "INDEPENDENT_AUTHOR_CHECK_NOT_FORMAL_RESULT",
+  "command": "python -B verify.py",
+  "exit_code": 0,
+  "checks_total": 4,
+  "all_checks_passed": true,
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 5173,
+      "sha256": "989bd72670bb6a4c01b8da3a045a640d289b859999e38665d44f78b6a13fc4c6"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 4376,
+      "sha256": "5750674b273bd374d2b82824ff80ab7481e7dda00bdf43ae4abc02b292e15161"
+    },
+    {
+      "path": "verification_output.json",
+      "bytes": 7916,
+      "sha256": "5560ec30819d5ea6fd58a6f9634711cccfe56c949e846151beee45adb6377fb5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1128,
+      "sha256": "0169b8e2f64628c6906466cfcce2681d2ed73930f6d9b4e366b07e119480d57c"
+    }
+  ],
+  "main_result": {
+    "thickness": "a_{Z,k} = 1 / (Z (log Z)^k)",
+    "epsilon": "[L(L+C)+(L+C)^2 exp((L+C)/(Z L^k))] / (2 Z L^k), L=log Z, C=4 log 2",
+    "nodes": 1,
+    "condition_number": 1,
+    "thresholds": [
+      {
+        "k": 0,
+        "budget": "0.5",
+        "min_Z": 91
+      },
+      {
+        "k": 0,
+        "budget": "0.25",
+        "min_Z": 229
+      },
+      {
+        "k": 0,
+        "budget": "0.125",
+        "min_Z": 570
+      },
+      {
+        "k": 0,
+        "budget": "0.0625",
+        "min_Z": 1387
+      },
+      {
+        "k": 1,
+        "budget": "0.5",
+        "min_Z": 19
+      },
+      {
+        "k": 1,
+        "budget": "0.25",
+        "min_Z": 37
+      },
+      {
+        "k": 1,
+        "budget": "0.125",
+        "min_Z": 77
+      },
+      {
+        "k": 1,
+        "budget": "0.0625",
+        "min_Z": 161
+      },
+      {
+        "k": 2,
+        "budget": "0.5",
+        "min_Z": 16
+      },
+      {
+        "k": 2,
+        "budget": "0.25",
+        "min_Z": 16
+      },
+      {
+        "k": 2,
+        "budget": "0.125",
+        "min_Z": 23
+      },
+      {
+        "k": 2,
+        "budget": "0.0625",
+        "min_Z": 40
+      },
+      {
+        "k": 3,
+        "budget": "0.5",
+        "min_Z": 16
+      },
+      {
+        "k": 3,
+        "budget": "0.25",
+        "min_Z": 16
+      },
+      {
+        "k": 3,
+        "budget": "0.125",
+        "min_Z": 16
+      },
+      {
+        "k": 3,
+        "budget": "0.0625",
+        "min_Z": 17
+      }
+    ]
+  },
+  "review_status": "AUTHOR CHECK ONLY; NOT AN INDEPENDENT REVIEW; NOT FOUNDATION; NOT WORKING TRUTH"
+}
