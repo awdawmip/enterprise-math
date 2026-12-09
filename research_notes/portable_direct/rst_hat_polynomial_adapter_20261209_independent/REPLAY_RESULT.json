@@ -1,0 +1,62 @@
+{
+  "schema": "EM_RST_HAT_POLYNOMIAL_ADAPTER_REPLAY_V1",
+  "status": "PASS",
+  "task": "RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204",
+  "role": "INDEPENDENT_AUTHOR_CHECK_NOT_FORMAL_RESULT",
+  "command": "python -B verify.py",
+  "exit_code": 0,
+  "checks_total": 9,
+  "all_checks_passed": true,
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 3990,
+      "sha256": "874c1334249c049eaa1dce7c2e89358521ab6badd76eb55f939e7668a53a242f"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 5706,
+      "sha256": "74eefd7ee408aeba18b45ec3692973ef953b0b9c70b8033dda6374cf48ee3b81"
+    },
+    {
+      "path": "verification_output.json",
+      "bytes": 2929,
+      "sha256": "307cb67a27b5cb9e4cba891241bf1f58d8d190661385c66967c985a538982e7f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1119,
+      "sha256": "8030fb3077dc393d863e8669cd1a90f235e2d36a85835985cb821f4808ba0812"
+    }
+  ],
+  "main_result": [
+    {
+      "J": 2,
+      "y": 16,
+      "mesh": 1,
+      "coefficients_equal": true,
+      "engine_updates": 0,
+      "poly_updates": 0,
+      "denom_bits": 1
+    },
+    {
+      "J": 3,
+      "y": 16,
+      "mesh": 23,
+      "coefficients_equal": true,
+      "engine_updates": 23,
+      "poly_updates": 23,
+      "denom_bits": 74
+    },
+    {
+      "J": 40,
+      "y": 512,
+      "mesh": 648,
+      "coefficients_equal": true,
+      "engine_updates": 21120,
+      "poly_updates": 21120,
+      "denom_bits": 2416
+    }
+  ],
+  "review_status": "AUTHOR CHECK ONLY; NOT AN INDEPENDENT REVIEW; NOT FOUNDATION; NOT WORKING TRUTH"
+}

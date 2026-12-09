@@ -1,0 +1,90 @@
+{
+  "schema": "EM_RST_HAT_POLYNOMIAL_ADAPTER_V1",
+  "task": "RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204",
+  "role": "INDEPENDENT_AUTHOR_CHECK_NOT_FORMAL_RESULT",
+  "source_hashes": {
+    "two_box_hat.py": {
+      "bytes": 21418,
+      "sha256": "cc57df0dfcc477c73b92f127e386447c71ab17e266ea6433fe2758e9f45c7633",
+      "matches_frozen": true
+    },
+    "certify_two_box_hat_integrals.py": {
+      "bytes": 14546,
+      "sha256": "71844b4ac74dcefa3eec87b837acf40bf549351337364955188d818b690c038e",
+      "matches_frozen": true
+    },
+    "two_box_hat_certificate.json": {
+      "bytes": 39947,
+      "sha256": "f51a70cac880ea4144ac31a360cf910d810ea3558d4423ad7944624be8337ee4",
+      "matches_frozen": true
+    }
+  },
+  "cases": [
+    {
+      "J": 2,
+      "y": 16,
+      "widths": 0,
+      "mesh_positions": 1,
+      "recorded_mesh_positions": 1,
+      "denominator_bits": 1,
+      "recorded_normalizer_bits": 1,
+      "engine_coefficient_updates": 0,
+      "recorded_coefficient_updates": 0,
+      "polynomial_coefficient_updates": 0,
+      "max_coefficient_bits": 1,
+      "coefficients_equal": true,
+      "mass_equal": true,
+      "mean_equal": true,
+      "second_moment_equal": true,
+      "coefficient_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "J": 3,
+      "y": 16,
+      "widths": 1,
+      "mesh_positions": 23,
+      "recorded_mesh_positions": 23,
+      "denominator_bits": 74,
+      "recorded_normalizer_bits": 74,
+      "engine_coefficient_updates": 23,
+      "recorded_coefficient_updates": 23,
+      "polynomial_coefficient_updates": 23,
+      "max_coefficient_bits": 70,
+      "coefficients_equal": true,
+      "mass_equal": true,
+      "mean_equal": true,
+      "second_moment_equal": true,
+      "coefficient_sha256": "de7389ccf9035399d6baee7f3ed59ebe4520eef415f25f1d3f2da7e5b511a5d1"
+    },
+    {
+      "J": 40,
+      "y": 512,
+      "widths": 38,
+      "mesh_positions": 648,
+      "recorded_mesh_positions": 648,
+      "denominator_bits": 2416,
+      "recorded_normalizer_bits": 2416,
+      "engine_coefficient_updates": 21120,
+      "recorded_coefficient_updates": 21120,
+      "polynomial_coefficient_updates": 21120,
+      "max_coefficient_bits": 2409,
+      "coefficients_equal": true,
+      "mass_equal": true,
+      "mean_equal": true,
+      "second_moment_equal": true,
+      "coefficient_sha256": "85c85fbdb13faf0428ca0b6f5ebb409e3819bf65d71cca3f5d58c0ec702b973a"
+    }
+  ],
+  "checks": {
+    "frozen_engine_hash": true,
+    "frozen_replay_hash": true,
+    "frozen_certificate_hash": true,
+    "three_real_cases": true,
+    "width_count_matches_J_minus_2": true,
+    "polynomial_equals_native_convolution": true,
+    "mass_mean_second_ok": true,
+    "stats_match_published_certificate": true,
+    "no_false_speedup_claim": true
+  },
+  "all_passed": true
+}
