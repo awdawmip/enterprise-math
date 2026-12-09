@@ -15,6 +15,7 @@ from unittest import mock
 from control_plane import check_result_review_binding_fault_isolated as checker
 from control_plane import research_control_bootstrap as bootstrap
 from control_plane import research_result_record_audit_fault_isolation as result_isolation
+from control_plane.research_read_view import immutable_source_view, source_object
 from tools import research_result_records as records
 from tests.test_research_task_record_compatibility import _write_semantic_fixture
 
@@ -36,6 +37,43 @@ def setUpModule():
 
 
 class ResultWriterCanonicalPostAuditTests(unittest.TestCase):
+    def test_isolated_postcheck_reuses_staged_records_in_a_fresh_view(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            marker = root / "EM_CONTINUATION_WRITE_SANDBOX.json"
+            marker.write_text(json.dumps({
+                "schema": "ENTERPRISE_MATH_ISOLATED_WRITE_SANDBOX_V1", "isolated": True,
+            }), encoding="utf-8")
+            target = root / "record.json"
+            target.write_text('{"generation": 1}', encoding="utf-8")
+            loads = 0
+
+            def load():
+                nonlocal loads
+                loads += 1
+                return json.loads(target.read_text(encoding="utf-8"))
+
+            def audit(audit_root):
+                self.assertEqual(root, audit_root)
+                first = source_object(target, load)
+                generation = first.pop("generation")
+                self.assertEqual({"generation": generation}, source_object(target, load))
+                return [generation]
+
+            with mock.patch.object(checker, "audit", audit):
+                with immutable_source_view(root):
+                    self.assertEqual({"generation": 1}, source_object(target, load))
+                    target.write_text('{"generation": 2}', encoding="utf-8")
+                    self.assertEqual([2], records._canonical_transaction_audit(root))
+                    self.assertEqual(2, loads)
+                    self.assertEqual({"generation": 1}, source_object(target, load))
+                target.write_text('{"generation": 3}', encoding="utf-8")
+                self.assertEqual([3], records._canonical_transaction_audit(root))
+                self.assertEqual(3, loads)
+                marker.unlink()
+                self.assertEqual([3], records._canonical_transaction_audit(root))
+                self.assertEqual(5, loads)
+
     def setUp(self):
         temporary = tempfile.TemporaryDirectory(prefix="em-result-writer-post-audit-")
         self.addCleanup(temporary.cleanup)
