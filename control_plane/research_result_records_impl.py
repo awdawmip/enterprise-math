@@ -7,6 +7,9 @@ import hashlib
 import json
 import os
 import re
+from collections.abc import Callable, Iterator
+from contextlib import contextmanager
+from contextvars import ContextVar
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -48,6 +51,12 @@ SOURCE_EXPOSURE_STATUS = {
 }
 DESTINATION_CLASSES = {"NONE", "FOUNDATION", "TOOL", "L4", "REPLICATION", "FOLLOWUP_TASK", "ARCHIVE"}
 LANE_FIELDS = ("execution_cohort_id", "execution_lane_id")
+
+_ArtifactDigests = tuple[str, str]
+_ArtifactDigestReader = Callable[[Path], _ArtifactDigests | None]
+_AUDIT_ARTIFACT_DIGESTS: ContextVar[_ArtifactDigestReader | None] = ContextVar(
+    "result_review_audit_artifact_digests", default=None,
+)
 
 
 class ResultRecordError(ValueError):
@@ -109,6 +118,41 @@ def _same_git_blob_identity(left: Any, right: Any) -> bool:
 
 def _sha256(path: Path) -> str:
     return "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+@contextmanager
+def using_audit_artifact_digests(reader: _ArtifactDigestReader) -> Iterator[None]:
+    """Supply byte-verified local artifact digests to the global audit.
+
+    The caller owns verification against its immutable input view. Returning
+    None leaves existence and byte hashing to the native filesystem reader.
+    """
+    token = _AUDIT_ARTIFACT_DIGESTS.set(reader)
+    try:
+        yield
+    finally:
+        _AUDIT_ARTIFACT_DIGESTS.reset(token)
+
+
+def _local_artifact_digests(path: Path) -> _ArtifactDigests | None:
+    if not path.exists():
+        return None
+    return _blob(path), _sha256(path)
+
+
+def _audit_artifact_digests(path: Path) -> _ArtifactDigests | None:
+    reader = _AUDIT_ARTIFACT_DIGESTS.get()
+    if reader is not None and (digests := reader(path)) is not None:
+        if (
+            not isinstance(digests, tuple)
+            or len(digests) != 2
+            or not all(isinstance(digest, str) for digest in digests)
+            or not re.fullmatch(r"sha1:[0-9a-f]{40}", digests[0])
+            or not re.fullmatch(r"sha256:[0-9a-f]{64}", digests[1])
+        ):
+            raise ResultRecordError("invalid verified audit artifact digests")
+        return digests
+    return _local_artifact_digests(path)
 
 
 def _safe_id(value: str, label: str) -> str:
@@ -457,6 +501,8 @@ def audit_result_record(
     item: dict[str, Any],
     execution: dict[str, Any] | None,
     root: Path = ROOT,
+    *,
+    artifact_digests: _ArtifactDigestReader = _local_artifact_digests,
 ) -> list[str]:
     """Strictly audit one Result without resolving or granting execution identity.
 
@@ -492,12 +538,14 @@ def audit_result_record(
             errors.append(f"{prefix}: committed GitHub artifact unavailable or invalid: {exc}")
     else:
         path_value = item.get("return_path")
-        if not isinstance(path_value, str) or not (root / path_value).exists():
+        digests = artifact_digests(root / path_value) if isinstance(path_value, str) else None
+        if digests is None:
             errors.append(f"{prefix}: return artifact missing")
         else:
-            if not _same_git_blob_identity(_blob(root / path_value), item.get("return_blob_sha1")):
+            git_blob, sha256 = digests
+            if not _same_git_blob_identity(git_blob, item.get("return_blob_sha1")):
                 errors.append(f"{prefix}: return artifact blob drift")
-            if _sha256(root / path_value) != item.get("return_sha256"):
+            if sha256 != item.get("return_sha256"):
                 errors.append(f"{prefix}: return artifact SHA-256 drift")
     if item.get("terminal_verdict") not in TERMINAL_VERDICTS:
         errors.append(f"{prefix}: invalid terminal_verdict")
@@ -523,15 +571,14 @@ def audit_result_record(
                 continue
             if github_reference:
                 continue  # Actual selected bytes were audited above, independently of main.
-            path = root / output["path"]
-            if not path.exists():
+            digests = artifact_digests(root / output["path"])
+            if digests is None:
                 errors.append(f"{prefix}: output missing: {output['path']}")
-            else:
-                if (
-                    not _same_git_blob_identity(_blob(path), output.get("git_blob_sha1"))
-                    or _sha256(path) != output.get("sha256")
-                ):
-                    errors.append(f"{prefix}: output digest drift: {output['path']}")
+            elif (
+                not _same_git_blob_identity(digests[0], output.get("git_blob_sha1"))
+                or digests[1] != output.get("sha256")
+            ):
+                errors.append(f"{prefix}: output digest drift: {output['path']}")
     return errors
 
 
@@ -545,7 +592,7 @@ def audit(root: Path = ROOT) -> list[str]:
     seen_reviews: set[str] = set()
     for item in results.values():
         execution = executions.get(str(item.get("execution_record_id", "")))
-        errors.extend(audit_result_record(item, execution, root))
+        errors.extend(audit_result_record(item, execution, root, artifact_digests=_audit_artifact_digests))
     for item in iter_reviews(root):
         prefix = item.get("_review_path", "<review>")
         rev_id = item.get("review_id")
@@ -578,14 +625,14 @@ def audit(root: Path = ROOT) -> list[str]:
         elif _sha256(root / result_record_path) != item.get("result_record_sha256"):
             errors.append(f"{prefix}: result record digest drift")
         review_path = item.get("review_path")
-        if not isinstance(review_path, str) or not (root / review_path).exists():
+        digests = _audit_artifact_digests(root / review_path) if isinstance(review_path, str) else None
+        if digests is None:
             errors.append(f"{prefix}: review artifact missing")
-        else:
-            if (
-                not _same_git_blob_identity(_blob(root / review_path), item.get("review_blob_sha1"))
-                or _sha256(root / review_path) != item.get("review_sha256")
-            ):
-                errors.append(f"{prefix}: review artifact digest drift")
+        elif (
+            not _same_git_blob_identity(digests[0], item.get("review_blob_sha1"))
+            or digests[1] != item.get("review_sha256")
+        ):
+            errors.append(f"{prefix}: review artifact digest drift")
         if item.get("disposition") not in ALL_DISPOSITIONS:
             errors.append(f"{prefix}: invalid disposition")
         if item.get("destination_class") not in DESTINATION_CLASSES:
