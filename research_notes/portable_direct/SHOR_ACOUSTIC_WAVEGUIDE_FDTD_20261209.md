@@ -385,3 +385,59 @@ semiprime a real adversary ships.
 
 Reproduction: `SHOR_ACOUSTIC_PERIOD_RANGE_20261210.py` in this directory. No
 CLAIM, no Result, no Review requested.
+
+## Addendum 2026-12-10 (4) — literature check: real acoustic computers, and the measured factoring ceiling
+
+Retrieved via the arXiv API (queries: "acoustic computing", "surface acoustic wave
+computing", "Ising machine factoring"). Citations are given so they can be checked.
+
+**There ARE small, precise acoustic computers.** The strongest is a 50-spin
+surface-acoustic-wave Ising machine (arXiv:2311.06830, 2023-11): a 50 mm LiNbO3
+SAW delay line with off-the-shelf microwave parts and a low-cost FPGA, all-to-all
+and fully reprogrammable, solving any 50-spin MAX-CUT in **under 340 us at
+0.62 mJ** (~3000 solutions/s, FOM 1610 solutions/W/s), with up to 100% exact-
+solution probability at the optimal coupling strength. Others: acoustic neural
+networks reaching 95% on AudioMNIST with passive acoustic components
+(arXiv:2511.21313, 2025-11); an acoustic analog computer performing spatial
+differentiation/integration without any Fourier lens, in a compact slab waveguide
+(arXiv:1803.02589); PT-symmetric acoustic logic gates and a small-signal
+amplifier in one passive metamaterial (arXiv:1907.08282, Phys. Rev. Applied 13,
+034047, 2020).
+
+**But the factoring ceiling has been measured, not argued.** arXiv:2511.21046
+(accepted ICCAD 2026) uses *semiprime factorization as the representative
+benchmark* and reports that "tight constraints, when mapped into optimization
+form, fundamentally distort the energy landscape, and these distortions are
+amplified when problems are decomposed to fit limited Ising machine capacity."
+On fabricated 45-spin all-to-all chips their hybrid flow (offloading Ising-
+hostile structure to classical preprocessing) extends the solvable size from
+**8-bit (94 variables) to 11-bit (190 variables)**. So the best published
+Ising-machine factorization reaches 11 bits, and it needs a classical
+preprocessing stage to get there.
+
+| approach | factoring reach | note |
+|---|---|---|
+| 50-spin SAW Ising machine | ~6-bit by variable count (no factoring paper) | microsecond, millijoule |
+| Ising chip + hybrid flow (ICCAD 2026) | **11-bit (190 vars)** | requires classical preprocessing |
+| standard GNFS (excluded by this project) | large | forbidden here |
+| quantum Shor | polynomial | needs fault tolerance |
+| **project D12 algebraic engine** | **256-bit verified** | ~160 curves, 1170 s, one core |
+
+The gap is 245 bits. It is not an engineering gap; it is the gap between a
+discrete exact-integer problem and a combinatorial approximate-optimisation
+problem.
+
+**What acoustic computing is actually good for** (all four are real, all four
+are documented above): (1) small/medium combinatorial optimisation at microsecond
+and millijoule cost; (2) low-power neural inference where electronics are
+impractical (heat, radiation, implantable); (3) real-time analog signal
+processing with nanosecond latency, a line with commercial SAW correlators since
+the 1970s; (4) physical unclonable functions, which is security rather than
+computation.
+
+**Common thread.** Every one of them wins by trading time for space, or by
+trading accuracy for power — never by changing the complexity class. That is
+consistent with the degree-of-freedom argument in the previous addenda.
+
+Reproduction: the literature table above; no computation in this section. No
+CLAIM, no Result, no Review requested.
