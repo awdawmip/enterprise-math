@@ -260,3 +260,62 @@ bare-N route here, at poly(log N) field size, 256-bit verified.
 
 Reproduction of the audit: `scripts/physical_vs_fft_audit.py` in the companion
 working repository (not published here). No new claim.
+
+## Addendum 2026-12-10 (2) — "make the sound too complex to compute"
+
+The author proposed building a structure whose acoustic response is too complex
+to simulate (a sphere of many sources), so the answer appears as a measured
+intensity. This isolates one real mechanism and one real obstruction.
+
+**Linear acoustics cannot hold an exponential state.** Cavity mode count is
+`M ~ V/lambda^3`:
+
+| volume | 15 MHz | log2 M | 1.5 GHz | log2 M |
+|---:|---:|---:|---:|---:|
+| 1 mm3 | 524 | 9.0 | 5.2e8 | 29.0 |
+| 1 cm3 | 5.2e5 | 19.0 | 5.2e11 | 38.9 |
+| 1 L | 5.2e8 | 29.0 | 5.2e14 | 48.9 |
+
+A sphere carrying 1000 linearly driven sources has 1000 modes = 10 bits; its
+field is a spherical-harmonic transform, computable in `O(N^2 log N)`. More
+sources do not buy exponential state; they buy a worse FFT.
+
+**Nonlinearity does buy it.** n bistable units give `2^n` attractors on `n`
+physical elements: 20 units = 1e6 states, 40 units = 1e12 states. This is the
+Ising-machine / Hopfield / reservoir-computing principle, and in acoustics it
+requires parametric amplification, a bistable resonator or a saturable medium.
+The dividing line between "complex sound" and "another linear filter" is exactly
+nonlinearity.
+
+**But `2^n` attractors still do not factor N.** The multiplication-table Ising
+encoding is polynomial (`O(b^2)` variables, e.g. 1056 variables at 16-bit N), so
+hardware is not the obstacle. The obstacle is the energy landscape: the table
+admits exponentially many assignments satisfying almost every clause (near-
+factor pairs, carry degeneracies). A physical relaxation lands on one of those,
+never on a factor. This is the physical restatement of why factoring is hard and
+it is independent of how clever the cavity is.
+
+| design | kind | state | answer | verdict |
+|---|---|---|---|---|
+| linear multi-source sphere (FFT / SH transform) | linear | linear in volume | computable | no win |
+| nonlinear chaotic cavity (reservoir / PUF) | nonlinear | 2^n on n | approximate only | wins on hard analog tasks |
+| Ising machine, NP-hard optimisation | nonlinear | 2^n on n | approximate optimum | wins, answer approximate |
+| Ising machine encoding FACTORING | nonlinear | 2^n on n | bad landscape | FAILS - lands on near-solutions |
+| quantum Shor | unitary | 2^n on n | exact | WINS - the only exact one |
+
+**What the proposal genuinely buys.** (1) A nonlinear acoustic cavity is a
+legitimate exponential-state device; acoustic/optical reservoir computing is an
+active funded line for speech, time series, classification and control, where an
+approximate high-dimensional feature map is enough. (2) A randomly fabricated
+cavity is a physical unclonable function: unmodellable because the microstructure
+is unknown. That is security, not computation. (3) It does not produce exact
+integer factors, for the same reason a thermal annealer does not.
+
+**Net.** "Complex enough to be uncomputable" is achievable and it is the
+Ising/reservoir regime, not the interference regime. Factoring is blocked by the
+exactness requirement, not by complexity. Quantum is the endpoint precisely
+because it is the only mechanism that supplies exponential state and exact
+answers together.
+
+Reproduction: `SHOR_ACOUSTIC_NONLINEAR_STATE_AUDIT_20261210.py` in this
+directory. No CLAIM, no Result, no Review requested.
