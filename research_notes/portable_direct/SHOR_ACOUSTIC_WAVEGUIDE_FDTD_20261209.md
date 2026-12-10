@@ -319,3 +319,69 @@ answers together.
 
 Reproduction: `SHOR_ACOUSTIC_NONLINEAR_STATE_AUDIT_20261210.py` in this
 directory. No CLAIM, no Result, no Review requested.
+
+## Addendum 2026-12-10 (3) — relaxing exactness: is a period RANGE enough?
+
+The author proposed settling for the period to within a range instead of its
+exact value. This is a real trade and it can be priced.
+
+**Two costs move against each other.**
+
+    a Q-point transform pins r to a window   W ~ r^2 / Q
+    interval-GCD over that window costs      O(sqrt(W)) = r / sqrt(Q)  modmuls
+
+Total work ~ sqrt(Q) * r, so for a budget 2^B the reachable period is
+`r_max = 2^B / sqrt(Q)`:
+
+| device Q | log2 Q | r reachable |
+|---:|---:|---:|
+| 2^20 | 20 | **2^70** |
+| 2^32 | 32 | 2^64 |
+| 2^64 | 64 | 2^48 |
+| 2^256 | 256 | unreachable |
+
+The table runs the wrong way: a *buildable* device reaches only smaller periods.
+A random 256-bit semiprime has `r ~ 2^256`, short by 186 bits. Dropping a bit
+from Q costs only half a bit of reach, so imprecision never buys reach -- it only
+loses it more slowly. Precision tracks the ANSWER (`r`), not the INPUT (`N`).
+
+**Which N have small r?** Those with smooth `p-1, q-1` -- exactly the population
+where Pollard p-1 / Williams p+1 already win. With `B1 = 2^80` the classic method
+reaches `p ~ 2^120`, while `Q = 2^20` acoustic reaches `r <= 2^70`. On the only
+population where the acoustic route applies, the classic route is strictly
+stronger and cheaper.
+
+**A strictly better use of the same imprecision: approximate phi(N).** Since
+`phi(N) = N - (p+q) + 1` and `p+q ~ 2 sqrt(N)`, knowing phi to absolute error
+`< 2 sqrt(N)` determines p+q and hence the factors by a quadratic. The relative
+precision needed is only `N^(-1/2)`, versus Shor's `N^(-2)`. A QFT gives r, and
+`phi = lambda * g` with `g = gcd(p-1,q-1)` typically a small power of two, so the
+requirement becomes `delta_r < 2 sqrt(N)/g`, i.e.
+
+    Q > g r^2 / (2 sqrt(N))  ~  N^1.5     (r ~ N, g ~ 2)
+
+| N bits | exact Shor Q=N^2 | relaxed Q~N^1.5 | improvement |
+|---:|---:|---:|---:|
+| 128 | 2^256 | 2^192 | 2^64 |
+| 256 | 2^512 | **2^384** | 2^128 |
+| 512 | 2^1024 | 2^768 | 2^256 |
+
+So the best possible relaxation buys **half an exponent**, not a complexity
+class. A 256-bit modulus still needs ~2^384 phase elements.
+
+**The relaxation is not free.** It assumes `g = gcd(p-1,q-1)` is small and known.
+When g is large the r-based phi estimate degrades and the quadratic does not
+close. Exact Shor needs no such assumption -- that is what the extra `N^0.5`
+buys: unconditionality.
+
+**Where the relaxation genuinely suffices.** (1) Weak-key RSA with smooth p-1:
+small r, modest Q -- but Pollard p-1 breaks those faster. (2) Demonstrators:
+N=15 has r=4, N=21 has r=6, i.e. 2-3 bit periods that any Q >= 16 resolves --
+every method is easy there, not just the acoustic one. (3) Teaching the
+interference logic, already done in this note.
+
+**It does not help against any N whose r is exponential**, which is every
+semiprime a real adversary ships.
+
+Reproduction: `SHOR_ACOUSTIC_PERIOD_RANGE_20261210.py` in this directory. No
+CLAIM, no Result, no Review requested.
