@@ -69,16 +69,16 @@ def _copy_source(value):
 
 
 @contextmanager
-def immutable_source_view(root):
+def immutable_source_view(root, *, fresh=False):
     """Raw records only, across bootstrap on a host-owned immutable read input.
 
     Adapter installation changes operational interpretation. This separate
     scope never caches that interpretation, authorization, or a current owner.
-    CLI/writer paths do not enable it; every new native input gets a new scope.
+    An isolated post-write audit requests a fresh view for the staged inputs.
     """
     target = Path(root).resolve()
     prior = _SOURCE.get()
-    if prior is not None and prior.active and prior.root == target:
+    if not fresh and prior is not None and prior.active and prior.root == target:
         yield
         return
     view = _ReadView(target)
