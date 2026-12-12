@@ -1,0 +1,698 @@
+{
+  "alphabet_test": {
+    "models": 1140,
+    "nonempty_fibers": 1456851
+  },
+  "base": "66f3b5693fecfe1d357dd15552c8e34731383640",
+  "design_test": {
+    "deletions": 19004,
+    "models": 12320
+  },
+  "local_cover": [
+    {
+      "case": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "checks": {
+        "fibers": 230,
+        "minimum_1_words": 181,
+        "minimum_2_words": 49,
+        "tested_words": 1380
+      }
+    },
+    {
+      "case": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "checks": {
+        "fibers": 230,
+        "minimum_1_words": 205,
+        "minimum_2_words": 25,
+        "tested_words": 9660
+      }
+    },
+    {
+      "case": [
+        3,
+        4,
+        3,
+        1
+      ],
+      "checks": {
+        "fibers": 230,
+        "minimum_1_words": 229,
+        "minimum_2_words": 1,
+        "tested_words": 59340
+      }
+    },
+    {
+      "case": [
+        3,
+        5,
+        3,
+        2
+      ],
+      "checks": {
+        "fibers": 352,
+        "minimum_1_words": 352,
+        "tested_words": 90816
+      }
+    },
+    {
+      "case": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "checks": {
+        "fibers": 1175,
+        "minimum_1_words": 1174,
+        "minimum_2_words": 1,
+        "tested_words": 14100
+      }
+    }
+  ],
+  "pinned_blobs": {
+    "experiments/x6_centered_three_axis_slice_v19_20260905/check_centered_slice_rebase.py": "406b1eea574ac3235c490dc362ce76d4b072458e",
+    "experiments/x6_signed_native_spatial_v16_20260905/signed_brc.py": "300a96e3dc24bf6fff73743037a0347a8bc83176",
+    "experiments/x6_signed_native_spatial_v16_20260905/x6_signed.py": "405d9bc752bbf45582f2d0a6d9f91bff9cc5f89e",
+    "src/enterprise_math/brc_logarithm.py": "4732e5fc381ce613d240c4381ccbef03c27a69c7",
+    "src/enterprise_math/brc_weighted.py": "3f205696709e847909958a153f8fe10d3f6b70f0",
+    "src/enterprise_math/exact_arithmetic.py": "35ea95b0916494b83a92386e3e313928362dd79e"
+  },
+  "refinement": [
+    {
+      "H": 1,
+      "checks": {
+        "models": 8,
+        "state_checks": 216,
+        "step_api": 36,
+        "transitions": 972
+      },
+      "n": 3
+    },
+    {
+      "H": 2,
+      "checks": {
+        "models": 18,
+        "state_checks": 2250,
+        "step_api": 90,
+        "transitions": 11250
+      },
+      "n": 3
+    },
+    {
+      "H": 3,
+      "checks": {
+        "models": 32,
+        "state_checks": 10976,
+        "step_api": 504,
+        "transitions": 57624
+      },
+      "n": 3
+    },
+    {
+      "H": 1,
+      "checks": {
+        "models": 8,
+        "state_checks": 5832,
+        "step_api": 432,
+        "transitions": 52488
+      },
+      "n": 6
+    },
+    {
+      "H": 2,
+      "checks": {
+        "models": 18,
+        "state_checks": 281250,
+        "step_api": 20700,
+        "transitions": 2812500
+      },
+      "n": 6
+    }
+  ],
+  "replayed_centered_slice": {
+    "carrier_circle": {
+      "gap_free_covering_radius_squared": "1/3",
+      "nearest_center_squared": 1,
+      "next_shell_squared": 3,
+      "pair_intersection_offset_squared": "1/12",
+      "radius_squared": "1/3"
+    },
+    "carrier_kernel_pair_cases": 15625,
+    "carrier_triangle_holonomy": {
+      "carrier_endpoint": [
+        0,
+        0
+      ],
+      "native_norm_squared": 3,
+      "raw_endpoint": [
+        1,
+        1,
+        1
+      ],
+      "shortest_brc": 6
+    },
+    "diagonal_shift_4_5_1": {
+      "native_norm_squared": 42,
+      "same_carrier": true
+    },
+    "legacy_minzero_reverse": {
+      "observer_square_sum": 17,
+      "positive_shortest_words": 5,
+      "residual": [
+        1,
+        0,
+        4
+      ]
+    },
+    "native_distance_pair_cases": 15625,
+    "native_reverse_3_4_0": {
+      "native_norm_squared": 25,
+      "shortest_brc": 35
+    },
+    "raw_3_4_0": {
+      "carrier_q": 13,
+      "native_norm_squared": 25,
+      "shortest_brc": 35
+    },
+    "raw_triplet_rebase_cases": 729,
+    "signed_n25_shell": {
+      "endpoint_count": 30,
+      "legacy_positive_sector_subtotal": 72,
+      "shortest_brc_total": 846,
+      "support1": 6,
+      "support2": 24
+    },
+    "status": "PASS"
+  },
+  "set_cover": [
+    {
+      "case": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "cover_dp": 7,
+      "cut_checks": 642,
+      "design": [
+        [
+          [
+            0,
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ]
+        ]
+      ],
+      "full_length_words": 6,
+      "minimum": 6,
+      "pairs": 168,
+      "undominated": 6
+    },
+    {
+      "case": [
+        3,
+        3,
+        2,
+        1
+      ],
+      "cover_dp": 25,
+      "cut_checks": 3852,
+      "design": [
+        [
+          [
+            1,
+            -1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            -1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            -1,
+            1
+          ]
+        ]
+      ],
+      "full_length_words": 36,
+      "minimum": 5,
+      "pairs": 168,
+      "undominated": 24
+    },
+    {
+      "case": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "cover_dp": 65,
+      "cut_checks": 1044,
+      "design": [
+        [
+          [
+            0,
+            -1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      ],
+      "full_length_words": 36,
+      "minimum": 2,
+      "pairs": 31,
+      "undominated": 24
+    },
+    {
+      "case": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "cover_dp": 2,
+      "cut_checks": 37584,
+      "design": [
+        [
+          [
+            0,
+            1,
+            4
+          ]
+        ]
+      ],
+      "full_length_words": 1296,
+      "minimum": 1,
+      "pairs": 31,
+      "undominated": 1
+    },
+    {
+      "case": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "cover_dp": 2,
+      "cut_checks": 6,
+      "design": [
+        [
+          [
+            0,
+            1,
+            1
+          ]
+        ]
+      ],
+      "full_length_words": 6,
+      "minimum": 1,
+      "pairs": 1,
+      "undominated": 1
+    },
+    {
+      "case": [
+        6,
+        2,
+        1,
+        1
+      ],
+      "cover_dp": 22,
+      "cut_checks": 14100,
+      "design": [
+        [
+          [
+            1,
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ]
+        ]
+      ],
+      "full_length_words": 12,
+      "minimum": 11,
+      "pairs": 1177,
+      "undominated": 12
+    },
+    {
+      "case": [
+        3,
+        4,
+        3,
+        1
+      ],
+      "cover_dp": 273,
+      "cut_checks": 49680,
+      "design": [
+        [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            -1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            -1,
+            1
+          ]
+        ]
+      ],
+      "full_length_words": 216,
+      "minimum": 5,
+      "pairs": 541,
+      "undominated": 59
+    },
+    {
+      "case": [
+        3,
+        5,
+        3,
+        2
+      ],
+      "cover_dp": 270,
+      "cut_checks": 76032,
+      "design": [
+        [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            -1,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            -1,
+            1
+          ]
+        ]
+      ],
+      "full_length_words": 216,
+      "minimum": 5,
+      "pairs": 412,
+      "undominated": 59
+    }
+  ],
+  "signed_paths": {
+    "ray_axis_1_positive_twice_H6": [
+      {
+        "end": [
+          3,
+          6,
+          0
+        ],
+        "live": true,
+        "start": [
+          3,
+          4,
+          0
+        ]
+      },
+      {
+        "end": [
+          4,
+          7,
+          1
+        ],
+        "live": false,
+        "start": [
+          4,
+          5,
+          1
+        ]
+      }
+    ],
+    "six_axis_H7_T2": {
+      "cwm": [
+        144,
+        2916,
+        49
+      ],
+      "negative": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2
+      ],
+      "positive": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "relative_targets": 73,
+      "starts": [
+        [
+          3,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          5,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "slice": [
+      {
+        "norm_squared": 25,
+        "raw": [
+          3,
+          4,
+          0
+        ],
+        "shortest_count": 35
+      },
+      {
+        "norm_squared": 42,
+        "raw": [
+          4,
+          5,
+          1
+        ],
+        "shortest_count": 1260
+      },
+      {
+        "norm_squared": 25,
+        "raw": [
+          -3,
+          -4,
+          0
+        ],
+        "shortest_count": 35
+      },
+      {
+        "norm_squared": 17,
+        "raw": [
+          1,
+          0,
+          4
+        ],
+        "shortest_count": 5
+      },
+      {
+        "norm_squared": 3,
+        "raw": [
+          1,
+          1,
+          1
+        ],
+        "shortest_count": 6
+      }
+    ]
+  }
+}
