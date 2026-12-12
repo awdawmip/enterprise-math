@@ -1815,25 +1815,26 @@
         "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/queries.md",
         "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/adaptive_two.md",
         "https://github.com/awdawmip/enterprise-math/blob/fbb930316bb4a594eb6e76249fecfbcee78b7c81/research_notes/portfolio/2026-12-12_r50/factor/adaptive/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/c66d680bc6fc9811db6d996ff2ff9fbdcba3318a/research_notes/portfolio/2026-12-12_r50/factor/adaptive/general.md"
+        "https://github.com/awdawmip/enterprise-math/blob/c66d680bc6fc9811db6d996ff2ff9fbdcba3318a/research_notes/portfolio/2026-12-12_r50/factor/adaptive/general.md",
+        "https://github.com/awdawmip/enterprise-math/blob/f43e6a8ded8eb747f1d00e06d79f8640af5b8122/research_notes/portfolio/2026-12-12_r50/factor/adaptive/five.md"
       ],
       "recheck_after": null,
       "recovery_condition": "If this precise continuation is consumed or ceases to be executable, reconcile the durable frontier and this same account before selecting another unit.",
       "portable_frontier": {
         "mode": "INDEPENDENT_NONBLIND_PORTABLE",
-        "unit": "QR_TRACE_ADAPTIVE_GENERAL_DEPTH_BOUNDS",
+        "unit": "QR_TRACE_ADAPTIVE_DEPTH_BEYOND_TWELVE_TIERS",
         "parent_generation": "OG-15318E228599F6A76626",
         "source_commit_for_parent": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
-        "bounded_next_action_and_acceptance": "沿用 R50 的自然层、尺度及平方剩余偏移位模型，对 K≥6 改进一般最坏深度下界或给出更短树。优先判明六档能否四问。下界需适用于随尺度变化的所有偏移及随机种子，并给出一致的正风险差。临界赔率只比较风险极限。",
+        "bounded_next_action_and_acceptance": "保持 R50 的先验赔率、原点计费与任意自适应偏移。优先判定 13 至 16 档能否五问，或对无穷多个档数改进一般三角下界。若证明严格损失，需对随尺度变化的树和独立随机化一致。保留临界赔率只比较风险极限的边界。",
         "native_claim_or_result_granted": false,
         "previous_hold": {
           "reason": "RECHECK_CONFIRMED_COMPLETED_CHILD; original exact task receipt backlog-equalshare-20261201-1235-factor-exact SUCCEEDED at 12:41:43Z: RS-FACTOR-BLIND-QR-CRT-PREFIX-INDEX-COST TP2-F3369CF79B942BBC9DAB DONE/COMPLETE, no active claim, ACCEPTED DR-A1CDCEE97F3295286EE6. RR-79DED8D7DF67EEB5FB57 preserves exact QR/CRT rank/select and paid negative boundary; taskbook pending-publication prose is stale. OPEN parent remains, S1/S2/S3 unproved; no distinct executable scoped unit yet verified. Do not replay completed lists or infer automatic successor. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
           "recheck_after": "2026-12-03T00:30:00Z",
           "recovery_condition": "Locate or coordinate a genuinely distinct, source-authorized bounded unit within original OPEN mother, e.g. exact rank-only/select-only or compressed representation outside frozen paid obstruction, with public-N-only scope and matched cost; verify nonduplication, owner and actual authority. Do not automatically publish a broad successor."
         },
-        "frontier_ref": "fbb930316bb4a594eb6e76249fecfbcee78b7c81:research_notes/portfolio/2026-12-12_r50/factor/adaptive/README.md",
+        "frontier_ref": "f43e6a8ded8eb747f1d00e06d79f8640af5b8122:research_notes/portfolio/2026-12-12_r50/factor/adaptive/five.md",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; research_objective_records/OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE/OG-15318E228599F6A76626.json @ 152fbe7fca3147669439bf2715a2d8bb648e4a90; preserve the informed public source, original terminal child and stated scope.",
-        "frontier_git_blob": "225e523f35f99fcc713cf995661d40e5560895c5",
+        "frontier_git_blob": "ba6a4ccb428e1d4b63edf68f5fe44dfe0a124312",
         "earlier_completed_portable_units": [
           {
             "unit": "PUBLIC_N_RANK_ONLY_PAID_BIT_COST",
@@ -1930,24 +1931,32 @@
             "evidence_ref": "5917ac9575795f1e89fbea87b87ef4c001b23076:research_notes/portfolio/2026-12-12_r50/factor/README.md",
             "evidence_git_blob": "72c5b713cb62fc6613255d5e87abde97dbd32f83",
             "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
+          },
+          {
+            "unit": "QR_TRACE_ADAPTIVE_QUERY_DEPTH_THIRD_TIER",
+            "specification_ref": "b910f56978761a53b8ca44ec1525a71696a6ff44:research_controls/mother_problem_allocation_map.json",
+            "original_frontier_ref": "5917ac9575795f1e89fbea87b87ef4c001b23076:research_notes/portfolio/2026-12-12_r50/factor/adaptive_two.md",
+            "evidence_ref": "fbb930316bb4a594eb6e76249fecfbcee78b7c81:research_notes/portfolio/2026-12-12_r50/factor/adaptive/README.md",
+            "evidence_git_blob": "225e523f35f99fcc713cf995661d40e5560895c5",
+            "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
           }
         ],
-        "successor_source_ref": "fbb930316bb4a594eb6e76249fecfbcee78b7c81:research_notes/portfolio/2026-12-12_r50/factor/adaptive/README.md",
+        "successor_source_ref": "f43e6a8ded8eb747f1d00e06d79f8640af5b8122:research_notes/portfolio/2026-12-12_r50/factor/adaptive/five.md",
         "previous_completed_portable_unit": {
-          "unit": "QR_TRACE_ADAPTIVE_QUERY_DEPTH_THIRD_TIER",
-          "specification_ref": "b910f56978761a53b8ca44ec1525a71696a6ff44:research_controls/mother_problem_allocation_map.json",
-          "original_frontier_ref": "5917ac9575795f1e89fbea87b87ef4c001b23076:research_notes/portfolio/2026-12-12_r50/factor/adaptive_two.md",
-          "evidence_ref": "fbb930316bb4a594eb6e76249fecfbcee78b7c81:research_notes/portfolio/2026-12-12_r50/factor/adaptive/README.md",
-          "evidence_git_blob": "225e523f35f99fcc713cf995661d40e5560895c5",
+          "unit": "QR_TRACE_ADAPTIVE_GENERAL_DEPTH_BOUNDS",
+          "specification_ref": "f43e6a8ded8eb747f1d00e06d79f8640af5b8122:research_controls/mother_problem_allocation_map.json",
+          "original_frontier_ref": "fbb930316bb4a594eb6e76249fecfbcee78b7c81:research_notes/portfolio/2026-12-12_r50/factor/adaptive/README.md",
+          "evidence_ref": "f43e6a8ded8eb747f1d00e06d79f8640af5b8122:research_notes/portfolio/2026-12-12_r50/factor/adaptive/five.md",
+          "evidence_git_blob": "ba6a4ccb428e1d4b63edf68f5fe44dfe0a124312",
           "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
         }
       },
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T10:43:31Z",
+        "at": "2026-12-12T10:54:16Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/c66d680bc6fc9811db6d996ff2ff9fbdcba3318a/research_notes/portfolio/2026-12-12_r50/factor/adaptive/general.md",
-        "summary_zh": "公共平方剩余整迹的自适应深度至少为 1+⌈log₂ K⌉（K≥1）。兼容前缀可逐步判定。"
+        "source": "https://github.com/awdawmip/enterprise-math/blob/f43e6a8ded8eb747f1d00e06d79f8640af5b8122/research_notes/portfolio/2026-12-12_r50/factor/adaptive/five.md",
+        "summary_zh": "任意偏移随机树在 K≥6 时四问有一致正损失，6 至 12 档的精确最坏深度为 5。临界赔率只取极限。"
       },
       "earlier_research_updates": [
         {
@@ -1963,6 +1972,13 @@
           "service_credit": false,
           "source": "https://github.com/awdawmip/enterprise-math/blob/fbb930316bb4a594eb6e76249fecfbcee78b7c81/research_notes/portfolio/2026-12-12_r50/factor/adaptive/README.md",
           "summary_zh": "只读平方剩余偏移位时，K 为满足 5ʲ<2λ/15 的非负整数 j 个数。K=3、4、5 的最小自适应深度均为四，另有任意 K 的树构造。临界赔率只比较风险极限。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T10:43:31Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/c66d680bc6fc9811db6d996ff2ff9fbdcba3318a/research_notes/portfolio/2026-12-12_r50/factor/adaptive/general.md",
+          "summary_zh": "公共平方剩余整迹的自适应深度至少为 1+⌈log₂ K⌉（K≥1）。兼容前缀可逐步判定。"
         }
       ]
     },
@@ -2183,25 +2199,26 @@
         "research_notes/portfolio/2026-12-05_r48/family/README.md",
         "research_notes/portfolio/2026-12-05_r49/family/README.md",
         "research_notes/portfolio/2026-12-05_r49/family/ordered.md",
-        "https://github.com/awdawmip/enterprise-math/blob/7843d8ff00b6ca190064e111d5e33861b2cf27d0/research_notes/portfolio/2026-12-12_r50/family/analytic/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/7843d8ff00b6ca190064e111d5e33861b2cf27d0/research_notes/portfolio/2026-12-12_r50/family/analytic/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/95554638aac88fda0dcef9541a697af6f905e2e0/research_notes/portfolio/2026-12-12_r50/family/eleven/full/README.md"
       ],
       "recheck_after": null,
       "recovery_condition": "If this precise continuation is consumed or ceases to be executable, reconcile the durable frontier and this same account before selecting another unit.",
       "portable_frontier": {
         "mode": "INDEPENDENT_NONBLIND_PORTABLE",
-        "unit": "FAMILY129_AAB_TWELVE_STATE_FULL_PACKET_EQUALITY",
+        "unit": "FAMILY129_AAB_SINGLE_JOINT_ESCAPE",
         "parent_generation": "OG-9C0E1497D407F544BF64",
         "source_commit_for_parent": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
-        "bounded_next_action_and_acceptance": "保持 R37 全包、词 aab、单公开右出口 R_z、无双出、全部 37 个动作逐一可辨。判定十二态能否同时满足固定面板最少十二问、自适应最少两问。给真实公表及逐动作逐接受集的原包核对、固定下界和深二树，或给覆盖首问后恰有 11 和 12 个未决块两种情形的普遍排除。若只排除部分，明确其余分支。允许双出的母类仍为 11 至 17。",
+        "bounded_next_action_and_acceptance": "保持 R37 全包、词 aab、唯一公开具名右出口。放宽至原地或向内的隐藏动作中恰一项双出，判定能否超过十一态且同时实现固定 s 问、最坏自适应两问。给全部动作可辨的机表与逐问证书，或证明覆盖所有超出状态数及首问分支的排除。任意多项双出与多出口另计。",
         "native_claim_or_result_granted": false,
         "previous_hold": {
           "reason": "RECHECK_SOURCE_TERMINAL_REVIEW_FOUND; TP2-61D08EEA98B46ED15916 bound to this OPEN generation. RR-9FFBBB42790CCECD2FF8 SUCCESS records both fixed formal comparators actually passed; DR-9B722991A865BCD49B36 ACCEPTED/ARCHIVE terminal Source review. No remaining authorized comparator rerun per Result; the original read returned CONTROL_REQUEST_NOT_FOUND, and fresh exact read e37119-rotation12-recheck-family SUCCEEDED at 2026-12-02T13:33:15Z: Task DONE/COMPLETE with no active claim. Four pages of INV-1920b56621dd70bfe56e57125c8fa2d4 (as of 13:33:52Z) independently matched all 349 pending task/publication pairs to the allocation map; none maps to this parent. No separate executable unit within the narrow first-round family129 scope established. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
           "recheck_after": "2026-12-03T00:30:00Z",
           "recovery_condition": "Restore on a distinct executable unit in the narrow original family129 scope, or record an authorized parent-level disposition. Keep the completed two-comparator result, the OPEN account with its earned priority, and separate accounting for the seven OAI mothers. The current exact child state is verified by e37119-rotation12-recheck-family."
         },
-        "frontier_ref": "7843d8ff00b6ca190064e111d5e33861b2cf27d0:research_notes/portfolio/2026-12-12_r50/family/analytic/README.md",
+        "frontier_ref": "95554638aac88fda0dcef9541a697af6f905e2e0:research_notes/portfolio/2026-12-12_r50/family/eleven/full/README.md",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; research_objective_records/OBJ-PUBLIC-MATH-ABSORPTION-20261007/OG-9C0E1497D407F544BF64.json @ 152fbe7fca3147669439bf2715a2d8bb648e4a90; preserve the informed public source, original terminal child and stated scope.",
-        "frontier_git_blob": "1591a41adfed0104d7f472df332b2c7ab0772b4f",
+        "frontier_git_blob": "6bbe70402ed5b5d71b6993f441375a98e82188eb",
         "earlier_completed_portable_units": [
           {
             "unit": "FAMILY129_SHARED_POSITIVE_AND_NEGATIVE_CERTIFICATE_COST",
@@ -2298,25 +2315,42 @@
             "evidence_ref": "4ef624d6ecdc51ef321b75e9a8a6d0f5ef4562c9:research_notes/portfolio/2026-12-05_r48/family/README.md",
             "evidence_git_blob": "d9feb2393992f55881a574c860b8b542efbd3b9a",
             "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
+          },
+          {
+            "unit": "FAMILY129_AAB_THIRTEEN_STATE_EXIT_FOREST_OBSTRUCTION",
+            "specification_ref": "b910f56978761a53b8ca44ec1525a71696a6ff44:research_controls/mother_problem_allocation_map.json",
+            "original_frontier_ref": "4ef624d6ecdc51ef321b75e9a8a6d0f5ef4562c9:research_notes/portfolio/2026-12-05_r48/family/README.md",
+            "evidence_ref": "7843d8ff00b6ca190064e111d5e33861b2cf27d0:research_notes/portfolio/2026-12-12_r50/family/analytic/README.md",
+            "evidence_git_blob": "1591a41adfed0104d7f472df332b2c7ab0772b4f",
+            "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
           }
         ],
-        "successor_source_ref": "7843d8ff00b6ca190064e111d5e33861b2cf27d0:research_notes/portfolio/2026-12-12_r50/family/analytic/README.md",
+        "successor_source_ref": "95554638aac88fda0dcef9541a697af6f905e2e0:research_notes/portfolio/2026-12-12_r50/family/eleven/full/README.md",
         "previous_completed_portable_unit": {
-          "unit": "FAMILY129_AAB_THIRTEEN_STATE_EXIT_FOREST_OBSTRUCTION",
-          "specification_ref": "b910f56978761a53b8ca44ec1525a71696a6ff44:research_controls/mother_problem_allocation_map.json",
-          "original_frontier_ref": "4ef624d6ecdc51ef321b75e9a8a6d0f5ef4562c9:research_notes/portfolio/2026-12-05_r48/family/README.md",
-          "evidence_ref": "7843d8ff00b6ca190064e111d5e33861b2cf27d0:research_notes/portfolio/2026-12-12_r50/family/analytic/README.md",
-          "evidence_git_blob": "1591a41adfed0104d7f472df332b2c7ab0772b4f",
+          "unit": "FAMILY129_AAB_TWELVE_STATE_FULL_PACKET_EQUALITY",
+          "specification_ref": "f43e6a8ded8eb747f1d00e06d79f8640af5b8122:research_controls/mother_problem_allocation_map.json",
+          "original_frontier_ref": "7843d8ff00b6ca190064e111d5e33861b2cf27d0:research_notes/portfolio/2026-12-12_r50/family/analytic/README.md",
+          "evidence_ref": "95554638aac88fda0dcef9541a697af6f905e2e0:research_notes/portfolio/2026-12-12_r50/family/eleven/full/README.md",
+          "evidence_git_blob": "6bbe70402ed5b5d71b6993f441375a98e82188eb",
           "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
         }
       },
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T09:44:27Z",
+        "at": "2026-12-12T10:51:57Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/7843d8ff00b6ca190064e111d5e33861b2cf27d0/research_notes/portfolio/2026-12-12_r50/family/analytic/README.md",
-        "summary_zh": "在 aab、单公开右出口、无双出且逐动作可辨的子类中，十三态深二树总可压到至多十二个固定询问。容量现为 11 至 12。原包对照复算 1,061,340 次，未放宽到允许双出。"
-      }
+        "source": "https://github.com/awdawmip/enterprise-math/blob/95554638aac88fda0dcef9541a697af6f905e2e0/research_notes/portfolio/2026-12-12_r50/family/eleven/full/README.md",
+        "summary_zh": "aab 单具名右出口且无双出时，十二态两种未决块数均排除。结合十一态真机和十三态排除，最大状态数恰为 11。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T09:44:27Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/7843d8ff00b6ca190064e111d5e33861b2cf27d0/research_notes/portfolio/2026-12-12_r50/family/analytic/README.md",
+          "summary_zh": "在 aab、单公开右出口、无双出且逐动作可辨的子类中，十三态深二树总可压到至多十二个固定询问。容量现为 11 至 12。原包对照复算 1,061,340 次，未放宽到允许双出。"
+        }
+      ]
     },
     {
       "mother_problem_id": "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE",
