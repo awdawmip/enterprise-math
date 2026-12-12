@@ -216,3 +216,9 @@ $$
 ## 6. 有限核对
 
 在本目录运行 `python3 -B check.py | cmp - checks.json`。程序逐项核对 8 个截断下的 32,768 组真实除数和与平方自由乘积展开、轮积、24 个有理窗口的完整分层、重复位置计数及 160 组局部 Euler 因子。小样本中的 $R,z,x$ 可独立指定以覆盖端点，不能从样本外推渐近速度。
+
+## 继续增长时的相位和层选择
+
+[指数余项](exponential.md)把固定圆盘上的误差降到 $O(\exp(-cL^{11/20}))$。[增长转折](transition.md)随后在显式项上改变圆周，得到 $j$ 到任意固定倍 $\sqrt{L/\ell}$ 时的相位修正及完整层尾的对数渐近。[临界配对与选层](critical_growth.md)给出 $r=1/2$ 处奇数层的更细主项和与普通素数的配对。若 $j/\sqrt{L/\ell}\to a>0$，奇偶两族均出现 $e^{-4a^2/\pi^2}$ 的阻尼。在任意 $0\le T=O(\sqrt{L\ell})$ 上，能量为 $o(X e^{-2T})$ 有精确的整层选择判据。
+
+运行 `python3 -B check_transition.py | cmp - transition.json` 可检查平移导数的两种展开和指定有理输入的符号。这里使用 [Mossinghoff、Trudgian、Yang 的零点自由域定理 1.1](https://arxiv.org/pdf/2212.06867v1#page=2)。核对的 v1 原稿 SHA-256 为 `127c32eb86d0aea264cc5b1ba96cc83243ef6b763451591e1560edaca1767300`。只用该无零带的量级及经典截短显式公式。
