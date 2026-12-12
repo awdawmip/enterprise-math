@@ -1,0 +1,2673 @@
+{
+  "controls": {
+    "comparison_runs": 150,
+    "crossed_period_inputs": 13,
+    "mixed_rank_word_abstract_cases": 100,
+    "translation_period": 65231,
+    "unlabeled_marginals_empty": [
+      0,
+      25801,
+      42109,
+      65231
+    ],
+    "unlabeled_marginals_hit": [
+      0,
+      12,
+      2667,
+      65231
+    ]
+  },
+  "measurements": {
+    "full35": {
+      "L": 12,
+      "M": 14489557,
+      "N": 35,
+      "W": 2281820,
+      "blocks": [
+        {
+          "after_three": {
+            "count": 35120,
+            "maximum": 2281826,
+            "minimum": 12,
+            "sha256": "006294323a8cbedf5e88d8bcf231594c8965cb0a96a9111994366d019c5e26a6"
+          },
+          "block_size": 2,
+          "common_row_flow": {
+            "row_endpoint_comparisons": 2123,
+            "row_endpoint_divmod": 272,
+            "row_value_divmod_multiply_two_adds": 32776
+          },
+          "external_checks": {
+            "direct_output_sort_comparisons": 484048,
+            "discriminants": 35120,
+            "integer_square_roots": 35120,
+            "offline_raw_extra_materializations": 289624,
+            "offline_raw_sort_comparisons": 4823534,
+            "product_checks": 2
+          },
+          "factors": [
+            [
+              12,
+              5,
+              7
+            ]
+          ],
+          "methods": {
+            "direct": {
+              "filter_mods_including_index": 499080,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 2655736,
+                "rank_bounds": 1695068,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 4350804,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 35120,
+                "integer_square_roots": 35120,
+                "output_sort_comparisons": 484048,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 32706,
+                  "clip_comparisons": 398205,
+                  "scan_mods": 498965,
+                  "scan_pairs": 289554
+                },
+                "tail": {
+                  "clip_calls": 70,
+                  "clip_comparisons": 980,
+                  "scan_mods": 115,
+                  "scan_pairs": 70
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 289554,
+                  "blocks": 16353,
+                  "empty_block_values": 5054,
+                  "empty_blocks": 2527,
+                  "false_rejections": 0,
+                  "missed_blocks": 2527,
+                  "outputs": 35111,
+                  "pairs_in_empty_blocks": 26129,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 11028,
+                  "right_values": 32706,
+                  "zero_right_values": 11028
+                },
+                "tail": {
+                  "base_pairs": 70,
+                  "blocks": 70,
+                  "empty_block_values": 61,
+                  "empty_blocks": 61,
+                  "false_rejections": 0,
+                  "missed_blocks": 61,
+                  "outputs": 9,
+                  "pairs_in_empty_blocks": 61,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 61,
+                  "right_values": 70,
+                  "zero_right_values": 61
+                }
+              }
+            },
+            "envelope": {
+              "filter_mods_including_index": 657232,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 3486292,
+                "rank_bounds": 2286592,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 5772884,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 35120,
+                "integer_square_roots": 35120,
+                "output_sort_comparisons": 484048,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 44225,
+                  "clip_comparisons": 537314,
+                  "diag_mods": 196720,
+                  "diag_pairs": 113585,
+                  "scan_mods": 460370,
+                  "scan_pairs": 264985
+                },
+                "tail": {
+                  "clip_calls": 79,
+                  "clip_comparisons": 1106,
+                  "diag_mods": 115,
+                  "diag_pairs": 70,
+                  "scan_mods": 27,
+                  "scan_pairs": 9
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 289554,
+                  "blocks": 16353,
+                  "empty_block_values": 5054,
+                  "empty_blocks": 2527,
+                  "false_rejections": 0,
+                  "missed_blocks": 110,
+                  "outputs": 35111,
+                  "pairs_in_empty_blocks": 26129,
+                  "pairs_in_recognized_blocks": 24569,
+                  "recognized_block_values": 4834,
+                  "recognized_blocks": 2417,
+                  "recognized_zero_right_values": 4834,
+                  "right_values": 32706,
+                  "zero_right_values": 11028
+                },
+                "tail": {
+                  "base_pairs": 70,
+                  "blocks": 70,
+                  "empty_block_values": 61,
+                  "empty_blocks": 61,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 9,
+                  "pairs_in_empty_blocks": 61,
+                  "pairs_in_recognized_blocks": 61,
+                  "recognized_block_values": 61,
+                  "recognized_blocks": 61,
+                  "recognized_zero_right_values": 61,
+                  "right_values": 70,
+                  "zero_right_values": 61
+                }
+              }
+            },
+            "mirror": {
+              "filter_mods_including_index": 111489,
+              "index_build": {
+                "indexed_ranks": 32,
+                "negative_shift_additions": 898,
+                "rank_mods_and_bit_positions": 96,
+                "subtract_compare_lookup_or_store": 1920,
+                "symmetry_equalities": 92,
+                "symmetry_mods": 60,
+                "zeroed_u64_slots": 121
+              },
+              "kernel_meter": {
+                "index": 11527,
+                "pair_probes": 0,
+                "rank_bounds": 1695068,
+                "rank_decode": 386400,
+                "word_certificates": 1257732
+              },
+              "kernel_score": 3350727,
+              "max_retained_word_records": 4,
+              "output_audit_and_discriminants": {
+                "discriminants": 35120,
+                "integer_square_roots": 35120,
+                "output_sort_comparisons": 484087,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 32706,
+                  "clip_comparisons": 398205,
+                  "emitted_set_bits": 35111,
+                  "kept_words": 22676,
+                  "mirrored_outputs": 17600,
+                  "mirrored_pieces": 18572,
+                  "phase_mods": 111123,
+                  "pieces": 37041,
+                  "records_in_block": 22676,
+                  "tested_words": 37041
+                },
+                "tail": {
+                  "clip_calls": 70,
+                  "clip_comparisons": 980,
+                  "emitted_set_bits": 9,
+                  "kept_words": 9,
+                  "phase_mods": 210,
+                  "pieces": 70,
+                  "records_in_block": 9,
+                  "tested_words": 70
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 289554,
+                  "blocks": 16353,
+                  "empty_block_values": 5054,
+                  "empty_blocks": 2527,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 35111,
+                  "pairs_in_empty_blocks": 26129,
+                  "pairs_in_recognized_blocks": 26129,
+                  "recognized_block_values": 5054,
+                  "recognized_blocks": 2527,
+                  "recognized_zero_right_values": 11028,
+                  "right_values": 32706,
+                  "zero_right_values": 11028
+                },
+                "tail": {
+                  "base_pairs": 70,
+                  "blocks": 70,
+                  "empty_block_values": 61,
+                  "empty_blocks": 61,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 9,
+                  "pairs_in_empty_blocks": 61,
+                  "pairs_in_recognized_blocks": 61,
+                  "recognized_block_values": 61,
+                  "recognized_blocks": 61,
+                  "recognized_zero_right_values": 61,
+                  "right_values": 70,
+                  "zero_right_values": 61
+                }
+              }
+            },
+            "point": {
+              "filter_mods_including_index": 676334,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 3566266,
+                "rank_bounds": 1695068,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 5261334,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 35120,
+                "integer_square_roots": 35120,
+                "output_sort_comparisons": 484048,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 32706,
+                  "clip_comparisons": 398205,
+                  "diag_mods": 297520,
+                  "diag_pairs": 170439,
+                  "scan_mods": 378672,
+                  "scan_pairs": 213798
+                },
+                "tail": {
+                  "clip_calls": 70,
+                  "clip_comparisons": 980,
+                  "diag_mods": 115,
+                  "diag_pairs": 70,
+                  "scan_mods": 27,
+                  "scan_pairs": 9
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 289554,
+                  "blocks": 16353,
+                  "empty_block_values": 5054,
+                  "empty_blocks": 2527,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 35111,
+                  "pairs_in_empty_blocks": 26129,
+                  "pairs_in_recognized_blocks": 26129,
+                  "recognized_block_values": 5054,
+                  "recognized_blocks": 2527,
+                  "recognized_zero_right_values": 11028,
+                  "right_values": 32706,
+                  "zero_right_values": 11028
+                },
+                "tail": {
+                  "base_pairs": 70,
+                  "blocks": 70,
+                  "empty_block_values": 61,
+                  "empty_blocks": 61,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 9,
+                  "pairs_in_empty_blocks": 61,
+                  "pairs_in_recognized_blocks": 61,
+                  "recognized_block_values": 61,
+                  "recognized_blocks": 61,
+                  "recognized_zero_right_values": 61,
+                  "right_values": 70,
+                  "zero_right_values": 61
+                }
+              }
+            },
+            "rank": {
+              "filter_mods_including_index": 98520,
+              "index_build": {
+                "indexed_ranks": 64,
+                "negative_shift_additions": 1754,
+                "rank_mods_and_bit_positions": 192,
+                "subtract_compare_lookup_or_store": 3840,
+                "symmetry_equalities": 0,
+                "symmetry_mods": 0,
+                "zeroed_u64_slots": 121
+              },
+              "kernel_meter": {
+                "index": 22035,
+                "pair_probes": 0,
+                "rank_bounds": 1695068,
+                "rank_decode": 351200,
+                "word_certificates": 1091224
+              },
+              "kernel_score": 3159527,
+              "max_retained_word_records": 2,
+              "output_audit_and_discriminants": {
+                "discriminants": 35120,
+                "integer_square_roots": 35120,
+                "output_sort_comparisons": 484048,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 32706,
+                  "clip_comparisons": 398205,
+                  "emitted_set_bits": 35111,
+                  "kept_words": 21678,
+                  "phase_mods": 98118,
+                  "pieces": 32706,
+                  "records_in_block": 21678,
+                  "tested_words": 32706
+                },
+                "tail": {
+                  "clip_calls": 70,
+                  "clip_comparisons": 980,
+                  "emitted_set_bits": 9,
+                  "kept_words": 9,
+                  "phase_mods": 210,
+                  "pieces": 70,
+                  "records_in_block": 9,
+                  "tested_words": 70
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 289554,
+                  "blocks": 16353,
+                  "empty_block_values": 5054,
+                  "empty_blocks": 2527,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 35111,
+                  "pairs_in_empty_blocks": 26129,
+                  "pairs_in_recognized_blocks": 26129,
+                  "recognized_block_values": 5054,
+                  "recognized_blocks": 2527,
+                  "recognized_zero_right_values": 11028,
+                  "right_values": 32706,
+                  "zero_right_values": 11028
+                },
+                "tail": {
+                  "base_pairs": 70,
+                  "blocks": 70,
+                  "empty_block_values": 61,
+                  "empty_blocks": 61,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 9,
+                  "pairs_in_empty_blocks": 61,
+                  "pairs_in_recognized_blocks": 61,
+                  "recognized_block_values": 61,
+                  "recognized_blocks": 61,
+                  "recognized_zero_right_values": 61,
+                  "right_values": 70,
+                  "zero_right_values": 61
+                }
+              }
+            }
+          },
+          "ordered_right_blocks_sha256": "fa656927a0c14ef79fb8168d9bb3e7f71cec33349e73855d00fc5847cd2fc035",
+          "raw": {
+            "count": 289624,
+            "maximum": 2281826,
+            "minimum": 12,
+            "sha256": "ce763c53f4018b82107aa8892ee8b9145c682ba6ad82cee3659be4309388b87e"
+          }
+        },
+        {
+          "after_three": {
+            "count": 35120,
+            "maximum": 2281826,
+            "minimum": 12,
+            "sha256": "006294323a8cbedf5e88d8bcf231594c8965cb0a96a9111994366d019c5e26a6"
+          },
+          "block_size": 4,
+          "common_row_flow": {
+            "row_endpoint_comparisons": 2123,
+            "row_endpoint_divmod": 272,
+            "row_value_divmod_multiply_two_adds": 32776
+          },
+          "external_checks": {
+            "direct_output_sort_comparisons": 484048,
+            "discriminants": 35120,
+            "integer_square_roots": 35120,
+            "offline_raw_extra_materializations": 289624,
+            "offline_raw_sort_comparisons": 4823534,
+            "product_checks": 2
+          },
+          "factors": [
+            [
+              12,
+              5,
+              7
+            ]
+          ],
+          "methods": {
+            "direct": {
+              "filter_mods_including_index": 499080,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 2655736,
+                "rank_bounds": 1695068,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 4350804,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 35120,
+                "integer_square_roots": 35120,
+                "output_sort_comparisons": 484048,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 32532,
+                  "clip_comparisons": 395769,
+                  "scan_mods": 498663,
+                  "scan_pairs": 289380
+                },
+                "tail": {
+                  "clip_calls": 244,
+                  "clip_comparisons": 3416,
+                  "scan_mods": 417,
+                  "scan_pairs": 244
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 289380,
+                  "blocks": 8133,
+                  "empty_block_values": 1724,
+                  "empty_blocks": 431,
+                  "false_rejections": 0,
+                  "missed_blocks": 431,
+                  "outputs": 35094,
+                  "pairs_in_empty_blocks": 4812,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 10871,
+                  "right_values": 32532,
+                  "zero_right_values": 10871
+                },
+                "tail": {
+                  "base_pairs": 244,
+                  "blocks": 117,
+                  "empty_block_values": 187,
+                  "empty_blocks": 92,
+                  "false_rejections": 0,
+                  "missed_blocks": 92,
+                  "outputs": 26,
+                  "pairs_in_empty_blocks": 187,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 218,
+                  "right_values": 244,
+                  "zero_right_values": 218
+                }
+              }
+            },
+            "envelope": {
+              "filter_mods_including_index": 603951,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 3211485,
+                "rank_bounds": 2032449,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 5243934,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 35120,
+                "integer_square_roots": 35120,
+                "output_sort_comparisons": 484048,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 39189,
+                  "clip_comparisons": 476154,
+                  "diag_mods": 110605,
+                  "diag_pairs": 64056,
+                  "scan_mods": 492831,
+                  "scan_pairs": 285569
+                },
+                "tail": {
+                  "clip_calls": 174,
+                  "clip_comparisons": 2436,
+                  "diag_mods": 385,
+                  "diag_pairs": 226,
+                  "scan_mods": 130,
+                  "scan_pairs": 57
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 289380,
+                  "blocks": 8133,
+                  "empty_block_values": 1724,
+                  "empty_blocks": 431,
+                  "false_rejections": 0,
+                  "missed_blocks": 62,
+                  "outputs": 35094,
+                  "pairs_in_empty_blocks": 4812,
+                  "pairs_in_recognized_blocks": 3811,
+                  "recognized_block_values": 1476,
+                  "recognized_blocks": 369,
+                  "recognized_zero_right_values": 1476,
+                  "right_values": 32532,
+                  "zero_right_values": 10871
+                },
+                "tail": {
+                  "base_pairs": 244,
+                  "blocks": 117,
+                  "empty_block_values": 187,
+                  "empty_blocks": 92,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 26,
+                  "pairs_in_empty_blocks": 187,
+                  "pairs_in_recognized_blocks": 187,
+                  "recognized_block_values": 187,
+                  "recognized_blocks": 92,
+                  "recognized_zero_right_values": 187,
+                  "right_values": 244,
+                  "zero_right_values": 218
+                }
+              }
+            },
+            "mirror": {
+              "filter_mods_including_index": 111489,
+              "index_build": {
+                "indexed_ranks": 32,
+                "negative_shift_additions": 898,
+                "rank_mods_and_bit_positions": 96,
+                "subtract_compare_lookup_or_store": 1920,
+                "symmetry_equalities": 92,
+                "symmetry_mods": 60,
+                "zeroed_u64_slots": 121
+              },
+              "kernel_meter": {
+                "index": 11527,
+                "pair_probes": 0,
+                "rank_bounds": 1695068,
+                "rank_decode": 386400,
+                "word_certificates": 1257732
+              },
+              "kernel_score": 3350727,
+              "max_retained_word_records": 8,
+              "output_audit_and_discriminants": {
+                "discriminants": 35120,
+                "integer_square_roots": 35120,
+                "output_sort_comparisons": 484087,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 32532,
+                  "clip_comparisons": 395769,
+                  "emitted_set_bits": 35094,
+                  "kept_words": 22659,
+                  "mirrored_outputs": 17600,
+                  "mirrored_pieces": 18572,
+                  "phase_mods": 110601,
+                  "pieces": 36867,
+                  "records_in_block": 22659,
+                  "tested_words": 36867
+                },
+                "tail": {
+                  "clip_calls": 244,
+                  "clip_comparisons": 3416,
+                  "emitted_set_bits": 26,
+                  "kept_words": 26,
+                  "phase_mods": 732,
+                  "pieces": 244,
+                  "records_in_block": 26,
+                  "tested_words": 244
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 289380,
+                  "blocks": 8133,
+                  "empty_block_values": 1724,
+                  "empty_blocks": 431,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 35094,
+                  "pairs_in_empty_blocks": 4812,
+                  "pairs_in_recognized_blocks": 4812,
+                  "recognized_block_values": 1724,
+                  "recognized_blocks": 431,
+                  "recognized_zero_right_values": 10871,
+                  "right_values": 32532,
+                  "zero_right_values": 10871
+                },
+                "tail": {
+                  "base_pairs": 244,
+                  "blocks": 117,
+                  "empty_block_values": 187,
+                  "empty_blocks": 92,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 26,
+                  "pairs_in_empty_blocks": 187,
+                  "pairs_in_recognized_blocks": 187,
+                  "recognized_block_values": 187,
+                  "recognized_blocks": 92,
+                  "recognized_zero_right_values": 218,
+                  "right_values": 244,
+                  "zero_right_values": 218
+                }
+              }
+            },
+            "point": {
+              "filter_mods_including_index": 676334,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 3566266,
+                "rank_bounds": 1695068,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 5261334,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 35120,
+                "integer_square_roots": 35120,
+                "output_sort_comparisons": 484048,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 32532,
+                  "clip_comparisons": 395769,
+                  "diag_mods": 297218,
+                  "diag_pairs": 170265,
+                  "scan_mods": 378621,
+                  "scan_pairs": 213781
+                },
+                "tail": {
+                  "clip_calls": 244,
+                  "clip_comparisons": 3416,
+                  "diag_mods": 417,
+                  "diag_pairs": 244,
+                  "scan_mods": 78,
+                  "scan_pairs": 26
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 289380,
+                  "blocks": 8133,
+                  "empty_block_values": 1724,
+                  "empty_blocks": 431,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 35094,
+                  "pairs_in_empty_blocks": 4812,
+                  "pairs_in_recognized_blocks": 4812,
+                  "recognized_block_values": 1724,
+                  "recognized_blocks": 431,
+                  "recognized_zero_right_values": 10871,
+                  "right_values": 32532,
+                  "zero_right_values": 10871
+                },
+                "tail": {
+                  "base_pairs": 244,
+                  "blocks": 117,
+                  "empty_block_values": 187,
+                  "empty_blocks": 92,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 26,
+                  "pairs_in_empty_blocks": 187,
+                  "pairs_in_recognized_blocks": 187,
+                  "recognized_block_values": 187,
+                  "recognized_blocks": 92,
+                  "recognized_zero_right_values": 218,
+                  "right_values": 244,
+                  "zero_right_values": 218
+                }
+              }
+            },
+            "rank": {
+              "filter_mods_including_index": 98520,
+              "index_build": {
+                "indexed_ranks": 64,
+                "negative_shift_additions": 1754,
+                "rank_mods_and_bit_positions": 192,
+                "subtract_compare_lookup_or_store": 3840,
+                "symmetry_equalities": 0,
+                "symmetry_mods": 0,
+                "zeroed_u64_slots": 121
+              },
+              "kernel_meter": {
+                "index": 22035,
+                "pair_probes": 0,
+                "rank_bounds": 1695068,
+                "rank_decode": 351200,
+                "word_certificates": 1091224
+              },
+              "kernel_score": 3159527,
+              "max_retained_word_records": 4,
+              "output_audit_and_discriminants": {
+                "discriminants": 35120,
+                "integer_square_roots": 35120,
+                "output_sort_comparisons": 484048,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 32532,
+                  "clip_comparisons": 395769,
+                  "emitted_set_bits": 35094,
+                  "kept_words": 21661,
+                  "phase_mods": 97596,
+                  "pieces": 32532,
+                  "records_in_block": 21661,
+                  "tested_words": 32532
+                },
+                "tail": {
+                  "clip_calls": 244,
+                  "clip_comparisons": 3416,
+                  "emitted_set_bits": 26,
+                  "kept_words": 26,
+                  "phase_mods": 732,
+                  "pieces": 244,
+                  "records_in_block": 26,
+                  "tested_words": 244
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 289380,
+                  "blocks": 8133,
+                  "empty_block_values": 1724,
+                  "empty_blocks": 431,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 35094,
+                  "pairs_in_empty_blocks": 4812,
+                  "pairs_in_recognized_blocks": 4812,
+                  "recognized_block_values": 1724,
+                  "recognized_blocks": 431,
+                  "recognized_zero_right_values": 10871,
+                  "right_values": 32532,
+                  "zero_right_values": 10871
+                },
+                "tail": {
+                  "base_pairs": 244,
+                  "blocks": 117,
+                  "empty_block_values": 187,
+                  "empty_blocks": 92,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 26,
+                  "pairs_in_empty_blocks": 187,
+                  "pairs_in_recognized_blocks": 187,
+                  "recognized_block_values": 187,
+                  "recognized_blocks": 92,
+                  "recognized_zero_right_values": 218,
+                  "right_values": 244,
+                  "zero_right_values": 218
+                }
+              }
+            }
+          },
+          "ordered_right_blocks_sha256": "443596d83ba93b439badb718610801ebac8eadb5be193dbff28e46b13cdb6656",
+          "raw": {
+            "count": 289624,
+            "maximum": 2281826,
+            "minimum": 12,
+            "sha256": "ce763c53f4018b82107aa8892ee8b9145c682ba6ad82cee3659be4309388b87e"
+          }
+        }
+      ],
+      "common_setup": {
+        "U_sort_comparisons": 63,
+        "crt_basis_inverses": 3,
+        "four_sizes": [
+          64,
+          1,
+          136,
+          211
+        ],
+        "left_pair_add_mod": 64,
+        "local_sort_comparisons": 408,
+        "persistent_projected_integers": 471,
+        "projection_add_mod": 411,
+        "projection_multiply_mod": 411,
+        "projection_slots": 412,
+        "projection_sort_comparisons": 1745,
+        "sort_U_elements": 64,
+        "unit_image_entries": 471,
+        "unit_inverse_multiply_add_mod": 934,
+        "unit_trials": 940
+      },
+      "extra_period_check": {},
+      "groups": [
+        [
+          127
+        ],
+        [],
+        [
+          271
+        ],
+        [
+          421
+        ]
+      ],
+      "independent_checks": {
+        "all_integers": 2281820,
+        "integer_channel_tests": 4507840,
+        "output_sort_comparisons": 35119,
+        "unit_image_entries": 471,
+        "unit_inverse_multiply_add_mod": 934,
+        "unit_trials": 940
+      }
+    },
+    "positive": {
+      "L": 63245649,
+      "M": 16044839210400,
+      "N": 1000003007000021,
+      "W": 1073741824,
+      "blocks": [
+        {
+          "after_three": {
+            "count": 2245,
+            "maximum": 1135098678,
+            "minimum": 63306870,
+            "sha256": "bbc3ced7e7e8315cda1765b934e2b2f1407e99832c2931f474d036c9808fdad6"
+          },
+          "block_size": 2,
+          "common_row_flow": {
+            "row_endpoint_comparisons": 792,
+            "row_endpoint_divmod": 126,
+            "row_value_divmod_multiply_two_adds": 4725
+          },
+          "external_checks": {
+            "direct_output_sort_comparisons": 22095,
+            "discriminants": 2245,
+            "integer_square_roots": 2245,
+            "offline_raw_extra_materializations": 18398,
+            "offline_raw_sort_comparisons": 236068,
+            "product_checks": 1
+          },
+          "factors": [
+            [
+              1001000010,
+              1000003,
+              1000000007
+            ]
+          ],
+          "methods": {
+            "direct": {
+              "filter_mods_including_index": 31918,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 169346,
+                "rank_bounds": 614383,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 783729,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 2245,
+                "integer_square_roots": 2245,
+                "output_sort_comparisons": 22095,
+                "product_checks": 1
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 4662,
+                  "clip_comparisons": 148054,
+                  "scan_mods": 31509,
+                  "scan_pairs": 18167
+                },
+                "tail": {
+                  "clip_calls": 63,
+                  "clip_comparisons": 1998,
+                  "scan_mods": 409,
+                  "scan_pairs": 231
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 18167,
+                  "blocks": 2331,
+                  "empty_block_values": 1792,
+                  "empty_blocks": 896,
+                  "false_rejections": 0,
+                  "missed_blocks": 896,
+                  "outputs": 2214,
+                  "pairs_in_empty_blocks": 6242,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 2878,
+                  "right_values": 4662,
+                  "zero_right_values": 2878
+                },
+                "tail": {
+                  "base_pairs": 231,
+                  "blocks": 63,
+                  "empty_block_values": 38,
+                  "empty_blocks": 38,
+                  "false_rejections": 0,
+                  "missed_blocks": 38,
+                  "outputs": 31,
+                  "pairs_in_empty_blocks": 121,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 38,
+                  "right_values": 63,
+                  "zero_right_values": 38
+                }
+              }
+            },
+            "envelope": {
+              "filter_mods_including_index": 64115,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 339801,
+                "rank_bounds": 920795,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 1260596,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 2245,
+                "integer_square_roots": 2245,
+                "output_sort_comparisons": 22095,
+                "product_checks": 1
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 6993,
+                  "clip_comparisons": 222098,
+                  "diag_mods": 32065,
+                  "diag_pairs": 18405,
+                  "scan_mods": 31509,
+                  "scan_pairs": 18167
+                },
+                "tail": {
+                  "clip_calls": 88,
+                  "clip_comparisons": 2790,
+                  "diag_mods": 331,
+                  "diag_pairs": 182,
+                  "scan_mods": 210,
+                  "scan_pairs": 110
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 18167,
+                  "blocks": 2331,
+                  "empty_block_values": 1792,
+                  "empty_blocks": 896,
+                  "false_rejections": 0,
+                  "missed_blocks": 896,
+                  "outputs": 2214,
+                  "pairs_in_empty_blocks": 6242,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 0,
+                  "right_values": 4662,
+                  "zero_right_values": 2878
+                },
+                "tail": {
+                  "base_pairs": 231,
+                  "blocks": 63,
+                  "empty_block_values": 38,
+                  "empty_blocks": 38,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 31,
+                  "pairs_in_empty_blocks": 121,
+                  "pairs_in_recognized_blocks": 121,
+                  "recognized_block_values": 38,
+                  "recognized_blocks": 38,
+                  "recognized_zero_right_values": 38,
+                  "right_values": 63,
+                  "zero_right_values": 38
+                }
+              }
+            },
+            "mirror": {
+              "filter_mods_including_index": 101496,
+              "index_build": {
+                "indexed_ranks": 29160,
+                "negative_shift_additions": 859632,
+                "rank_mods_and_bit_positions": 87480,
+                "subtract_compare_lookup_or_store": 1749600,
+                "symmetry_equalities": 29220,
+                "symmetry_mods": 60,
+                "zeroed_u64_slots": 55176
+              },
+              "kernel_meter": {
+                "index": 10217148,
+                "pair_probes": 0,
+                "rank_bounds": 614383,
+                "rank_decode": 24650,
+                "word_certificates": 153240
+              },
+              "kernel_score": 11009421,
+              "max_retained_word_records": 3,
+              "output_audit_and_discriminants": {
+                "discriminants": 2245,
+                "integer_square_roots": 2245,
+                "output_sort_comparisons": 22087,
+                "product_checks": 1
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 4662,
+                  "clip_comparisons": 148054,
+                  "emitted_set_bits": 2214,
+                  "kept_words": 1796,
+                  "mirrored_outputs": 1100,
+                  "mirrored_pieces": 2321,
+                  "phase_mods": 13773,
+                  "pieces": 4591,
+                  "records_in_block": 1796,
+                  "tested_words": 4809
+                },
+                "tail": {
+                  "clip_calls": 63,
+                  "clip_comparisons": 1998,
+                  "emitted_set_bits": 31,
+                  "kept_words": 25,
+                  "phase_mods": 183,
+                  "pieces": 61,
+                  "records_in_block": 25,
+                  "tested_words": 65
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 18167,
+                  "blocks": 2331,
+                  "empty_block_values": 1792,
+                  "empty_blocks": 896,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 2214,
+                  "pairs_in_empty_blocks": 6242,
+                  "pairs_in_recognized_blocks": 6242,
+                  "recognized_block_values": 1792,
+                  "recognized_blocks": 896,
+                  "recognized_zero_right_values": 2878,
+                  "right_values": 4662,
+                  "zero_right_values": 2878
+                },
+                "tail": {
+                  "base_pairs": 231,
+                  "blocks": 63,
+                  "empty_block_values": 38,
+                  "empty_blocks": 38,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 31,
+                  "pairs_in_empty_blocks": 121,
+                  "pairs_in_recognized_blocks": 121,
+                  "recognized_block_values": 38,
+                  "recognized_blocks": 38,
+                  "recognized_zero_right_values": 38,
+                  "right_values": 63,
+                  "zero_right_values": 38
+                }
+              }
+            },
+            "point": {
+              "filter_mods_including_index": 41755,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 217197,
+                "rank_bounds": 614383,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 831580,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 2245,
+                "integer_square_roots": 2245,
+                "output_sort_comparisons": 22095,
+                "product_checks": 1
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 4662,
+                  "clip_comparisons": 148054,
+                  "diag_mods": 25350,
+                  "diag_pairs": 14617,
+                  "scan_mods": 15864,
+                  "scan_pairs": 8074
+                },
+                "tail": {
+                  "clip_calls": 63,
+                  "clip_comparisons": 1998,
+                  "diag_mods": 331,
+                  "diag_pairs": 182,
+                  "scan_mods": 210,
+                  "scan_pairs": 110
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 18167,
+                  "blocks": 2331,
+                  "empty_block_values": 1792,
+                  "empty_blocks": 896,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 2214,
+                  "pairs_in_empty_blocks": 6242,
+                  "pairs_in_recognized_blocks": 6242,
+                  "recognized_block_values": 1792,
+                  "recognized_blocks": 896,
+                  "recognized_zero_right_values": 2878,
+                  "right_values": 4662,
+                  "zero_right_values": 2878
+                },
+                "tail": {
+                  "base_pairs": 231,
+                  "blocks": 63,
+                  "empty_block_values": 38,
+                  "empty_blocks": 38,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 31,
+                  "pairs_in_empty_blocks": 121,
+                  "pairs_in_recognized_blocks": 121,
+                  "recognized_block_values": 38,
+                  "recognized_blocks": 38,
+                  "recognized_zero_right_values": 38,
+                  "right_values": 63,
+                  "zero_right_values": 38
+                }
+              }
+            },
+            "rank": {
+              "filter_mods_including_index": 188916,
+              "index_build": {
+                "indexed_ranks": 58320,
+                "negative_shift_additions": 1720424,
+                "rank_mods_and_bit_positions": 174960,
+                "subtract_compare_lookup_or_store": 3499200,
+                "symmetry_equalities": 0,
+                "symmetry_mods": 0,
+                "zeroed_u64_slots": 110352
+              },
+              "kernel_meter": {
+                "index": 20201576,
+                "pair_probes": 0,
+                "rank_bounds": 614383,
+                "rank_decode": 22450,
+                "word_certificates": 148277
+              },
+              "kernel_score": 20986686,
+              "max_retained_word_records": 3,
+              "output_audit_and_discriminants": {
+                "discriminants": 2245,
+                "integer_square_roots": 2245,
+                "output_sort_comparisons": 22095,
+                "product_checks": 1
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 4662,
+                  "clip_comparisons": 148054,
+                  "emitted_set_bits": 2214,
+                  "kept_words": 1792,
+                  "phase_mods": 13773,
+                  "pieces": 4591,
+                  "records_in_block": 1792,
+                  "tested_words": 4792
+                },
+                "tail": {
+                  "clip_calls": 63,
+                  "clip_comparisons": 1998,
+                  "emitted_set_bits": 31,
+                  "kept_words": 25,
+                  "phase_mods": 183,
+                  "pieces": 61,
+                  "records_in_block": 25,
+                  "tested_words": 65
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 18167,
+                  "blocks": 2331,
+                  "empty_block_values": 1792,
+                  "empty_blocks": 896,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 2214,
+                  "pairs_in_empty_blocks": 6242,
+                  "pairs_in_recognized_blocks": 6242,
+                  "recognized_block_values": 1792,
+                  "recognized_blocks": 896,
+                  "recognized_zero_right_values": 2878,
+                  "right_values": 4662,
+                  "zero_right_values": 2878
+                },
+                "tail": {
+                  "base_pairs": 231,
+                  "blocks": 63,
+                  "empty_block_values": 38,
+                  "empty_blocks": 38,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 31,
+                  "pairs_in_empty_blocks": 121,
+                  "pairs_in_recognized_blocks": 121,
+                  "recognized_block_values": 38,
+                  "recognized_blocks": 38,
+                  "recognized_zero_right_values": 38,
+                  "right_values": 63,
+                  "zero_right_values": 38
+                }
+              }
+            }
+          },
+          "ordered_right_blocks_sha256": "caed90899cf87be8009371e444a9b8f65b5b7a7adb2a002ccccba3cd5ebd06c5",
+          "raw": {
+            "count": 18398,
+            "maximum": 1136972970,
+            "minimum": 63262122,
+            "sha256": "40f8522b3f1631382e8e2f7fb32be1694eb282e01731edddc97ec68e1661ae56"
+          }
+        },
+        {
+          "after_three": {
+            "count": 2245,
+            "maximum": 1135098678,
+            "minimum": 63306870,
+            "sha256": "bbc3ced7e7e8315cda1765b934e2b2f1407e99832c2931f474d036c9808fdad6"
+          },
+          "block_size": 4,
+          "common_row_flow": {
+            "row_endpoint_comparisons": 792,
+            "row_endpoint_divmod": 126,
+            "row_value_divmod_multiply_two_adds": 4725
+          },
+          "external_checks": {
+            "direct_output_sort_comparisons": 22095,
+            "discriminants": 2245,
+            "integer_square_roots": 2245,
+            "offline_raw_extra_materializations": 18398,
+            "offline_raw_sort_comparisons": 236068,
+            "product_checks": 1
+          },
+          "factors": [
+            [
+              1001000010,
+              1000003,
+              1000000007
+            ]
+          ],
+          "methods": {
+            "direct": {
+              "filter_mods_including_index": 31918,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 169346,
+                "rank_bounds": 614383,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 783729,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 2245,
+                "integer_square_roots": 2245,
+                "output_sort_comparisons": 22095,
+                "product_checks": 1
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 4536,
+                  "clip_comparisons": 144051,
+                  "scan_mods": 30616,
+                  "scan_pairs": 17672
+                },
+                "tail": {
+                  "clip_calls": 189,
+                  "clip_comparisons": 6001,
+                  "scan_mods": 1302,
+                  "scan_pairs": 726
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 17672,
+                  "blocks": 1134,
+                  "empty_block_values": 720,
+                  "empty_blocks": 180,
+                  "false_rejections": 0,
+                  "missed_blocks": 180,
+                  "outputs": 2149,
+                  "pairs_in_empty_blocks": 2543,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 2807,
+                  "right_values": 4536,
+                  "zero_right_values": 2807
+                },
+                "tail": {
+                  "base_pairs": 726,
+                  "blocks": 63,
+                  "empty_block_values": 45,
+                  "empty_blocks": 15,
+                  "false_rejections": 0,
+                  "missed_blocks": 15,
+                  "outputs": 96,
+                  "pairs_in_empty_blocks": 154,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 109,
+                  "right_values": 189,
+                  "zero_right_values": 109
+                }
+              }
+            },
+            "envelope": {
+              "filter_mods_including_index": 48104,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 254924,
+                "rank_bounds": 770086,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 1025010,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 2245,
+                "integer_square_roots": 2245,
+                "output_sort_comparisons": 22095,
+                "product_checks": 1
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 5670,
+                  "clip_comparisons": 180077,
+                  "diag_mods": 15430,
+                  "diag_pairs": 8826,
+                  "scan_mods": 30616,
+                  "scan_pairs": 17672
+                },
+                "tail": {
+                  "clip_calls": 252,
+                  "clip_comparisons": 8003,
+                  "diag_mods": 756,
+                  "diag_pairs": 429,
+                  "scan_mods": 1302,
+                  "scan_pairs": 726
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 17672,
+                  "blocks": 1134,
+                  "empty_block_values": 720,
+                  "empty_blocks": 180,
+                  "false_rejections": 0,
+                  "missed_blocks": 180,
+                  "outputs": 2149,
+                  "pairs_in_empty_blocks": 2543,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 0,
+                  "right_values": 4536,
+                  "zero_right_values": 2807
+                },
+                "tail": {
+                  "base_pairs": 726,
+                  "blocks": 63,
+                  "empty_block_values": 45,
+                  "empty_blocks": 15,
+                  "false_rejections": 0,
+                  "missed_blocks": 15,
+                  "outputs": 96,
+                  "pairs_in_empty_blocks": 154,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 0,
+                  "right_values": 189,
+                  "zero_right_values": 109
+                }
+              }
+            },
+            "mirror": {
+              "filter_mods_including_index": 101496,
+              "index_build": {
+                "indexed_ranks": 29160,
+                "negative_shift_additions": 859632,
+                "rank_mods_and_bit_positions": 87480,
+                "subtract_compare_lookup_or_store": 1749600,
+                "symmetry_equalities": 29220,
+                "symmetry_mods": 60,
+                "zeroed_u64_slots": 55176
+              },
+              "kernel_meter": {
+                "index": 10217148,
+                "pair_probes": 0,
+                "rank_bounds": 614383,
+                "rank_decode": 24650,
+                "word_certificates": 153240
+              },
+              "kernel_score": 11009421,
+              "max_retained_word_records": 5,
+              "output_audit_and_discriminants": {
+                "discriminants": 2245,
+                "integer_square_roots": 2245,
+                "output_sort_comparisons": 22087,
+                "product_checks": 1
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 4536,
+                  "clip_comparisons": 144051,
+                  "emitted_set_bits": 2149,
+                  "kept_words": 1741,
+                  "mirrored_outputs": 1100,
+                  "mirrored_pieces": 2321,
+                  "phase_mods": 13395,
+                  "pieces": 4465,
+                  "records_in_block": 1741,
+                  "tested_words": 4679
+                },
+                "tail": {
+                  "clip_calls": 189,
+                  "clip_comparisons": 6001,
+                  "emitted_set_bits": 96,
+                  "kept_words": 80,
+                  "phase_mods": 561,
+                  "pieces": 187,
+                  "records_in_block": 80,
+                  "tested_words": 195
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 17672,
+                  "blocks": 1134,
+                  "empty_block_values": 720,
+                  "empty_blocks": 180,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 2149,
+                  "pairs_in_empty_blocks": 2543,
+                  "pairs_in_recognized_blocks": 2543,
+                  "recognized_block_values": 720,
+                  "recognized_blocks": 180,
+                  "recognized_zero_right_values": 2807,
+                  "right_values": 4536,
+                  "zero_right_values": 2807
+                },
+                "tail": {
+                  "base_pairs": 726,
+                  "blocks": 63,
+                  "empty_block_values": 45,
+                  "empty_blocks": 15,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 96,
+                  "pairs_in_empty_blocks": 154,
+                  "pairs_in_recognized_blocks": 154,
+                  "recognized_block_values": 45,
+                  "recognized_blocks": 15,
+                  "recognized_zero_right_values": 109,
+                  "right_values": 189,
+                  "zero_right_values": 109
+                }
+              }
+            },
+            "point": {
+              "filter_mods_including_index": 41755,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 217197,
+                "rank_bounds": 614383,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 831580,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 2245,
+                "integer_square_roots": 2245,
+                "output_sort_comparisons": 22095,
+                "product_checks": 1
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 4536,
+                  "clip_comparisons": 144051,
+                  "diag_mods": 24642,
+                  "diag_pairs": 14226,
+                  "scan_mods": 15368,
+                  "scan_pairs": 7831
+                },
+                "tail": {
+                  "clip_calls": 189,
+                  "clip_comparisons": 6001,
+                  "diag_mods": 1039,
+                  "diag_pairs": 573,
+                  "scan_mods": 706,
+                  "scan_pairs": 353
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 17672,
+                  "blocks": 1134,
+                  "empty_block_values": 720,
+                  "empty_blocks": 180,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 2149,
+                  "pairs_in_empty_blocks": 2543,
+                  "pairs_in_recognized_blocks": 2543,
+                  "recognized_block_values": 720,
+                  "recognized_blocks": 180,
+                  "recognized_zero_right_values": 2807,
+                  "right_values": 4536,
+                  "zero_right_values": 2807
+                },
+                "tail": {
+                  "base_pairs": 726,
+                  "blocks": 63,
+                  "empty_block_values": 45,
+                  "empty_blocks": 15,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 96,
+                  "pairs_in_empty_blocks": 154,
+                  "pairs_in_recognized_blocks": 154,
+                  "recognized_block_values": 45,
+                  "recognized_blocks": 15,
+                  "recognized_zero_right_values": 109,
+                  "right_values": 189,
+                  "zero_right_values": 109
+                }
+              }
+            },
+            "rank": {
+              "filter_mods_including_index": 188916,
+              "index_build": {
+                "indexed_ranks": 58320,
+                "negative_shift_additions": 1720424,
+                "rank_mods_and_bit_positions": 174960,
+                "subtract_compare_lookup_or_store": 3499200,
+                "symmetry_equalities": 0,
+                "symmetry_mods": 0,
+                "zeroed_u64_slots": 110352
+              },
+              "kernel_meter": {
+                "index": 20201576,
+                "pair_probes": 0,
+                "rank_bounds": 614383,
+                "rank_decode": 22450,
+                "word_certificates": 148277
+              },
+              "kernel_score": 20986686,
+              "max_retained_word_records": 5,
+              "output_audit_and_discriminants": {
+                "discriminants": 2245,
+                "integer_square_roots": 2245,
+                "output_sort_comparisons": 22095,
+                "product_checks": 1
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 4536,
+                  "clip_comparisons": 144051,
+                  "emitted_set_bits": 2149,
+                  "kept_words": 1737,
+                  "phase_mods": 13395,
+                  "pieces": 4465,
+                  "records_in_block": 1737,
+                  "tested_words": 4662
+                },
+                "tail": {
+                  "clip_calls": 189,
+                  "clip_comparisons": 6001,
+                  "emitted_set_bits": 96,
+                  "kept_words": 80,
+                  "phase_mods": 561,
+                  "pieces": 187,
+                  "records_in_block": 80,
+                  "tested_words": 195
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 17672,
+                  "blocks": 1134,
+                  "empty_block_values": 720,
+                  "empty_blocks": 180,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 2149,
+                  "pairs_in_empty_blocks": 2543,
+                  "pairs_in_recognized_blocks": 2543,
+                  "recognized_block_values": 720,
+                  "recognized_blocks": 180,
+                  "recognized_zero_right_values": 2807,
+                  "right_values": 4536,
+                  "zero_right_values": 2807
+                },
+                "tail": {
+                  "base_pairs": 726,
+                  "blocks": 63,
+                  "empty_block_values": 45,
+                  "empty_blocks": 15,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 96,
+                  "pairs_in_empty_blocks": 154,
+                  "pairs_in_recognized_blocks": 154,
+                  "recognized_block_values": 45,
+                  "recognized_blocks": 15,
+                  "recognized_zero_right_values": 109,
+                  "right_values": 189,
+                  "zero_right_values": 109
+                }
+              }
+            }
+          },
+          "ordered_right_blocks_sha256": "6ef5553341159d497a62fd2c175af3e5e32411a1c0f99a4471602a85eff69bfb",
+          "raw": {
+            "count": 18398,
+            "maximum": 1136972970,
+            "minimum": 63262122,
+            "sha256": "40f8522b3f1631382e8e2f7fb32be1694eb282e01731edddc97ec68e1661ae56"
+          }
+        }
+      ],
+      "common_setup": {
+        "U_sort_comparisons": 530976,
+        "crt_basis_inverses": 11,
+        "four_sizes": [
+          270,
+          216,
+          75,
+          63
+        ],
+        "left_pair_add_mod": 58320,
+        "local_sort_comparisons": 73,
+        "persistent_projected_integers": 58518,
+        "projection_add_mod": 678,
+        "projection_multiply_mod": 84,
+        "projection_slots": 624,
+        "projection_sort_comparisons": 3843,
+        "sort_U_elements": 58320,
+        "unit_image_entries": 144,
+        "unit_inverse_multiply_add_mod": 298,
+        "unit_trials": 331
+      },
+      "extra_period_check": {
+        "unit_image_entries": 10,
+        "unit_inverse_multiply_add_mod": 20,
+        "unit_trials": 30
+      },
+      "groups": [
+        [
+          7,
+          13,
+          29
+        ],
+        [
+          32,
+          19,
+          23
+        ],
+        [
+          11,
+          31
+        ],
+        [
+          3,
+          25,
+          17
+        ]
+      ],
+      "independent_checks": {
+        "U_largest_gap": 2259090900,
+        "V_largest_gap": 17270967168,
+        "offline_V_pair_add_mod": 4725,
+        "offline_V_sort_comparisons": 32956
+      }
+    },
+    "wide35": {
+      "L": 12,
+      "M": 14489557,
+      "N": 35,
+      "W": 11409100,
+      "blocks": [
+        {
+          "after_three": {
+            "count": 175577,
+            "maximum": 11408956,
+            "minimum": 12,
+            "sha256": "8e4ee52fe44b3d5b0cbc75fddb7b43d1109c32a20907f39ab1d0866a9d3e29b7"
+          },
+          "block_size": 2,
+          "common_row_flow": {
+            "row_endpoint_comparisons": 2114,
+            "row_endpoint_divmod": 272,
+            "row_value_divmod_multiply_two_adds": 50856
+          },
+          "external_checks": {
+            "direct_output_sort_comparisons": 2783699,
+            "discriminants": 175577,
+            "integer_square_roots": 175577,
+            "offline_raw_extra_materializations": 1445653,
+            "offline_raw_sort_comparisons": 24398675,
+            "product_checks": 2
+          },
+          "factors": [
+            [
+              12,
+              5,
+              7
+            ]
+          ],
+          "methods": {
+            "direct": {
+              "filter_mods_including_index": 2491924,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 13258384,
+                "rank_bounds": 2689464,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 15947848,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 175577,
+                "integer_square_roots": 175577,
+                "output_sort_comparisons": 2783699,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 50790,
+                  "clip_comparisons": 633300,
+                  "scan_mods": 2491801,
+                  "scan_pairs": 1445587
+                },
+                "tail": {
+                  "clip_calls": 66,
+                  "clip_comparisons": 924,
+                  "scan_mods": 123,
+                  "scan_pairs": 66
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 1445587,
+                  "blocks": 25395,
+                  "empty_block_values": 3508,
+                  "empty_blocks": 1754,
+                  "false_rejections": 0,
+                  "missed_blocks": 1754,
+                  "outputs": 175565,
+                  "pairs_in_empty_blocks": 13841,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 6648,
+                  "right_values": 50790,
+                  "zero_right_values": 6648
+                },
+                "tail": {
+                  "base_pairs": 66,
+                  "blocks": 66,
+                  "empty_block_values": 54,
+                  "empty_blocks": 54,
+                  "false_rejections": 0,
+                  "missed_blocks": 54,
+                  "outputs": 12,
+                  "pairs_in_empty_blocks": 54,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 54,
+                  "right_values": 66,
+                  "zero_right_values": 54
+                }
+              }
+            },
+            "envelope": {
+              "filter_mods_including_index": 2804637,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 14912695,
+                "rank_bounds": 3850497,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 18763192,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 175577,
+                "integer_square_roots": 175577,
+                "output_sort_comparisons": 2783699,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 72773,
+                  "clip_comparisons": 906894,
+                  "diag_mods": 333487,
+                  "diag_pairs": 192420,
+                  "scan_mods": 2470991,
+                  "scan_pairs": 1432198
+                },
+                "tail": {
+                  "clip_calls": 78,
+                  "clip_comparisons": 1092,
+                  "diag_mods": 123,
+                  "diag_pairs": 66,
+                  "scan_mods": 36,
+                  "scan_pairs": 12
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 1445587,
+                  "blocks": 25395,
+                  "empty_block_values": 3508,
+                  "empty_blocks": 1754,
+                  "false_rejections": 0,
+                  "missed_blocks": 48,
+                  "outputs": 175565,
+                  "pairs_in_empty_blocks": 13841,
+                  "pairs_in_recognized_blocks": 13389,
+                  "recognized_block_values": 3412,
+                  "recognized_blocks": 1706,
+                  "recognized_zero_right_values": 3412,
+                  "right_values": 50790,
+                  "zero_right_values": 6648
+                },
+                "tail": {
+                  "base_pairs": 66,
+                  "blocks": 66,
+                  "empty_block_values": 54,
+                  "empty_blocks": 54,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 12,
+                  "pairs_in_empty_blocks": 54,
+                  "pairs_in_recognized_blocks": 54,
+                  "recognized_block_values": 54,
+                  "recognized_blocks": 54,
+                  "recognized_zero_right_values": 54,
+                  "right_values": 66,
+                  "zero_right_values": 54
+                }
+              }
+            },
+            "mirror": {
+              "filter_mods_including_index": 219708,
+              "index_build": {
+                "indexed_ranks": 32,
+                "negative_shift_additions": 898,
+                "rank_mods_and_bit_positions": 96,
+                "subtract_compare_lookup_or_store": 1920,
+                "symmetry_equalities": 92,
+                "symmetry_mods": 60,
+                "zeroed_u64_slots": 121
+              },
+              "kernel_meter": {
+                "index": 11527,
+                "pair_probes": 0,
+                "rank_bounds": 2689464,
+                "rank_decode": 1931568,
+                "word_certificates": 2614698
+              },
+              "kernel_score": 7247257,
+              "max_retained_word_records": 4,
+              "output_audit_and_discriminants": {
+                "discriminants": 175577,
+                "integer_square_roots": 175577,
+                "output_sort_comparisons": 2786594,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 50790,
+                  "clip_comparisons": 633300,
+                  "emitted_set_bits": 175565,
+                  "kept_words": 61540,
+                  "mirrored_outputs": 87899,
+                  "mirrored_pieces": 36565,
+                  "phase_mods": 219354,
+                  "pieces": 73118,
+                  "records_in_block": 61540,
+                  "tested_words": 73118
+                },
+                "tail": {
+                  "clip_calls": 66,
+                  "clip_comparisons": 924,
+                  "emitted_set_bits": 12,
+                  "kept_words": 12,
+                  "phase_mods": 198,
+                  "pieces": 66,
+                  "records_in_block": 12,
+                  "tested_words": 66
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 1445587,
+                  "blocks": 25395,
+                  "empty_block_values": 3508,
+                  "empty_blocks": 1754,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 175565,
+                  "pairs_in_empty_blocks": 13841,
+                  "pairs_in_recognized_blocks": 13841,
+                  "recognized_block_values": 3508,
+                  "recognized_blocks": 1754,
+                  "recognized_zero_right_values": 6648,
+                  "right_values": 50790,
+                  "zero_right_values": 6648
+                },
+                "tail": {
+                  "base_pairs": 66,
+                  "blocks": 66,
+                  "empty_block_values": 54,
+                  "empty_blocks": 54,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 12,
+                  "pairs_in_empty_blocks": 54,
+                  "pairs_in_recognized_blocks": 54,
+                  "recognized_block_values": 54,
+                  "recognized_blocks": 54,
+                  "recognized_zero_right_values": 54,
+                  "right_values": 66,
+                  "zero_right_values": 54
+                }
+              }
+            },
+            "point": {
+              "filter_mods_including_index": 3010236,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 15979024,
+                "rank_bounds": 2689464,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 18668488,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 175577,
+                "integer_square_roots": 175577,
+                "output_sort_comparisons": 2783699,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 50790,
+                  "clip_comparisons": 633300,
+                  "diag_mods": 589964,
+                  "diag_pairs": 336644,
+                  "scan_mods": 2420113,
+                  "scan_pairs": 1400357
+                },
+                "tail": {
+                  "clip_calls": 66,
+                  "clip_comparisons": 924,
+                  "diag_mods": 123,
+                  "diag_pairs": 66,
+                  "scan_mods": 36,
+                  "scan_pairs": 12
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 1445587,
+                  "blocks": 25395,
+                  "empty_block_values": 3508,
+                  "empty_blocks": 1754,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 175565,
+                  "pairs_in_empty_blocks": 13841,
+                  "pairs_in_recognized_blocks": 13841,
+                  "recognized_block_values": 3508,
+                  "recognized_blocks": 1754,
+                  "recognized_zero_right_values": 6648,
+                  "right_values": 50790,
+                  "zero_right_values": 6648
+                },
+                "tail": {
+                  "base_pairs": 66,
+                  "blocks": 66,
+                  "empty_block_values": 54,
+                  "empty_blocks": 54,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 12,
+                  "pairs_in_empty_blocks": 54,
+                  "pairs_in_recognized_blocks": 54,
+                  "recognized_block_values": 54,
+                  "recognized_blocks": 54,
+                  "recognized_zero_right_values": 54,
+                  "right_values": 66,
+                  "zero_right_values": 54
+                }
+              }
+            },
+            "rank": {
+              "filter_mods_including_index": 152760,
+              "index_build": {
+                "indexed_ranks": 64,
+                "negative_shift_additions": 1754,
+                "rank_mods_and_bit_positions": 192,
+                "subtract_compare_lookup_or_store": 3840,
+                "symmetry_equalities": 0,
+                "symmetry_mods": 0,
+                "zeroed_u64_slots": 121
+              },
+              "kernel_meter": {
+                "index": 22035,
+                "pair_probes": 0,
+                "rank_bounds": 2689464,
+                "rank_decode": 1755770,
+                "word_certificates": 1777200
+              },
+              "kernel_score": 6244469,
+              "max_retained_word_records": 2,
+              "output_audit_and_discriminants": {
+                "discriminants": 175577,
+                "integer_square_roots": 175577,
+                "output_sort_comparisons": 2783699,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 50790,
+                  "clip_comparisons": 633300,
+                  "emitted_set_bits": 175565,
+                  "kept_words": 44142,
+                  "phase_mods": 152370,
+                  "pieces": 50790,
+                  "records_in_block": 44142,
+                  "tested_words": 50790
+                },
+                "tail": {
+                  "clip_calls": 66,
+                  "clip_comparisons": 924,
+                  "emitted_set_bits": 12,
+                  "kept_words": 12,
+                  "phase_mods": 198,
+                  "pieces": 66,
+                  "records_in_block": 12,
+                  "tested_words": 66
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 1445587,
+                  "blocks": 25395,
+                  "empty_block_values": 3508,
+                  "empty_blocks": 1754,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 175565,
+                  "pairs_in_empty_blocks": 13841,
+                  "pairs_in_recognized_blocks": 13841,
+                  "recognized_block_values": 3508,
+                  "recognized_blocks": 1754,
+                  "recognized_zero_right_values": 6648,
+                  "right_values": 50790,
+                  "zero_right_values": 6648
+                },
+                "tail": {
+                  "base_pairs": 66,
+                  "blocks": 66,
+                  "empty_block_values": 54,
+                  "empty_blocks": 54,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 12,
+                  "pairs_in_empty_blocks": 54,
+                  "pairs_in_recognized_blocks": 54,
+                  "recognized_block_values": 54,
+                  "recognized_blocks": 54,
+                  "recognized_zero_right_values": 54,
+                  "right_values": 66,
+                  "zero_right_values": 54
+                }
+              }
+            }
+          },
+          "ordered_right_blocks_sha256": "6966f8370f3abd29d80d8c635e1d5993825689f34f1db7d6d980ca6a3abced34",
+          "raw": {
+            "count": 1445653,
+            "maximum": 11409106,
+            "minimum": 12,
+            "sha256": "8fb655eddb9d08ff7f46fb49f650fda1f3d446f08c238b5674214e5d36042954"
+          }
+        },
+        {
+          "after_three": {
+            "count": 175577,
+            "maximum": 11408956,
+            "minimum": 12,
+            "sha256": "8e4ee52fe44b3d5b0cbc75fddb7b43d1109c32a20907f39ab1d0866a9d3e29b7"
+          },
+          "block_size": 4,
+          "common_row_flow": {
+            "row_endpoint_comparisons": 2114,
+            "row_endpoint_divmod": 272,
+            "row_value_divmod_multiply_two_adds": 50856
+          },
+          "external_checks": {
+            "direct_output_sort_comparisons": 2783699,
+            "discriminants": 175577,
+            "integer_square_roots": 175577,
+            "offline_raw_extra_materializations": 1445653,
+            "offline_raw_sort_comparisons": 24398675,
+            "product_checks": 2
+          },
+          "factors": [
+            [
+              12,
+              5,
+              7
+            ]
+          ],
+          "methods": {
+            "direct": {
+              "filter_mods_including_index": 2491924,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 13258384,
+                "rank_bounds": 2689464,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 15947848,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 175577,
+                "integer_square_roots": 175577,
+                "output_sort_comparisons": 2783699,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 50672,
+                  "clip_comparisons": 631650,
+                  "scan_mods": 2491596,
+                  "scan_pairs": 1445467
+                },
+                "tail": {
+                  "clip_calls": 184,
+                  "clip_comparisons": 2574,
+                  "scan_mods": 328,
+                  "scan_pairs": 186
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 1445467,
+                  "blocks": 12668,
+                  "empty_block_values": 1608,
+                  "empty_blocks": 402,
+                  "false_rejections": 0,
+                  "missed_blocks": 402,
+                  "outputs": 175555,
+                  "pairs_in_empty_blocks": 3729,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 6540,
+                  "right_values": 50672,
+                  "zero_right_values": 6540
+                },
+                "tail": {
+                  "base_pairs": 186,
+                  "blocks": 96,
+                  "empty_block_values": 142,
+                  "empty_blocks": 75,
+                  "false_rejections": 0,
+                  "missed_blocks": 75,
+                  "outputs": 22,
+                  "pairs_in_empty_blocks": 142,
+                  "pairs_in_recognized_blocks": 0,
+                  "recognized_block_values": 0,
+                  "recognized_blocks": 0,
+                  "recognized_zero_right_values": 162,
+                  "right_values": 184,
+                  "zero_right_values": 162
+                }
+              }
+            },
+            "envelope": {
+              "filter_mods_including_index": 2664747,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 14177249,
+                "rank_bounds": 3282254,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 17459503,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 175577,
+                "integer_square_roots": 175577,
+                "output_sort_comparisons": 2783699,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 61956,
+                  "clip_comparisons": 772065,
+                  "diag_mods": 177450,
+                  "diag_pairs": 103143,
+                  "scan_mods": 2486890,
+                  "scan_pairs": 1442392
+                },
+                "tail": {
+                  "clip_calls": 138,
+                  "clip_comparisons": 1928,
+                  "diag_mods": 303,
+                  "diag_pairs": 173,
+                  "scan_mods": 104,
+                  "scan_pairs": 44
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 1445467,
+                  "blocks": 12668,
+                  "empty_block_values": 1608,
+                  "empty_blocks": 402,
+                  "false_rejections": 0,
+                  "missed_blocks": 56,
+                  "outputs": 175555,
+                  "pairs_in_empty_blocks": 3729,
+                  "pairs_in_recognized_blocks": 3075,
+                  "recognized_block_values": 1384,
+                  "recognized_blocks": 346,
+                  "recognized_zero_right_values": 1384,
+                  "right_values": 50672,
+                  "zero_right_values": 6540
+                },
+                "tail": {
+                  "base_pairs": 186,
+                  "blocks": 96,
+                  "empty_block_values": 142,
+                  "empty_blocks": 75,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 22,
+                  "pairs_in_empty_blocks": 142,
+                  "pairs_in_recognized_blocks": 142,
+                  "recognized_block_values": 142,
+                  "recognized_blocks": 75,
+                  "recognized_zero_right_values": 142,
+                  "right_values": 184,
+                  "zero_right_values": 162
+                }
+              }
+            },
+            "mirror": {
+              "filter_mods_including_index": 219708,
+              "index_build": {
+                "indexed_ranks": 32,
+                "negative_shift_additions": 898,
+                "rank_mods_and_bit_positions": 96,
+                "subtract_compare_lookup_or_store": 1920,
+                "symmetry_equalities": 92,
+                "symmetry_mods": 60,
+                "zeroed_u64_slots": 121
+              },
+              "kernel_meter": {
+                "index": 11527,
+                "pair_probes": 0,
+                "rank_bounds": 2689464,
+                "rank_decode": 1931568,
+                "word_certificates": 2614698
+              },
+              "kernel_score": 7247257,
+              "max_retained_word_records": 8,
+              "output_audit_and_discriminants": {
+                "discriminants": 175577,
+                "integer_square_roots": 175577,
+                "output_sort_comparisons": 2786594,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 50672,
+                  "clip_comparisons": 631650,
+                  "emitted_set_bits": 175555,
+                  "kept_words": 61530,
+                  "mirrored_outputs": 87899,
+                  "mirrored_pieces": 36565,
+                  "phase_mods": 219000,
+                  "pieces": 73000,
+                  "records_in_block": 61530,
+                  "tested_words": 73000
+                },
+                "tail": {
+                  "clip_calls": 184,
+                  "clip_comparisons": 2574,
+                  "emitted_set_bits": 22,
+                  "kept_words": 22,
+                  "phase_mods": 552,
+                  "pieces": 184,
+                  "records_in_block": 22,
+                  "tested_words": 184
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 1445467,
+                  "blocks": 12668,
+                  "empty_block_values": 1608,
+                  "empty_blocks": 402,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 175555,
+                  "pairs_in_empty_blocks": 3729,
+                  "pairs_in_recognized_blocks": 3729,
+                  "recognized_block_values": 1608,
+                  "recognized_blocks": 402,
+                  "recognized_zero_right_values": 6540,
+                  "right_values": 50672,
+                  "zero_right_values": 6540
+                },
+                "tail": {
+                  "base_pairs": 186,
+                  "blocks": 96,
+                  "empty_block_values": 142,
+                  "empty_blocks": 75,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 22,
+                  "pairs_in_empty_blocks": 142,
+                  "pairs_in_recognized_blocks": 142,
+                  "recognized_block_values": 142,
+                  "recognized_blocks": 75,
+                  "recognized_zero_right_values": 162,
+                  "right_values": 184,
+                  "zero_right_values": 162
+                }
+              }
+            },
+            "point": {
+              "filter_mods_including_index": 3010236,
+              "index_build": {},
+              "kernel_meter": {
+                "index": 0,
+                "pair_probes": 15979024,
+                "rank_bounds": 2689464,
+                "rank_decode": 0,
+                "word_certificates": 0
+              },
+              "kernel_score": 18668488,
+              "max_retained_word_records": 0,
+              "output_audit_and_discriminants": {
+                "discriminants": 175577,
+                "integer_square_roots": 175577,
+                "output_sort_comparisons": 2783699,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 50672,
+                  "clip_comparisons": 631650,
+                  "diag_mods": 589759,
+                  "diag_pairs": 336524,
+                  "scan_mods": 2420083,
+                  "scan_pairs": 1400347
+                },
+                "tail": {
+                  "clip_calls": 184,
+                  "clip_comparisons": 2574,
+                  "diag_mods": 328,
+                  "diag_pairs": 186,
+                  "scan_mods": 66,
+                  "scan_pairs": 22
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 1445467,
+                  "blocks": 12668,
+                  "empty_block_values": 1608,
+                  "empty_blocks": 402,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 175555,
+                  "pairs_in_empty_blocks": 3729,
+                  "pairs_in_recognized_blocks": 3729,
+                  "recognized_block_values": 1608,
+                  "recognized_blocks": 402,
+                  "recognized_zero_right_values": 6540,
+                  "right_values": 50672,
+                  "zero_right_values": 6540
+                },
+                "tail": {
+                  "base_pairs": 186,
+                  "blocks": 96,
+                  "empty_block_values": 142,
+                  "empty_blocks": 75,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 22,
+                  "pairs_in_empty_blocks": 142,
+                  "pairs_in_recognized_blocks": 142,
+                  "recognized_block_values": 142,
+                  "recognized_blocks": 75,
+                  "recognized_zero_right_values": 162,
+                  "right_values": 184,
+                  "zero_right_values": 162
+                }
+              }
+            },
+            "rank": {
+              "filter_mods_including_index": 152760,
+              "index_build": {
+                "indexed_ranks": 64,
+                "negative_shift_additions": 1754,
+                "rank_mods_and_bit_positions": 192,
+                "subtract_compare_lookup_or_store": 3840,
+                "symmetry_equalities": 0,
+                "symmetry_mods": 0,
+                "zeroed_u64_slots": 121
+              },
+              "kernel_meter": {
+                "index": 22035,
+                "pair_probes": 0,
+                "rank_bounds": 2689464,
+                "rank_decode": 1755770,
+                "word_certificates": 1777200
+              },
+              "kernel_score": 6244469,
+              "max_retained_word_records": 4,
+              "output_audit_and_discriminants": {
+                "discriminants": 175577,
+                "integer_square_roots": 175577,
+                "output_sort_comparisons": 2783699,
+                "product_checks": 2
+              },
+              "scan": {
+                "full": {
+                  "clip_calls": 50672,
+                  "clip_comparisons": 631650,
+                  "emitted_set_bits": 175555,
+                  "kept_words": 44132,
+                  "phase_mods": 152016,
+                  "pieces": 50672,
+                  "records_in_block": 44132,
+                  "tested_words": 50672
+                },
+                "tail": {
+                  "clip_calls": 184,
+                  "clip_comparisons": 2574,
+                  "emitted_set_bits": 22,
+                  "kept_words": 22,
+                  "phase_mods": 552,
+                  "pieces": 184,
+                  "records_in_block": 22,
+                  "tested_words": 184
+                }
+              },
+              "verdict": {
+                "full": {
+                  "base_pairs": 1445467,
+                  "blocks": 12668,
+                  "empty_block_values": 1608,
+                  "empty_blocks": 402,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 175555,
+                  "pairs_in_empty_blocks": 3729,
+                  "pairs_in_recognized_blocks": 3729,
+                  "recognized_block_values": 1608,
+                  "recognized_blocks": 402,
+                  "recognized_zero_right_values": 6540,
+                  "right_values": 50672,
+                  "zero_right_values": 6540
+                },
+                "tail": {
+                  "base_pairs": 186,
+                  "blocks": 96,
+                  "empty_block_values": 142,
+                  "empty_blocks": 75,
+                  "false_rejections": 0,
+                  "missed_blocks": 0,
+                  "outputs": 22,
+                  "pairs_in_empty_blocks": 142,
+                  "pairs_in_recognized_blocks": 142,
+                  "recognized_block_values": 142,
+                  "recognized_blocks": 75,
+                  "recognized_zero_right_values": 162,
+                  "right_values": 184,
+                  "zero_right_values": 162
+                }
+              }
+            }
+          },
+          "ordered_right_blocks_sha256": "b8ebf09f0aede89ad9420ac0c24d7036aeb85279b93a7b3a7e7f76b4aca75d33",
+          "raw": {
+            "count": 1445653,
+            "maximum": 11409106,
+            "minimum": 12,
+            "sha256": "8fb655eddb9d08ff7f46fb49f650fda1f3d446f08c238b5674214e5d36042954"
+          }
+        }
+      ],
+      "common_setup": {
+        "U_sort_comparisons": 63,
+        "crt_basis_inverses": 3,
+        "four_sizes": [
+          64,
+          1,
+          136,
+          211
+        ],
+        "left_pair_add_mod": 64,
+        "local_sort_comparisons": 408,
+        "persistent_projected_integers": 471,
+        "projection_add_mod": 411,
+        "projection_multiply_mod": 411,
+        "projection_slots": 412,
+        "projection_sort_comparisons": 1745,
+        "sort_U_elements": 64,
+        "unit_image_entries": 471,
+        "unit_inverse_multiply_add_mod": 934,
+        "unit_trials": 940
+      },
+      "extra_period_check": {},
+      "groups": [
+        [
+          127
+        ],
+        [],
+        [
+          271
+        ],
+        [
+          421
+        ]
+      ],
+      "independent_checks": {
+        "all_integers": 11409100,
+        "integer_channel_tests": 22535835,
+        "output_sort_comparisons": 175576,
+        "unit_image_entries": 471,
+        "unit_inverse_multiply_add_mod": 934,
+        "unit_trials": 940
+      }
+    }
+  }
+}
