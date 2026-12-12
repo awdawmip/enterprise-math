@@ -40,3 +40,11 @@ python3 -B "$p/check_forks.py" "$rev" --rows old-all.json old-pending.json new-a
 ```
 
 原始、未加载隔离策略的 `research_operational_publications.py audit` 仍会报告既有 Eisenstein 记录的模式错误。当前完整性隔离仍单独阻断该记录，不能把上面的规范检查通过解释成所有历史原件无缺陷。九月的五项阻断在一次性测试副本内复原，另测新增参考检查使旧合成立即失效。
+
+## 上线后核验
+
+[此次登记的正式提交](https://github.com/awdawmip/enterprise-math/commit/b31b77973fa955ec0e23316e69910ef8e90ea688)生效后，用 `877ca2d95945fa1d3a64c37a1395dd2753c8f648` 从原生接口重新取数。待派四页的快照时间为 15:52:20 UTC，全表六页为 15:54:11 UTC，两者均指向同一正式提交。各自独立检查游标、行数和唯一任务号，确认待派集合严格等于全表中对应行，且两份排序后的完整 JSON 逐字段等于上面的回放。两个快照与文件摘要已记在[分配映射](../../../../research_controls/mother_problem_allocation_map.json)的 `current_inventory_evidence`。
+
+357 项待派中，研究 331 项，包括 READY 222、HANDOFF_READY 98、FROZEN_RETURN 11。治理 26 项，包括 READY 16、HANDOFF_READY 10。三条接续均未领取。另有一项等待审查。账本修订号仍为 677。
+
+直接以脚本路径运行分叉核验且预置 `PYTHONPATH` 时曾触发转发模块循环导入。[入口修订](https://github.com/awdawmip/enterprise-math/commit/2dc738cd6da781e98b0f354c349b3474802ae74b)把仓库根置于转发模块之前，两种路径回归均已通过。上文命令使用的模块入口也通过。

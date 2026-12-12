@@ -1,8 +1,8 @@
 {
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_ALLOCATION_MAP_V1",
-  "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
-  "inventory_snapshot_id": "INV-fe021c23ad2dd33dfe5515f55f167237",
-  "as_of": "2026-12-12T15:25:28.626744+00:00",
+  "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+  "inventory_snapshot_id": "INV-4167235e0c6d5606ad8f0463717ac50a",
+  "as_of": "2026-12-12T15:54:11.965727+00:00",
   "authority": "RESOURCE_ALLOCATION_ONLY_NOT_OBJECTIVE_TASK_CLAIM_OR_MATHEMATICAL_AUTHORITY",
   "mapping_report_path": "research_notes/control_audits/2026-12-01_equal_mother_f8fa80/mother_problem_mapping.md",
   "mapping_audit_baseline": {
@@ -35,29 +35,29 @@
     }
   },
   "current_inventory_evidence": {
-    "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
-    "native_execution_code_sha": "40f073dbd59f900e74bd80c90a4ae46c477d3653",
+    "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+    "native_execution_code_sha": "877ca2d95945fa1d3a64c37a1395dd2753c8f648",
     "all_tasks": {
-      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-inv50f1",
-      "snapshot_id": "INV-fe021c23ad2dd33dfe5515f55f167237",
-      "as_of": "2026-12-12T15:25:28.626744+00:00",
+      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-inv50g1",
+      "snapshot_id": "INV-4167235e0c6d5606ad8f0463717ac50a",
+      "as_of": "2026-12-12T15:54:11.965727+00:00",
       "pages": 6,
       "unique_tasks_returned": 558,
-      "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc"
+      "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688"
     },
     "needs_dispatch": {
-      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-pend50f1",
-      "snapshot_id": "INV-130a8fde990cefcbf6a0039c059ec1ed",
-      "as_of": "2026-12-12T15:27:21.049879+00:00",
+      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-pend50g1",
+      "snapshot_id": "INV-b161ba2e30bbfa6c52d74758b8a8a67f",
+      "as_of": "2026-12-12T15:52:20.423921+00:00",
       "pages": 4,
-      "unique_tasks_returned": 354,
-      "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc"
+      "unique_tasks_returned": 357,
+      "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688"
     },
     "dispatch_counts": {
-      "NEEDS_DISPATCH": 354,
+      "NEEDS_DISPATCH": 357,
       "DORMANT": 20,
-      "BLOCKED": 38,
-      "COMPLETE": 145,
+      "BLOCKED": 33,
+      "COMPLETE": 147,
       "AWAITING_REVIEW": 1
     },
     "native_release_activation": {
@@ -70,8 +70,8 @@
       "earlier_execution_code": "377d036316e10ade56d6c555358cd394e73a6e90",
       "scope": "Historical activation only. The latest inventory receipts separately identify the execution code observed for this read."
     },
-    "publication_pair_match": "Every native NEEDS_DISPATCH task and publication pair matched its assignment and every row matched the full inventory. The one additional registry binding is the exact publication now in native AWAITING_REVIEW.",
-    "source_verification": "The two pre-resolution page sets match the prior full and pending rows exactly. Verified all 760 files at the listed commits. New bindings use the separately identified offline projection until the next native read.",
+    "publication_pair_match": "All 358 bindings match exactly. No new service slot, claim, review, mathematical disposition or objective status.",
+    "source_verification": "After the five exact selections, all 558 rows agree with the local replay. Of these, 553 are unchanged, three are ready for typed continuation and two consume existing completed records. All 357 pending rows are the exact subset, one awaiting review remains separate. Checked 358 active records and their 358 taskbooks plus 25 objective heads and their 25 bound generation records.",
     "source_routing_overlay": {
       "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
       "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
@@ -335,9 +335,29 @@
       "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf"
     },
     "latest_verified_recheck": {
-      "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
-      "native_execution_code_sha": "40f073dbd59f900e74bd80c90a4ae46c477d3653",
+      "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+      "native_execution_code_sha": "877ca2d95945fa1d3a64c37a1395dd2753c8f648",
       "full_and_pending": {
+        "all": {
+          "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+          "snapshot_id": "INV-4167235e0c6d5606ad8f0463717ac50a",
+          "as_of": "2026-12-12T15:54:11.965727+00:00",
+          "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50g1",
+          "pages": 6,
+          "rows": 558,
+          "canonical_rows_sha256": "b599524f344eba21fd9c48580eb2ddb7ba02bd215a91fa65c0af2208410f76ff"
+        },
+        "pending": {
+          "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+          "snapshot_id": "INV-b161ba2e30bbfa6c52d74758b8a8a67f",
+          "as_of": "2026-12-12T15:52:20.423921+00:00",
+          "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50g1",
+          "pages": 4,
+          "rows": 357,
+          "canonical_rows_sha256": "9897367b79f4f58e56bb363f9f8c86f1863a96bff5ea6bf525026ac0010465ad"
+        }
+      },
+      "prior_full_and_pending": {
         "all": {
           "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
           "snapshot_id": "INV-fe021c23ad2dd33dfe5515f55f167237",
@@ -357,43 +377,31 @@
           "canonical_rows_sha256": "8e99cbc8d7ba1aa7c66e3e072906c527c7782ceaba32cc74d4b3a8362bb7b3e1"
         }
       },
-      "prior_full_and_pending": {
-        "all": {
-          "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
-          "snapshot_id": "INV-1f1ca90f94d44535a9e0aecbe8e1d06c",
-          "as_of": "2026-12-12T10:10:46.441569+00:00",
-          "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50c1",
-          "pages": 6,
-          "rows": 558,
-          "canonical_rows_sha256": "075e84fc981710cd5762b1133846bb45a411cbb405380e19c0fa754174b14fc8"
-        },
-        "pending": {
-          "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
-          "snapshot_id": "INV-098c8b168a8db1aaa0e4ee521f47a6b5",
-          "as_of": "2026-12-12T10:08:57.844439+00:00",
-          "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50c1",
-          "pages": 4,
-          "rows": 354,
-          "canonical_rows_sha256": "8e99cbc8d7ba1aa7c66e3e072906c527c7782ceaba32cc74d4b3a8362bb7b3e1"
-        }
-      },
       "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
-      "same_rows_and_fields_as_previous_verified_read": true,
-      "unchanged_full_rows": 558,
+      "same_rows_and_fields_as_previous_verified_read": false,
+      "unchanged_full_rows": 553,
       "added_tasks": [],
       "removed_tasks": [],
-      "changed_existing_rows": 0,
+      "changed_existing_rows": 5,
+      "changed_tasks": [
+        "RS-P000-L1-NATIVE-CARRIER-CONTACT-BRIDGE",
+        "RS-P000-PHILOSOPHY-FIRST-RETURN-PROFILE-1WL-N13-COLLISION-FRONTIER",
+        "RS-P022-OBSERVATION-HISTORY",
+        "RS-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M-PROOF",
+        "RS-R043C4-NATIVE-INTERFACE-LINK-SEPARATOR-CLOSURE"
+      ],
+      "exactly_matches_publication_resolution_projection": true,
       "same_exact_pending_rows_as_subset_of_all": true,
-      "raw_source_file_count": 760,
-      "selected_bytes_manifest_sha256": "f46631eae1f71401fe615e4856e4fe717deff0b01322731f21dce51695dab7ed",
+      "raw_source_file_count": 766,
+      "selected_bytes_manifest_sha256": "8e7024f92c325799798d19ca8b25e61c32df8e21e11c1d07fa7451a72d4d2e68",
       "matched_source_commits": [
-        "8decec19fdebade60377aae9f07c6fc647ca2dcc",
-        "cb26d68b7701ba66eb4e60d850ee1cf67e95ed82"
+        "b31b77973fa955ec0e23316e69910ef8e90ea688",
+        "2dc738cd6da781e98b0f354c349b3474802ae74b"
       ],
       "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
       "pending_research_states": {
         "READY": 222,
-        "HANDOFF_READY": 95,
+        "HANDOFF_READY": 98,
         "FROZEN_RETURN": 11
       },
       "pending_governance_states": {
@@ -1065,6 +1073,73 @@
           "HANDOFF_READY": 10,
           "READY": 16
         }
+      },
+      {
+        "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
+        "native_execution_code_sha": "40f073dbd59f900e74bd80c90a4ae46c477d3653",
+        "full_and_pending": {
+          "all": {
+            "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
+            "snapshot_id": "INV-fe021c23ad2dd33dfe5515f55f167237",
+            "as_of": "2026-12-12T15:25:28.626744+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50f1",
+            "pages": 6,
+            "rows": 558,
+            "canonical_rows_sha256": "075e84fc981710cd5762b1133846bb45a411cbb405380e19c0fa754174b14fc8"
+          },
+          "pending": {
+            "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
+            "snapshot_id": "INV-130a8fde990cefcbf6a0039c059ec1ed",
+            "as_of": "2026-12-12T15:27:21.049879+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50f1",
+            "pages": 4,
+            "rows": 354,
+            "canonical_rows_sha256": "8e99cbc8d7ba1aa7c66e3e072906c527c7782ceaba32cc74d4b3a8362bb7b3e1"
+          }
+        },
+        "prior_full_and_pending": {
+          "all": {
+            "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+            "snapshot_id": "INV-1f1ca90f94d44535a9e0aecbe8e1d06c",
+            "as_of": "2026-12-12T10:10:46.441569+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50c1",
+            "pages": 6,
+            "rows": 558,
+            "canonical_rows_sha256": "075e84fc981710cd5762b1133846bb45a411cbb405380e19c0fa754174b14fc8"
+          },
+          "pending": {
+            "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+            "snapshot_id": "INV-098c8b168a8db1aaa0e4ee521f47a6b5",
+            "as_of": "2026-12-12T10:08:57.844439+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50c1",
+            "pages": 4,
+            "rows": 354,
+            "canonical_rows_sha256": "8e99cbc8d7ba1aa7c66e3e072906c527c7782ceaba32cc74d4b3a8362bb7b3e1"
+          }
+        },
+        "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
+        "same_rows_and_fields_as_previous_verified_read": true,
+        "unchanged_full_rows": 558,
+        "added_tasks": [],
+        "removed_tasks": [],
+        "changed_existing_rows": 0,
+        "same_exact_pending_rows_as_subset_of_all": true,
+        "raw_source_file_count": 760,
+        "selected_bytes_manifest_sha256": "f46631eae1f71401fe615e4856e4fe717deff0b01322731f21dce51695dab7ed",
+        "matched_source_commits": [
+          "8decec19fdebade60377aae9f07c6fc647ca2dcc",
+          "cb26d68b7701ba66eb4e60d850ee1cf67e95ed82"
+        ],
+        "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
+        "pending_research_states": {
+          "READY": 222,
+          "HANDOFF_READY": 95,
+          "FROZEN_RETURN": 11
+        },
+        "pending_governance_states": {
+          "HANDOFF_READY": 10,
+          "READY": 16
+        }
       }
     ],
     "publication_resolution_projection": {
@@ -1123,6 +1198,12 @@
         "audit_sha256": "8e7024f92c325799798d19ca8b25e61c32df8e21e11c1d07fa7451a72d4d2e68",
         "full_hash": "b599524f344eba21fd9c48580eb2ddb7ba02bd215a91fa65c0af2208410f76ff",
         "pending_hash": "9897367b79f4f58e56bb363f9f8c86f1863a96bff5ea6bf525026ac0010465ad"
+      },
+      "verified_against_native": {
+        "full_snapshot_id": "INV-4167235e0c6d5606ad8f0463717ac50a",
+        "pending_snapshot_id": "INV-b161ba2e30bbfa6c52d74758b8a8a67f",
+        "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+        "identical_all_and_pending": true
       }
     }
   },
