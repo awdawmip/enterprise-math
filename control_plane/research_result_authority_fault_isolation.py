@@ -364,5 +364,6 @@ def install(root: Path = ROOT) -> None:
         return operational_reviews(prior(local_root), local_root)
 
     reviews._exact_result_authority_filter = True
+    reviews._exact_result_authority_input = prior
     public.iter_reviews = reviews
     public._result_authority_review_isolation_installed = True

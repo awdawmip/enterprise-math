@@ -193,5 +193,34 @@ class DriverReviewAuthorityGateBootstrapTests(unittest.TestCase):
         self.assertTrue(any("review record blob drift" in error for error in errors), errors)
 
 
+class EarlyDriverReviewInstallation(unittest.TestCase):
+    def test_standalone_install_before_audit_does_not_restore_invalid_peer(self):
+        # A module-wide installed bit is insufficient if the binding and
+        # audit layers replace the public review reader during bootstrap.
+        script = """
+from pathlib import Path
+from control_plane import research_driver_review_authority_fault_isolation as driver
+from control_plane import research_control_bootstrap as boot
+from tools import research_result_records as results
+import research_driver_followup_guard as guard
+root = Path.cwd()
+driver.install(root)
+boot.install(root)
+first = results.iter_reviews
+boot.install(root)
+assert first is results.iter_reviews and first._exact_result_authority_filter
+ids = {r["review_id"] for r in first(root)}
+held = set(driver.validated_quarantines(root))
+assert held and not held.intersection(ids)
+assert "DR-EA5EFB3177111D8A8A44" in ids
+assert "DR-2F834647FD94CAF46D05" in held
+proof = guard.authority_for_result("RR-2D43CCB30B906AFB6E20", root)
+assert proof["review_authority_id"] == "DR-EA5EFB3177111D8A8A44"
+"""
+        run = subprocess.run([sys.executable, "-c", script], cwd=ROOT, capture_output=True,
+                             text=True, encoding="utf-8", timeout=180)
+        self.assertEqual(0, run.returncode, run.stdout + run.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()
