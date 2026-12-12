@@ -1,8 +1,8 @@
 {
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_ALLOCATION_MAP_V1",
-  "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
-  "inventory_snapshot_id": "INV-682efa2646dd64932bb4c8443526b6f9",
-  "as_of": "2026-12-12T09:29:25.830309+00:00",
+  "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+  "inventory_snapshot_id": "INV-1f1ca90f94d44535a9e0aecbe8e1d06c",
+  "as_of": "2026-12-12T10:10:46.441569+00:00",
   "authority": "RESOURCE_ALLOCATION_ONLY_NOT_OBJECTIVE_TASK_CLAIM_OR_MATHEMATICAL_AUTHORITY",
   "mapping_report_path": "research_notes/control_audits/2026-12-01_equal_mother_f8fa80/mother_problem_mapping.md",
   "mapping_audit_baseline": {
@@ -35,26 +35,26 @@
     }
   },
   "current_inventory_evidence": {
-    "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
-    "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
+    "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+    "native_execution_code_sha": "40f073dbd59f900e74bd80c90a4ae46c477d3653",
     "all_tasks": {
-      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-inv50b1",
-      "snapshot_id": "INV-682efa2646dd64932bb4c8443526b6f9",
-      "as_of": "2026-12-12T09:29:25.830309+00:00",
+      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-inv50c1",
+      "snapshot_id": "INV-1f1ca90f94d44535a9e0aecbe8e1d06c",
+      "as_of": "2026-12-12T10:10:46.441569+00:00",
       "pages": 6,
-      "unique_tasks_returned": 556,
-      "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247"
+      "unique_tasks_returned": 558,
+      "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7"
     },
     "needs_dispatch": {
-      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-pend50b1",
-      "snapshot_id": "INV-440ba7e1ea33dc9e6c5fb3b3d3489d80",
-      "as_of": "2026-12-12T09:31:28.533167+00:00",
+      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-pend50c1",
+      "snapshot_id": "INV-098c8b168a8db1aaa0e4ee521f47a6b5",
+      "as_of": "2026-12-12T10:08:57.844439+00:00",
       "pages": 4,
-      "unique_tasks_returned": 352,
-      "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247"
+      "unique_tasks_returned": 354,
+      "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7"
     },
     "dispatch_counts": {
-      "NEEDS_DISPATCH": 352,
+      "NEEDS_DISPATCH": 354,
       "DORMANT": 20,
       "BLOCKED": 38,
       "COMPLETE": 145,
@@ -71,7 +71,7 @@
       "scope": "Historical activation only. The latest inventory receipts separately identify the execution code observed for this read."
     },
     "publication_pair_match": "Every native NEEDS_DISPATCH task and publication pair matched its assignment and every row matched the full inventory. The one additional registry binding is the exact publication now in native AWAITING_REVIEW.",
-    "source_verification": "Checked 353 active publication records, their 353 taskbook blobs, 25 objective heads and 25 SHA-256-bound generation records. All 756 selected files agree across the two listed Source commits. Two new ready POWER publications map to the existing scientific mother. Prior 554 rows are unchanged.",
+    "source_verification": "Checked 355 active publication records, their 355 taskbook blobs, 25 objective heads and 25 SHA-256-bound generation records. All 760 selected files agree across the two listed Source commits. Two new ready RH publications map to the existing scientific mother. Prior 556 rows are unchanged.",
     "source_routing_overlay": {
       "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
       "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
@@ -335,9 +335,29 @@
       "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf"
     },
     "latest_verified_recheck": {
-      "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
-      "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
+      "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+      "native_execution_code_sha": "40f073dbd59f900e74bd80c90a4ae46c477d3653",
       "full_and_pending": {
+        "all": {
+          "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+          "snapshot_id": "INV-1f1ca90f94d44535a9e0aecbe8e1d06c",
+          "as_of": "2026-12-12T10:10:46.441569+00:00",
+          "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50c1",
+          "pages": 6,
+          "rows": 558,
+          "canonical_rows_sha256": "075e84fc981710cd5762b1133846bb45a411cbb405380e19c0fa754174b14fc8"
+        },
+        "pending": {
+          "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+          "snapshot_id": "INV-098c8b168a8db1aaa0e4ee521f47a6b5",
+          "as_of": "2026-12-12T10:08:57.844439+00:00",
+          "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50c1",
+          "pages": 4,
+          "rows": 354,
+          "canonical_rows_sha256": "8e99cbc8d7ba1aa7c66e3e072906c527c7782ceaba32cc74d4b3a8362bb7b3e1"
+        }
+      },
+      "prior_full_and_pending": {
         "all": {
           "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
           "snapshot_id": "INV-682efa2646dd64932bb4c8443526b6f9",
@@ -357,45 +377,25 @@
           "canonical_rows_sha256": "0f95fc1a975ab640debaa5b7900b3e6873b9131eaa1adb22f8907221b4987e8c"
         }
       },
-      "prior_full_and_pending": {
-        "all": {
-          "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
-          "snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
-          "as_of": "2026-12-12T07:30:47.906382+00:00",
-          "initial_request": "codex-em-balance-20261212-072524-7f3c-inventory1",
-          "pages": 6,
-          "rows": 554,
-          "canonical_rows_sha256": "aafe514c9230ed117bda38342e5fb61918ee24ef509fa69f1ac4397b78bca50c"
-        },
-        "pending": {
-          "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
-          "snapshot_id": "INV-978725f9e558c28f2b04688af5fdeb42",
-          "as_of": "2026-12-12T07:38:45.973742+00:00",
-          "initial_request": "codex-em-balance-20261212-072524-7f3c-pending1",
-          "pages": 4,
-          "rows": 350,
-          "canonical_rows_sha256": "1b65bac33773bec6a3d809248d310c5eeb51b62d2aac440cb2b8ce49aa8cbe3f"
-        }
-      },
       "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
       "same_rows_and_fields_as_previous_verified_read": false,
-      "unchanged_full_rows": 554,
+      "unchanged_full_rows": 556,
       "added_tasks": [
-        "RS-POWER-TRACE-LOCAL-GAP-CERTIFICATE-20261212",
-        "RS-POWER-TRACE-PAIRED-WINDOW-REJECTION-20261212"
+        "RS-RH-CRITICAL-JOINT-ENERGY-20261212",
+        "RS-RH-GROWING-FACTOR-LAYERS-20261212"
       ],
       "removed_tasks": [],
       "changed_existing_rows": 0,
       "same_exact_pending_rows_as_subset_of_all": true,
-      "raw_source_file_count": 756,
-      "selected_bytes_manifest_sha256": "4bf9de251b5a500124bd1a8f7c70e40dc1e12d004025d2cc15a4a43f3d67f039",
+      "raw_source_file_count": 760,
+      "selected_bytes_manifest_sha256": "f46631eae1f71401fe615e4856e4fe717deff0b01322731f21dce51695dab7ed",
       "matched_source_commits": [
-        "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
-        "c18b456722a2cb1a2085a384b0225e01345f1386"
+        "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+        "27f203e654ecccd26158e5d50b8dd3325e4d90b9"
       ],
       "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
       "pending_research_states": {
-        "READY": 220,
+        "READY": 222,
         "HANDOFF_READY": 95,
         "FROZEN_RETURN": 11
       },
@@ -928,17 +928,87 @@
           "HANDOFF_READY": 10,
           "READY": 16
         }
+      },
+      {
+        "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
+        "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
+        "full_and_pending": {
+          "all": {
+            "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
+            "snapshot_id": "INV-682efa2646dd64932bb4c8443526b6f9",
+            "as_of": "2026-12-12T09:29:25.830309+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50b1",
+            "pages": 6,
+            "rows": 556,
+            "canonical_rows_sha256": "6a257e6e5307c963081d5a201f7b6a7dd2fed3ff8c5c91152a82881399e52081"
+          },
+          "pending": {
+            "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
+            "snapshot_id": "INV-440ba7e1ea33dc9e6c5fb3b3d3489d80",
+            "as_of": "2026-12-12T09:31:28.533167+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50b1",
+            "pages": 4,
+            "rows": 352,
+            "canonical_rows_sha256": "0f95fc1a975ab640debaa5b7900b3e6873b9131eaa1adb22f8907221b4987e8c"
+          }
+        },
+        "prior_full_and_pending": {
+          "all": {
+            "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
+            "snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
+            "as_of": "2026-12-12T07:30:47.906382+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-inventory1",
+            "pages": 6,
+            "rows": 554,
+            "canonical_rows_sha256": "aafe514c9230ed117bda38342e5fb61918ee24ef509fa69f1ac4397b78bca50c"
+          },
+          "pending": {
+            "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
+            "snapshot_id": "INV-978725f9e558c28f2b04688af5fdeb42",
+            "as_of": "2026-12-12T07:38:45.973742+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-pending1",
+            "pages": 4,
+            "rows": 350,
+            "canonical_rows_sha256": "1b65bac33773bec6a3d809248d310c5eeb51b62d2aac440cb2b8ce49aa8cbe3f"
+          }
+        },
+        "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
+        "same_rows_and_fields_as_previous_verified_read": false,
+        "unchanged_full_rows": 554,
+        "added_tasks": [
+          "RS-POWER-TRACE-LOCAL-GAP-CERTIFICATE-20261212",
+          "RS-POWER-TRACE-PAIRED-WINDOW-REJECTION-20261212"
+        ],
+        "removed_tasks": [],
+        "changed_existing_rows": 0,
+        "same_exact_pending_rows_as_subset_of_all": true,
+        "raw_source_file_count": 756,
+        "selected_bytes_manifest_sha256": "4bf9de251b5a500124bd1a8f7c70e40dc1e12d004025d2cc15a4a43f3d67f039",
+        "matched_source_commits": [
+          "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
+          "c18b456722a2cb1a2085a384b0225e01345f1386"
+        ],
+        "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
+        "pending_research_states": {
+          "READY": 220,
+          "HANDOFF_READY": 95,
+          "FROZEN_RETURN": 11
+        },
+        "pending_governance_states": {
+          "HANDOFF_READY": 10,
+          "READY": 16
+        }
       }
     ]
   },
   "counts": {
-    "canonical_tasks_total": 556,
-    "candidate_tasks": 352,
-    "research_candidates": 326,
+    "canonical_tasks_total": 558,
+    "candidate_tasks": 354,
+    "research_candidates": 328,
     "governance_candidates": 26,
     "explicit_parent_labels": 69,
     "tasks_with_formal_head_parent": 139,
-    "tasks_with_legacy_parent": 213,
+    "tasks_with_legacy_parent": 215,
     "formal_objective_heads": 25,
     "formal_open_objectives": 21,
     "formal_closed_objectives": 4,
@@ -952,7 +1022,7 @@
     "portable_worker_mappings": 9,
     "cross_parent_task_references_preserved": 16,
     "outside_candidate_parent_task_references": 31,
-    "verified_source_files": 756
+    "verified_source_files": 760
   },
   "assignment_registry_counts": {
     "publications": 355,
@@ -1395,9 +1465,17 @@
       "available_for_budget": true,
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
-        "https://github.com/awdawmip/enterprise-math/blob/3c2f9c65f81125b421cbf4a2980b2ff129cc2f0b/research_notes/portable_direct/R284NH_INWARD_POLES_AND_QUARTIC_WITNESS_20261201.md"
+        "https://github.com/awdawmip/enterprise-math/blob/3c2f9c65f81125b421cbf4a2980b2ff129cc2f0b/research_notes/portable_direct/R284NH_INWARD_POLES_AND_QUARTIC_WITNESS_20261201.md",
+        "https://github.com/awdawmip/enterprise-math/blob/b81efe788cd74231e3ae1bb9173c219cdc6b36e5/research_notes/portfolio/2026-12-12_r50/r1/README.md"
       ],
-      "recheck_after": null
+      "recheck_after": null,
+      "research_update": {
+        "status": "AUTHOR_EVIDENCE",
+        "at": "2026-12-12T10:43:56Z",
+        "service_credit": false,
+        "source": "https://github.com/awdawmip/enterprise-math/blob/b81efe788cd74231e3ae1bb9173c219cdc6b36e5/research_notes/portfolio/2026-12-12_r50/r1/README.md",
+        "summary_zh": "R284 联合残差在全部合法整数预算非零。负预算共同整除式覆盖无界段，有限段用相邻异号与素数覆盖证书。"
+      }
     },
     {
       "mother_problem_id": "MP-R2-X6-K6",
@@ -1408,9 +1486,17 @@
       "available_for_budget": true,
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
-        "research_notes/portable_direct/2026-12-01_r2_x6_r388_prefix30_closed_recursive_width2_frontier.md"
+        "research_notes/portable_direct/2026-12-01_r2_x6_r388_prefix30_closed_recursive_width2_frontier.md",
+        "https://github.com/awdawmip/enterprise-math/blob/6047d7b539d74de3f58653c35a10aaff77fbbc63/research_notes/portfolio/2026-12-12_r50/r2/README.md"
       ],
-      "recheck_after": null
+      "recheck_after": null,
+      "research_update": {
+        "status": "AUTHOR_EVIDENCE",
+        "at": "2026-12-12T10:44:19Z",
+        "service_credit": false,
+        "source": "https://github.com/awdawmip/enterprise-math/blob/6047d7b539d74de3f58653c35a10aaff77fbbc63/research_notes/portfolio/2026-12-12_r50/r2/README.md",
+        "summary_zh": "固定 Port 10 六对联合观察下，深六的最坏路径恰需两次二次问询。下界允许不同分支分别使用预算。"
+      }
     },
     {
       "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
@@ -1421,9 +1507,35 @@
       "available_for_budget": true,
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
-        "https://github.com/awdawmip/enterprise-math/blob/e3956347a66f818f33f05fa9ca9d8c56ed9f2b4b/research_notes/portable_direct/R937_COVERAGE_GUIDED_SUPPORT_DISCOVERY_CLOSES_T11_SIX_DIRTY_DOMAIN.md"
+        "https://github.com/awdawmip/enterprise-math/blob/e3956347a66f818f33f05fa9ca9d8c56ed9f2b4b/research_notes/portable_direct/R937_COVERAGE_GUIDED_SUPPORT_DISCOVERY_CLOSES_T11_SIX_DIRTY_DOMAIN.md",
+        "https://github.com/awdawmip/enterprise-math/blob/b7c8be09238427d5cfd6abddf3b1a958038e2292/research_notes/portfolio/2026-12-12_r50/r3/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/af3ca843bd67d346b89f77f5df426e984bc29eb1/research_notes/portfolio/2026-12-12_r50/r3/directions/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/20401af398523454f7576609b3548fbf54c8001d/research_notes/portfolio/2026-12-12_r50/r3/rectangles/README.md"
       ],
-      "recheck_after": null
+      "recheck_after": null,
+      "research_update": {
+        "status": "AUTHOR_EVIDENCE",
+        "at": "2026-12-12T10:44:39Z",
+        "service_credit": false,
+        "source": "https://github.com/awdawmip/enterprise-math/blob/20401af398523454f7576609b3548fbf54c8001d/research_notes/portfolio/2026-12-12_r50/r3/rectangles/README.md",
+        "summary_zh": "第 7 组独立矩形覆盖恰需 39 个，单色覆盖和划分均需 40 个，通信恰需 6 位。一般非周期 32 色仍开。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T09:55:41Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/b7c8be09238427d5cfd6abddf3b1a958038e2292/research_notes/portfolio/2026-12-12_r50/r3/README.md",
+          "summary_zh": "R904 商图每个无环线性投影的独立数至多 49，排除逐组线性相位 32 色表。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T09:57:21Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/af3ca843bd67d346b89f77f5df426e984bc29eb1/research_notes/portfolio/2026-12-12_r50/r3/directions/README.md",
+          "summary_zh": "未投影商图中，每个非空非周期的组内同色集至少有十个非恒计数方向。"
+        }
+      ]
     },
     {
       "mother_problem_id": "MP-R4-BRC-M14-RESIDUAL-FIDELITY",
@@ -1702,7 +1814,8 @@
         "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/priors.md",
         "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/queries.md",
         "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/adaptive_two.md",
-        "https://github.com/awdawmip/enterprise-math/blob/fbb930316bb4a594eb6e76249fecfbcee78b7c81/research_notes/portfolio/2026-12-12_r50/factor/adaptive/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/fbb930316bb4a594eb6e76249fecfbcee78b7c81/research_notes/portfolio/2026-12-12_r50/factor/adaptive/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/c66d680bc6fc9811db6d996ff2ff9fbdcba3318a/research_notes/portfolio/2026-12-12_r50/factor/adaptive/general.md"
       ],
       "recheck_after": null,
       "recovery_condition": "If this precise continuation is consumed or ceases to be executable, reconcile the durable frontier and this same account before selecting another unit.",
@@ -1831,10 +1944,10 @@
       },
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T09:43:59Z",
+        "at": "2026-12-12T10:43:31Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/fbb930316bb4a594eb6e76249fecfbcee78b7c81/research_notes/portfolio/2026-12-12_r50/factor/adaptive/README.md",
-        "summary_zh": "只读平方剩余偏移位时，K 为满足 5ʲ<2λ/15 的非负整数 j 个数。K=3、4、5 的最小自适应深度均为四，另有任意 K 的树构造。临界赔率只比较风险极限。"
+        "source": "https://github.com/awdawmip/enterprise-math/blob/c66d680bc6fc9811db6d996ff2ff9fbdcba3318a/research_notes/portfolio/2026-12-12_r50/factor/adaptive/general.md",
+        "summary_zh": "公共平方剩余整迹的自适应深度至少为 1+⌈log₂ K⌉（K≥1）。兼容前缀可逐步判定。"
       },
       "earlier_research_updates": [
         {
@@ -1843,6 +1956,13 @@
           "service_credit": false,
           "source": "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/README.md",
           "summary_zh": "原增长模数下，整条迹与原点位在等先验时最终风险相同。仅允许询问偏移位时，达到整迹风险极限的固定读数最少为 1+K，K 为满足 5ᵇ<2λ/15 的非负整数 b 的个数。K=2 时自适应也要三问。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T09:43:59Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/fbb930316bb4a594eb6e76249fecfbcee78b7c81/research_notes/portfolio/2026-12-12_r50/factor/adaptive/README.md",
+          "summary_zh": "只读平方剩余偏移位时，K 为满足 5ʲ<2λ/15 的非负整数 j 个数。K=3、4、5 的最小自适应深度均为四，另有任意 K 的树构造。临界赔率只比较风险极限。"
         }
       ]
     },
@@ -1979,9 +2099,17 @@
       "available_for_budget": true,
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
-        "research_task_records/RS-POWER-CERTIFIED-RESIDUAL-LATTICE-20261124/TP2-3255B42C5DCC00A62CC7.json"
+        "research_task_records/RS-POWER-CERTIFIED-RESIDUAL-LATTICE-20261124/TP2-3255B42C5DCC00A62CC7.json",
+        "https://github.com/awdawmip/enterprise-math/blob/7335aab7107dc1e7527cd64338d96eea70276176/research_notes/portfolio/2026-12-12_r50/power_window/README.md"
       ],
-      "recheck_after": null
+      "recheck_after": null,
+      "research_update": {
+        "status": "AUTHOR_EVIDENCE",
+        "at": "2026-12-12T10:45:02Z",
+        "service_credit": false,
+        "source": "https://github.com/awdawmip/enterprise-math/blob/7335aab7107dc1e7527cd64338d96eea70276176/research_notes/portfolio/2026-12-12_r50/power_window/README.md",
+        "summary_zh": "POWER 对每个窄窗保留同一左值的共同模见证，识别旧包络漏掉的 896 个两点和 180 个四点空块。净收益另有整族条件。"
+      }
     },
     {
       "mother_problem_id": "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION",
@@ -2221,15 +2349,16 @@
         "research_notes/portable_direct/2026-12-02_r4_r5_f8_linear_credit_policy_7b47094a.md",
         "research_notes/portfolio/2026-12-05_r45/r5/README.md",
         "https://github.com/awdawmip/enterprise-math/blob/215ea8479128c2e0d4b112f4e8035565a169fc56/research_notes/portfolio/2026-12-12_r50/r5/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/34d317c9800d0d2493fe96dc979c70dea136db10/research_notes/portfolio/2026-12-12_r50/r5/first/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/34d317c9800d0d2493fe96dc979c70dea136db10/research_notes/portfolio/2026-12-12_r50/r5/first/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/1d50b5e543d987c82dddf46a1d94ad5e02d695ed/research_notes/portfolio/2026-12-12_r50/r5/first_remaining/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T09:45:16Z",
+        "at": "2026-12-12T10:45:24Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/34d317c9800d0d2493fe96dc979c70dea136db10/research_notes/portfolio/2026-12-12_r50/r5/first/README.md",
-        "summary_zh": "第五噪声区间的 101 种首问都已判明能否最优。216、223、296 总最优，215 有精确同余条件。98 种强制费用已解，219 至 221 仍有上下界差距。"
+        "source": "https://github.com/awdawmip/enterprise-math/blob/1d50b5e543d987c82dddf46a1d94ad5e02d695ed/research_notes/portfolio/2026-12-12_r50/r5/first_remaining/README.md",
+        "summary_zh": "补齐强制首问 219、220、221 的费用。第五实容差区间内 101 种首问对所有非负错数的精确价格已列全。"
       },
       "earlier_research_updates": [
         {
@@ -2238,6 +2367,13 @@
           "service_credit": false,
           "source": "https://github.com/awdawmip/enterprise-math/blob/215ea8479128c2e0d4b112f4e8035565a169fc56/research_notes/portfolio/2026-12-12_r50/r5/README.md",
           "summary_zh": "第五噪声区间内，全部 256 个标签、任意非负整数错数 f 的最坏最优费用为 735+950f−⌊208f/46009⌋。仅需五种查询。首次严格低于线性上界在 222 错。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T09:45:16Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/34d317c9800d0d2493fe96dc979c70dea136db10/research_notes/portfolio/2026-12-12_r50/r5/first/README.md",
+          "summary_zh": "第五噪声区间的 101 种首问都已判明能否最优。216、223、296 总最优，215 有精确同余条件。98 种强制费用已解，219 至 221 仍有上下界差距。"
         }
       ]
     },
@@ -2307,9 +2443,35 @@
       "available_for_budget": true,
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
-        "research_task_records/RS-RH-COMPOSITE-ROAD-ANCHORED-COHERENCE/TP2-18F1587AE8A5F365AE29.json"
+        "research_task_records/RS-RH-COMPOSITE-ROAD-ANCHORED-COHERENCE/TP2-18F1587AE8A5F365AE29.json",
+        "https://github.com/awdawmip/enterprise-math/blob/245e7b39073d6233ae45530fece71cf0b51937e4/research_notes/portfolio/2026-12-12_r50/rh_layers/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/9a409c34f3ebbeda94c8eb271144c4a40f0c9487/research_notes/portfolio/2026-12-12_r50/rh_critical/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/27f203e654ecccd26158e5d50b8dd3325e4d90b9/research_notes/portfolio/2026-12-12_r50/rh_critical/odd_second/README.md"
       ],
-      "recheck_after": null
+      "recheck_after": null,
+      "research_update": {
+        "status": "AUTHOR_EVIDENCE",
+        "at": "2026-12-12T10:46:12Z",
+        "service_credit": false,
+        "source": "https://github.com/awdawmip/enterprise-math/blob/27f203e654ecccd26158e5d50b8dd3325e4d90b9/research_notes/portfolio/2026-12-12_r50/rh_critical/odd_second/README.md",
+        "summary_zh": "算出临界普通素数与各固定奇层的二阶交叉项。全层展开给出最优奇层集合及任意固定逆对数阶的整层选择判据。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T10:43:04Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/245e7b39073d6233ae45530fece71cf0b51937e4/research_notes/portfolio/2026-12-12_r50/rh_layers/README.md",
+          "summary_zh": "完整因子层可随尺度增长。给出全阶二变量展开、总绝对误差首项和有符号截尾的临界层数。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T10:45:49Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/9a409c34f3ebbeda94c8eb271144c4a40f0c9487/research_notes/portfolio/2026-12-12_r50/rh_critical/README.md",
+          "summary_zh": "临界五因子层抵消三因子约 49.35% 的首阶振幅。联入所有更高奇数层后，能量反升至约 36.96%。"
+        }
+      ]
     },
     {
       "mother_problem_id": "OBJ-RH-METHOD-HARVEST-20261121",
