@@ -1,8 +1,8 @@
 {
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_ALLOCATION_MAP_V1",
-  "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
-  "inventory_snapshot_id": "INV-4fb924d0f627ddca4a96f478f5ed9255",
-  "as_of": "2026-12-12T19:05:03.030062+00:00",
+  "source_commit": "7b339eddd80acfcbfef3795cc6fc332a4f299416",
+  "inventory_snapshot_id": "INV-399c576788e6004ec0ddffdeae01b739",
+  "as_of": "2026-12-12T19:46:18.512262+00:00",
   "authority": "RESOURCE_ALLOCATION_ONLY_NOT_OBJECTIVE_TASK_CLAIM_OR_MATHEMATICAL_AUTHORITY",
   "mapping_report_path": "research_notes/control_audits/2026-12-01_equal_mother_f8fa80/mother_problem_mapping.md",
   "mapping_audit_baseline": {
@@ -35,23 +35,23 @@
     }
   },
   "current_inventory_evidence": {
-    "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
+    "source_commit": "7b339eddd80acfcbfef3795cc6fc332a4f299416",
     "native_execution_code_sha": "877ca2d95945fa1d3a64c37a1395dd2753c8f648",
     "all_tasks": {
-      "initial_request_id": "em-r50-3efd0a-7f3c-all-newj00",
-      "snapshot_id": "INV-4fb924d0f627ddca4a96f478f5ed9255",
-      "as_of": "2026-12-12T19:05:03.030062+00:00",
+      "initial_request_id": "em-r50-3efd0a-7f3c-all-newk00",
+      "snapshot_id": "INV-399c576788e6004ec0ddffdeae01b739",
+      "as_of": "2026-12-12T19:46:18.512262+00:00",
       "pages": 6,
       "unique_tasks_returned": 558,
-      "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458"
+      "source_commit": "7b339eddd80acfcbfef3795cc6fc332a4f299416"
     },
     "needs_dispatch": {
-      "initial_request_id": "em-r50-3efd0a-7f3c-pend-newj00",
-      "snapshot_id": "INV-c4dd5670614c4de00e02077593508883",
-      "as_of": "2026-12-12T19:07:02.420904+00:00",
+      "initial_request_id": "em-r50-3efd0a-7f3c-pend-newk00",
+      "snapshot_id": "INV-2f96d3964199c8dbc8467faaa233a15f",
+      "as_of": "2026-12-12T19:48:15.681899+00:00",
       "pages": 4,
       "unique_tasks_returned": 357,
-      "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458"
+      "source_commit": "7b339eddd80acfcbfef3795cc6fc332a4f299416"
     },
     "dispatch_counts": {
       "NEEDS_DISPATCH": 357,
@@ -71,7 +71,7 @@
       "scope": "Historical activation only. The latest inventory receipts separately identify the execution code observed for this read."
     },
     "publication_pair_match": "All 358 bindings match exactly. No new service slot, claim, review, mathematical disposition or objective status.",
-    "source_verification": "All 558 rows and all 357 pending rows are unchanged from the first native read following the five publication selections. Exact pending subset verified. One awaiting result review remains separate. Checked 358 active publication records and their 358 taskbooks, 25 objective heads and 25 matching generation records.",
+    "source_verification": "All 558 rows and all 357 pending rows are unchanged from the preceding verified full and pending read. Exact pending subset verified. One awaiting result review remains separate. Checked 358 active publication records and their 358 taskbooks, 25 objective heads and 25 matching generation records.",
     "source_routing_overlay": {
       "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
       "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
@@ -335,9 +335,29 @@
       "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf"
     },
     "latest_verified_recheck": {
-      "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
+      "source_commit": "7b339eddd80acfcbfef3795cc6fc332a4f299416",
       "native_execution_code_sha": "877ca2d95945fa1d3a64c37a1395dd2753c8f648",
       "full_and_pending": {
+        "all": {
+          "source_commit": "7b339eddd80acfcbfef3795cc6fc332a4f299416",
+          "snapshot_id": "INV-399c576788e6004ec0ddffdeae01b739",
+          "as_of": "2026-12-12T19:46:18.512262+00:00",
+          "initial_request": "em-r50-3efd0a-7f3c-all-newk00",
+          "pages": 6,
+          "rows": 558,
+          "canonical_rows_sha256": "b599524f344eba21fd9c48580eb2ddb7ba02bd215a91fa65c0af2208410f76ff"
+        },
+        "pending": {
+          "source_commit": "7b339eddd80acfcbfef3795cc6fc332a4f299416",
+          "snapshot_id": "INV-2f96d3964199c8dbc8467faaa233a15f",
+          "as_of": "2026-12-12T19:48:15.681899+00:00",
+          "initial_request": "em-r50-3efd0a-7f3c-pend-newk00",
+          "pages": 4,
+          "rows": 357,
+          "canonical_rows_sha256": "9897367b79f4f58e56bb363f9f8c86f1863a96bff5ea6bf525026ac0010465ad"
+        }
+      },
+      "prior_full_and_pending": {
         "all": {
           "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
           "snapshot_id": "INV-4fb924d0f627ddca4a96f478f5ed9255",
@@ -357,26 +377,6 @@
           "canonical_rows_sha256": "9897367b79f4f58e56bb363f9f8c86f1863a96bff5ea6bf525026ac0010465ad"
         }
       },
-      "prior_full_and_pending": {
-        "all": {
-          "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
-          "snapshot_id": "INV-4167235e0c6d5606ad8f0463717ac50a",
-          "as_of": "2026-12-12T15:54:11.965727+00:00",
-          "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50g1",
-          "pages": 6,
-          "rows": 558,
-          "canonical_rows_sha256": "b599524f344eba21fd9c48580eb2ddb7ba02bd215a91fa65c0af2208410f76ff"
-        },
-        "pending": {
-          "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
-          "snapshot_id": "INV-b161ba2e30bbfa6c52d74758b8a8a67f",
-          "as_of": "2026-12-12T15:52:20.423921+00:00",
-          "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50g1",
-          "pages": 4,
-          "rows": 357,
-          "canonical_rows_sha256": "9897367b79f4f58e56bb363f9f8c86f1863a96bff5ea6bf525026ac0010465ad"
-        }
-      },
       "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
       "same_rows_and_fields_as_previous_verified_read": true,
       "unchanged_full_rows": 558,
@@ -389,8 +389,8 @@
       "raw_source_file_count": 766,
       "selected_bytes_manifest_sha256": "8e7024f92c325799798d19ca8b25e61c32df8e21e11c1d07fa7451a72d4d2e68",
       "matched_source_commits": [
-        "f9ee32ce96a13bcc45d25d16c681500613830458",
-        "55c97ab0cc15da2c2a45b7e4c3c5cac931a8da7f"
+        "7b339eddd80acfcbfef3795cc6fc332a4f299416",
+        "284b8949f9bbe91179ea755c197749521b417bde"
       ],
       "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
       "pending_research_states": {
@@ -1209,6 +1209,75 @@
           "HANDOFF_READY": 10,
           "READY": 16
         }
+      },
+      {
+        "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
+        "native_execution_code_sha": "877ca2d95945fa1d3a64c37a1395dd2753c8f648",
+        "full_and_pending": {
+          "all": {
+            "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
+            "snapshot_id": "INV-4fb924d0f627ddca4a96f478f5ed9255",
+            "as_of": "2026-12-12T19:05:03.030062+00:00",
+            "initial_request": "em-r50-3efd0a-7f3c-all-newj00",
+            "pages": 6,
+            "rows": 558,
+            "canonical_rows_sha256": "b599524f344eba21fd9c48580eb2ddb7ba02bd215a91fa65c0af2208410f76ff"
+          },
+          "pending": {
+            "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
+            "snapshot_id": "INV-c4dd5670614c4de00e02077593508883",
+            "as_of": "2026-12-12T19:07:02.420904+00:00",
+            "initial_request": "em-r50-3efd0a-7f3c-pend-newj00",
+            "pages": 4,
+            "rows": 357,
+            "canonical_rows_sha256": "9897367b79f4f58e56bb363f9f8c86f1863a96bff5ea6bf525026ac0010465ad"
+          }
+        },
+        "prior_full_and_pending": {
+          "all": {
+            "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+            "snapshot_id": "INV-4167235e0c6d5606ad8f0463717ac50a",
+            "as_of": "2026-12-12T15:54:11.965727+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50g1",
+            "pages": 6,
+            "rows": 558,
+            "canonical_rows_sha256": "b599524f344eba21fd9c48580eb2ddb7ba02bd215a91fa65c0af2208410f76ff"
+          },
+          "pending": {
+            "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+            "snapshot_id": "INV-b161ba2e30bbfa6c52d74758b8a8a67f",
+            "as_of": "2026-12-12T15:52:20.423921+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50g1",
+            "pages": 4,
+            "rows": 357,
+            "canonical_rows_sha256": "9897367b79f4f58e56bb363f9f8c86f1863a96bff5ea6bf525026ac0010465ad"
+          }
+        },
+        "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
+        "same_rows_and_fields_as_previous_verified_read": true,
+        "unchanged_full_rows": 558,
+        "added_tasks": [],
+        "removed_tasks": [],
+        "changed_existing_rows": 0,
+        "changed_tasks": [],
+        "exactly_matches_publication_resolution_projection": true,
+        "same_exact_pending_rows_as_subset_of_all": true,
+        "raw_source_file_count": 766,
+        "selected_bytes_manifest_sha256": "8e7024f92c325799798d19ca8b25e61c32df8e21e11c1d07fa7451a72d4d2e68",
+        "matched_source_commits": [
+          "f9ee32ce96a13bcc45d25d16c681500613830458",
+          "55c97ab0cc15da2c2a45b7e4c3c5cac931a8da7f"
+        ],
+        "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
+        "pending_research_states": {
+          "READY": 222,
+          "HANDOFF_READY": 98,
+          "FROZEN_RETURN": 11
+        },
+        "pending_governance_states": {
+          "HANDOFF_READY": 10,
+          "READY": 16
+        }
       }
     ],
     "publication_resolution_projection": {
@@ -1641,15 +1710,23 @@
         "https://github.com/awdawmip/enterprise-math/blob/b7533c1b384626a2e7107bd2d6db36434defdaab/research_notes/portfolio/2026-12-12_r50/pi_residue/README.md",
         "https://github.com/awdawmip/enterprise-math/blob/f4052d1454c3dcd2a224fa667dcdc311f0af7720/research_notes/portfolio/2026-12-12_r50/pi_seven/README.md",
         "https://github.com/awdawmip/enterprise-math/blob/0aa36b0d3657e2bd063d18219591c9b475e8dc32/research_notes/portfolio/2026-12-12_r50/pi_three/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/e4d45cceb7ea6e2b59b4643e6fd44351d3887432/research_notes/portfolio/2026-12-12_r50/pi_three_alt/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/e4d45cceb7ea6e2b59b4643e6fd44351d3887432/research_notes/portfolio/2026-12-12_r50/pi_three_alt/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/5d30bb8057d505f72e6d997dcf3021df65237534/research_notes/portfolio/2026-12-12_r50/pi_seven_residue/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/911e6551e9ad1dc0a9b6bc2ab4f96b7b14c158ad/research_notes/portfolio/2026-12-12_r50/pi_three_full/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/72fbb96b19bb3c04012001f76544eaa8914bff64/research_notes/portfolio/2026-12-12_r50/pi_nine/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/aafa86004c0ad37273083339eac835683ccae365/research_notes/portfolio/2026-12-12_r50/pi_seven_symbol/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/fc3bcc84bd0a7c7ac39b89e2d9b585ab15d680ff/research_notes/portfolio/2026-12-12_r50/pi_seven_mixed/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/ee82a978bcc271532d4ced6260980f861ffe44d1/research_notes/portfolio/2026-12-12_r50/pi_nine_axis/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/7b339eddd80acfcbfef3795cc6fc332a4f299416/research_notes/portfolio/2026-12-12_r50/pi_seven_cases/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/284b8949f9bbe91179ea755c197749521b417bde/research_notes/portfolio/2026-12-12_r50/pi_zhao/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T19:10:03Z",
+        "at": "2026-12-12T19:50:35Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/e4d45cceb7ea6e2b59b4643e6fd44351d3887432/research_notes/portfolio/2026-12-12_r50/pi_three_alt/README.md",
-        "summary_zh": "去掉基数后用奇偶分离的六维商确定 W(3M)＋27W(M) 的精确三进赋值，额外因子为中央二项式的七次方和 2M＋1。"
+        "source": "https://github.com/awdawmip/enterprise-math/blob/284b8949f9bbe91179ea755c197749521b417bde/research_notes/portfolio/2026-12-12_r50/pi_zhao/README.md",
+        "summary_zh": "将 Cullen 的端项恒等式移到 Zhao 斜向权，覆盖全部奇素数。任意整倍 p^a 截断得到指数 9a＋2[p＝3]−[p＝5]，三、五进最短截断逐层精确。"
       },
       "earlier_research_updates": [
         {
@@ -1686,6 +1763,62 @@
           "service_credit": false,
           "source": "https://github.com/awdawmip/enterprise-math/blob/0aa36b0d3657e2bd063d18219591c9b475e8dc32/research_notes/portfolio/2026-12-12_r50/pi_three/README.md",
           "summary_zh": "三进核在总次数至多七时只剩三条差分方向。用 63 个终止泛函给出短证明，与大素数情形合并覆盖所有奇素数。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:10:03Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/e4d45cceb7ea6e2b59b4643e6fd44351d3887432/research_notes/portfolio/2026-12-12_r50/pi_three_alt/README.md",
+          "summary_zh": "去掉基数后用奇偶分离的六维商确定 W(3M)＋27W(M) 的精确三进赋值，额外因子为中央二项式的七次方和 2M＋1。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:28:18Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/5d30bb8057d505f72e6d997dcf3021df65237534/research_notes/portfolio/2026-12-12_r50/pi_seven_residue/README.md",
+          "summary_zh": "秩七余差的四阶特殊值系数为 −49152。按指定预印本 Example 6.2 的归一化，所印系数为 1536。另有五进及 233759 进精确赋值。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:28:45Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/911e6551e9ad1dc0a9b6bc2ab4f96b7b14c158ad/research_notes/portfolio/2026-12-12_r50/pi_three_full/README.md",
+          "summary_zh": "三进含参余差精确分出末项、显式线性因子及可逆函数。余下单位模九为 4−3(x²＋y)，已按重数处理零点及极点。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:37:58Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/72fbb96b19bb3c04012001f76544eaa8914bff64/research_notes/portfolio/2026-12-12_r50/pi_nine/README.md",
+          "summary_zh": "Cullen 秩九和式的任意整倍 p^a 截断，对奇素数得到指数 9a＋[p＝3]−[p＝5]。三、五进在最短截断逐层精确。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:38:20Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/aafa86004c0ad37273083339eac835683ccae365/research_notes/portfolio/2026-12-12_r50/pi_seven_symbol/README.md",
+          "summary_zh": "得秩七双变量及标量级数的精确收敛半径。1601 进在减去常数后多出一条根分支，原归一化余差本身始终为单位。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:41:08Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/fc3bcc84bd0a7c7ac39b89e2d9b585ab15d680ff/research_notes/portfolio/2026-12-12_r50/pi_seven_mixed/README.md",
+          "summary_zh": "递归求秩七余差的任意混合系数。减去常数和一次项后，3 至 1601 的奇素数中仅 7、23、1597 出现例外根。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:43:36Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/ee82a978bcc271532d4ced6260980f861ffe44d1/research_notes/portfolio/2026-12-12_r50/pi_nine_axis/README.md",
+          "summary_zh": "以 Dougall 终止和的参数导数及 14 列证书，确定 Cullen 余差原点为 195035136 乘五阶特殊值，五进归一化另乘 5。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:45:23Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/7b339eddd80acfcbfef3795cc6fc332a4f299416/research_notes/portfolio/2026-12-12_r50/pi_seven_cases/README.md",
+          "summary_zh": "给出奇数四次逆幂和的精确距离与全层置换。3 至 1601 之间仅 37 多一位，直接复算 4318 组秩七截断与 289 组跨秩参数。"
         }
       ]
     },
@@ -1827,16 +1960,26 @@
         "research_task_records/RS-A3-A4-GENERATED-SUPPORT/TP2-A60A8F985112CCF96B3B.json",
         "https://github.com/awdawmip/enterprise-math/blob/e630130753a803d1070ecc443c06fbccab588502/research_notes/driver/2026-12-02_a3a4_nonuniform_integer_joint_support_radius.md",
         "research_notes/portfolio/2026-12-05_r42/a3/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/50758d3ba2542f40466e0819f40e333552221d29/research_notes/portfolio/2026-12-12_r50/a3/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/50758d3ba2542f40466e0819f40e333552221d29/research_notes/portfolio/2026-12-12_r50/a3/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/0eabe7a21739334a1850a9f3366f69adc55fc558/research_notes/portfolio/2026-12-12_r50/a3_second/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T09:30:47Z",
+        "at": "2026-12-12T19:49:31Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/50758d3ba2542f40466e0819f40e333552221d29/research_notes/portfolio/2026-12-12_r50/a3/README.md",
-        "summary_zh": "八面体共同代价与局部代价之比逼近 7/3 时，最少需要九个坐标。最大单容量与最大顶点容量的最优首项常数同为 16000/729，全图总容量为 8200/189。历史待审项保持原接收流程。"
-      }
+        "source": "https://github.com/awdawmip/enterprise-math/blob/0eabe7a21739334a1850a9f3366f69adc55fc558/research_notes/portfolio/2026-12-12_r50/a3_second/README.md",
+        "summary_zh": "八面体逼近 7/3 时，两项容量最优值在充分小容差下均由九坐标达到。给出有限搜索和次项振荡，容差门槛仅证存在。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T09:30:47Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/50758d3ba2542f40466e0819f40e333552221d29/research_notes/portfolio/2026-12-12_r50/a3/README.md",
+          "summary_zh": "八面体共同代价与局部代价之比逼近 7/3 时，最少需要九个坐标。最大单容量与最大顶点容量的最优首项常数同为 16000/729，全图总容量为 8200/189。历史待审项保持原接收流程。"
+        }
+      ]
     },
     {
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_GOV_CONTROL_SURFACE",
@@ -1921,16 +2064,26 @@
         "research_notes/portable_direct/OAI023_ORIENTED_CUBIC_GAUSS_EXACT_RESIDUAL_20261201.md",
         "research_notes/portable_direct/2026-12-02_r6_oai023_smooth_calibration_dispersion_c396895b.md",
         "research_notes/portfolio/2026-12-05_r47/gauss/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/45c92a687e0b3e7aa230fde4981f0c12c3e95cef/research_notes/portfolio/2026-12-12_r50/cubic/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/45c92a687e0b3e7aa230fde4981f0c12c3e95cef/research_notes/portfolio/2026-12-12_r50/cubic/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/b70ea47f0df3e1903e3fcf12a5b6e05384dce326/research_notes/portfolio/2026-12-12_r50/cubic_prime/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T11:27:30Z",
+        "at": "2026-12-12T19:27:55Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/45c92a687e0b3e7aa230fde4981f0c12c3e95cef/research_notes/portfolio/2026-12-12_r50/cubic/README.md",
-        "summary_zh": "以冻结外稿所列解析界为条件。三次 Gauss 和的双长块可在平方根端点保留聚合后的实际残差能量。任意单素元权仍开。"
-      }
+        "source": "https://github.com/awdawmip/enterprise-math/blob/b70ea47f0df3e1903e3fcf12a5b6e05384dce326/research_notes/portfolio/2026-12-12_r50/cubic_prime/README.md",
+        "summary_zh": "按所列外部假设，混合导子得 Y^(11/9+ε) 乘输入平方能量。单长导子有大值子空间，排除将固定幂节省推广到任意有界素元权。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T11:27:30Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/45c92a687e0b3e7aa230fde4981f0c12c3e95cef/research_notes/portfolio/2026-12-12_r50/cubic/README.md",
+          "summary_zh": "以冻结外稿所列解析界为条件。三次 Gauss 和的双长块可在平方根端点保留聚合后的实际残差能量。任意单素元权仍开。"
+        }
+      ]
     },
     {
       "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
@@ -1980,16 +2133,34 @@
         "research_notes/portable_direct/OAI090_BANDLIMITED_BOUNDARY_DEFECT_LEDGER_20261202_277abdfb.md",
         "research_notes/driver/2026-12-02_portfolio_e37119_rotation4/periodic.md",
         "research_notes/portfolio/2026-12-05_r47/triangular/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/60a516874c8f73afd22b935c3bda455e7ff6dde7/research_notes/portfolio/2026-12-12_r50/triangular/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/60a516874c8f73afd22b935c3bda455e7ff6dde7/research_notes/portfolio/2026-12-12_r50/triangular/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/8770e05f7a8ec98eb8928214d420bc65325f5f36/research_notes/portfolio/2026-12-12_r50/triangle_limits/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/097553873e1303a3b52fd09cd17de349c495ab50/research_notes/portfolio/2026-12-12_r50/triangle_perimeter/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T11:26:56Z",
+        "at": "2026-12-12T19:41:30Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/60a516874c8f73afd22b935c3bda455e7ff6dde7/research_notes/portfolio/2026-12-12_r50/triangular/README.md",
-        "summary_zh": "短对与低频偏差控制六邻星平方偏差及扣压后的径向能量。以外稿插值为条件，强度一的平稳过程单尺度高斯取等只可能是三角格。"
-      }
+        "source": "https://github.com/awdawmip/enterprise-math/blob/097553873e1303a3b52fd09cd17de349c495ab50/research_notes/portfolio/2026-12-12_r50/triangle_perimeter/README.md",
+        "summary_zh": "最小间距达到三角格标准且计数亏损仅为周长阶时，全尺度方向分布的闭支撑须零长度且补弧熵有限。任意有限方向分布均可实现。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T11:26:56Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/60a516874c8f73afd22b935c3bda455e7ff6dde7/research_notes/portfolio/2026-12-12_r50/triangular/README.md",
+          "summary_zh": "短对与低频偏差控制六邻星平方偏差及扣压后的径向能量。以外稿插值为条件，强度一的平稳过程单尺度高斯取等只可能是三角格。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:37:36Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/8770e05f7a8ec98eb8928214d420bc65325f5f36/research_notes/portfolio/2026-12-12_r50/triangle_limits/README.md",
+          "summary_zh": "允许周长乘任意缓慢发散因子时，给出三角格方向和第一倒格圈截取的全部联合聚点集。只用一个高斯参数反推仍有条件。"
+        }
+      ]
     },
     {
       "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
@@ -2034,16 +2205,34 @@
       "evidence": [
         "research_task_records/RS-OAI7-142-A-20261007-6F2A81/TP2-09F4B82473C4DD17CDA3.json",
         "research_notes/portfolio/2026-12-05_r49/jacobi/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/4ec2007c45f25e9f3146dce8744f045c0a05efbe/research_notes/portfolio/2026-12-12_r50/jacobi_field/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/4ec2007c45f25e9f3146dce8744f045c0a05efbe/research_notes/portfolio/2026-12-12_r50/jacobi_field/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/9aaca9ee1f5248e19ed633a382f57c15708ae10e/research_notes/portfolio/2026-12-12_r50/odd_split/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/b47a7aabd4a144fdb7636ede092b9fbc37c50625/research_notes/portfolio/2026-12-12_r50/odd_lift/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T17:40:21Z",
+        "at": "2026-12-12T19:27:32Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/4ec2007c45f25e9f3146dce8744f045c0a05efbe/research_notes/portfolio/2026-12-12_r50/jacobi_field/README.md",
-        "summary_zh": "给定辅助素数且按其数值计费，可确定性构造完整主部表和圆分分解。另给出一般输入的准多项式路线及有剩余因子上界时的多项式路线。"
-      }
+        "source": "https://github.com/awdawmip/enterprise-math/blob/b47a7aabd4a144fdb7636ede092b9fbc37c50625/research_notes/portfolio/2026-12-12_r50/odd_lift/README.md",
+        "summary_zh": "九次输入的九条提升链均完成四次类除法，核对 72 个函数范数等式，并证明每个起点都需要九次常数扩域。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T17:40:21Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/4ec2007c45f25e9f3146dce8744f045c0a05efbe/research_notes/portfolio/2026-12-12_r50/jacobi_field/README.md",
+          "summary_zh": "给定辅助素数且按其数值计费，可确定性构造完整主部表和圆分分解。另给出一般输入的准多项式路线及有剩余因子上界时的多项式路线。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:27:07Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/9aaca9ee1f5248e19ed633a382f57c15708ae10e/research_notes/portfolio/2026-12-12_r50/odd_split/README.md",
+          "summary_zh": "给定相应主部生成元后，可用奇素数次循环覆盖确定性地分裂多项式。完整分解按辅助素数数值计费，未解决其解析供给。"
+        }
+      ]
     },
     {
       "mother_problem_id": "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING",
@@ -2060,16 +2249,26 @@
         "research_notes/portable_direct/2026-12-02_r4_oai155_equal_volume_packing_rigidity_0385f57c.md",
         "https://github.com/awdawmip/enterprise-math/blob/2abd9b8e8eb1bb5f281638cdc9f77e4f2ef6efc4/research_notes/portable_direct/2026-12-03_r1_oai155_unrestricted_mixed_grid_rigidity_8a959974.md",
         "research_notes/portfolio/2026-12-05_r44/tiling/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/8cc36bc5901dae0669b6ba5d5bead2ec828e18c8/research_notes/portfolio/2026-12-12_r50/tiling/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/8cc36bc5901dae0669b6ba5d5bead2ec828e18c8/research_notes/portfolio/2026-12-12_r50/tiling/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/67bc6e5e867d611c84d500d58ce355f31d240670/research_notes/portfolio/2026-12-12_r50/tiling_mixed/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T12:12:01Z",
+        "at": "2026-12-12T19:37:13Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/8cc36bc5901dae0669b6ba5d5bead2ec828e18c8/research_notes/portfolio/2026-12-12_r50/tiling/README.md",
-        "summary_zh": "任务 A 给出排除指定周期的斜率集合充要条件。有限斜率与截距对的最少次数化为割线覆盖数，p=211 时该数在 23 与 47 之间。"
-      }
+        "source": "https://github.com/awdawmip/enterprise-math/blob/67bc6e5e867d611c84d500d58ce355f31d240670/research_notes/portfolio/2026-12-12_r50/tiling_mixed/README.md",
+        "summary_zh": "给三种互素分量范围内的最少单词测试数。211 阶有限平面的非竖直割线覆盖由 47 点改进至 42 点，最少点数仍在 23 到 42 之间。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T12:12:01Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/8cc36bc5901dae0669b6ba5d5bead2ec828e18c8/research_notes/portfolio/2026-12-12_r50/tiling/README.md",
+          "summary_zh": "任务 A 给出排除指定周期的斜率集合充要条件。有限斜率与截距对的最少次数化为割线覆盖数，p=211 时该数在 23 与 47 之间。"
+        }
+      ]
     },
     {
       "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
@@ -4125,15 +4324,16 @@
       "evidence": [
         "research_task_records/RS-R11-ONE-TICK-DELAY-ATLAS-LOCAL-REPAIR-20260930/TP2-D90E968EA0178B9BD0DE.json",
         "https://github.com/awdawmip/enterprise-math/blob/9e1895203ebcfb2c8964e4c2c65c26a45e9095e4/research_notes/portfolio/2026-12-12_r50/r11/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/e4f54223e91df58a22c692d4205887ee493d5c3c/research_notes/portfolio/2026-12-12_r50/r11_affine/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/e4f54223e91df58a22c692d4205887ee493d5c3c/research_notes/portfolio/2026-12-12_r50/r11_affine/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/9f8024d2fd927eaa5cf9171a354499193ad50ee2/research_notes/portfolio/2026-12-12_r50/r11_entry/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T18:14:51Z",
+        "at": "2026-12-12T19:40:40Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/e4f54223e91df58a22c692d4205887ee493d5c3c/research_notes/portfolio/2026-12-12_r50/r11_affine/README.md",
-        "summary_zh": "R11 的首入偏移与回原环判定各自最小通用最终间隔周期为 1,441,440，位复杂度均为线性。可压至末次交接日 43,937 以内，附端口限制下更小周期的精确分类。"
+        "source": "https://github.com/awdawmip/enterprise-math/blob/9f8024d2fd927eaa5cf9171a354499193ad50ee2/research_notes/portfolio/2026-12-12_r50/r11_entry/README.md",
+        "summary_zh": "R11 任意允许迟到下至多四次计数即可求完整场首入时刻。M≥36 的可达对已全列出，M＝35 有反例，统一门槛最小。"
       },
       "earlier_research_updates": [
         {
@@ -4142,6 +4342,13 @@
           "service_credit": false,
           "source": "https://github.com/awdawmip/enterprise-math/blob/9e1895203ebcfb2c8964e4c2c65c26a45e9095e4/research_notes/portfolio/2026-12-12_r50/r11/README.md",
           "summary_zh": "初始正槽任意有限迟到，入环时刻在 max(0,M−3) 与 M+12 之间，两端无穷次取等。单槽 d≥2 时 144 标签按 72、36、36 分流，给出跳过超长日期的算法。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T18:14:51Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/e4f54223e91df58a22c692d4205887ee493d5c3c/research_notes/portfolio/2026-12-12_r50/r11_affine/README.md",
+          "summary_zh": "R11 的首入偏移与回原环判定各自最小通用最终间隔周期为 1,441,440，位复杂度均为线性。可压至末次交接日 43,937 以内，附端口限制下更小周期的精确分类。"
         }
       ]
     },
