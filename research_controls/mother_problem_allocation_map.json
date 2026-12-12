@@ -1,8 +1,8 @@
 {
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_ALLOCATION_MAP_V1",
-  "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
-  "inventory_snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
-  "as_of": "2026-12-12T07:30:47.906382+00:00",
+  "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
+  "inventory_snapshot_id": "INV-682efa2646dd64932bb4c8443526b6f9",
+  "as_of": "2026-12-12T09:29:25.830309+00:00",
   "authority": "RESOURCE_ALLOCATION_ONLY_NOT_OBJECTIVE_TASK_CLAIM_OR_MATHEMATICAL_AUTHORITY",
   "mapping_report_path": "research_notes/control_audits/2026-12-01_equal_mother_f8fa80/mother_problem_mapping.md",
   "mapping_audit_baseline": {
@@ -35,30 +35,30 @@
     }
   },
   "current_inventory_evidence": {
-    "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
+    "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
     "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
     "all_tasks": {
-      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-inventory1",
-      "snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
-      "as_of": "2026-12-12T07:30:47.906382+00:00",
+      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-inv50b1",
+      "snapshot_id": "INV-682efa2646dd64932bb4c8443526b6f9",
+      "as_of": "2026-12-12T09:29:25.830309+00:00",
       "pages": 6,
-      "unique_tasks_returned": 554,
-      "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709"
+      "unique_tasks_returned": 556,
+      "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247"
     },
     "needs_dispatch": {
-      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-pending1",
-      "snapshot_id": "INV-978725f9e558c28f2b04688af5fdeb42",
-      "as_of": "2026-12-12T07:38:45.973742+00:00",
+      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-pend50b1",
+      "snapshot_id": "INV-440ba7e1ea33dc9e6c5fb3b3d3489d80",
+      "as_of": "2026-12-12T09:31:28.533167+00:00",
       "pages": 4,
-      "unique_tasks_returned": 350,
-      "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2"
+      "unique_tasks_returned": 352,
+      "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247"
     },
     "dispatch_counts": {
-      "AWAITING_REVIEW": 1,
+      "NEEDS_DISPATCH": 352,
+      "DORMANT": 20,
       "BLOCKED": 38,
       "COMPLETE": 145,
-      "DORMANT": 20,
-      "NEEDS_DISPATCH": 350
+      "AWAITING_REVIEW": 1
     },
     "native_release_activation": {
       "release": "em-native-frozen-review-a9f134b17e95c226",
@@ -71,7 +71,7 @@
       "scope": "Historical activation only. The latest inventory receipts separately identify the execution code observed for this read."
     },
     "publication_pair_match": "Every native NEEDS_DISPATCH task and publication pair matched its assignment and every row matched the full inventory. The one additional registry binding is the exact publication now in native AWAITING_REVIEW.",
-    "source_verification": "Verified 351 publication records, their 351 taskbook blobs, 25 objective heads and 25 SHA-256-bound generations on each of the full and filtered Source commits and the published research revision. All 752 paths and bytes agree. Counts refer to NEEDS_DISPATCH except the full inventory and assignment registry.",
+    "source_verification": "Checked 353 active publication records, their 353 taskbook blobs, 25 objective heads and 25 SHA-256-bound generation records. All 756 selected files agree across the two listed Source commits. Two new ready POWER publications map to the existing scientific mother. Prior 554 rows are unchanged.",
     "source_routing_overlay": {
       "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
       "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
@@ -335,9 +335,29 @@
       "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf"
     },
     "latest_verified_recheck": {
-      "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
+      "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
       "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
       "full_and_pending": {
+        "all": {
+          "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
+          "snapshot_id": "INV-682efa2646dd64932bb4c8443526b6f9",
+          "as_of": "2026-12-12T09:29:25.830309+00:00",
+          "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50b1",
+          "pages": 6,
+          "rows": 556,
+          "canonical_rows_sha256": "6a257e6e5307c963081d5a201f7b6a7dd2fed3ff8c5c91152a82881399e52081"
+        },
+        "pending": {
+          "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
+          "snapshot_id": "INV-440ba7e1ea33dc9e6c5fb3b3d3489d80",
+          "as_of": "2026-12-12T09:31:28.533167+00:00",
+          "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50b1",
+          "pages": 4,
+          "rows": 352,
+          "canonical_rows_sha256": "0f95fc1a975ab640debaa5b7900b3e6873b9131eaa1adb22f8907221b4987e8c"
+        }
+      },
+      "prior_full_and_pending": {
         "all": {
           "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
           "snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
@@ -357,40 +377,25 @@
           "canonical_rows_sha256": "1b65bac33773bec6a3d809248d310c5eeb51b62d2aac440cb2b8ce49aa8cbe3f"
         }
       },
-      "prior_full_and_pending": {
-        "all": {
-          "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
-          "snapshot_id": "INV-e109c0dcf182fd13208787d428775b68",
-          "as_of": "2026-12-05T03:24:36.608342+00:00",
-          "initial_request": "codex-e37119-r49-all",
-          "pages": 6,
-          "rows": 554,
-          "canonical_rows_sha256": "6e5acdf00098e2180bc11c2158dc726680d347622f947932608d7de162cf40d3"
-        },
-        "pending": {
-          "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
-          "snapshot_id": "INV-3f3072ad3e50e2cd08cfe93ca6b6e36a",
-          "as_of": "2026-12-05T03:28:33.731704+00:00",
-          "initial_request": "codex-e37119-r49-pending",
-          "pages": 4,
-          "rows": 350,
-          "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
-        }
-      },
       "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
-      "same_rows_and_fields_as_previous_verified_read": null,
-      "longitudinal_scope": "Counts and current publication bindings were checked. No field-by-field comparison to the earlier raw inventory is asserted.",
+      "same_rows_and_fields_as_previous_verified_read": false,
+      "unchanged_full_rows": 554,
+      "added_tasks": [
+        "RS-POWER-TRACE-LOCAL-GAP-CERTIFICATE-20261212",
+        "RS-POWER-TRACE-PAIRED-WINDOW-REJECTION-20261212"
+      ],
+      "removed_tasks": [],
+      "changed_existing_rows": 0,
       "same_exact_pending_rows_as_subset_of_all": true,
-      "raw_source_file_count": 752,
-      "selected_bytes_manifest_sha256": "99e127c84eb339253ba213b3f837633ab5117806143580597b0d8436afe96166",
+      "raw_source_file_count": 756,
+      "selected_bytes_manifest_sha256": "4bf9de251b5a500124bd1a8f7c70e40dc1e12d004025d2cc15a4a43f3d67f039",
       "matched_source_commits": [
-        "89ce7811d8282e7177002cde1d9f27b4bf881709",
-        "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
-        "5917ac9575795f1e89fbea87b87ef4c001b23076"
+        "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
+        "c18b456722a2cb1a2085a384b0225e01345f1386"
       ],
       "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
       "pending_research_states": {
-        "READY": 218,
+        "READY": 220,
         "HANDOFF_READY": 95,
         "FROZEN_RETURN": 11
       },
@@ -858,16 +863,81 @@
         },
         "changed_task_fields": {},
         "pending_rows_changed": false
+      },
+      {
+        "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
+        "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
+        "full_and_pending": {
+          "all": {
+            "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
+            "snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
+            "as_of": "2026-12-12T07:30:47.906382+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-inventory1",
+            "pages": 6,
+            "rows": 554,
+            "canonical_rows_sha256": "aafe514c9230ed117bda38342e5fb61918ee24ef509fa69f1ac4397b78bca50c"
+          },
+          "pending": {
+            "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
+            "snapshot_id": "INV-978725f9e558c28f2b04688af5fdeb42",
+            "as_of": "2026-12-12T07:38:45.973742+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-pending1",
+            "pages": 4,
+            "rows": 350,
+            "canonical_rows_sha256": "1b65bac33773bec6a3d809248d310c5eeb51b62d2aac440cb2b8ce49aa8cbe3f"
+          }
+        },
+        "prior_full_and_pending": {
+          "all": {
+            "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
+            "snapshot_id": "INV-e109c0dcf182fd13208787d428775b68",
+            "as_of": "2026-12-05T03:24:36.608342+00:00",
+            "initial_request": "codex-e37119-r49-all",
+            "pages": 6,
+            "rows": 554,
+            "canonical_rows_sha256": "6e5acdf00098e2180bc11c2158dc726680d347622f947932608d7de162cf40d3"
+          },
+          "pending": {
+            "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
+            "snapshot_id": "INV-3f3072ad3e50e2cd08cfe93ca6b6e36a",
+            "as_of": "2026-12-05T03:28:33.731704+00:00",
+            "initial_request": "codex-e37119-r49-pending",
+            "pages": 4,
+            "rows": 350,
+            "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
+          }
+        },
+        "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
+        "same_rows_and_fields_as_previous_verified_read": null,
+        "longitudinal_scope": "Counts and current publication bindings were checked. No field-by-field comparison to the earlier raw inventory is asserted.",
+        "same_exact_pending_rows_as_subset_of_all": true,
+        "raw_source_file_count": 752,
+        "selected_bytes_manifest_sha256": "99e127c84eb339253ba213b3f837633ab5117806143580597b0d8436afe96166",
+        "matched_source_commits": [
+          "89ce7811d8282e7177002cde1d9f27b4bf881709",
+          "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
+          "5917ac9575795f1e89fbea87b87ef4c001b23076"
+        ],
+        "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
+        "pending_research_states": {
+          "READY": 218,
+          "HANDOFF_READY": 95,
+          "FROZEN_RETURN": 11
+        },
+        "pending_governance_states": {
+          "HANDOFF_READY": 10,
+          "READY": 16
+        }
       }
     ]
   },
   "counts": {
-    "canonical_tasks_total": 554,
-    "candidate_tasks": 350,
-    "research_candidates": 324,
+    "canonical_tasks_total": 556,
+    "candidate_tasks": 352,
+    "research_candidates": 326,
     "governance_candidates": 26,
     "explicit_parent_labels": 69,
-    "tasks_with_formal_head_parent": 137,
+    "tasks_with_formal_head_parent": 139,
     "tasks_with_legacy_parent": 213,
     "formal_objective_heads": 25,
     "formal_open_objectives": 21,
@@ -882,7 +952,7 @@
     "portable_worker_mappings": 9,
     "cross_parent_task_references_preserved": 16,
     "outside_candidate_parent_task_references": 31,
-    "verified_source_files": 752
+    "verified_source_files": 756
   },
   "assignment_registry_counts": {
     "publications": 353,
@@ -1062,9 +1132,17 @@
         "research_task_records/RS-RH-WEIL-L5-SCHUR-CERT/TP2-836A025740E28C349B4D.json",
         "research_notes/driver/2026-12-02_portfolio_e37119_rotation5/weil.md",
         "research_notes/driver/2026-12-02_portfolio_e37119_rotation5/weil_certificate.py",
-        "https://github.com/awdawmip/enterprise-math/blob/01d569bff55eaa2e6cfedc806a31b65e95c226b2/research_notes/portable_direct/2026-12-03_r2_weil_strip_plancherel_342b16af.md"
+        "https://github.com/awdawmip/enterprise-math/blob/01d569bff55eaa2e6cfedc806a31b65e95c226b2/research_notes/portable_direct/2026-12-03_r2_weil_strip_plancherel_342b16af.md",
+        "https://github.com/awdawmip/enterprise-math/blob/c18b456722a2cb1a2085a384b0225e01345f1386/research_notes/portfolio/2026-12-12_r50/weil/README.md"
       ],
-      "recheck_after": null
+      "recheck_after": null,
+      "research_update": {
+        "status": "AUTHOR_EVIDENCE",
+        "at": "2026-12-12T09:31:32Z",
+        "service_credit": false,
+        "source": "https://github.com/awdawmip/enterprise-math/blob/c18b456722a2cb1a2085a384b0225e01345f1386/research_notes/portfolio/2026-12-12_r50/weil/README.md",
+        "summary_zh": "结合已发表的有限高度零点验证，对支撑在 [−11/4,11/4] 的对数形式域函数证明 Weil 形式至少为 exp(−670 亿) 乘范数平方。核验 73 个素数幂及 4,096 个权重区间。仅涉及固定窗口。"
+      }
     },
     {
       "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
@@ -1137,9 +1215,17 @@
       "evidence": [
         "research_task_records/RS-A3-A4-GENERATED-SUPPORT/TP2-A60A8F985112CCF96B3B.json",
         "https://github.com/awdawmip/enterprise-math/blob/e630130753a803d1070ecc443c06fbccab588502/research_notes/driver/2026-12-02_a3a4_nonuniform_integer_joint_support_radius.md",
-        "research_notes/portfolio/2026-12-05_r42/a3/README.md"
+        "research_notes/portfolio/2026-12-05_r42/a3/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/50758d3ba2542f40466e0819f40e333552221d29/research_notes/portfolio/2026-12-12_r50/a3/README.md"
       ],
-      "recheck_after": null
+      "recheck_after": null,
+      "research_update": {
+        "status": "AUTHOR_EVIDENCE",
+        "at": "2026-12-12T09:30:47Z",
+        "service_credit": false,
+        "source": "https://github.com/awdawmip/enterprise-math/blob/50758d3ba2542f40466e0819f40e333552221d29/research_notes/portfolio/2026-12-12_r50/a3/README.md",
+        "summary_zh": "八面体共同代价与局部代价之比逼近 7/3 时，最少需要九个坐标。最大单容量与最大顶点容量的最优首项常数同为 16000/729，全图总容量为 8200/189。历史待审项保持原接收流程。"
+      }
     },
     {
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_GOV_CONTROL_SURFACE",
@@ -2089,9 +2175,17 @@
         "research_notes/driver/2026-12-02_portfolio_e37119_rotation4/r5.md",
         "research_notes/portable_direct/2026-12-02_r2_r5_f8_full256_exact8335_695bbd77.md",
         "research_notes/portable_direct/2026-12-02_r4_r5_f8_linear_credit_policy_7b47094a.md",
-        "research_notes/portfolio/2026-12-05_r45/r5/README.md"
+        "research_notes/portfolio/2026-12-05_r45/r5/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/215ea8479128c2e0d4b112f4e8035565a169fc56/research_notes/portfolio/2026-12-12_r50/r5/README.md"
       ],
-      "recheck_after": null
+      "recheck_after": null,
+      "research_update": {
+        "status": "AUTHOR_EVIDENCE",
+        "at": "2026-12-12T09:29:18Z",
+        "service_credit": false,
+        "source": "https://github.com/awdawmip/enterprise-math/blob/215ea8479128c2e0d4b112f4e8035565a169fc56/research_notes/portfolio/2026-12-12_r50/r5/README.md",
+        "summary_zh": "第五噪声区间内，全部 256 个标签、任意非负整数错数 f 的最坏最优费用为 735+950f−⌊208f/46009⌋。仅需五种查询。首次严格低于线性上界在 222 错。"
+      }
     },
     {
       "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",

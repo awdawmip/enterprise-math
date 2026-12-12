@@ -1,5 +1,13 @@
 # R50 母题与任务核验
 
+## 17:31 复核新增的两项 POWER 研究
+
+北京时间 17:29:25 的 6 页全库和 17:31:28 的 4 页待派筛选都固定在 [26c7779d](https://github.com/awdawmip/enterprise-math/commit/26c7779d5dcecf4059111f6a8bc47bd4acc21247)。全库增至 556，待派增至 352，其中科研 326、治理 26。科研就绪 220，可接续 95，冻结返回 11。原来 554 项逐行逐字段保持，1 个待审项仍单列。两项新增均为就绪科研，归入已有的 POWER 母题。可分配科研母题仍有 77 个，正式服务账依然为 r677。
+
+复核了[行内长空段](../../../../research_tasks/RS-POWER-TRACE-LOCAL-GAP-CERTIFICATE-20261212.md)和[共同见证整窗排除](../../../../research_tasks/RS-POWER-TRACE-PAIRED-WINDOW-REJECTION-20261212.md)的两个发布文件及任务书。两次提交上的 756 个选定文件逐一相同。用 `python3 -B research_notes/portfolio/2026-12-12_r50/control/check_expansion.py` 可从原始公开历史复核，另有两份本地行数组时可附加 `--rows FULL.json PENDING.json`，同时核对删去两条新增行后是否逐字节恢复此前的规范编码。
+
+## 15:38 首次核对
+
 EM-DVR-3EFD0A 于 2026-12-12 读取两份原生快照。第一份是北京时间 15:30:47 的全量库存，第二份是 15:38:45 的待派筛选。原生执行版本为 `ae9d00fc82e1a92aa19a781901f37816b4c77570`。两次来源提交不同，不能直接拼页。各自校验后，第二份的 350 行与第一份的待派子集逐字段一致。
 
 | 内容 | 本次核验 |
