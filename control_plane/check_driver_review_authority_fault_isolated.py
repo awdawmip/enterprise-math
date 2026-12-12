@@ -6,7 +6,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
+# Direct execution prepends control_plane/, even when PYTHONPATH already
+# contains ROOT. Keep the top-level stores ahead of their forwarding modules.
+if str(ROOT) not in sys.path or (__name__ == "__main__" and sys.path[0] != str(ROOT)):
     sys.path.insert(0, str(ROOT))
 
 from control_plane import research_control_bootstrap as bootstrap  # noqa: E402

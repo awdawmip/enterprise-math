@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import copy
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -100,8 +101,16 @@ class DriverReviewAuthorityGateBootstrapTests(unittest.TestCase):
         _write_semantic_fixture(self.root)
 
     def test_standalone_workflow_cli_passes_in_a_fresh_process(self):
+        env = os.environ.copy()
+        env.pop("PYTHONPATH", None)
+        self._check_standalone_workflow(env)
+
+    def test_standalone_workflow_cli_with_root_already_in_pythonpath(self):
+        self._check_standalone_workflow({**os.environ, "PYTHONPATH": str(ROOT)})
+
+    def _check_standalone_workflow(self, env):
         run = subprocess.run([sys.executable, "control_plane/check_driver_review_authority_fault_isolated.py"],
-                             cwd=ROOT, capture_output=True, text=True, timeout=90)
+                             cwd=ROOT, env=env, capture_output=True, text=True, timeout=90)
         self.assertEqual(0, run.returncode, run.stdout + run.stderr)
         self.assertIn("PASS: source-backed Driver authority is valid on the operational review view", run.stdout)
         self.assertEqual("", run.stderr)
