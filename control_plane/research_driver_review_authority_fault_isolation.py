@@ -214,14 +214,24 @@ def install(root: Path = ROOT) -> None:
     validated_quarantines(root)
     from tools import research_result_records
 
-    if getattr(research_result_records, "_driver_review_authority_isolation_installed", False):
-        return
     base_iter_reviews = research_result_records.iter_reviews
+    # The earlier audit and binding installers can replace the public reader
+    # after a stand-alone authority installation. The module flag then outlives
+    # the actual filter. Only reuse the installed callable itself or the same
+    # callable under the canonical final Result filter. Running this exact
+    # removal twice would also be invalid (missing pre-isolation sources).
+    installed = getattr(research_result_records, "_driver_review_authority_reader", None)
+    if installed is not None and (
+        base_iter_reviews is installed
+        or getattr(base_iter_reviews, "_exact_result_authority_input", None) is installed
+    ):
+        return
 
     def iter_reviews(local_root: Path = research_result_records.ROOT) -> list[dict[str, Any]]:
         return operational_reviews(base_iter_reviews(local_root), local_root)
 
     research_result_records.iter_reviews = iter_reviews
+    research_result_records._driver_review_authority_reader = iter_reviews
     research_result_records._driver_review_authority_isolation_installed = True
 
 
