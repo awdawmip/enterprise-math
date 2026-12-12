@@ -53,8 +53,11 @@ class NativeWriterFlowTests(unittest.TestCase):
                 prepared_at=(now - timedelta(minutes=1)).isoformat(), root=root)
             intent["executor_role"] = "RESEARCH_DRIVER"
             er_path = root / f"research_execution_records/{task}/{intent['execution_record_id']}.json"
-            er_path.parent.mkdir(parents=True)
-            er_path.write_text(json.dumps(intent))
+            # A historical execution may already exist in this task directory.
+            # Only the synthetic intent itself must be new in the private copy.
+            er_path.parent.mkdir(parents=True, exist_ok=True)
+            with er_path.open("x", encoding="utf-8") as stream:
+                json.dump(intent, stream)
             before_activities = set((root / "research_activity_records").glob("*.json"))
             def raw(payload, cid, at):
                 return {"id": cid, "body": json.dumps(payload), "created_at": at.isoformat(), "updated_at": at.isoformat(),

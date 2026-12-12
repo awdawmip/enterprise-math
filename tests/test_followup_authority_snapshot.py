@@ -8,6 +8,7 @@ root; they delegate the actual per-Result decision to the existing reducer.
 from __future__ import annotations
 
 from contextlib import ExitStack
+from contextvars import copy_context
 import json
 from pathlib import Path
 import tempfile
@@ -18,6 +19,7 @@ import research_driver_followup_guard as guard
 import research_review_evidence as evidence
 from control_plane import research_result_authority_fault_isolation as authority
 from tools import research_dispatch as dispatch
+from tools import research_execution_records as executions
 from tools import research_result_records as results
 
 
@@ -214,6 +216,76 @@ class FollowupAuthoritySnapshotTests(unittest.TestCase):
         self.assertEqual(counts[:4], [1, 1, 1, 2])
         self.assertEqual((results.iter_results, results.iter_reviews), previous)
         self.assertIsNone(authority._ACTIVE.get())
+
+    def test_successor_batch_is_local_to_one_reader_set_and_returns_copies(self):
+        expected = guard.authority_map(self.root)
+        other = self.root / "other"
+        self.add_result(10, root=other)
+        with mock.patch.object(guard, "_authority_map_from_snapshot",
+                               wraps=guard._authority_map_from_snapshot) as reduce:
+            with dispatch._dispatch_result_read_snapshot(self.root):
+                with guard._followup_review_batch(self.root):
+                    inherited = copy_context()
+                    first = guard.authority_map(self.root)
+                    first["DR-A001"]["source_review_ids"].append("wrong")
+                    self.assertEqual(expected, guard.authority_map(self.root))
+                    self.assertEqual(reduce.call_count, 1)
+                    self.assertEqual({}, guard.authority_map(other))
+                    with mock.patch.object(evidence, "state", wraps=evidence.state):
+                        self.assertEqual(expected, guard.authority_map(self.root))
+                    self.assertEqual(reduce.call_count, 3)
+                self.assertEqual(expected, inherited.run(guard.authority_map, self.root))
+                self.assertEqual(reduce.call_count, 4)
+        self.add_review(2, "DR-C001")
+        self.assertIn("DR-C001", guard.authority_map(self.root))
+
+    def test_successor_batch_rejects_review_evidence_set_and_byte_drift(self):
+        for folder in ["research_review_intakes", "research_review_reference_passes",
+                       "research_review_syntheses"]:
+            path = self.root / folder / "source" / "row.json"
+            for data in [b"1", b"2", None]:
+                with self.subTest(folder=folder, data=data):
+                    with self.assertRaisesRegex(guard.DriverFollowupError, "review evidence changed"):
+                        with dispatch._dispatch_result_read_snapshot(self.root):
+                            with guard._followup_review_batch(self.root):
+                                if data is None:
+                                    path.unlink()
+                                else:
+                                    path.parent.mkdir(parents=True, exist_ok=True)
+                                    path.write_bytes(data)
+                    self.assertIsNone(guard._BATCH.get())
+                    self.assertIsNone(authority._ACTIVE.get())
+
+    def test_failure_is_not_cached_or_reused_across_readers(self):
+        with dispatch._dispatch_result_read_snapshot(self.root), guard._followup_review_batch(self.root):
+            with mock.patch.object(guard, "_authority_map_from_snapshot",
+                                   side_effect=ValueError("bad input")) as reduce:
+                for _ in range(2):
+                    with self.assertRaisesRegex(ValueError, "bad input"):
+                        guard.authority_map(self.root)
+                self.assertEqual(reduce.call_count, 2)
+            self.assertIn("DR-B001", guard.authority_map(self.root))
+
+    def test_claim_lookup_copies_only_the_returned_row_but_preserves_scope_and_duplicates(self):
+        directory = self.root / "research_execution_records" / "RS-T"
+        row = {"task_id": "RS-T", "claim_id": "C", "nested": ["first"]}
+        self.write(directory / "base.json", row)
+        lane = dict(row, execution_cohort_id="EC", execution_lane_id="L")
+        self.write(directory / "lane.json", lane)
+        args = ("RS-T", "C", self.root)
+        with dispatch._dispatch_result_read_snapshot(self.root):
+            value = executions.intent_for_claim(*args)
+            value["nested"].append("external mutation")
+            self.assertEqual(["first"], executions.intent_for_claim(*args)["nested"])
+            self.assertEqual("L", executions.intent_for_claim(*args, execution_cohort_id="EC",
+                                                              execution_lane_id="L")["execution_lane_id"])
+            self.assertIsNone(executions.intent_for_claim("RS-T", "other", self.root))
+            with mock.patch.object(executions, "iter_records", return_value=[]):
+                self.assertIsNone(executions.intent_for_claim(*args))
+        self.write(directory / "duplicate.json", row)
+        with dispatch._dispatch_result_read_snapshot(self.root):
+            with self.assertRaisesRegex(executions.ExecutionRecordError, "multiple execution intents"):
+                executions.intent_for_claim(*args)
 
 
 if __name__ == "__main__":

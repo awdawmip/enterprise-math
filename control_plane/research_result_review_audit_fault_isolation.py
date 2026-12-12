@@ -213,7 +213,7 @@ def install(root: Path = ROOT) -> None:
 
     compat.iter_reviews = iter_reviews
     impl.iter_reviews = iter_reviews
-    public.iter_reviews = iter_reviews
+    public.iter_reviews = public._with_review_admission(iter_reviews)
     compat._review_audit_isolation_installed = True
     impl._review_audit_isolation_installed = True
     public._review_audit_isolation_installed = True

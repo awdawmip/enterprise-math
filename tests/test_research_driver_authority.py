@@ -2,7 +2,9 @@ import hashlib
 import json
 import tempfile
 import unittest
+from contextvars import copy_context
 from pathlib import Path
+from unittest.mock import patch
 
 import research_driver_authority as authority
 
@@ -109,6 +111,62 @@ class DriverAuthorityTests(unittest.TestCase):
 
     def tearDown(self):
         self.temp.cleanup()
+
+    def test_batch_shares_events_but_never_the_winner_or_mutable_rows(self):
+        second = record("REVOKE", COMMENT_ID + 1, "2026-08-28T03:23:00Z")
+        write_json(self.root / authority.RECORD_ROOT / DRIVER / "revoke.json", second)
+        later = "2026-08-28T03:24:00Z"
+        with patch.object(authority, "_read_records", wraps=authority._read_records) as load:
+            with authority._event_batch(self.root):
+                current = authority.require_active_driver(DRIVER, later, self.root,
+                                                          through_comment_id=COMMENT_ID)
+                current["source_server_author"].clear()
+                self.assertIsNone(authority.active_authority_at(DRIVER, later, self.root))
+                first = authority.require_active_driver(DRIVER, "2026-08-28T03:22:30Z", self.root)
+                self.assertEqual(first["source_server_author"]["login"], "owner")
+                self.assertEqual(load.call_count, 1)
+                inherited = copy_context()
+                with patch.object(authority, "validate_record", return_value=["invalid"]):
+                    with self.assertRaisesRegex(authority.DriverAuthorityError, "invalid"):
+                        authority.valid_records(self.root)
+                self.assertEqual(load.call_count, 2)
+            self.assertIsNone(inherited.run(authority.active_authority_at, DRIVER, later, self.root))
+            self.assertEqual(load.call_count, 3)
+
+    def test_batch_rejects_new_removed_and_same_size_changed_inputs(self):
+        data = next((self.root / authority.RECORD_ROOT / DRIVER).glob("*.json"))
+        policy_path = self.root / authority.CONTROL_POLICY
+        other = data.with_name("additional.json")
+        for path, content in [(other, data.read_bytes()), (data, None),
+                              (policy_path, policy_path.read_bytes().replace(b"owner", b"wrong"))]:
+            with self.subTest(path=path):
+                original = path.read_bytes() if path.exists() else None
+                with self.assertRaisesRegex(authority.DriverAuthorityError, "inputs changed"):
+                    with authority._event_batch(self.root):
+                        self.assertEqual(len(authority.valid_records(self.root)), 1)
+                        if content is None:
+                            path.unlink()
+                        else:
+                            path.write_bytes(content)
+                if original is None:
+                    path.unlink()
+                else:
+                    path.write_bytes(original)
+
+    def test_batch_respects_root_boundaries_and_expires_on_exception(self):
+        other = self.root / "other"
+        with self.assertRaisesRegex(RuntimeError, "abort"):
+            with authority._event_batch(self.root):
+                self.assertEqual(len(authority.valid_records(self.root)), 1)
+                self.assertEqual(authority.valid_records(other), [])
+                with authority._event_batch(other):
+                    self.assertEqual(authority.valid_records(other), [])
+                saved = copy_context()
+                raise RuntimeError("abort")
+        original = next((self.root / authority.RECORD_ROOT / DRIVER).glob("*.json"))
+        original.unlink()
+        self.assertEqual(saved.run(authority.valid_records, self.root), [])
+        self.assertEqual(authority.valid_records(self.root), [])
 
     def test_authorized_driver_is_active_only_after_server_event(self):
         self.assertIsNone(authority.active_authority_at(DRIVER, "2026-08-28T03:21:59Z", self.root))

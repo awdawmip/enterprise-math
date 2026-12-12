@@ -17,6 +17,10 @@ operational reducer without deleting its immutable historical record.
 from __future__ import annotations
 
 import argparse
+import copy
+from contextlib import contextmanager
+from contextvars import ContextVar
+import hashlib
 import importlib
 import json
 from pathlib import Path
@@ -199,10 +203,63 @@ def authority_for_result(
     }
 
 
+_BATCH = ContextVar("validated_followup_review_batch", default=None)
+
+
+def _review_evidence_stamp(root: Path):
+    # Result, review and execution records have a separate outer byte guard.
+    return {p.relative_to(root): hashlib.sha256(p.read_bytes()).digest()
+            for directory in ("research_review_intakes", "research_review_reference_passes",
+                              "research_review_syntheses")
+            for p in (root / directory).glob("*/*.json")}
+
+
+@contextmanager
+def _followup_review_batch(root: Path):
+    """One read-only successor check over the dispatcher's frozen inputs.
+
+    Never reuse outside that check, across roots, in a writer, or across
+    changes to the review evidence set. The individual packet and publisher
+    validations still run, including for multiple successors of one source.
+    """
+    from control_plane import research_result_authority_fault_isolation as authority
+
+    scope = authority._ACTIVE.get()
+    if scope is None or scope[0] != root.resolve():
+        yield
+        return
+    stamp = _review_evidence_stamp(root)
+    memo = {"scope": scope}
+    token = _BATCH.set(memo)
+    try:
+        yield
+    finally:
+        _BATCH.reset(token)
+        memo.clear()
+        if stamp != _review_evidence_stamp(root):
+            raise DriverFollowupError("review evidence changed during follow-up validation")
+
+
 def authority_map(root: Path = ROOT) -> dict[str, dict[str, Any]]:
     from control_plane.research_read_view import reuse_read
     records = _canonical_results()
     readers = (records.iter_results, records.iter_reviews, records.result_map)
+    memo = _BATCH.get()
+    if memo:
+        from control_plane import research_result_authority_fault_isolation as authority
+
+        scope = memo["scope"]
+        if authority._ACTIVE.get() is scope and scope[0] == root.resolve():
+            evidence = _review_evidence()
+            store = evidence._store
+            key = readers + (authority_for_result, _source_reviews, _synthesis_destination,
+                             evidence.state, store.intakes, store.syntheses,
+                             store.reference_passes, store.reviews_for_result)
+            if memo.get("readers") == key:
+                return copy.deepcopy(memo["rows"])
+            rows = _authority_map_with_snapshot(root)
+            memo.update(readers=key, rows=copy.deepcopy(rows))
+            return rows
     return reuse_read(root, "driver_followup_authority_map", readers,
                       lambda: _authority_map_with_snapshot(root))
 

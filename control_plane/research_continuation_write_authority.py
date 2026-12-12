@@ -27,8 +27,10 @@ def payload_digest(record: Mapping[str, Any]) -> str:
 
 
 @lru_cache(maxsize=8)
-def _baseline(path: str, mtime_ns: int, size: int) -> dict[str, Any]:
-    value = json.loads(Path(path).read_text(encoding="utf-8"))
+def _baseline(path: str, data: bytes) -> dict[str, Any]:
+    # Parse exactly the bytes in the cache key. A checkout can preserve the
+    # size and timestamp of a prior file without preserving any of its pins.
+    value = json.loads(data.decode("utf-8"))
     if value.get("schema") != "ENTERPRISE_MATH_CONTINUATION_RECORD_CUTOVER_V1":
         raise ValueError("invalid continuation cutover schema")
     return value["records"]
@@ -38,8 +40,7 @@ def _pins(root: Path) -> dict[str, Any] | None:
     path = root / CUTOVER
     if not path.exists():
         return None
-    stat = path.stat()
-    return _baseline(str(path.resolve()), stat.st_mtime_ns, stat.st_size)
+    return _baseline(str(path.resolve()), path.read_bytes())
 
 
 def record_path(record: Mapping[str, Any], kind: str) -> str:
@@ -170,6 +171,10 @@ def receipt_error(record: Mapping[str, Any], kind: str, root: Path) -> str | Non
 
 
 def operational(records: list[dict[str, Any]], kind: str, root: Path) -> list[dict[str, Any]]:
+    if kind == "REVIEW" and any("write_authorization" in row for row in records):
+        import research_driver_authority as driver
+        with driver._event_batch(root):
+            return [row for row in records if receipt_error(row, kind, root) is None]
     return [row for row in records if receipt_error(row, kind, root) is None]
 
 

@@ -227,11 +227,16 @@ def install(root: Path = ROOT) -> None:
     ):
         return
 
-    def iter_reviews(local_root: Path = research_result_records.ROOT) -> list[dict[str, Any]]:
-        return operational_reviews(base_iter_reviews(local_root), local_root)
+    # One review can have both a Driver and a Result cause. Validate the
+    # Driver set first so Result filtering cannot hide one of its inputs.
+    source = getattr(base_iter_reviews, "_pre_admission_reader", base_iter_reviews)
 
-    research_result_records.iter_reviews = iter_reviews
-    research_result_records._driver_review_authority_reader = iter_reviews
+    def iter_reviews(local_root: Path = research_result_records.ROOT) -> list[dict[str, Any]]:
+        return operational_reviews(source(local_root), local_root)
+
+    reader = research_result_records._with_review_admission(iter_reviews)
+    research_result_records.iter_reviews = reader
+    research_result_records._driver_review_authority_reader = reader
     research_result_records._driver_review_authority_isolation_installed = True
 
 
@@ -262,8 +267,9 @@ def audit(root: Path = ROOT) -> list[str]:
             errors.append(
                 f"{QUARANTINE_FILE}: quarantined reviews remain operational: {leaked}"
             )
-        for review in operational:
-            errors.extend(driver_authority.review_authority_errors(review, root))
+        with driver_authority._event_batch(root):
+            for review in operational:
+                errors.extend(driver_authority.review_authority_errors(review, root))
     except Exception as exc:
         errors.append(str(exc))
     return errors

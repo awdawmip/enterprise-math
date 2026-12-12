@@ -15,6 +15,7 @@ import ast
 import contextlib
 import copy
 import hashlib
+import importlib.util
 import io
 import json
 import os
@@ -330,6 +331,17 @@ class RealPublisherBoundary:
             "control_plane.research_prospective_result_authority_binding": self.prospective,
             "tools": tools_module, "tools.research_task_records": self.task_records,
         }
+        # This fixture replaces the control_plane package. Resolve the real
+        # phase context from the selected Source as well, even in a fresh
+        # process that has never imported the operational control plane.
+        phase_path = SOURCE_ROOT / "control_plane/research_read_view.py"
+        if phase_path.exists():
+            name = "control_plane.research_read_view"
+            spec = importlib.util.spec_from_file_location(name, phase_path)
+            module = importlib.util.module_from_spec(spec)
+            with mock.patch.dict(sys.modules, {name: module}):
+                spec.loader.exec_module(module)
+            harness.extra_modules[name] = module
 
     def write_json(self, relative, value):
         path = self.root / relative

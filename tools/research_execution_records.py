@@ -124,7 +124,8 @@ def read_snapshot(root: Path = ROOT):
         _READ_VIEW.reset(token)
 
 
-def iter_records(root: Path = ROOT) -> list[dict[str, Any]]:
+def _snapshot_rows(root: Path) -> list[dict[str, Any]] | None:
+    """Private read-only reference. Nothing mutable escapes the reader."""
     view = _READ_VIEW.get()
     if view is not None and view.active and root.resolve() == view.root:
         from control_plane import research_result_authority_fault_isolation as authority
@@ -132,8 +133,16 @@ def iter_records(root: Path = ROOT) -> list[dict[str, Any]]:
         if authority._ACTIVE.get() is view.authority_scope:
             if view.rows is None:
                 view.rows = _read_records(root)
-            return copy.deepcopy(view.rows)
-    return _read_records(root)
+            return view.rows
+    return None
+
+
+def iter_records(root: Path = ROOT) -> list[dict[str, Any]]:
+    rows = _snapshot_rows(root)
+    return _read_records(root) if rows is None else copy.deepcopy(rows)
+
+
+_CANONICAL_ITER_RECORDS = iter_records
 
 
 def _read_records(root: Path) -> list[dict[str, Any]]:
@@ -186,7 +195,10 @@ def intent_for_claim(
 ) -> dict[str, Any] | None:
     cohort, lane = _scope_pair(execution_cohort_id, execution_lane_id)
     matches = []
-    for item in iter_records(root):
+    # A claim lookup needs at most one returned row, not a deep copy of the
+    # complete execution store for every event. Honor any substituted reader.
+    rows = _snapshot_rows(root) if iter_records is _CANONICAL_ITER_RECORDS else None
+    for item in (rows if rows is not None else iter_records(root)):
         if item.get("task_id") != task_id or item.get("claim_id") != claim_id:
             continue
         item_cohort = item.get("execution_cohort_id")
@@ -199,7 +211,9 @@ def intent_for_claim(
     if len(matches) > 1:
         scope = f"/{cohort}/{lane}" if cohort is not None else ""
         raise ExecutionRecordError(f"multiple execution intents for {task_id}{scope}/{claim_id}")
-    return matches[0] if matches else None
+    if not matches:
+        return None
+    return copy.deepcopy(matches[0]) if rows is not None else matches[0]
 
 
 def current_task_record(task_id: str, root: Path = ROOT) -> dict[str, Any]:

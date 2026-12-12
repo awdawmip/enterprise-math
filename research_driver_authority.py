@@ -9,10 +9,13 @@ Knowledge and GitHub App metadata remain provenance only.
 from __future__ import annotations
 
 import argparse
+import copy
 import hashlib
 import json
 import re
 import sys
+from contextlib import contextmanager
+from contextvars import ContextVar
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -296,7 +299,54 @@ def validate_record(record: dict[str, Any], root: Path = ROOT) -> list[str]:
     return errors
 
 
+_EVENT_BATCH = ContextVar("driver_authority_event_batch", default=None)
+
+
+def _event_stamp(root: Path):
+    paths = [root / p for p in (CONTRACT, CONTROL_POLICY, COMPATIBILITY, LEGACY_REVIEWS)]
+    paths.extend((root / RECORD_ROOT).glob("*/*.json"))
+    return {p.relative_to(root): hashlib.sha256(p.read_bytes()).digest()
+            for p in paths if p.is_file()}
+
+
+@contextmanager
+def _event_batch(root: Path):
+    """One read-only receipt or review pass over a byte-checked event set.
+
+    Only validated historical events are shared. Each query independently
+    resolves its timestamp, observed comment boundary, and succession chain.
+    """
+    target = root.resolve()
+    active = _EVENT_BATCH.get()
+    if active and active["root"] == target:
+        yield
+        return
+    stamp = _event_stamp(root)
+    batch = {"root": target}
+    token = _EVENT_BATCH.set(batch)
+    try:
+        yield
+    finally:
+        batch.clear()  # Also expire any inherited context.
+        _EVENT_BATCH.reset(token)
+        if stamp != _event_stamp(root):
+            raise DriverAuthorityError("Driver event inputs changed during validation")
+
+
 def valid_records(root: Path = ROOT) -> list[dict[str, Any]]:
+    batch = _EVENT_BATCH.get()
+    if not batch or batch["root"] != root.resolve():
+        return _validate_events(root)
+    readers = (iter_records, _read_records, _load, _compatibility_aliases, _git_blob_sha1,
+               validate_record, _server_author_allowed, control_policy, _validate_events)
+    if batch.get("readers") == readers:
+        return copy.deepcopy(batch["events"])
+    rows = _validate_events(root)
+    batch.update(readers=readers, events=copy.deepcopy(rows))
+    return rows
+
+
+def _validate_events(root: Path) -> list[dict[str, Any]]:
     rows = iter_records(root)
     errors: list[str] = []
     seen_ids: set[str] = set()

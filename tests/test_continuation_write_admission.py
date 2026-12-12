@@ -2,6 +2,7 @@ import copy
 import base64
 import hashlib
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -47,6 +48,14 @@ class WriteAdmissionTests(unittest.TestCase):
         path.write_bytes(raw)
         pins = {relative: {"git_blob_sha1": hashlib.sha1(f"blob {len(raw)}\0".encode() + raw).hexdigest(), "sha256": hashlib.sha256(raw).hexdigest()}}
         self.cutover.write_text(json.dumps({"schema": "ENTERPRISE_MATH_CONTINUATION_RECORD_CUTOVER_V1", "records": pins}))
+        self.assertIsNone(admission.receipt_error(self.result, "RESULT", self.root))
+        # Byte drift can preserve both length and filesystem timestamps.
+        before = self.cutover.read_bytes()
+        stat = self.cutover.stat()
+        self.cutover.write_bytes(before.replace(hashlib.sha256(raw).hexdigest().encode(), b"0" * 64))
+        os.utime(self.cutover, ns=(stat.st_atime_ns, stat.st_mtime_ns))
+        self.assertIn("immutable", admission.receipt_error(self.result, "RESULT", self.root))
+        self.cutover.write_bytes(before)
         self.assertIsNone(admission.receipt_error(self.result, "RESULT", self.root))
         path.write_bytes(raw + b"\n")
         self.assertIn("immutable", admission.receipt_error(self.result, "RESULT", self.root))

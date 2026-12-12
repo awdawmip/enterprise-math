@@ -24,6 +24,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from collections.abc import Callable
 from contextlib import contextmanager
 from pathlib import Path
 from typing import Any, Iterator
@@ -125,16 +126,39 @@ def iter_results(root: Path = ROOT) -> list[dict[str, Any]]:
         item for item in _BASE_ITER_RESULTS(root)
         if item.get("result_id") not in replaced
     ]
-    return _write_authority.operational(_result_authority.operational_results(sinks, root, replacement_edges=edges), "RESULT", root)
+    # Post-cutover receipts replay authenticated CLAIMs against the execution
+    # store. Share its parser only under the existing authority byte guard.
+    if any("write_authorization" in item for item in sinks):
+        from tools import research_execution_records
+        with _result_authority.authority_snapshot(root), research_execution_records.read_snapshot(root):
+            visible = _result_authority.operational_results(sinks, root, replacement_edges=edges)
+            return _write_authority.operational(visible, "RESULT", root)
+    visible = _result_authority.operational_results(sinks, root, replacement_edges=edges)
+    return _write_authority.operational(visible, "RESULT", root)
 
 
-def iter_reviews(root: Path = ROOT) -> list[dict[str, Any]]:
-    replaced = set(_replacement_edges(root))
-    reviews = [
-        item for item in _BASE_ITER_REVIEWS(root)
-        if item.get("result_id") not in replaced
-    ]
-    return _write_authority.operational(_result_authority.operational_reviews(reviews, root), "REVIEW", root)
+_ReviewReader = Callable[[Path], list[dict[str, Any]]]
+
+
+def _with_review_admission(read: _ReviewReader) -> _ReviewReader:
+    """Keep the same admission checks when bootstrap replaces the input reader.
+
+    Exact review quarantines must see their complete source sets, including
+    reviews also withheld by Result authority. Apply the three public checks
+    *after* that composition. Never copy this wrapper to the raw audit reader.
+    """
+    def iter_reviews(root: Path = ROOT) -> list[dict[str, Any]]:
+        replaced = set(_replacement_edges(root))
+        reviews = [item for item in read(root) if item.get("result_id") not in replaced]
+        visible = _result_authority.operational_reviews(reviews, root)
+        return _write_authority.operational(visible, "REVIEW", root)
+
+    iter_reviews._pre_admission_reader = read
+    iter_reviews._exact_result_authority_filter = True
+    return iter_reviews
+
+
+iter_reviews = _with_review_admission(_BASE_ITER_REVIEWS)
 
 
 def result_map(root: Path = ROOT) -> dict[str, dict[str, Any]]:

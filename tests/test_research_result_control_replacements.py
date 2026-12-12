@@ -1,5 +1,7 @@
 import hashlib
 import json
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -219,6 +221,54 @@ class ControlResultReplacementTests(unittest.TestCase):
         ]
         self.assertEqual({"RR-OLD"}, replaced)
         self.assertEqual(["DR-NEW"], ids)
+
+    def test_review_installers_keep_replacement_and_receipt_checks(self):
+        self.write_edge()
+        # Pins admit these two immutable reviews, even the one for the old result.
+        # A third row appears after the cutover without any write receipt.
+        pins = {}
+        for rid, did in [("RR-OLD", "DR-OLD"), ("RR-NEW", "DR-NEW"), ("RR-NEW", "DR-LATE")]:
+            rel = f"research_result_reviews/{rid}/{did}.json"
+            path = self.root / rel
+            write_json(path, {"review_id": did, "result_id": rid, "task_id": "RS-T"})
+            if did != "DR-LATE":
+                pins[rel] = {"sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+                             "git_blob_sha1": git_blob(path).removeprefix("sha1:")}
+        write_json(self.root / "control_plane/continuation_record_cutover.json", {
+            "schema": "ENTERPRISE_MATH_CONTINUATION_RECORD_CUTOVER_V1", "records": pins,
+        })
+        # Use a fresh interpreter so no global installer or test double can mask
+        # a reader replacement. Only the supplied temporary root is read.
+        code = """
+from pathlib import Path
+import sys
+from control_plane import research_result_review_audit_fault_isolation as audit
+from control_plane import research_result_review_binding_fault_isolation as binding
+from control_plane import research_driver_review_authority_fault_isolation as driver
+from control_plane import research_result_authority_fault_isolation as result
+from tools import research_result_records as records
+root = Path(sys.argv[1])
+observed = {}
+for name, layer in [('base', None), ('early', driver), ('audit', audit), ('binding', binding),
+                    ('driver', driver), ('final', result), ('repeat', driver), ('repeat-final', result)]:
+    if layer is not None:
+        layer.install(root)
+    observed[name] = sorted(r['review_id'] for r in records.iter_reviews(root))
+if any(ids != ['DR-NEW'] for ids in observed.values()):
+    raise AssertionError(observed)
+if set(records._parallel_reviews(root)) != {'RR-NEW'}:
+    raise AssertionError('parallel review input drift')
+if len(records._BASE_ITER_REVIEWS(root)) != 3:
+    raise AssertionError('raw review history changed')
+p = root / 'research_result_reviews/RR-NEW/DR-NEW.json'
+p.write_bytes(p.read_bytes() + b' ')
+if records.iter_reviews(root):
+    raise AssertionError('tampered legacy receipt was retained')
+"""
+        process = subprocess.run([sys.executable, "-B", "-c", code, str(self.root)],
+                                 cwd=Path(__file__).resolve().parents[1],
+                                 capture_output=True, text=True, timeout=60)
+        self.assertEqual(0, process.returncode, process.stdout + process.stderr)
 
     def test_distinct_execution_cannot_be_reclassified_as_control_replacement(self):
         corrected = json.loads(self.new_path.read_text())

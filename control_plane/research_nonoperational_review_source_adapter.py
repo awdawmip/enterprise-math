@@ -113,6 +113,8 @@ def install(root: Path = ROOT) -> None:
             lambda:compute_followup_validated(local_root))
 
     def compute_followup_validated(local_root: Path) -> dict[str, dict[str, Any]]:
+        import research_driver_authority as driver
+        import research_driver_followup_guard as guard
         from control_plane import research_result_review_binding_fault_isolation as binding
         from control_plane import research_result_review_audit_fault_isolation as invalid_review
         from tools import research_dispatch
@@ -128,7 +130,8 @@ def install(root: Path = ROOT) -> None:
         # for packet and publisher binding. Reuse the existing bounded reader;
         # its byte-drift guard and reader restoration finish before returning.
         with research_dispatch._dispatch_result_read_snapshot(local_root):
-            return followup._validated_quarantines(local_root, source_rows)
+            with guard._followup_review_batch(local_root), driver._event_batch(local_root):
+                return followup._validated_quarantines(local_root, source_rows)
 
     followup.validated_quarantines = combined_followup_validated
     followup._nonoperational_review_source_adapter_installed = True

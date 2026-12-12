@@ -312,7 +312,14 @@ b.install(root)
 b.install(root)
 held = set(a.validated_rows(root))
 assert not held.intersection(item['result_id'] for item in p.iter_results(root))
-assert not held.intersection(item['result_id'] for item in p.iter_reviews(root))
+reviews = p.iter_reviews(root)
+assert not held.intersection(item['result_id'] for item in reviews)
+old = set(p._replacement_edges(root))
+assert 'RR-BFB7190B3C8D391C6E9D' in old
+assert not old.intersection(item['result_id'] for item in reviews)
+assert 'DR-24024547005EE2025671' in {r['review_id'] for r in p._BASE_ITER_REVIEWS(root)}
+assert 'DR-24024547005EE2025671' not in {r['review_id'] for r in reviews}
+assert not p._write_authority.diagnostics(reviews, 'REVIEW', root)
 assert p.iter_reviews._exact_result_authority_filter is True
 """
         # Fresh imports validate retained history twice; match the bounded budget
