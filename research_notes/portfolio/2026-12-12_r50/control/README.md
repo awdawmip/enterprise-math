@@ -1,5 +1,19 @@
 # R50 母题与任务核验
 
+## 18:41 历史接续核验
+
+已按原审查指定的任务，绑定它的第一代发布和同一范围的第二代接续。原审查人 EM-DVR-P8H4Q2、原始返回、旧接续包及后继审查原样保留。EM-DVR-3EFD0A 只作为此次接续的发布者。后续外部文献审计已经接受并归档，没有新增任务。沿用原检查中的 J1、J2、C1 精确结论及 H1、H2、C2 限定措辞。原父问题不因本次更正而关闭。
+
+[更正前](https://github.com/awdawmip/enterprise-math/commit/41423fa71e8363d49a95576783231840efbd24ae)，原发布与现行版本间的接续状态为 `FOLLOWUP_PACKET_INVALID`。在线写入超时，复读未见变更。使用相同执行版本和完整固定来源在隔离目录运行原生规划及现行状态检查。核对原结果、原审查和最新主干后，只[追加一个接续包](https://github.com/awdawmip/enterprise-math/commit/143a0fe1d12f75ccef8c3a4fd25a94ae5af69c57)。北京时间 18:41:56，生产读取得到 `EXISTING_PUBLISHED_TASK_READY` 和 `ready=true`，仅一个原审查，去除返回路径后接续对象与 Git 一致。这里的就绪仅指原任务的接续关系有效。
+
+[公开核验程序](check_hj.py) 检查两条链、两份输出清单、审查集合、旧包、两代发布和本次单文件增量。它仅用公开历史，无法替代在线认证读取。在完整仓库根目录执行 `python3 -B research_notes/portfolio/2026-12-12_r50/control/check_hj.py`。
+
+## 18:10 复核新增的两项 RH 研究
+
+北京时间 18:08:57 的 4 页待派与 18:10:46 的 6 页全库均来自 [c3ce80df](https://github.com/awdawmip/enterprise-math/commit/c3ce80dfbd826da271be7c025f77fa811fde5dd7)。全库 558，待派 354，其中科研 328、治理 26。科研就绪 222，可接续 95，冻结返回 11。此前 556 行无变动。增加的[增长完整因子层](../../../../research_tasks/RS-RH-GROWING-FACTOR-LAYERS-20261212.md)与[临界联合能量](../../../../research_tasks/RS-RH-CRITICAL-JOINT-ENERGY-20261212.md)均落入已有 RH 母题。
+
+[来源复核](check_layers.py)覆盖 355 个任务发布、355 份任务书、25 个目标头及 25 个目标版本。两个历史提交的 760 个选定文件均相同。用法同下，脚本名改为 `check_layers.py`。新增的 11 条研究进展以作者证据记入[分配图与中控台](https://github.com/awdawmip/enterprise-math/commit/64c692dfe3594a8fb65983412dc9d01f9084116f)。服务账仍为 r677。中控台的三段在线原文拼合后与 Git 原件相同，分配图、正式服务账的全文件摘要也一致。
+
 ## 17:31 复核新增的两项 POWER 研究
 
 北京时间 17:29:25 的 6 页全库和 17:31:28 的 4 页待派筛选都固定在 [26c7779d](https://github.com/awdawmip/enterprise-math/commit/26c7779d5dcecf4059111f6a8bc47bd4acc21247)。全库增至 556，待派增至 352，其中科研 326、治理 26。科研就绪 220，可接续 95，冻结返回 11。原来 554 项逐行逐字段保持，1 个待审项仍单列。两项新增均为就绪科研，归入已有的 POWER 母题。可分配科研母题仍有 77 个，正式服务账依然为 r677。
