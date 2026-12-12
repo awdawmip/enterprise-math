@@ -1,8 +1,8 @@
 {
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_ALLOCATION_MAP_V1",
-  "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
-  "inventory_snapshot_id": "INV-4167235e0c6d5606ad8f0463717ac50a",
-  "as_of": "2026-12-12T15:54:11.965727+00:00",
+  "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
+  "inventory_snapshot_id": "INV-4fb924d0f627ddca4a96f478f5ed9255",
+  "as_of": "2026-12-12T19:05:03.030062+00:00",
   "authority": "RESOURCE_ALLOCATION_ONLY_NOT_OBJECTIVE_TASK_CLAIM_OR_MATHEMATICAL_AUTHORITY",
   "mapping_report_path": "research_notes/control_audits/2026-12-01_equal_mother_f8fa80/mother_problem_mapping.md",
   "mapping_audit_baseline": {
@@ -35,23 +35,23 @@
     }
   },
   "current_inventory_evidence": {
-    "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+    "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
     "native_execution_code_sha": "877ca2d95945fa1d3a64c37a1395dd2753c8f648",
     "all_tasks": {
-      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-inv50g1",
-      "snapshot_id": "INV-4167235e0c6d5606ad8f0463717ac50a",
-      "as_of": "2026-12-12T15:54:11.965727+00:00",
+      "initial_request_id": "em-r50-3efd0a-7f3c-all-newj00",
+      "snapshot_id": "INV-4fb924d0f627ddca4a96f478f5ed9255",
+      "as_of": "2026-12-12T19:05:03.030062+00:00",
       "pages": 6,
       "unique_tasks_returned": 558,
-      "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688"
+      "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458"
     },
     "needs_dispatch": {
-      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-pend50g1",
-      "snapshot_id": "INV-b161ba2e30bbfa6c52d74758b8a8a67f",
-      "as_of": "2026-12-12T15:52:20.423921+00:00",
+      "initial_request_id": "em-r50-3efd0a-7f3c-pend-newj00",
+      "snapshot_id": "INV-c4dd5670614c4de00e02077593508883",
+      "as_of": "2026-12-12T19:07:02.420904+00:00",
       "pages": 4,
       "unique_tasks_returned": 357,
-      "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688"
+      "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458"
     },
     "dispatch_counts": {
       "NEEDS_DISPATCH": 357,
@@ -71,7 +71,7 @@
       "scope": "Historical activation only. The latest inventory receipts separately identify the execution code observed for this read."
     },
     "publication_pair_match": "All 358 bindings match exactly. No new service slot, claim, review, mathematical disposition or objective status.",
-    "source_verification": "After the five exact selections, all 558 rows agree with the local replay. Of these, 553 are unchanged, three are ready for typed continuation and two consume existing completed records. All 357 pending rows are the exact subset, one awaiting review remains separate. Checked 358 active records and their 358 taskbooks plus 25 objective heads and their 25 bound generation records.",
+    "source_verification": "All 558 rows and all 357 pending rows are unchanged from the first native read following the five publication selections. Exact pending subset verified. One awaiting result review remains separate. Checked 358 active publication records and their 358 taskbooks, 25 objective heads and 25 matching generation records.",
     "source_routing_overlay": {
       "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
       "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
@@ -335,9 +335,29 @@
       "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf"
     },
     "latest_verified_recheck": {
-      "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+      "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
       "native_execution_code_sha": "877ca2d95945fa1d3a64c37a1395dd2753c8f648",
       "full_and_pending": {
+        "all": {
+          "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
+          "snapshot_id": "INV-4fb924d0f627ddca4a96f478f5ed9255",
+          "as_of": "2026-12-12T19:05:03.030062+00:00",
+          "initial_request": "em-r50-3efd0a-7f3c-all-newj00",
+          "pages": 6,
+          "rows": 558,
+          "canonical_rows_sha256": "b599524f344eba21fd9c48580eb2ddb7ba02bd215a91fa65c0af2208410f76ff"
+        },
+        "pending": {
+          "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
+          "snapshot_id": "INV-c4dd5670614c4de00e02077593508883",
+          "as_of": "2026-12-12T19:07:02.420904+00:00",
+          "initial_request": "em-r50-3efd0a-7f3c-pend-newj00",
+          "pages": 4,
+          "rows": 357,
+          "canonical_rows_sha256": "9897367b79f4f58e56bb363f9f8c86f1863a96bff5ea6bf525026ac0010465ad"
+        }
+      },
+      "prior_full_and_pending": {
         "all": {
           "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
           "snapshot_id": "INV-4167235e0c6d5606ad8f0463717ac50a",
@@ -357,46 +377,20 @@
           "canonical_rows_sha256": "9897367b79f4f58e56bb363f9f8c86f1863a96bff5ea6bf525026ac0010465ad"
         }
       },
-      "prior_full_and_pending": {
-        "all": {
-          "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
-          "snapshot_id": "INV-fe021c23ad2dd33dfe5515f55f167237",
-          "as_of": "2026-12-12T15:25:28.626744+00:00",
-          "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50f1",
-          "pages": 6,
-          "rows": 558,
-          "canonical_rows_sha256": "075e84fc981710cd5762b1133846bb45a411cbb405380e19c0fa754174b14fc8"
-        },
-        "pending": {
-          "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
-          "snapshot_id": "INV-130a8fde990cefcbf6a0039c059ec1ed",
-          "as_of": "2026-12-12T15:27:21.049879+00:00",
-          "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50f1",
-          "pages": 4,
-          "rows": 354,
-          "canonical_rows_sha256": "8e99cbc8d7ba1aa7c66e3e072906c527c7782ceaba32cc74d4b3a8362bb7b3e1"
-        }
-      },
       "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
-      "same_rows_and_fields_as_previous_verified_read": false,
-      "unchanged_full_rows": 553,
+      "same_rows_and_fields_as_previous_verified_read": true,
+      "unchanged_full_rows": 558,
       "added_tasks": [],
       "removed_tasks": [],
-      "changed_existing_rows": 5,
-      "changed_tasks": [
-        "RS-P000-L1-NATIVE-CARRIER-CONTACT-BRIDGE",
-        "RS-P000-PHILOSOPHY-FIRST-RETURN-PROFILE-1WL-N13-COLLISION-FRONTIER",
-        "RS-P022-OBSERVATION-HISTORY",
-        "RS-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M-PROOF",
-        "RS-R043C4-NATIVE-INTERFACE-LINK-SEPARATOR-CLOSURE"
-      ],
+      "changed_existing_rows": 0,
+      "changed_tasks": [],
       "exactly_matches_publication_resolution_projection": true,
       "same_exact_pending_rows_as_subset_of_all": true,
       "raw_source_file_count": 766,
       "selected_bytes_manifest_sha256": "8e7024f92c325799798d19ca8b25e61c32df8e21e11c1d07fa7451a72d4d2e68",
       "matched_source_commits": [
-        "b31b77973fa955ec0e23316e69910ef8e90ea688",
-        "2dc738cd6da781e98b0f354c349b3474802ae74b"
+        "f9ee32ce96a13bcc45d25d16c681500613830458",
+        "55c97ab0cc15da2c2a45b7e4c3c5cac931a8da7f"
       ],
       "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
       "pending_research_states": {
@@ -1140,6 +1134,81 @@
           "HANDOFF_READY": 10,
           "READY": 16
         }
+      },
+      {
+        "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+        "native_execution_code_sha": "877ca2d95945fa1d3a64c37a1395dd2753c8f648",
+        "full_and_pending": {
+          "all": {
+            "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+            "snapshot_id": "INV-4167235e0c6d5606ad8f0463717ac50a",
+            "as_of": "2026-12-12T15:54:11.965727+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50g1",
+            "pages": 6,
+            "rows": 558,
+            "canonical_rows_sha256": "b599524f344eba21fd9c48580eb2ddb7ba02bd215a91fa65c0af2208410f76ff"
+          },
+          "pending": {
+            "source_commit": "b31b77973fa955ec0e23316e69910ef8e90ea688",
+            "snapshot_id": "INV-b161ba2e30bbfa6c52d74758b8a8a67f",
+            "as_of": "2026-12-12T15:52:20.423921+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50g1",
+            "pages": 4,
+            "rows": 357,
+            "canonical_rows_sha256": "9897367b79f4f58e56bb363f9f8c86f1863a96bff5ea6bf525026ac0010465ad"
+          }
+        },
+        "prior_full_and_pending": {
+          "all": {
+            "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
+            "snapshot_id": "INV-fe021c23ad2dd33dfe5515f55f167237",
+            "as_of": "2026-12-12T15:25:28.626744+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50f1",
+            "pages": 6,
+            "rows": 558,
+            "canonical_rows_sha256": "075e84fc981710cd5762b1133846bb45a411cbb405380e19c0fa754174b14fc8"
+          },
+          "pending": {
+            "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
+            "snapshot_id": "INV-130a8fde990cefcbf6a0039c059ec1ed",
+            "as_of": "2026-12-12T15:27:21.049879+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50f1",
+            "pages": 4,
+            "rows": 354,
+            "canonical_rows_sha256": "8e99cbc8d7ba1aa7c66e3e072906c527c7782ceaba32cc74d4b3a8362bb7b3e1"
+          }
+        },
+        "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
+        "same_rows_and_fields_as_previous_verified_read": false,
+        "unchanged_full_rows": 553,
+        "added_tasks": [],
+        "removed_tasks": [],
+        "changed_existing_rows": 5,
+        "changed_tasks": [
+          "RS-P000-L1-NATIVE-CARRIER-CONTACT-BRIDGE",
+          "RS-P000-PHILOSOPHY-FIRST-RETURN-PROFILE-1WL-N13-COLLISION-FRONTIER",
+          "RS-P022-OBSERVATION-HISTORY",
+          "RS-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M-PROOF",
+          "RS-R043C4-NATIVE-INTERFACE-LINK-SEPARATOR-CLOSURE"
+        ],
+        "exactly_matches_publication_resolution_projection": true,
+        "same_exact_pending_rows_as_subset_of_all": true,
+        "raw_source_file_count": 766,
+        "selected_bytes_manifest_sha256": "8e7024f92c325799798d19ca8b25e61c32df8e21e11c1d07fa7451a72d4d2e68",
+        "matched_source_commits": [
+          "b31b77973fa955ec0e23316e69910ef8e90ea688",
+          "2dc738cd6da781e98b0f354c349b3474802ae74b"
+        ],
+        "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
+        "pending_research_states": {
+          "READY": 222,
+          "HANDOFF_READY": 98,
+          "FROZEN_RETURN": 11
+        },
+        "pending_governance_states": {
+          "HANDOFF_READY": 10,
+          "READY": 16
+        }
       }
     ],
     "publication_resolution_projection": {
@@ -1408,15 +1477,17 @@
         "https://github.com/awdawmip/enterprise-math/blob/9dc82534dfe3b26fec9e52a39c5a0056109cc648/research_notes/portfolio/2026-12-12_r50/jt2_exact/README.md",
         "https://github.com/awdawmip/enterprise-math/blob/bca699bed45b0b6a662121f61ab7f0d1d82103ac/research_notes/portfolio/2026-12-12_r50/jt2_harmonic/README.md",
         "https://github.com/awdawmip/enterprise-math/blob/678dafe10bd852b13ef2a3514847fa00251ff7b2/research_notes/portfolio/2026-12-12_r50/jt2_laurent/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/5dcedc93c15364d9dc34ff072122d21a2482888a/research_notes/portfolio/2026-12-12_r50/jt2_gamma/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/5dcedc93c15364d9dc34ff072122d21a2482888a/research_notes/portfolio/2026-12-12_r50/jt2_gamma/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/350dc4ee0c2c9e8e50f286dac1f4375de7aa375c/research_notes/portfolio/2026-12-12_r50/jt2_dash/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/1af790232d60931d87722a5c2e1a5f175ef85e34/research_notes/portfolio/2026-12-12_r50/jt2_neg27/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T18:10:12Z",
+        "at": "2026-12-12T18:59:08Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/5dcedc93c15364d9dc34ff072122d21a2482888a/research_notes/portfolio/2026-12-12_r50/jt2_gamma/README.md",
-        "summary_zh": "证明 W216 整列调和公式。任意 p>3 和 d≥1，归一化余差前 d 位等于 −5/6 倍带符号的三分段单位逆平方和。原式任意长度倍数得到模 p^(4d) 的修正。"
+        "source": "https://github.com/awdawmip/enterprise-math/blob/1af790232d60931d87722a5c2e1a5f175ef85e34/research_notes/portfolio/2026-12-12_r50/jt2_neg27/README.md",
+        "summary_zh": "交错分母 (−27)ⁿ、权 15n＋4 的整倍截断得到任意层模 p^(4d) 的修正，三分段调和和前的系数为 −6。"
       },
       "earlier_research_updates": [
         {
@@ -1467,6 +1538,20 @@
           "service_credit": false,
           "source": "https://github.com/awdawmip/enterprise-math/blob/678dafe10bd852b13ef2a3514847fa00251ff7b2/research_notes/portfolio/2026-12-12_r50/jt2_laurent/README.md",
           "summary_zh": "建立 W216 归一化余差的双圆环恒等式，保留移动极点校正。单独的二位验证可归约到一个有限系数和两维递推。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T18:10:12Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/5dcedc93c15364d9dc34ff072122d21a2482888a/research_notes/portfolio/2026-12-12_r50/jt2_gamma/README.md",
+          "summary_zh": "证明 W216 整列调和公式。任意 p>3 和 d≥1，归一化余差前 d 位等于 −5/6 倍带符号的三分段单位逆平方和。原式任意长度倍数得到模 p^(4d) 的修正。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T18:58:46Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/350dc4ee0c2c9e8e50f286dac1f4375de7aa375c/research_notes/portfolio/2026-12-12_r50/jt2_dash/README.md",
+          "summary_zh": "对每条参数支给两个整系数解析余差。末项消失处用系数作除法，中央支保留缩放 1/p，覆盖全部大于 3 的素数。"
         }
       ]
     },
@@ -1551,16 +1636,58 @@
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
         "research_task_records/RS-1195-RANK-SPINE-PADIC-BRIDGE/TP2-5805E8EDC14073894F86.json",
-        "https://github.com/awdawmip/enterprise-math/blob/dbeac19f08d79a7f2e4fca63e41d8b065bbe738b/research_notes/portfolio/2026-12-12_r50/pi_power/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/dbeac19f08d79a7f2e4fca63e41d8b065bbe738b/research_notes/portfolio/2026-12-12_r50/pi_power/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/a81bb9535e167fb17fb33729bad0eed02b815484/research_notes/portfolio/2026-12-12_r50/gauss_dual/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/b7533c1b384626a2e7107bd2d6db36434defdaab/research_notes/portfolio/2026-12-12_r50/pi_residue/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/f4052d1454c3dcd2a224fa667dcdc311f0af7720/research_notes/portfolio/2026-12-12_r50/pi_seven/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/0aa36b0d3657e2bd063d18219591c9b475e8dc32/research_notes/portfolio/2026-12-12_r50/pi_three/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/e4d45cceb7ea6e2b59b4643e6fd44351d3887432/research_notes/portfolio/2026-12-12_r50/pi_three_alt/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T17:38:48Z",
+        "at": "2026-12-12T19:10:03Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/dbeac19f08d79a7f2e4fca63e41d8b065bbe738b/research_notes/portfolio/2026-12-12_r50/pi_power/README.md",
-        "summary_zh": "对两族秩五加权和，给出所有 p≥5、a,N≥1 下相邻层模 p^(5a) 同余证明及一般秩商转移的初等因子。秩七为指定素数及有限层的全 N 核验。"
-      }
+        "source": "https://github.com/awdawmip/enterprise-math/blob/e4d45cceb7ea6e2b59b4643e6fd44351d3887432/research_notes/portfolio/2026-12-12_r50/pi_three_alt/README.md",
+        "summary_zh": "去掉基数后用奇偶分离的六维商确定 W(3M)＋27W(M) 的精确三进赋值，额外因子为中央二项式的七次方和 2M＋1。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T17:38:48Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/dbeac19f08d79a7f2e4fca63e41d8b065bbe738b/research_notes/portfolio/2026-12-12_r50/pi_power/README.md",
+          "summary_zh": "对两族秩五加权和，给出所有 p≥5、a,N≥1 下相邻层模 p^(5a) 同余证明及一般秩商转移的初等因子。秩七为指定素数及有限层的全 N 核验。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T18:58:24Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/a81bb9535e167fb17fb33729bad0eed02b815484/research_notes/portfolio/2026-12-12_r50/gauss_dual/README.md",
+          "summary_zh": "推广两种 Gauss 互补参数权至任意 p 进参数与整倍截断，给三倍精度修正，并分别处理中央参数的极点重合。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:08:57Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/b7533c1b384626a2e7107bd2d6db36434defdaab/research_notes/portfolio/2026-12-12_r50/pi_residue/README.md",
+          "summary_zh": "两条秩五和式精确分出末项与长度的五次方，覆盖五进奇异商。两族各有唯一七进零点，模 2401 分别为 173、968。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:09:21Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/f4052d1454c3dcd2a224fa667dcdc311f0af7720/research_notes/portfolio/2026-12-12_r50/pi_seven/README.md",
+          "summary_zh": "由已有含参求和的有限终止式与 28 列秩证书，得到 Gourevitch 秩七和在 p≥5、任意幂次 a、任意整倍截断的模 p^(7a) 同余。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:09:42Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/0aa36b0d3657e2bd063d18219591c9b475e8dc32/research_notes/portfolio/2026-12-12_r50/pi_three/README.md",
+          "summary_zh": "三进核在总次数至多七时只剩三条差分方向。用 63 个终止泛函给出短证明，与大素数情形合并覆盖所有奇素数。"
+        }
+      ]
     },
     {
       "mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
@@ -1875,16 +2002,26 @@
       "evidence": [
         "research_task_records/RS-OAI7-116-A-20261007-6F2A81/TP2-2F98D558CBBC7F200E7D.json",
         "research_notes/portfolio/2026-12-05_r46/words/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/aa6c9d9368b63d0bb3a557f043fb86622d83e999/research_notes/portfolio/2026-12-12_r50/words/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/aa6c9d9368b63d0bb3a557f043fb86622d83e999/research_notes/portfolio/2026-12-12_r50/words/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/84fa4256c686de41f5576193f9078a9ad88767e5/research_notes/portfolio/2026-12-12_r50/word_moments/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T15:59:17Z",
+        "at": "2026-12-12T19:03:38Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/aa6c9d9368b63d0bb3a557f043fb86622d83e999/research_notes/portfolio/2026-12-12_r50/words/README.md",
-        "summary_zh": "原字母与形式恒等两版，12、13 维首碰撞均在长度 30。完整重跑 2³² 个词，14 维至 32 全分离。另得两版渐近维数下界。"
-      }
+        "source": "https://github.com/awdawmip/enterprise-math/blob/84fa4256c686de41f5576193f9078a9ad88767e5/research_notes/portfolio/2026-12-12_r50/word_moments/README.md",
+        "summary_zh": "等长二元词与给定不同非零有理数，反推前六阶的最小维数为 2、4、7、11、17、24。全长分离上界降至平方根阶。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T15:59:17Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/aa6c9d9368b63d0bb3a557f043fb86622d83e999/research_notes/portfolio/2026-12-12_r50/words/README.md",
+          "summary_zh": "原字母与形式恒等两版，12、13 维首碰撞均在长度 30。完整重跑 2³² 个词，14 维至 32 全分离。另得两版渐近维数下界。"
+        }
+      ]
     },
     {
       "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
@@ -2322,16 +2459,34 @@
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
         "research_task_records/GV-GEO8-BORSUK-R6-PERSISTENT-LINE-DRIVER/TP2-554B1F91AAE6D2399881.json",
-        "https://github.com/awdawmip/enterprise-math/blob/304e1fe9ca83162f30ee9043bbe4cf1045dbb7fc/research_notes/portfolio/2026-12-12_r50/cube_lens/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/304e1fe9ca83162f30ee9043bbe4cf1045dbb7fc/research_notes/portfolio/2026-12-12_r50/cube_lens/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/f9ee32ce96a13bcc45d25d16c681500613830458/research_notes/portfolio/2026-12-12_r50/lens_chords/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/c7c0ef8853d474dcf1c25ee9d29d00e288172325/research_notes/portfolio/2026-12-12_r50/lens_cylinder/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T16:13:16Z",
+        "at": "2026-12-12T19:10:22Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/304e1fe9ca83162f30ee9043bbe4cf1045dbb7fc/research_notes/portfolio/2026-12-12_r50/cube_lens/README.md",
-        "summary_zh": "六维完整透镜任意锥顶、任意旋转的立方体面锥，总有一片直径大于 1.0909353995。加规定水平条带仍大于 1.0378973373。一般分割未决。"
-      }
+        "source": "https://github.com/awdawmip/enterprise-math/blob/c7c0ef8853d474dcf1c25ee9d29d00e288172325/research_notes/portfolio/2026-12-12_r50/lens_cylinder/README.md",
+        "summary_zh": "全部水平条带相交且一条标架轴平行时，求出单锥顶与十二独立偏置的精确极小极大和临界宽度。一般方向仍开。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T16:13:16Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/304e1fe9ca83162f30ee9043bbe4cf1045dbb7fc/research_notes/portfolio/2026-12-12_r50/cube_lens/README.md",
+          "summary_zh": "六维完整透镜任意锥顶、任意旋转的立方体面锥，总有一片直径大于 1.0909353995。加规定水平条带仍大于 1.0378973373。一般分割未决。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T19:04:02Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/f9ee32ce96a13bcc45d25d16c681500613830458/research_notes/portfolio/2026-12-12_r50/lens_chords/README.md",
+          "summary_zh": "六维立方体面锥分区，完整透镜的直径下界严格超过 1.138，四条水平收缩带下至少 1.064。一般 Borsuk 上界未改。"
+        }
+      ]
     },
     {
       "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830",
@@ -2346,9 +2501,17 @@
         "research_objective_heads/OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830.json",
         "research_objective_records/OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830/OG-7A3E19C4D8B2056F1A92.json",
         "research_notes/portable_direct/GEO6_ONHOUR_EFFECTIVE_REVIEW_AUTHORITY_20261201.md",
-        "research_notes/portable_direct/GEO6_DECORATED_CARRIER_DIRECT_GAUGE_ORBIT_RECHECK_20261202_68f51e00.md"
+        "research_notes/portable_direct/GEO6_DECORATED_CARRIER_DIRECT_GAUGE_ORBIT_RECHECK_20261202_68f51e00.md",
+        "https://github.com/awdawmip/enterprise-math/blob/5c082498329fc95b528c529f27a92f56e707bbfc/research_notes/portfolio/2026-12-12_r50/geo6/README.md"
       ],
-      "recheck_after": null
+      "recheck_after": null,
+      "research_update": {
+        "status": "AUTHOR_EVIDENCE",
+        "at": "2026-12-12T18:35:28Z",
+        "service_credit": false,
+        "source": "https://github.com/awdawmip/enterprise-math/blob/5c082498329fc95b528c529f27a92f56e707bbfc/research_notes/portfolio/2026-12-12_r50/geo6/README.md",
+        "summary_zh": "重算 216 条审查及 12 项选择条件，检出第三代任务书要求的一条接受审查已被精确隔离。可用证据保留 9 项部分支持，3 项未决。"
+      }
     },
     {
       "mother_problem_id": "OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE",
@@ -2974,16 +3137,34 @@
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
         "research_task_records/RTASK-POWER-HIGH-ERASURE-SPARSE-20260927/TP2-89CBBF51A73C72E8AC03.json",
-        "https://github.com/awdawmip/enterprise-math/blob/a4e30fdf019287b7e7dd624796d646c313d9eaae/research_notes/portfolio/2026-12-12_r50/power_holes/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/a4e30fdf019287b7e7dd624796d646c313d9eaae/research_notes/portfolio/2026-12-12_r50/power_holes/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/5118e1aa7ada7571a3838e4b91732bdfaba8df38/research_notes/portfolio/2026-12-12_r50/power_positive/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/d2fbb8028fdfb6d4aeb145ad1d0ba3839ac4cf62/research_notes/portfolio/2026-12-12_r50/power_ninths/README.md"
       ],
       "recheck_after": null,
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T15:59:35Z",
+        "at": "2026-12-12T18:58:03Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/a4e30fdf019287b7e7dd624796d646c313d9eaae/research_notes/portfolio/2026-12-12_r50/power_holes/README.md",
-        "summary_zh": "在 e>s≥1、H=2e−s、跨度 3e 下至多挖 2s 孔。当且仅当 e≥6s+1 可达，给全部等号布局及 2s−1 孔的精确起点。"
-      }
+        "source": "https://github.com/awdawmip/enterprise-math/blob/d2fbb8028fdfb6d4aeb145ad1d0ba3839ac4cf62/research_notes/portfolio/2026-12-12_r50/power_ninths/README.md",
+        "summary_zh": "高擦除侧 e＜H≤⌊4e/3⌋ 的最多孔数为 5e/9＋O(1)，在 e＝9D、9D−1、9D−2、9D−3 四族给出精确值。"
+      },
+      "earlier_research_updates": [
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T15:59:35Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/a4e30fdf019287b7e7dd624796d646c313d9eaae/research_notes/portfolio/2026-12-12_r50/power_holes/README.md",
+          "summary_zh": "在 e>s≥1、H=2e−s、跨度 3e 下至多挖 2s 孔。当且仅当 e≥6s+1 可达，给全部等号布局及 2s−1 孔的精确起点。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T18:57:42Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/5118e1aa7ada7571a3838e4b91732bdfaba8df38/research_notes/portfolio/2026-12-12_r50/power_positive/README.md",
+          "summary_zh": "H＝2e＋s 时，在最小跨度下找出可挖孔数闭式，统一成立到 s＝3e＋9。下一点在 e≥3 时恰好多一孔。"
+        }
+      ]
     },
     {
       "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
@@ -2995,9 +3176,17 @@
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
         "research_task_records/RS-DRIVER-PRIME-FUSION-F2-REVISION-REVIEW-INTEGRATION/TP2-8A353708D7CBCCD388B8.json",
-        "https://github.com/awdawmip/enterprise-math/blob/3476c848cbc7b8f37ffaf9a559f8abca6ba8f94b/research_notes/driver/2026-12-03_prime_fusion_residual_operation_filtration_bdf70c9f.md"
+        "https://github.com/awdawmip/enterprise-math/blob/3476c848cbc7b8f37ffaf9a559f8abca6ba8f94b/research_notes/driver/2026-12-03_prime_fusion_residual_operation_filtration_bdf70c9f.md",
+        "https://github.com/awdawmip/enterprise-math/blob/6698d9dad7a7994bd8da9224792fa18f766f4b83/research_notes/portfolio/2026-12-12_r50/fusion_labels/README.md"
       ],
-      "recheck_after": null
+      "recheck_after": null,
+      "research_update": {
+        "status": "AUTHOR_EVIDENCE",
+        "at": "2026-12-12T19:03:05Z",
+        "service_credit": false,
+        "source": "https://github.com/awdawmip/enterprise-math/blob/6698d9dad7a7994bd8da9224792fa18f766f4b83/research_notes/portfolio/2026-12-12_r50/fusion_labels/README.md",
+        "summary_zh": "整数平方检验从有向融合根中选出两个指定相位。最短幅度法首错 H＝221，全部例外由秩一椭圆曲线生成。F2 集成另行核验。"
+      }
     },
     {
       "mother_problem_id": "OBJ-PUBLIC-MATH-ABSORPTION-20261007",
@@ -4027,26 +4216,30 @@
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": false,
-      "availability_reason": "RECHECK_CONFIRMED_COMPLETED_CHILD; Gen2 TP2-0B9541A191FE5231A19B, RR-2280B8F2EFAAD8463C92 PASS, all six external-prior-art rows classified within named finite audited set, DR-7EAFB91608E439734348 ACCEPTED/ARCHIVE terminal. Exact original backlog-equalshare-20261201-1330-filament-exact SUCCEEDED DONE/COMPLETE no active claim. Earlier J1-only frontier is superseded by full six-row Result. No distinct uncompleted scoped scientific unit verified; OPEN parent retained, no implied novelty or global literature completeness. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
+      "availability_reason": "三项当前子任务均已完成，没有待派项。两项已绑定当前目标代次，独立复算任务早于该代次生效，无法补作追溯绑定。母题保留开放，暂不重复派发。",
       "evidence": [
         "research_objective_heads/RS-NATIVE-FILAMENT-COUPLED-SELECTION-INDEPENDENT-AUDIT.json",
         "https://github.com/awdawmip/enterprise-math/blob/59d7bb7ffe1ec727418b8ff7ea98ff0d4b5953b2/research_objective_records/RS-NATIVE-FILAMENT-COUPLED-SELECTION-INDEPENDENT-AUDIT/OG-7190F25EA3CAE970C90A.json",
         "https://github.com/awdawmip/enterprise-math/blob/33fe608e15a079a32a345ffdd704369f821e0fb4/research_task_records/RS-NATIVE-FILAMENT-POSTAUDIT-HYPERBOLA-JOUKOWSKI-EXTERNAL-PRIOR-ART-AUDIT/TP2-0B9541A191FE5231A19B.json",
         "https://github.com/awdawmip/enterprise-math/blob/33fe608e15a079a32a345ffdd704369f821e0fb4/research_result_records/RS-NATIVE-FILAMENT-POSTAUDIT-HYPERBOLA-JOUKOWSKI-EXTERNAL-PRIOR-ART-AUDIT/RR-2280B8F2EFAAD8463C92.json",
         "https://github.com/awdawmip/enterprise-math/blob/33fe608e15a079a32a345ffdd704369f821e0fb4/research_result_reviews/RR-2280B8F2EFAAD8463C92/DR-7EAFB91608E439734348.json",
-        "https://github.com/awdawmip/enterprise-math/blob/c61e883a07bfd873eb87d8ac2c23e442c7da992d/research_notes/portfolio/2026-12-05_r39/congruences/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/c61e883a07bfd873eb87d8ac2c23e442c7da992d/research_notes/portfolio/2026-12-05_r39/congruences/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/55c97ab0cc15da2c2a45b7e4c3c5cac931a8da7f/research_notes/portfolio/2026-12-12_r50/control/parent.md"
       ],
       "recheck_after": "2026-12-03T00:30:00Z",
-      "recovery_condition": "Authorized Driver checks objective-level remaining review obligations and exact current scoped continuation or disposition; do not repeat six-row comparison or historical accepted replication; re-enable only on actual executable evidence.",
+      "recovery_condition": "出现可独立执行的新科学问题时复核预算。母题闭合另需处理旧任务的正式迁移或分离，并核清目标要求的独立审查。",
       "last_recheck": {
-        "as_of": "2026-12-12T07:38:45.973742+00:00",
-        "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
-        "inventory_snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
-        "full_source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
-        "pending_inventory_snapshot_id": "INV-978725f9e558c28f2b04688af5fdeb42",
+        "as_of": "2026-12-12T19:07:02.420904+00:00",
+        "source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
+        "full_source_commit": "f9ee32ce96a13bcc45d25d16c681500613830458",
+        "inventory_snapshot_id": "INV-4fb924d0f627ddca4a96f478f5ed9255",
+        "pending_inventory_snapshot_id": "INV-c4dd5670614c4de00e02077593508883",
         "matching_pending_publications": 0,
-        "finding": "The current external prior-art audit remains archived with its previously accepted narrowing. Neither filtered inventory nor full inventory supplies a new scientific unit in this scope. The parent remains open.",
-        "control_action": "Validate optional routing through the explicitly selected successor under a current Driver. This neither repeats the audit nor resolves outstanding parent-level review obligations. The old recheck date is retained until a distinct decision changes that condition."
+        "finding": "Three exact current child publications all DONE / COMPLETE. Only two terminal states contribute to the current OPEN objective generation. TP2-7022EC048DC373BFA4CB predates its first selection and fails the operational-tenure test. The separate external novelty re-execution belongs to a different lineage.",
+        "control_action": "Historical successor corrected and verified. Keep the original review and the six-row comparison archived. Check migration or detachment authority and outstanding review requirements separately before any parent-level disposition. Retain the earlier recheck date.",
+        "evidence": [
+          "https://github.com/awdawmip/enterprise-math/blob/55c97ab0cc15da2c2a45b7e4c3c5cac931a8da7f/research_notes/portfolio/2026-12-12_r50/control/parent.md"
+        ]
       },
       "previous_rechecks": [
         {
@@ -4062,6 +4255,18 @@
             "research_notes/portfolio/2026-12-04_r36/holds/filament_control.json",
             "research_driver_followup.py"
           ]
+        },
+        {
+          "as_of": "2026-12-12T07:38:45.973742+00:00",
+          "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
+          "inventory_snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
+          "full_source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
+          "pending_inventory_snapshot_id": "INV-978725f9e558c28f2b04688af5fdeb42",
+          "matching_pending_publications": 0,
+          "finding": "The current external prior-art audit remains archived with its previously accepted narrowing. Neither filtered inventory nor full inventory supplies a new scientific unit in this scope. The parent remains open.",
+          "control_action": "Validate optional routing through the explicitly selected successor under a current Driver. This neither repeats the audit nor resolves outstanding parent-level review obligations. The old recheck date is retained until a distinct decision changes that condition.",
+          "availability_reason": "RECHECK_CONFIRMED_COMPLETED_CHILD; Gen2 TP2-0B9541A191FE5231A19B, RR-2280B8F2EFAAD8463C92 PASS, all six external-prior-art rows classified within named finite audited set, DR-7EAFB91608E439734348 ACCEPTED/ARCHIVE terminal. Exact original backlog-equalshare-20261201-1330-filament-exact SUCCEEDED DONE/COMPLETE no active claim. Earlier J1-only frontier is superseded by full six-row Result. No distinct uncompleted scoped scientific unit verified; OPEN parent retained, no implied novelty or global literature completeness. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
+          "recovery_condition": "Authorized Driver checks objective-level remaining review obligations and exact current scoped continuation or disposition; do not repeat six-row comparison or historical accepted replication; re-enable only on actual executable evidence."
         }
       ]
     },
