@@ -1,0 +1,1326 @@
+{
+  "aggregate": {
+    "S11_four_bands": {
+      "max_optional": 50,
+      "overlap_12937": [
+        [
+          8,
+          1
+        ]
+      ],
+      "shapes": {
+        "12937": [
+          [
+            [
+              8,
+              8,
+              8,
+              9
+            ],
+            3501
+          ]
+        ],
+        "129842": [
+          [
+            [
+              0,
+              16,
+              16,
+              17
+            ],
+            67362
+          ]
+        ],
+        "139497": [
+          [
+            [
+              4,
+              16,
+              16,
+              17
+            ],
+            73992
+          ]
+        ],
+        "157793": [
+          [
+            [
+              8,
+              16,
+              16,
+              17
+            ],
+            86507
+          ]
+        ],
+        "238481": [
+          [
+            [
+              16,
+              16,
+              16,
+              17
+            ],
+            63161
+          ]
+        ],
+        "53377": [
+          [
+            [
+              4,
+              9,
+              14,
+              15
+            ],
+            53377
+          ],
+          [
+            [
+              8,
+              12,
+              12,
+              13
+            ],
+            30107
+          ]
+        ],
+        "5882": [
+          [
+            [
+              0,
+              8,
+              8,
+              8
+            ],
+            1066
+          ]
+        ],
+        "7157": [
+          [
+            [
+              4,
+              8,
+              8,
+              8
+            ],
+            1491
+          ]
+        ]
+      }
+    },
+    "S12": {
+      "P_Q_matches": [
+        {
+          "empty_Q": 0,
+          "first_range": [
+            68,
+            1396
+          ],
+          "permitted_empty_J": [],
+          "repeated": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "types": [
+            8,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "empty_Q": 1,
+          "first_range": [
+            67,
+            1395
+          ],
+          "permitted_empty_J": [],
+          "repeated": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "types": [
+            8,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "empty_Q": 1,
+          "first_range": [
+            179,
+            326
+          ],
+          "permitted_empty_J": [
+            0
+          ],
+          "repeated": [
+            1,
+            0
+          ],
+          "types": [
+            8,
+            4
+          ]
+        }
+      ],
+      "final": [
+        {
+          "empty_raw": 1,
+          "first_AB": 8,
+          "m": 3
+        }
+      ],
+      "max_optional": 8,
+      "max_types": 13,
+      "shapes": 517
+    }
+  },
+  "cyclic": {
+    "nontrivial_cycle_types": 21,
+    "split_min_max": {
+      "1,2": [
+        24,
+        160
+      ],
+      "1,3": [
+        38,
+        302
+      ],
+      "2,2": [
+        36,
+        274
+      ]
+    }
+  },
+  "gate": {
+    "13_exact": {
+      "certificate": {
+        "AA_split": {
+          "0,4": 70,
+          "1,3": 448,
+          "2,2": 406
+        },
+        "J": 3700,
+        "P": 419,
+        "Q": 3501,
+        "first": {
+          "AA": 37,
+          "AB": 163
+        },
+        "folds": {
+          "A": 70,
+          "AA": 924,
+          "AB": 2380,
+          "B": 126,
+          "empty": 1
+        },
+        "total": 7620
+      },
+      "charged": {
+        "fallback": 1
+      },
+      "separable_fee": {
+        "fallback": true
+      },
+      "tested": false
+    },
+    "19_all": {
+      "certificate": {
+        "AA_split": {
+          "0,0": 1,
+          "0,1": 8,
+          "0,2": 28,
+          "0,3": 56,
+          "0,4": 70,
+          "1,1": 36,
+          "1,2": 224,
+          "1,3": 448,
+          "2,2": 406
+        },
+        "J": 2303,
+        "P": 179,
+        "Q": 2251,
+        "first": {
+          "AA": 37,
+          "BA": 16
+        },
+        "folds": {
+          "A": 163,
+          "AA": 1277,
+          "B": 16,
+          "BA": 794,
+          "empty": 1
+        },
+        "total": 4733
+      },
+      "charged": {
+        "fallback": 1
+      },
+      "separable_fee": {
+        "fallback": true
+      },
+      "tested": false
+    },
+    "19_all_conditional": {
+      "best": [
+        903,
+        [
+          [
+            0,
+            2
+          ],
+          [
+            [
+              0,
+              7
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              7
+            ]
+          ]
+        ]
+      ],
+      "certificate": {
+        "AA_split": {
+          "0,0": 1,
+          "0,1": 8,
+          "0,2": 28,
+          "0,3": 56,
+          "0,4": 70,
+          "1,1": 36,
+          "1,2": 160,
+          "1,3": 302,
+          "2,2": 274
+        },
+        "J": 1961,
+        "P": 179,
+        "Q": 1909,
+        "first": {
+          "AA": 37,
+          "BA": 16
+        },
+        "folds": {
+          "A": 163,
+          "AA": 935,
+          "B": 16,
+          "BA": 794,
+          "empty": 1
+        },
+        "total": 4049
+      },
+      "charged": {
+        "J": 1955,
+        "P": 179,
+        "Q": 1909,
+        "orbit_block_visits": 893,
+        "permutation_index_steps": 303,
+        "prefix_index_entries": 49,
+        "profile_visits_for_index": 303,
+        "second_bucket_queries": 97
+      },
+      "externally_checked_fibers": 1909,
+      "label_orientations_in_fee_audit": 10439,
+      "raw": 10439,
+      "separable_fee": {
+        "best": [
+          898,
+          [
+            [
+              1,
+              2
+            ],
+            [
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ]
+            ]
+          ]
+        ],
+        "measured": {
+          "J": 1955,
+          "P": 179,
+          "Q": 1909,
+          "column_index_entries": 48,
+          "hidden_price_inputs": 0,
+          "joint_evaluations": 1909,
+          "orbit_block_visits": 893,
+          "permutation_index_steps": 303,
+          "prefix_index_entries": 49,
+          "profile_visits_for_index": 303,
+          "second_bucket_queries": 97,
+          "source_price_terms": 4926,
+          "visible_bit_scans": 25856,
+          "witness_keys": 6696
+        },
+        "raw": 10439,
+        "variable": 1874
+      },
+      "tested": true,
+      "unequal_fee_fibers": 1812
+    },
+    "19_all_hidden_A": {
+      "best": [
+        921,
+        [
+          [
+            1,
+            2
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      ],
+      "certificate": {
+        "AA_split": {
+          "0,0": 1,
+          "0,1": 7,
+          "0,2": 21,
+          "0,3": 35,
+          "0,4": 35,
+          "1,1": 28,
+          "1,2": 147,
+          "1,3": 245,
+          "2,2": 231
+        },
+        "J": 1472,
+        "P": 115,
+        "Q": 1428,
+        "first": {
+          "AA": 29,
+          "BA": 16
+        },
+        "folds": {
+          "A": 99,
+          "AA": 750,
+          "B": 16,
+          "BA": 562,
+          "empty": 1
+        },
+        "total": 3015
+      },
+      "charged": {
+        "J": 1472,
+        "P": 115,
+        "Q": 1428,
+        "orbit_block_visits": 750,
+        "permutation_index_steps": 201,
+        "prefix_index_entries": 47,
+        "profile_visits_for_index": 201,
+        "second_bucket_queries": 95
+      },
+      "externally_checked_fibers": 1428,
+      "label_orientations_in_fee_audit": 6413,
+      "raw": 10439,
+      "separable_fee": {
+        "best": [
+          908,
+          [
+            [
+              1,
+              2
+            ],
+            [
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          ]
+        ],
+        "measured": {
+          "J": 1472,
+          "P": 115,
+          "Q": 1428,
+          "hidden_price_inputs": 4,
+          "joint_evaluations": 1428,
+          "orbit_block_visits": 750,
+          "permutation_index_steps": 201,
+          "prefix_index_entries": 47,
+          "profile_visits_for_index": 201,
+          "second_bucket_queries": 95,
+          "visible_bit_scans": 17439,
+          "witness_keys": 4957
+        },
+        "raw": 10439,
+        "variable": 1410
+      },
+      "tested": true,
+      "unequal_fee_fibers": 1386
+    },
+    "19_all_hidden_B": {
+      "certificate": {
+        "AA_split": {
+          "0,0": 1,
+          "0,1": 8,
+          "0,2": 28,
+          "0,3": 56,
+          "0,4": 70,
+          "1,1": 36,
+          "1,2": 224,
+          "1,3": 448,
+          "2,2": 406
+        },
+        "J": 2055,
+        "P": 171,
+        "Q": 2011,
+        "first": {
+          "AA": 37,
+          "BA": 8
+        },
+        "folds": {
+          "A": 163,
+          "AA": 1277,
+          "B": 8,
+          "BA": 562,
+          "empty": 1
+        },
+        "total": 4237
+      },
+      "charged": {
+        "fallback": 1
+      },
+      "separable_fee": {
+        "fallback": true
+      },
+      "tested": false
+    },
+    "19_all_mixed_cycles": {
+      "best": [
+        915,
+        [
+          [
+            3,
+            2
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ]
+      ],
+      "certificate": {
+        "AA_split": {
+          "0,0": 1,
+          "0,1": 8,
+          "0,2": 28,
+          "0,3": 56,
+          "0,4": 70,
+          "1,1": 36,
+          "1,2": 24,
+          "1,3": 76,
+          "2,2": 108
+        },
+        "J": 1433,
+        "P": 179,
+        "Q": 1381,
+        "first": {
+          "AA": 37,
+          "BA": 16
+        },
+        "folds": {
+          "A": 163,
+          "AA": 407,
+          "B": 16,
+          "BA": 794,
+          "empty": 1
+        },
+        "total": 2993
+      },
+      "charged": {
+        "J": 1413,
+        "P": 179,
+        "Q": 1381,
+        "orbit_block_visits": 263,
+        "permutation_index_steps": 303,
+        "prefix_index_entries": 25,
+        "profile_visits_for_index": 303,
+        "second_bucket_queries": 73
+      },
+      "externally_checked_fibers": 1381,
+      "label_orientations_in_fee_audit": 10439,
+      "raw": 10439,
+      "separable_fee": {
+        "best": [
+          914,
+          [
+            [
+              1
+            ],
+            [
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ]
+          ]
+        ],
+        "measured": {
+          "J": 1413,
+          "P": 179,
+          "Q": 1381,
+          "column_index_entries": 200,
+          "hidden_price_inputs": 0,
+          "joint_evaluations": 1381,
+          "orbit_block_visits": 263,
+          "permutation_index_steps": 303,
+          "prefix_index_entries": 25,
+          "profile_visits_for_index": 303,
+          "second_bucket_queries": 73,
+          "source_price_terms": 4112,
+          "visible_bit_scans": 17408,
+          "witness_keys": 4720
+        },
+        "raw": 10439,
+        "variable": 1346
+      },
+      "tested": true,
+      "unequal_fee_fibers": 1285
+    },
+    "19_exact": {
+      "best": [
+        903,
+        [
+          [
+            0,
+            2
+          ],
+          [
+            [
+              0,
+              7
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              7
+            ]
+          ]
+        ]
+      ],
+      "certificate": {
+        "AA_split": {
+          "0,4": 70,
+          "1,3": 448,
+          "2,2": 406
+        },
+        "J": 1543,
+        "P": 179,
+        "Q": 1491,
+        "first": {
+          "AA": 37,
+          "BA": 16
+        },
+        "folds": {
+          "A": 70,
+          "AA": 924,
+          "B": 1,
+          "BA": 495,
+          "empty": 1
+        },
+        "total": 3213
+      },
+      "charged": {
+        "J": 1543,
+        "P": 179,
+        "Q": 1491,
+        "orbit_block_visits": 924,
+        "permutation_index_steps": 163,
+        "prefix_index_entries": 37,
+        "profile_visits_for_index": 163,
+        "second_bucket_queries": 53
+      },
+      "externally_checked_fibers": 1491,
+      "label_orientations_in_fee_audit": 7157,
+      "raw": 7157,
+      "separable_fee": {
+        "best": [
+          898,
+          [
+            [
+              1,
+              2
+            ],
+            [
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ]
+            ]
+          ]
+        ],
+        "measured": {
+          "J": 1543,
+          "P": 179,
+          "Q": 1491,
+          "hidden_price_inputs": 0,
+          "joint_evaluations": 1491,
+          "orbit_block_visits": 924,
+          "permutation_index_steps": 163,
+          "prefix_index_entries": 37,
+          "profile_visits_for_index": 163,
+          "second_bucket_queries": 53,
+          "visible_bit_scans": 21288,
+          "witness_keys": 5960
+        },
+        "raw": 7157,
+        "variable": 1488
+      },
+      "tested": true,
+      "unequal_fee_fibers": 1453
+    },
+    "24_exact": {
+      "best": [
+        903,
+        [
+          [
+            0,
+            2
+          ],
+          [
+            [
+              0,
+              7
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              7
+            ]
+          ]
+        ]
+      ],
+      "certificate": {
+        "AA_split": {
+          "0,4": 70,
+          "1,3": 448,
+          "2,2": 406
+        },
+        "J": 1103,
+        "P": 164,
+        "Q": 1066,
+        "first": {
+          "AA": 37,
+          "BA": 1
+        },
+        "folds": {
+          "A": 70,
+          "AA": 924,
+          "B": 1,
+          "BA": 70,
+          "empty": 1
+        },
+        "total": 2333
+      },
+      "charged": {
+        "J": 1103,
+        "P": 164,
+        "Q": 1066,
+        "orbit_block_visits": 924,
+        "permutation_index_steps": 163,
+        "prefix_index_entries": 37,
+        "profile_visits_for_index": 163,
+        "second_bucket_queries": 38
+      },
+      "externally_checked_fibers": 1066,
+      "label_orientations_in_fee_audit": 5882,
+      "raw": 5882,
+      "separable_fee": {
+        "best": [
+          898,
+          [
+            [
+              1,
+              2
+            ],
+            [
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ]
+            ]
+          ]
+        ],
+        "measured": {
+          "J": 1103,
+          "P": 164,
+          "Q": 1066,
+          "hidden_price_inputs": 0,
+          "joint_evaluations": 1066,
+          "orbit_block_visits": 924,
+          "permutation_index_steps": 163,
+          "prefix_index_entries": 37,
+          "profile_visits_for_index": 163,
+          "second_bucket_queries": 38,
+          "visible_bit_scans": 15904,
+          "witness_keys": 4256
+        },
+        "raw": 5882,
+        "variable": 1064
+      },
+      "tested": true,
+      "unequal_fee_fibers": 1051
+    },
+    "small_charged_hidden": {
+      "best": [
+        967,
+        [
+          [
+            3,
+            1
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      ],
+      "certificate": {
+        "AA_split": {
+          "0,0": 1,
+          "0,1": 3,
+          "0,2": 3,
+          "0,3": 1,
+          "1,1": 6,
+          "1,2": 5,
+          "1,3": 3,
+          "2,2": 6
+        },
+        "J": 78,
+        "P": 12,
+        "Q": 68,
+        "first": {
+          "AA": 7,
+          "BA": 4
+        },
+        "folds": {
+          "A": 7,
+          "AA": 28,
+          "B": 1,
+          "BA": 31,
+          "empty": 1
+        },
+        "total": 158
+      },
+      "charged": {
+        "J": 78,
+        "P": 12,
+        "Q": 68,
+        "orbit_block_visits": 27,
+        "permutation_index_steps": 27,
+        "prefix_index_entries": 15,
+        "profile_visits_for_index": 27,
+        "second_bucket_queries": 30
+      },
+      "externally_checked_fibers": 68,
+      "label_orientations_in_fee_audit": 287,
+      "raw": 2162,
+      "separable_fee": {
+        "best": [
+          964,
+          [
+            [
+              1,
+              2
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          ]
+        ],
+        "measured": {
+          "J": 78,
+          "P": 12,
+          "Q": 68,
+          "column_index_entries": 6,
+          "hidden_price_inputs": 16,
+          "joint_evaluations": 68,
+          "orbit_block_visits": 27,
+          "permutation_index_steps": 27,
+          "prefix_index_entries": 15,
+          "profile_visits_for_index": 27,
+          "second_bucket_queries": 30,
+          "source_price_terms": 24,
+          "visible_bit_scans": 346,
+          "witness_keys": 268
+        },
+        "raw": 2162,
+        "variable": 66
+      },
+      "tested": true,
+      "unequal_fee_fibers": 65
+    },
+    "small_empty": {
+      "best": [
+        1000,
+        [
+          [],
+          []
+        ]
+      ],
+      "certificate": {
+        "AA_split": {
+          "0,0": 1
+        },
+        "J": 6,
+        "P": 2,
+        "Q": 5,
+        "first": {
+          "AA": 1,
+          "BA": 1
+        },
+        "folds": {
+          "A": 1,
+          "AA": 1,
+          "B": 1,
+          "BA": 1,
+          "empty": 1
+        },
+        "total": 13
+      },
+      "charged": {
+        "J": 6,
+        "P": 2,
+        "Q": 5,
+        "orbit_block_visits": 1,
+        "permutation_index_steps": 1,
+        "prefix_index_entries": 1,
+        "profile_visits_for_index": 1,
+        "second_bucket_queries": 2
+      },
+      "externally_checked_fibers": 5,
+      "label_orientations_in_fee_audit": 11,
+      "raw": 11,
+      "separable_fee": {
+        "best": [
+          1000,
+          [
+            [],
+            []
+          ]
+        ],
+        "measured": {
+          "J": 6,
+          "P": 2,
+          "Q": 5,
+          "hidden_price_inputs": 4,
+          "joint_evaluations": 5,
+          "orbit_block_visits": 1,
+          "permutation_index_steps": 1,
+          "prefix_index_entries": 1,
+          "profile_visits_for_index": 1,
+          "second_bucket_queries": 2,
+          "visible_bit_scans": 0,
+          "witness_keys": 0
+        },
+        "raw": 11,
+        "variable": 0
+      },
+      "tested": true,
+      "unequal_fee_fibers": 0
+    }
+  },
+  "late": {
+    "reconstructed": {
+      "13": {
+        "at_most": {
+          "diagonal": 37,
+          "intersections": 17,
+          "ordered": 7551,
+          "single": 326,
+          "total": 4121
+        },
+        "maximal": {
+          "diagonal": 28,
+          "intersections": 17,
+          "ordered": 6020,
+          "single": 196,
+          "total": 3221
+        }
+      },
+      "19": {
+        "at_most": {
+          "diagonal": 38,
+          "intersections": 17,
+          "ordered": 4102,
+          "single": 178,
+          "total": 2249
+        },
+        "maximal": {
+          "diagonal": 29,
+          "intersections": 17,
+          "ordered": 2809,
+          "single": 71,
+          "total": 1491
+        }
+      },
+      "24": {
+        "at_most": {
+          "diagonal": 37,
+          "intersections": 17,
+          "ordered": 2843,
+          "single": 164,
+          "total": 1605
+        },
+        "maximal": {
+          "diagonal": 28,
+          "intersections": 17,
+          "ordered": 1960,
+          "single": 71,
+          "total": 1066
+        }
+      },
+      "control_13": {
+        "diagonal": 28,
+        "intersections": 17,
+        "ordered": 6580,
+        "single": 196,
+        "total": 3501
+      }
+    },
+    "small_domains": 1650,
+    "small_raw": 31405
+  },
+  "negative": {
+    "deletion_fails": [
+      [
+        0,
+        [
+          1000,
+          0
+        ],
+        [
+          982,
+          9
+        ]
+      ],
+      [
+        1,
+        [
+          1000,
+          0
+        ],
+        [
+          976,
+          12
+        ]
+      ],
+      [
+        2,
+        [
+          1000,
+          0
+        ],
+        [
+          970,
+          15
+        ]
+      ],
+      [
+        3,
+        [
+          1000,
+          0
+        ],
+        [
+          964,
+          18
+        ]
+      ],
+      [
+        4,
+        [
+          1000,
+          0
+        ],
+        [
+          958,
+          21
+        ]
+      ],
+      [
+        5,
+        [
+          1000,
+          0
+        ],
+        [
+          952,
+          24
+        ]
+      ],
+      [
+        6,
+        [
+          1000,
+          0
+        ],
+        [
+          946,
+          27
+        ]
+      ],
+      [
+        7,
+        [
+          1000,
+          0
+        ],
+        [
+          940,
+          30
+        ]
+      ]
+    ],
+    "maximal_vs_at_most_cost": [
+      1,
+      0
+    ],
+    "separate_swaps": [
+      [
+        927,
+        36
+      ],
+      [
+        934,
+        33
+      ]
+    ],
+    "two_candidates": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "omit_one_split": {
+    "(1, 2)": 4177,
+    "(1, 3)": 4341,
+    "(2, 2)": 4313
+  },
+  "small": {
+    "fibers": 9755,
+    "fixtures": 720,
+    "labeled": 79956
+  },
+  "static": {
+    "posthoc_checks": 1683,
+    "preflight": {
+      "difference_terms": 162,
+      "excluded_by_moment": 81,
+      "moment_corrections": 48,
+      "moment_terms": 72,
+      "pivot_terms": 192,
+      "terms": 231,
+      "tested_transpositions": 84
+    },
+    "transpositions": {
+      "(1, 2)": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "(1, 3)": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "(2, 2)": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ]
+    }
+  }
+}
