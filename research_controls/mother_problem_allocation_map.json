@@ -1,8 +1,8 @@
 {
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_ALLOCATION_MAP_V1",
-  "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
-  "inventory_snapshot_id": "INV-e109c0dcf182fd13208787d428775b68",
-  "as_of": "2026-12-05T03:24:36.608342+00:00",
+  "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
+  "inventory_snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
+  "as_of": "2026-12-12T07:30:47.906382+00:00",
   "authority": "RESOURCE_ALLOCATION_ONLY_NOT_OBJECTIVE_TASK_CLAIM_OR_MATHEMATICAL_AUTHORITY",
   "mapping_report_path": "research_notes/control_audits/2026-12-01_equal_mother_f8fa80/mother_problem_mapping.md",
   "mapping_audit_baseline": {
@@ -35,21 +35,23 @@
     }
   },
   "current_inventory_evidence": {
-    "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
-    "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
+    "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
+    "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
     "all_tasks": {
-      "initial_request_id": "codex-e37119-r49-all",
-      "snapshot_id": "INV-e109c0dcf182fd13208787d428775b68",
-      "as_of": "2026-12-05T03:24:36.608342+00:00",
+      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-inventory1",
+      "snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
+      "as_of": "2026-12-12T07:30:47.906382+00:00",
       "pages": 6,
-      "unique_tasks_returned": 554
+      "unique_tasks_returned": 554,
+      "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709"
     },
     "needs_dispatch": {
-      "initial_request_id": "codex-e37119-r49-pending",
-      "snapshot_id": "INV-3f3072ad3e50e2cd08cfe93ca6b6e36a",
-      "as_of": "2026-12-05T03:28:33.731704+00:00",
+      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-pending1",
+      "snapshot_id": "INV-978725f9e558c28f2b04688af5fdeb42",
+      "as_of": "2026-12-12T07:38:45.973742+00:00",
       "pages": 4,
-      "unique_tasks_returned": 350
+      "unique_tasks_returned": 350,
+      "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2"
     },
     "dispatch_counts": {
       "AWAITING_REVIEW": 1,
@@ -65,13 +67,14 @@
       "status_verified_at": "2026-12-04T23:48:55+08:00",
       "current_control_source_at_activation": "acfc0021d4983ac5e68999da12264fd7a663f2e5",
       "reviewed_execution_code_source": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
-      "earlier_execution_code": "377d036316e10ade56d6c555358cd394e73a6e90"
+      "earlier_execution_code": "377d036316e10ade56d6c555358cd394e73a6e90",
+      "scope": "Historical activation only. The latest inventory receipts separately identify the execution code observed for this read."
     },
     "publication_pair_match": "Every native NEEDS_DISPATCH task and publication pair matched its assignment and every row matched the full inventory. The one additional registry binding is the exact publication now in native AWAITING_REVIEW.",
-    "source_verification": "All 351 registered publication records and their 351 taskbook blobs, 25 objective heads and their 25 hash-bound selected generation records at source_commit. Candidate fields in counts cover only current native NEEDS_DISPATCH publications; assignment_registry_counts includes the designated review publication.",
+    "source_verification": "Verified 351 publication records, their 351 taskbook blobs, 25 objective heads and 25 SHA-256-bound generations on each of the full and filtered Source commits and the published research revision. All 752 paths and bytes agree. Counts refer to NEEDS_DISPATCH except the full inventory and assignment registry.",
     "source_routing_overlay": {
-      "source_commit": "acfc0021d4983ac5e68999da12264fd7a663f2e5",
-      "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
+      "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
+      "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
       "native_pending_publication_pairs": 350,
       "source_review_only_among_native_pending": 0,
       "native_pending_pairs_outside_this_review_only_gate": 350,
@@ -79,8 +82,8 @@
       "task_id": "RS-A3-A4-GENERATED-SUPPORT",
       "publication_id": "TP2-A60A8F985112CCF96B3B",
       "exact_task_read": {
-        "request_id": "e37119-r36-activated-a3a4",
-        "observed_at": "2026-12-04T15:50:05.067722+00:00",
+        "request_id": "codex-em-balance-20261212-072524-7f3c-a3a4",
+        "observed_at": "2026-12-12T07:37:43.112227+00:00",
         "native_state": "FROZEN_RETURN",
         "native_dispatch_state": "AWAITING_REVIEW",
         "publication_evidence_status": "LEGACY_FROZEN_RETURN_PENDING_DRIVER_REVIEW",
@@ -332,11 +335,29 @@
       "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf"
     },
     "latest_verified_recheck": {
-      "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
-      "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
-      "same_rows_and_fields_as_activation": false,
-      "same_rows_and_fields_as_previous_verified_read": true,
+      "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
+      "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
       "full_and_pending": {
+        "all": {
+          "source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
+          "snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
+          "as_of": "2026-12-12T07:30:47.906382+00:00",
+          "initial_request": "codex-em-balance-20261212-072524-7f3c-inventory1",
+          "pages": 6,
+          "rows": 554,
+          "canonical_rows_sha256": "aafe514c9230ed117bda38342e5fb61918ee24ef509fa69f1ac4397b78bca50c"
+        },
+        "pending": {
+          "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
+          "snapshot_id": "INV-978725f9e558c28f2b04688af5fdeb42",
+          "as_of": "2026-12-12T07:38:45.973742+00:00",
+          "initial_request": "codex-em-balance-20261212-072524-7f3c-pending1",
+          "pages": 4,
+          "rows": 350,
+          "canonical_rows_sha256": "1b65bac33773bec6a3d809248d310c5eeb51b62d2aac440cb2b8ce49aa8cbe3f"
+        }
+      },
+      "prior_full_and_pending": {
         "all": {
           "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
           "snapshot_id": "INV-e109c0dcf182fd13208787d428775b68",
@@ -356,28 +377,27 @@
           "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
         }
       },
-      "prior_full_and_pending": {
-        "all": {
-          "source_commit": "f40c9f9df0037cc0c7fe9b9d85cdf152343b08f8",
-          "snapshot_id": "INV-60b07987bca6fe67d6561b1e7ee7ae9e",
-          "as_of": "2026-12-05T03:07:51.269725+00:00",
-          "initial_request": "codex-e37119-r48-all",
-          "pages": 6,
-          "rows": 554,
-          "canonical_rows_sha256": "6e5acdf00098e2180bc11c2158dc726680d347622f947932608d7de162cf40d3"
-        },
-        "pending": {
-          "source_commit": "f40c9f9df0037cc0c7fe9b9d85cdf152343b08f8",
-          "snapshot_id": "INV-9585d3339749e12dfa9593fb266eb0bf",
-          "as_of": "2026-12-05T03:11:16.564821+00:00",
-          "initial_request": "codex-e37119-r48-pending",
-          "pages": 4,
-          "rows": 350,
-          "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
-        }
+      "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
+      "same_rows_and_fields_as_previous_verified_read": null,
+      "longitudinal_scope": "Counts and current publication bindings were checked. No field-by-field comparison to the earlier raw inventory is asserted.",
+      "same_exact_pending_rows_as_subset_of_all": true,
+      "raw_source_file_count": 752,
+      "selected_bytes_manifest_sha256": "99e127c84eb339253ba213b3f837633ab5117806143580597b0d8436afe96166",
+      "matched_source_commits": [
+        "89ce7811d8282e7177002cde1d9f27b4bf881709",
+        "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
+        "5917ac9575795f1e89fbea87b87ef4c001b23076"
+      ],
+      "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
+      "pending_research_states": {
+        "READY": 218,
+        "HANDOFF_READY": 95,
+        "FROZEN_RETURN": 11
       },
-      "changed_task_fields": {},
-      "pending_rows_changed": false
+      "pending_governance_states": {
+        "HANDOFF_READY": 10,
+        "READY": 16
+      }
     },
     "previous_verified_rechecks": [
       {
@@ -790,6 +810,54 @@
         },
         "changed_task_fields": {},
         "pending_rows_changed": false
+      },
+      {
+        "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
+        "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf",
+        "same_rows_and_fields_as_activation": false,
+        "same_rows_and_fields_as_previous_verified_read": true,
+        "full_and_pending": {
+          "all": {
+            "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
+            "snapshot_id": "INV-e109c0dcf182fd13208787d428775b68",
+            "as_of": "2026-12-05T03:24:36.608342+00:00",
+            "initial_request": "codex-e37119-r49-all",
+            "pages": 6,
+            "rows": 554,
+            "canonical_rows_sha256": "6e5acdf00098e2180bc11c2158dc726680d347622f947932608d7de162cf40d3"
+          },
+          "pending": {
+            "source_commit": "30a0cde0872c9c61925710e2ba42ee295564ba45",
+            "snapshot_id": "INV-3f3072ad3e50e2cd08cfe93ca6b6e36a",
+            "as_of": "2026-12-05T03:28:33.731704+00:00",
+            "initial_request": "codex-e37119-r49-pending",
+            "pages": 4,
+            "rows": 350,
+            "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
+          }
+        },
+        "prior_full_and_pending": {
+          "all": {
+            "source_commit": "f40c9f9df0037cc0c7fe9b9d85cdf152343b08f8",
+            "snapshot_id": "INV-60b07987bca6fe67d6561b1e7ee7ae9e",
+            "as_of": "2026-12-05T03:07:51.269725+00:00",
+            "initial_request": "codex-e37119-r48-all",
+            "pages": 6,
+            "rows": 554,
+            "canonical_rows_sha256": "6e5acdf00098e2180bc11c2158dc726680d347622f947932608d7de162cf40d3"
+          },
+          "pending": {
+            "source_commit": "f40c9f9df0037cc0c7fe9b9d85cdf152343b08f8",
+            "snapshot_id": "INV-9585d3339749e12dfa9593fb266eb0bf",
+            "as_of": "2026-12-05T03:11:16.564821+00:00",
+            "initial_request": "codex-e37119-r48-pending",
+            "pages": 4,
+            "rows": 350,
+            "canonical_rows_sha256": "bdf2c7c8cb30ddd043d0181b7d1f6a17bb3d76d332b23591a1961adaf6b73a68"
+          }
+        },
+        "changed_task_fields": {},
+        "pending_rows_changed": false
       }
     ]
   },
@@ -830,6 +898,7 @@
     {
       "mother_problem_id": "BRC-BASELINE-RESIDUAL-LAWS",
       "title": "明示母目标：BRC-BASELINE-RESIDUAL-LAWS",
+      "display_title_zh": "BRC 基线与残差规律",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -843,6 +912,7 @@
     {
       "mother_problem_id": "COHERENT_BRC_WORKING_EXTENSION",
       "title": "Coherent-BRC working extension — existing program control",
+      "display_title_zh": "相干 BRC 的工作扩展",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -855,6 +925,7 @@
     {
       "mother_problem_id": "EM-1162-DISCRETE-ROTATION-SPECTRUM",
       "title": "明示母目标：EM-1162-DISCRETE-ROTATION-SPECTRUM",
+      "display_title_zh": "离散旋转谱 · 1162",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -869,6 +940,7 @@
     {
       "mother_problem_id": "EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION",
       "title": "明示母目标：EM-FREE-7D3C9A-ISSUE1255-VIETE-X6-ROTATION",
+      "display_title_zh": "韦达公式与 X6 旋转",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -882,6 +954,7 @@
     {
       "mother_problem_id": "EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
       "title": "明示母目标：EM-FREE-F6D046-RAMANUJAN-GEOMETRY",
+      "display_title_zh": "拉马努金几何",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -894,6 +967,7 @@
     {
       "mother_problem_id": "EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
       "title": "明示母目标：EM-FREE-W59A-ISSUE1159-WALLIS-SINE-ROTATION",
+      "display_title_zh": "沃利斯乘积与正弦旋转",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -906,6 +980,7 @@
     {
       "mother_problem_id": "EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE",
       "title": "明示母目标：EM-FREE-W59A-JT2-RAMANUJAN-LEGENDRE",
+      "display_title_zh": "拉马努金与勒让德关系",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -918,6 +993,7 @@
     {
       "mother_problem_id": "EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
       "title": "明示母目标：EM-ISSUE-1159-INTERNAL-PHASE-COMPLETION",
+      "display_title_zh": "内部相位补全",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -934,6 +1010,7 @@
     {
       "mother_problem_id": "EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917",
       "title": "明示母目标：EM-NS-BRC-JITTER-REGULARITY-PROGRAM-20260917",
+      "display_title_zh": "纳维–斯托克斯方程与 BRC 抖动正则性",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -946,6 +1023,7 @@
     {
       "mother_problem_id": "EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
       "title": "明示母目标：EM-OBJ-1160-GREGORY-MACHIN-DISCRETE-WINDING",
+      "display_title_zh": "格雷戈里–梅钦公式与离散绕数",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -962,6 +1040,7 @@
     {
       "mother_problem_id": "EM-PI-POWER-SPECTRAL-SELECTOR",
       "title": "明示母目标：EM-PI-POWER-SPECTRAL-SELECTOR",
+      "display_title_zh": "π 的幂与谱选择",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -974,6 +1053,7 @@
     {
       "mother_problem_id": "EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
       "title": "明示母目标：EM-RH-WEIL-COMPACT-WINDOW-POSITIVITY",
+      "display_title_zh": "黎曼假设 · Weil 紧窗正性",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -989,6 +1069,7 @@
     {
       "mother_problem_id": "EM-T6-SHAPE-MOMENT-EXACT-THRESHOLD",
       "title": "T6 exact finite shape-moment threshold on the full integer/exponent carrier",
+      "display_title_zh": "T6 形状矩精确阈值",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1004,6 +1085,7 @@
     {
       "mother_problem_id": "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION",
       "title": "Enterprise Bottom Layer Logic Blind Validation",
+      "display_title_zh": "底层逻辑盲验证",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1019,6 +1101,7 @@
     {
       "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
       "title": "明示母目标：HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY",
+      "display_title_zh": "霍奇特殊情形的代数性",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1032,6 +1115,7 @@
     {
       "mother_problem_id": "HODGE_SPECIAL_OPEN_FRONTIER_ALGEBRAICITY_MECHANISM",
       "title": "Hodge special open-frontier algebraicity mechanism",
+      "display_title_zh": "霍奇代数性的实现机制",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1045,6 +1129,7 @@
     {
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
       "title": "明示母目标：LEGACY_CONTROL_CUTOVER_RS_A3_A4_GENERATED_SUPPORT",
+      "display_title_zh": "A3/A4 生成支撑",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1059,6 +1144,7 @@
     {
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_GOV_CONTROL_SURFACE",
       "title": "明示母目标：LEGACY_CONTROL_CUTOVER_RS_GOV_CONTROL_SURFACE",
+      "display_title_zh": "旧控制面切换",
       "group_kind": "GOVERNANCE",
       "status": "OPEN",
       "available_for_budget": false,
@@ -1071,6 +1157,7 @@
     {
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_GOV_FOUNDATION_BACKFLOW",
       "title": "Foundation backflow verification and canonicalization",
+      "display_title_zh": "底层反馈核验与规范化",
       "group_kind": "GOVERNANCE",
       "status": "OPEN",
       "available_for_budget": false,
@@ -1083,6 +1170,7 @@
     {
       "mother_problem_id": "LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
       "title": "明示母目标：LEGACY_CONTROL_CUTOVER_RS_P021_FOCUSING_DIRECTION",
+      "display_title_zh": "P021 聚焦方向",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1095,6 +1183,7 @@
     {
       "mother_problem_id": "MP-OAI003-QUASI-RIEMANN",
       "title": "Quasi-Riemann：保相位算术、Mellin 零点界与可迁移后果",
+      "display_title_zh": "准黎曼与保相位算术 · OAI003",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1108,6 +1197,7 @@
     {
       "mother_problem_id": "MP-OAI023-CUBIC-GAUSS",
       "title": "立方 Gauss 和的一阶矩、色散与次主项",
+      "display_title_zh": "三次 Gauss 和 · OAI023",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1124,6 +1214,7 @@
     {
       "mother_problem_id": "MP-OAI028-GAUSSIAN-PRIME-WALKS",
       "title": "Gaussian 素数有界步长路径、周期筛与全局连通",
+      "display_title_zh": "高斯素数有界步长路径 · OAI028",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1139,6 +1230,7 @@
     {
       "mother_problem_id": "MP-OAI090-TRIANGULAR-UNIVERSAL-OPTIMALITY",
       "title": "三角晶格普适最优性的有限证书与全尺度接口",
+      "display_title_zh": "三角晶格普适最优性 · OAI090",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1155,6 +1247,7 @@
     {
       "mother_problem_id": "MP-OAI116-NONCOMMUTATIVE-HITTING",
       "title": "非交换公式的有理矩阵命中与有序操作保真",
+      "display_title_zh": "非交换公式的矩阵命中 · OAI116",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1168,6 +1261,7 @@
     {
       "mother_problem_id": "MP-OAI142-PRIME-FIELD-FACTORIZATION",
       "title": "素数域确定性多项式分解的辅助素数与完整位成本",
+      "display_title_zh": "素数域多项式分解 · OAI142",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1181,6 +1275,7 @@
     {
       "mother_problem_id": "MP-OAI155-APERIODIC-TRANSLATIONAL-TILING",
       "title": "三维平移铺砌的非周期构造与有限编码接口",
+      "display_title_zh": "三维非周期平移铺砌 · OAI155",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1198,6 +1293,7 @@
     {
       "mother_problem_id": "MP-R1-R284-INTEGER-NONZERO",
       "title": "R1：冻结 R284 联合残差 C(q,d) 的无界整数根排除",
+      "display_title_zh": "R1 · R284 联合残差的非零性",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1210,6 +1306,7 @@
     {
       "mother_problem_id": "MP-R2-X6-K6",
       "title": "R2：固定 X6 观察器的 K6 最优值，现界 1≤K6≤2",
+      "display_title_zh": "R2 · 固定 X6 观察器的 K₆",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1222,6 +1319,7 @@
     {
       "mother_problem_id": "MP-R3-X6-FIXED-MAP-BITS",
       "title": "R3：固定映射 X6 联合编码的 17/18 位边界",
+      "display_title_zh": "R3 · X6 联合编码位数",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1234,6 +1332,7 @@
     {
       "mother_problem_id": "MP-R4-BRC-M14-RESIDUAL-FIDELITY",
       "title": "R4：原生 M14 前沿与其残差保真研究路线",
+      "display_title_zh": "R4 · BRC M14 的残差保真",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1246,6 +1345,7 @@
     {
       "mother_problem_id": "MP-R6-BFIXODD32",
       "title": "R6：B_fix,odd(32) 与冻结解析/仿射桥的严格分离",
+      "display_title_zh": "R6 · 固定奇数预算与仿射桥",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1259,6 +1359,7 @@
     {
       "mother_problem_id": "NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY",
       "title": "明示母目标：NATIVE_TRISECTOR_FOUNDATION_GENERATIVITY",
+      "display_title_zh": "原生三分器的生成能力",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1274,6 +1375,7 @@
     {
       "mother_problem_id": "OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION",
       "title": "明示母目标：OBJ-A3-RECURSIVE-SHELL-ALIGNMENT-AND-BULK-OBSERVATION",
+      "display_title_zh": "A3 递归壳层对齐与体观察",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1286,6 +1388,7 @@
     {
       "mother_problem_id": "OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002",
       "title": "明示母目标：OBJ-BRC-SHOR-EXACT-ALLOCATION-COST-20261002",
+      "display_title_zh": "BRC–Shor 精确分配成本",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1298,6 +1401,7 @@
     {
       "mother_problem_id": "OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929",
       "title": "明示母目标：OBJ-BRC-SHOR-RIDGE-PRECISION-COST-20260929",
+      "display_title_zh": "BRC–Shor 脊线精度成本",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1311,6 +1415,7 @@
     {
       "mother_problem_id": "OBJ-BRC-SHOR-SLICE-UNFINISHED-BRANCHES-20261004",
       "title": "明示母目标：OBJ-BRC-SHOR-SLICE-UNFINISHED-BRANCHES-20261004",
+      "display_title_zh": "BRC–Shor 切片分支接续",
       "group_kind": "GOVERNANCE",
       "status": "OPEN",
       "available_for_budget": false,
@@ -1323,6 +1428,7 @@
     {
       "mother_problem_id": "OBJ-BRC-UINT64-RESIDUAL-SORTING",
       "title": "明示母目标：OBJ-BRC-UINT64-RESIDUAL-SORTING",
+      "display_title_zh": "BRC 无符号 64 位残差排序",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1335,6 +1441,7 @@
     {
       "mother_problem_id": "OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
       "title": "明示母目标：OBJ-CELL-NONNEGATIVE-COORDINATE-MIGRATION-20260916",
+      "display_title_zh": "单元非负坐标迁移",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1348,6 +1455,7 @@
     {
       "mother_problem_id": "OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
       "title": "明示母目标：OBJ-CFD-TRUSTWORTHY-ACCELERATION-20260910",
+      "display_title_zh": "计算流体动力学可信加速",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1361,6 +1469,7 @@
     {
       "mother_problem_id": "OBJ-DIAGONAL-GAUGE-REFOUNDATION-TYPED-CORRECTION-EVIDENCE-CLOSURE",
       "title": "DGR typed-integration correction evidence closure",
+      "display_title_zh": "对角规范重建与类型修正",
       "group_kind": "GOVERNANCE",
       "status": "OPEN",
       "available_for_budget": false,
@@ -1373,6 +1482,7 @@
     {
       "mother_problem_id": "OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
       "title": "明示母目标：OBJ-DISCRETE-EMPIRICAL-COMPATIBILITY-20261026",
+      "display_title_zh": "离散模型的经验相容性",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1387,6 +1497,7 @@
     {
       "mother_problem_id": "OBJ-DRIVER-PERFECT-NCOUPLED-CONTINUITY-20260909",
       "title": "Driver continuity for Perfect HCM0 and N-coupled coverage frontiers",
+      "display_title_zh": "Perfect 与 N 耦合研究接续",
       "group_kind": "GOVERNANCE",
       "status": "OPEN",
       "available_for_budget": false,
@@ -1399,6 +1510,7 @@
     {
       "mother_problem_id": "OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
       "title": "明示母目标：OBJ-EARLY-BOTTLENECK-REVISIT-20260930",
+      "display_title_zh": "早期瓶颈复查",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1411,6 +1523,7 @@
     {
       "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902",
       "title": "明示母目标：OBJ-EXTERNAL-GEOMETRY-BORSUK-R6-UPPER-BOUND-PRESSURE-20260902",
+      "display_title_zh": "Borsuk 六维上界",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1423,6 +1536,7 @@
     {
       "mother_problem_id": "OBJ-EXTERNAL-GEOMETRY-STRUCTURAL-TRANSFER-20260830",
       "title": "External Geometry Structural Transfer — Native 6D Contact, Direction, Distance, Duality and Cover",
+      "display_title_zh": "外部几何的结构迁移",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1439,6 +1553,7 @@
     {
       "mother_problem_id": "OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE",
       "title": "Factor-blind square-shell to multiplicative-shell localization and fully paid search bridge",
+      "display_title_zh": "未知因子的平方壳与乘法壳",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1485,25 +1600,30 @@
         "research_notes/portfolio/2026-12-05_r48/factor/trace_classes.py",
         "research_notes/portfolio/2026-12-05_r49/factor/README.md",
         "research_notes/portfolio/2026-12-05_r49/factor/rate.md",
-        "research_notes/portfolio/2026-12-05_r49/factor/finite.md"
+        "research_notes/portfolio/2026-12-05_r49/factor/finite.md",
+        "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/README.md",
+        "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/local.md",
+        "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/priors.md",
+        "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/queries.md",
+        "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/adaptive_two.md"
       ],
       "recheck_after": null,
       "recovery_condition": "If this precise continuation is consumed or ceases to be executable, reconcile the durable frontier and this same account before selecting another unit.",
       "portable_frontier": {
         "mode": "INDEPENDENT_NONBLIND_PORTABLE",
-        "unit": "QR_TRACE_EVENTUAL_EXACT_DOMINANCE_AT_GROWING_MODULI",
+        "unit": "QR_TRACE_ADAPTIVE_QUERY_DEPTH_THIRD_TIER",
         "parent_generation": "OG-15318E228599F6A76626",
         "source_commit_for_parent": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
-        "bounded_next_action_and_acceptance": "在原自然全分母、原区间、近层 T=0 与远层 T≥X/(32·12800²)、X=2^k 及正式增长模数 M_k=225^floor(log X/(20log225)) 下，判定整条 QR 迹相对原点位的增益 B_k−O_k 是否最终精确为零。逐条比较所有原点通过迹 τ 的计数比 μ₁(τ) 与 μ₀(τ)，给出可审的最终逐迹支配证明；若不成立，则构造无限多个 k 的严格超量见证 τ_k，并对原自然层的全部计数给出认证界。作为有限阶段，也可给出有证明的逐档判据，并在一个 M_k>1 的真实增长尺度用原全分母证书核准；标明单档的适用范围。已证明两量无条件同趋 19/288，且 GRH 下正式增长序列最终精确相等；此次目标是无条件逐迹支配或无限多次严格超量。固定 225 的校准分别保留。",
+        "bounded_next_action_and_acceptance": "沿用 R50 的自然层和仅能查询 QR 偏移位的模型，固定远近先验赔率 λ，25<2λ/15≤125。判清自适应最坏深度三能否达到整迹风险极限。给出覆盖全体允许输入的三问树，或对任意偏移、任意后处理证明严格的正风险间隙。临界比只比较极限，不预设每档精确相等。",
         "native_claim_or_result_granted": false,
         "previous_hold": {
           "reason": "RECHECK_CONFIRMED_COMPLETED_CHILD; original exact task receipt backlog-equalshare-20261201-1235-factor-exact SUCCEEDED at 12:41:43Z: RS-FACTOR-BLIND-QR-CRT-PREFIX-INDEX-COST TP2-F3369CF79B942BBC9DAB DONE/COMPLETE, no active claim, ACCEPTED DR-A1CDCEE97F3295286EE6. RR-79DED8D7DF67EEB5FB57 preserves exact QR/CRT rank/select and paid negative boundary; taskbook pending-publication prose is stale. OPEN parent remains, S1/S2/S3 unproved; no distinct executable scoped unit yet verified. Do not replay completed lists or infer automatic successor. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
           "recheck_after": "2026-12-03T00:30:00Z",
           "recovery_condition": "Locate or coordinate a genuinely distinct, source-authorized bounded unit within original OPEN mother, e.g. exact rank-only/select-only or compressed representation outside frozen paid obstruction, with public-N-only scope and matched cost; verify nonduplication, owner and actual authority. Do not automatically publish a broad successor."
         },
-        "frontier_ref": "9e19229b12cdafc805faf4941a4b52d11325a70c:research_notes/portfolio/2026-12-05_r47/factor/README.md",
+        "frontier_ref": "5917ac9575795f1e89fbea87b87ef4c001b23076:research_notes/portfolio/2026-12-12_r50/factor/adaptive_two.md",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; research_objective_records/OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE/OG-15318E228599F6A76626.json @ 152fbe7fca3147669439bf2715a2d8bb648e4a90; preserve the informed public source, original terminal child and stated scope.",
-        "frontier_git_blob": "3cb51dd85e244eb275e13cfd676adabf7997a376",
+        "frontier_git_blob": "43edee047eb11c556567a07ba43cffe29edd4e0b",
         "earlier_completed_portable_units": [
           {
             "unit": "PUBLIC_N_RANK_ONLY_PAID_BIT_COST",
@@ -1584,22 +1704,38 @@
             "evidence_ref": "a183c9016c017a893749085937354e5e0535a023:research_notes/portfolio/2026-12-05_r46/factor/README.md",
             "evidence_git_blob": "a1f1a9cb6a2c7f1ccbc2dc8869537c4504d103dd",
             "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
+          },
+          {
+            "unit": "QR_TRACE_INCREMENTAL_INFORMATION_BEYOND_ORIGIN_BIT",
+            "specification_ref": "849428e2f21cfce5e2f6a14da4e2db1caf2496b4:research_controls/mother_problem_allocation_map.json",
+            "original_frontier_ref": "a183c9016c017a893749085937354e5e0535a023:research_notes/portfolio/2026-12-05_r46/factor/README.md",
+            "evidence_ref": "9e19229b12cdafc805faf4941a4b52d11325a70c:research_notes/portfolio/2026-12-05_r47/factor/README.md",
+            "evidence_git_blob": "3cb51dd85e244eb275e13cfd676adabf7997a376",
+            "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
           }
         ],
-        "successor_source_ref": "9e19229b12cdafc805faf4941a4b52d11325a70c:research_notes/portfolio/2026-12-05_r47/README.md",
+        "successor_source_ref": "5917ac9575795f1e89fbea87b87ef4c001b23076:research_notes/portfolio/2026-12-12_r50/factor/README.md",
         "previous_completed_portable_unit": {
-          "unit": "QR_TRACE_INCREMENTAL_INFORMATION_BEYOND_ORIGIN_BIT",
-          "specification_ref": "849428e2f21cfce5e2f6a14da4e2db1caf2496b4:research_controls/mother_problem_allocation_map.json",
-          "original_frontier_ref": "a183c9016c017a893749085937354e5e0535a023:research_notes/portfolio/2026-12-05_r46/factor/README.md",
-          "evidence_ref": "9e19229b12cdafc805faf4941a4b52d11325a70c:research_notes/portfolio/2026-12-05_r47/factor/README.md",
-          "evidence_git_blob": "3cb51dd85e244eb275e13cfd676adabf7997a376",
+          "unit": "QR_TRACE_EVENTUAL_EXACT_DOMINANCE_AT_GROWING_MODULI",
+          "specification_ref": "89ce7811d8282e7177002cde1d9f27b4bf881709:research_controls/mother_problem_allocation_map.json",
+          "original_frontier_ref": "9e19229b12cdafc805faf4941a4b52d11325a70c:research_notes/portfolio/2026-12-05_r47/factor/README.md",
+          "evidence_ref": "5917ac9575795f1e89fbea87b87ef4c001b23076:research_notes/portfolio/2026-12-12_r50/factor/README.md",
+          "evidence_git_blob": "72c5b713cb62fc6613255d5e87abde97dbd32f83",
           "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
         }
+      },
+      "research_update": {
+        "status": "AUTHOR_EVIDENCE",
+        "at": "2026-12-12T09:02:21Z",
+        "service_credit": false,
+        "source": "https://github.com/awdawmip/enterprise-math/blob/5917ac9575795f1e89fbea87b87ef4c001b23076/research_notes/portfolio/2026-12-12_r50/factor/README.md",
+        "summary_zh": "原增长模数下，整条迹与原点位在等先验时最终风险相同。仅允许询问偏移位时，达到整迹风险极限的固定读数最少为 1+K，K 为满足 5ᵇ<2λ/15 的非负整数 b 的个数。K=2 时自适应也要三问。"
       }
     },
     {
       "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
       "title": "Geometry–BRC Residual Accumulation Systems",
+      "display_title_zh": "几何与 BRC 残差累积系统",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1613,6 +1749,7 @@
     {
       "mother_problem_id": "OBJ-GITHUB-ACTIONS-CI-BLOCKER-REPAIR-20261003",
       "title": "GitHub Actions 已实核软件阻塞的有界修复与本地验证",
+      "display_title_zh": "GitHub Actions 构建故障",
       "group_kind": "GOVERNANCE",
       "status": "OPEN",
       "available_for_budget": false,
@@ -1625,6 +1762,7 @@
     {
       "mother_problem_id": "OBJ-INVENTORY-RATIONALIZATION-20261123",
       "title": "明示母目标：OBJ-INVENTORY-RATIONALIZATION-20261123",
+      "display_title_zh": "研究库存与任务整合",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1639,6 +1777,7 @@
     {
       "mother_problem_id": "OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS",
       "title": "明示母目标：OBJ-MULTIPLICATIVE-ADJACENCY-NUMBER-AXIS",
+      "display_title_zh": "乘法邻接与数轴",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1652,6 +1791,7 @@
     {
       "mother_problem_id": "OBJ-N-COUPLED-ASYMMETRIC-SINGULARIZATION",
       "title": "N-Coupled Asymmetric Singularization",
+      "display_title_zh": "N 耦合的非对称奇异化",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1664,6 +1804,7 @@
     {
       "mother_problem_id": "OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
       "title": "明示母目标：OBJ-NOLLM-STRICT-HEX-PRIME-PI-20260916",
+      "display_title_zh": "严格六边形素数计数",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1677,6 +1818,7 @@
     {
       "mother_problem_id": "OBJ-ORPHAN-RESEARCH-CONTINUITY-20261003",
       "title": "已审计研究接续缺口的有界控制恢复和来源接收",
+      "display_title_zh": "中断课题恢复与来源接收",
       "group_kind": "GOVERNANCE",
       "status": "OPEN",
       "available_for_budget": false,
@@ -1689,6 +1831,7 @@
     {
       "mother_problem_id": "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
       "title": "明示母目标：OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
+      "display_title_zh": "P000 六维旋转层析",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1703,6 +1846,7 @@
     {
       "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
       "title": "P000 six-axis arithmetic and tropical integration",
+      "display_title_zh": "P000 六轴算术与热带几何",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1715,6 +1859,7 @@
     {
       "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
       "title": "POWER 算术关系与残差保真的研究迁移",
+      "display_title_zh": "POWER 算术关系的残差保真",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1727,6 +1872,7 @@
     {
       "mother_problem_id": "OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION",
       "title": "明示母目标：OBJ-POWER-ROBUST-SPARSE-PERIOD-IDENTIFICATION",
+      "display_title_zh": "POWER 稀疏周期稳健识别",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1739,6 +1885,7 @@
     {
       "mother_problem_id": "OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
       "title": "明示母目标：OBJ-PRIME-FUSION-MACHINE-CHECKED-THEOREM-PACKAGE",
+      "display_title_zh": "素数融合的机器核验证明",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1752,6 +1899,7 @@
     {
       "mother_problem_id": "OBJ-PUBLIC-MATH-ABSORPTION-20261007",
       "title": "首轮公开数学成果的有限证书与类型化吸收",
+      "display_title_zh": "公共数学成果吸收 · Family129",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1915,6 +2063,7 @@
     {
       "mother_problem_id": "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE",
       "title": "明示母目标：OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE",
+      "display_title_zh": "R043 · G₀ 平稳未来充分性",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1930,6 +2079,7 @@
     {
       "mother_problem_id": "OBJ-R5-F8-FULL-256-FIXED-NOISE-20261124",
       "title": "R5 高噪声八错：全256标签的精确临界预算",
+      "display_title_zh": "R5 · 全 256 标签的八错预算",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1946,6 +2096,7 @@
     {
       "mother_problem_id": "OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
       "title": "明示母目标：OBJ-RESIDUAL-FAITHFUL-DISCRETE-RELATIONS",
+      "display_title_zh": "残差保真的离散关系",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1958,6 +2109,7 @@
     {
       "mother_problem_id": "OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
       "title": "明示母目标：OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
+      "display_title_zh": "黎曼假设的加权应用",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1971,6 +2123,7 @@
     {
       "mother_problem_id": "OBJ-RH-BRC-CARRY-CLOSURE-20260909",
       "title": "明示母目标：OBJ-RH-BRC-CARRY-CLOSURE-20260909",
+      "display_title_zh": "黎曼假设与 BRC 进位",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1984,6 +2137,7 @@
     {
       "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-20260905",
       "title": "明示母目标：OBJ-RH-COMPOSITE-ROAD-20260905",
+      "display_title_zh": "黎曼假设的组合路线",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -1999,6 +2153,7 @@
     {
       "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
       "title": "明示母目标：OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
+      "display_title_zh": "黎曼假设 · 一致能量",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2011,6 +2166,7 @@
     {
       "mother_problem_id": "OBJ-RH-METHOD-HARVEST-20261121",
       "title": "明示母目标：OBJ-RH-METHOD-HARVEST-20261121",
+      "display_title_zh": "黎曼假设研究中的可复用方法",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2023,6 +2179,7 @@
     {
       "mother_problem_id": "OBJ-RIESEL-R4-FIFTEEN-OBSERVER-20261125",
       "title": "残差嵌合 Riesel：固定 R₄ 的十五预算观察谱",
+      "display_title_zh": "Riesel 复合残差与观察谱",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2036,6 +2193,7 @@
     {
       "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
       "title": "Route A perfect prime-loaded critical cofactor all-m closure",
+      "display_title_zh": "路线 A · 临界余因子",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2049,6 +2207,7 @@
     {
       "mother_problem_id": "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION",
       "title": "Semiprime square-shell midpoint and multiplier factorization boundary",
+      "display_title_zh": "半素数平方壳与中点分解",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2061,6 +2220,7 @@
     {
       "mother_problem_id": "OBJ-X6-CRAIG-PATH-REFINEMENT",
       "title": "明示母目标：OBJ-X6-CRAIG-PATH-REFINEMENT",
+      "display_title_zh": "X6 的 Craig 路径细化",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2074,6 +2234,7 @@
     {
       "mother_problem_id": "OBJ-X6-FACTOR-LAYER-20260906",
       "title": "明示母目标：OBJ-X6-FACTOR-LAYER-20260906",
+      "display_title_zh": "X6 因子层",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2086,6 +2247,7 @@
     {
       "mother_problem_id": "OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917",
       "title": "明示母目标：OBJ-X6CM-ALL-INDEX-GEOMETRY-20260917",
+      "display_title_zh": "X6CM 全指标几何",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2102,6 +2264,7 @@
     {
       "mother_problem_id": "P022_OBSERVATION_HISTORY_IDENTIFIABILITY",
       "title": "明示母目标：P022_OBSERVATION_HISTORY_IDENTIFIABILITY",
+      "display_title_zh": "P022 观察历史的可辨识性",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2116,6 +2279,7 @@
     {
       "mother_problem_id": "PO-HBW-WEIGHTED-REPAIR-20260927",
       "title": "明示母目标：PO-HBW-WEIGHTED-REPAIR-20260927",
+      "display_title_zh": "HBW 加权修复",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2129,6 +2293,7 @@
     {
       "mother_problem_id": "PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927",
       "title": "明示母目标：PO-QFT-LOW-PRECISION-ORDER-THEORY-20260927",
+      "display_title_zh": "低精度量子傅里叶变换与阶",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2143,6 +2308,7 @@
     {
       "mother_problem_id": "PO-QFT-NATIVE-APPROX-SAMPLING-20260927",
       "title": "明示母目标：PO-QFT-NATIVE-APPROX-SAMPLING-20260927",
+      "display_title_zh": "量子傅里叶变换的原生近似采样",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2157,6 +2323,7 @@
     {
       "mother_problem_id": "PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
       "title": "明示母目标：PO-SLOWSTRUCT-COHERENT-COMPRESSION-6F6B1C93",
+      "display_title_zh": "慢结构的相干压缩",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2169,6 +2336,7 @@
     {
       "mother_problem_id": "PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905",
       "title": "明示母目标：PO-X6-SPATIAL-FOUNDATION-CONSISTENCY-20260905",
+      "display_title_zh": "X6 空间基础一致性",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2185,6 +2353,7 @@
     {
       "mother_problem_id": "PO-X6-UPPER-STRUCTURE-20260906",
       "title": "明示母目标：PO-X6-UPPER-STRUCTURE-20260906",
+      "display_title_zh": "X6 上层结构",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2197,6 +2366,7 @@
     {
       "mother_problem_id": "POINCARE-BRC-RECOGNITION-20260909",
       "title": "明示母目标：POINCARE-BRC-RECOGNITION-20260909",
+      "display_title_zh": "庞加莱与 BRC 识别",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2211,6 +2381,7 @@
     {
       "mother_problem_id": "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY",
       "title": "明示母目标：PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY",
+      "display_title_zh": "平面素数与半素数坐标",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
@@ -2225,6 +2396,7 @@
     {
       "mother_problem_id": "RS-NATIVE-FILAMENT-COUPLED-SELECTION-INDEPENDENT-AUDIT",
       "title": "Native Filament coupled-selection independent-audit lineage and post-audit source-comparison boundary",
+      "display_title_zh": "原生丝线耦合选择独立审计",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": false,
@@ -2240,23 +2412,36 @@
       "recheck_after": "2026-12-03T00:30:00Z",
       "recovery_condition": "Authorized Driver checks objective-level remaining review obligations and exact current scoped continuation or disposition; do not repeat six-row comparison or historical accepted replication; re-enable only on actual executable evidence.",
       "last_recheck": {
-        "as_of": "2026-12-04T15:52:24.483432+00:00",
-        "source_commit": "acfc0021d4983ac5e68999da12264fd7a663f2e5",
-        "inventory_snapshot_id": "INV-16afe11b5c0cf7eb0f3197d181417a88",
-        "pending_inventory_snapshot_id": "INV-18b4562b28be8082dcadf465bfa4a35d",
+        "as_of": "2026-12-12T07:38:45.973742+00:00",
+        "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
+        "inventory_snapshot_id": "INV-ab9d52110875c633e0ece76c6d1a902e",
+        "full_source_commit": "89ce7811d8282e7177002cde1d9f27b4bf881709",
+        "pending_inventory_snapshot_id": "INV-978725f9e558c28f2b04688af5fdeb42",
         "matching_pending_publications": 0,
-        "finding": "The first-generation objective remains OPEN. The current generation-2 child TP2-0B9541A191FE5231A19B has a terminal accepted audit and no new in-scope scientific unit was established. The historical review points to superseded TP2-39ACFC69F85D8661CFBF, while the existing-task follow-up path requires a current publication. The first review and the current terminal archive keep their original scopes.",
-        "control_action": "The control maintainer and authorized Driver can test succession-aware follow-up binding for this exact old destination and reconcile the original objective. The external prime-power fiber calculation does not reopen the six-row audit. The recorded prior recheck deadline remains overdue; no new official deadline was observed.",
-        "evidence": [
-          "research_notes/portfolio/2026-12-04_r36/holds/source.json",
-          "research_notes/portfolio/2026-12-04_r36/holds/filament_control.json",
-          "research_driver_followup.py"
-        ]
-      }
+        "finding": "The current external prior-art audit remains archived with its previously accepted narrowing. Neither filtered inventory nor full inventory supplies a new scientific unit in this scope. The parent remains open.",
+        "control_action": "Validate optional routing through the explicitly selected successor under a current Driver. This neither repeats the audit nor resolves outstanding parent-level review obligations. The old recheck date is retained until a distinct decision changes that condition."
+      },
+      "previous_rechecks": [
+        {
+          "as_of": "2026-12-04T15:52:24.483432+00:00",
+          "source_commit": "acfc0021d4983ac5e68999da12264fd7a663f2e5",
+          "inventory_snapshot_id": "INV-16afe11b5c0cf7eb0f3197d181417a88",
+          "pending_inventory_snapshot_id": "INV-18b4562b28be8082dcadf465bfa4a35d",
+          "matching_pending_publications": 0,
+          "finding": "The first-generation objective remains OPEN. The current generation-2 child TP2-0B9541A191FE5231A19B has a terminal accepted audit and no new in-scope scientific unit was established. The historical review points to superseded TP2-39ACFC69F85D8661CFBF, while the existing-task follow-up path requires a current publication. The first review and the current terminal archive keep their original scopes.",
+          "control_action": "The control maintainer and authorized Driver can test succession-aware follow-up binding for this exact old destination and reconcile the original objective. The external prime-power fiber calculation does not reopen the six-row audit. The recorded prior recheck deadline remains overdue; no new official deadline was observed.",
+          "evidence": [
+            "research_notes/portfolio/2026-12-04_r36/holds/source.json",
+            "research_notes/portfolio/2026-12-04_r36/holds/filament_control.json",
+            "research_driver_followup.py"
+          ]
+        }
+      ]
     },
     {
       "mother_problem_id": "RSA_COLLISION_COLLAPSE_PRACTICE_20260827",
       "title": "明示母目标：RSA_COLLISION_COLLAPSE_PRACTICE_20260827",
+      "display_title_zh": "RSA 碰撞坍缩实验",
       "group_kind": "SCIENTIFIC",
       "status": "OPEN",
       "available_for_budget": true,
