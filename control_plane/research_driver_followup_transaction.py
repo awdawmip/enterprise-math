@@ -258,8 +258,6 @@ def materialize(
     previous_id = spec.get("supersedes_followup_packet_id")
     if previous_id is not None and decision != impl.EXISTING_TASK_DECISION:
         raise DriverFollowupTransactionError("follow-up correction requires the existing-published-task decision")
-    if decision == impl.EXISTING_TASK_DECISION and spec.get("current_destination_continuation") is not None:
-        raise DriverFollowupTransactionError("single-review existing Task binding cannot replace its exact destination")
     if decision in {"PARENT_OBJECTIVE_CLOSURE", impl.TASK_SCOPE_DECISION, impl.EXISTING_ASSET_DECISION,
                     impl.RESULT_CONTINUATION_DECISION, impl.EXISTING_TASK_DECISION}:
         if task_specs:
@@ -273,7 +271,7 @@ def materialize(
                     "parent Objective must already be canonically CLOSED before no-task exception"
                 )
         extra = {}
-        if decision == impl.EXISTING_ASSET_DECISION:
+        if decision in existing_decisions:
             extra["current_destination_continuation"] = spec.get("current_destination_continuation")
         if decision == impl.EXISTING_TASK_DECISION:
             extra["supersedes_followup_packet_id"] = previous_id

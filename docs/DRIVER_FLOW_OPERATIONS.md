@@ -165,3 +165,36 @@ or evidence contribution; registering, polling or inspecting the queue alone is
 not that result.
 
 No fixed six-gate matrix, reference-pass count, Lean proof or follow-up packet is required to save or continue research. Unperformed review is marked honestly. Formal acceptance, exact source provenance, own current Driver authority, contribution independence, immutable writes and original-ID unknown-outcome handling remain separate actual checks.
+
+## Single-review destination succession
+
+For one operational immutable `ACCEPTED / FOLLOWUP_TASK` review, select
+`EXISTING_PUBLISHED_TASK_BOUND`. Keep the original publication in the single
+`existing_task_publications` row. The integration role describes this binding
+and leaves the destination's lineage and research role unchanged. Use an
+empty `tasks` list. When correcting a prior packet, identify its exact
+`supersedes_followup_packet_id` and retain all historical bytes.
+
+If the same Task was republished with its scope and owner intact, explicitly
+select its current publication in `current_destination_continuation`. Supply
+the same three fields described above, including both exact references and
+the reason the route still holds. The original review, reviewed Result and
+publication remain fixed. The authorized publisher independently verifies
+the current source and destination. At write time the destination must be
+the unique operational head. For each step the native writer checks adjacent
+generations, publication chronology, the Task and parent, Driver publication,
+kind, lineage, parent Task, owner, frontier, next action, research value and
+terminal scope. Any documentary migration must agree with the direct link.
+The taskbook body and substantive frontmatter must also agree. The only
+metadata exceptions are policy review, required source reads, migration
+provenance and objective generation. Each successor publication ID must bind
+its taskbook blob and publisher. The immutable original ID stays anchored in
+the accepted review, including for publications predating the current recipe.
+The packet records all publication and taskbook pins in order. Its ID also
+binds the selected publication. Without the extra selection the original ID
+formula and current-destination checks apply.
+
+This route never restores quarantined authority. It grants no review,
+execution or completion. An unrelated change in the Task's scope calls for
+a fresh routing decision outside this narrow operation. Verify the running
+transport's advertised support separately from the Source implementation.

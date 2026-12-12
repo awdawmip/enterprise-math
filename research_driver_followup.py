@@ -131,6 +131,7 @@ def _safe(value: Any, label: str) -> str:
 def packet_id(
     review_id: str, decision: str, task_publication_ids: list[str], *,
     supersedes_packet_id: str | None = None,
+    continuation_publication_id: str | None = None,
 ) -> str:
     payload = {
         "review_id": review_id,
@@ -139,6 +140,8 @@ def packet_id(
     }
     if supersedes_packet_id is not None:
         payload["supersedes_packet_id"] = supersedes_packet_id
+    if continuation_publication_id is not None:
+        payload["continuation_publication_id"] = continuation_publication_id
     return "DFU-" + hashlib.sha256(
         json.dumps(payload, separators=(",", ":"), sort_keys=True).encode("utf-8")
     ).hexdigest()[:20].upper()
@@ -903,6 +906,28 @@ def _synthesis_record_pin(review: dict[str, Any], root: Path) -> dict[str, str]:
             "record_sha256": "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest()}
 
 
+def _selected_destination(row: dict[str, str], continuation: Any) -> str:
+    """Require an explicit current Driver judgment tied to both endpoints."""
+    reference = f"{row['task_id']}/{row['publication_id']}"
+    selected_id = row["publication_id"]
+    if continuation is not None:
+        if not isinstance(continuation, dict) or set(continuation) != {"publication_id", "rationale", "evidence_refs"}:
+            raise DriverFollowupError("current destination continuation requires publication_id, rationale and evidence_refs")
+        selected_id = _safe(continuation.get("publication_id"), "continued destination publication_id")
+        if selected_id == row["publication_id"]:
+            raise DriverFollowupError("destination continuation must identify a later publication")
+        if not isinstance(continuation.get("rationale"), str) or not continuation["rationale"].strip():
+            raise DriverFollowupError("destination continuation requires the current Driver's routing rationale")
+        evidence = continuation.get("evidence_refs")
+        if (not isinstance(evidence, list) or not evidence
+                or any(not isinstance(ref, str) or not ref.strip() for ref in evidence)
+                or len(evidence) != len(set(evidence))
+                or reference not in evidence
+                or f"{row['task_id']}/{selected_id}" not in evidence):
+            raise DriverFollowupError("destination continuation must cite both exact source and current publication references")
+    return selected_id
+
+
 def _existing_asset_pins(
     review: dict[str, Any], rows: list[dict[str, Any]],
     gates: dict[str, dict[str, Any]], parent: str, root: Path, *,
@@ -928,22 +953,7 @@ def _existing_asset_pins(
     original = publications.get(row["publication_id"])
     if original is None or original.get("task_lineage") != "INTEGRATION":
         raise DriverFollowupError("existing synthesis destination must be an integration publication")
-    selected_id = row["publication_id"]
-    if continuation is not None:
-        if not isinstance(continuation, dict) or set(continuation) != {"publication_id", "rationale", "evidence_refs"}:
-            raise DriverFollowupError("current destination continuation requires publication_id, rationale and evidence_refs")
-        selected_id = _safe(continuation.get("publication_id"), "continued destination publication_id")
-        if selected_id == row["publication_id"]:
-            raise DriverFollowupError("destination continuation must identify a later publication")
-        if not isinstance(continuation.get("rationale"), str) or not continuation["rationale"].strip():
-            raise DriverFollowupError("destination continuation requires the current Driver's routing rationale")
-        evidence = continuation.get("evidence_refs")
-        if (not isinstance(evidence, list) or not evidence
-                or any(not isinstance(ref, str) or not ref.strip() for ref in evidence)
-                or len(evidence) != len(set(evidence))
-                or reference not in evidence
-                or f"{row['task_id']}/{selected_id}" not in evidence):
-            raise DriverFollowupError("destination continuation must cite both exact source and current publication references")
+    selected_id = _selected_destination(row, continuation)
     if current_publication_required:
         current = research_task_records.current_records(root).get(row["task_id"])
         if current is None or current.get("publication_id") != selected_id:
@@ -997,10 +1007,37 @@ def _existing_asset_pins(
     return list(reversed(pins))
 
 
+def _review_destination_scope(
+    path: Path, record: dict[str, Any], *, successor: bool,
+) -> tuple[dict[str, Any], str]:
+    """Compare the assignment text as well as its catalog fields.
+
+    Preserve the accepted publication ID. The historical writer could use
+    a different identity recipe. Every newly selected hop must bind the
+    actual book and publisher under the current V2 formula.
+    """
+    try:
+        meta, body = research_taskbook.split_taskbook(path.read_text(encoding="utf-8"))
+    except (ValueError, OSError) as exc:
+        raise DriverFollowupError("invalid existing destination taskbook") from exc
+    if (not isinstance(meta, dict) or not body.strip()
+            or any(meta.get(k) != record.get(k) for k in (
+                "task_id", "parent_objective_id", "kind", "owner", "frontier", "next_action",
+                "task_lineage", "parent_task_id", "migration_source", "parent_objective_generation_id"))
+            or any(meta[k] != record[k] for k in meta.keys() & record.keys())):
+        raise DriverFollowupError("existing Task record and taskbook scope disagree")
+    if successor and record["publication_id"] != research_task_records.publication_id(
+            record["task_id"], record["taskbook_blob_sha1"], record["publisher_id"],
+            record["parent_objective_id"]):
+        raise DriverFollowupError("successor identity does not bind its taskbook and publisher")
+    documentary = {"parent_objective_generation_id", "migration_source", "required_source_reads", "policy_review"}
+    return {k: v for k, v in meta.items() if k not in documentary}, body
+
+
 def _existing_published_task_pins(
     review: dict[str, Any], rows: list[dict[str, Any]],
     gates: dict[str, dict[str, Any]], parent: str, root: Path, *,
-    bound_at: str, current_publication_required: bool = False,
+    bound_at: str, continuation: Any = None, current_publication_required: bool = False,
 ) -> list[dict[str, str]]:
     """Reference the single-review destination without publishing another Task.
 
@@ -1021,37 +1058,99 @@ def _existing_published_task_pins(
     reference = f"{row['task_id']}/{row['publication_id']}"
     if review.get("destination_ref_or_none") != reference:
         raise DriverFollowupError("existing Task differs from the exact accepted review destination")
-    publication = publication_map(root).get(row["publication_id"])
-    if (publication is None or publication.get("task_id") != row["task_id"]
-            or publication.get("parent_objective_id") != parent
-            or publication.get("publisher_role") != "RESEARCH_DRIVER"):
-        raise DriverFollowupError("existing destination must be the exact Driver-published Task in the reviewed parent")
+    publications = publication_map(root)
+    selected = _selected_destination(row, continuation)
+    original = publications.get(row["publication_id"])
+    if original is None:
+        raise DriverFollowupError("existing destination publication is unavailable")
     if current_publication_required:
-        current = research_task_records.current_records(root).get(row["task_id"])
-        if current is None or current.get("publication_id") != row["publication_id"]:
+        heads = research_task_records.current_records(root)
+        current = heads.get(row["task_id"])
+        if current is None or current.get("publication_id") != selected:
             raise DriverFollowupError("existing destination is not the operational Task publication")
-    if _parse_time(publication.get("published_at"), "published_at") > _parse_time(bound_at, "bound_at"):
-        raise DriverFollowupError("existing Task publication postdates its binding")
-    relative = research_task_records.record_path(root, row["task_id"], row["publication_id"]).relative_to(root).as_posix()
-    path = root / relative
-    if not path.is_file():
-        raise DriverFollowupError("existing Task raw publication is unavailable")
-    raw = _load(path)
-    for field in ("task_id", "publication_id", "parent_objective_id", "publisher_role", "publisher_id",
-                  "published_at", "task_lineage", "taskbook_path", "taskbook_blob_sha1"):
-        if raw.get(field) != publication.get(field):
-            raise DriverFollowupError("existing Task raw publication differs from its validated view")
-    taskbook_relative = publication.get("taskbook_path")
-    taskbook = (root / str(taskbook_relative)).resolve()
-    if not taskbook.is_relative_to((root / "research_tasks").resolve()) or not taskbook.is_file():
-        raise DriverFollowupError("existing Task taskbook is unavailable")
-    blob = research_task_records.taskbook_blob(taskbook)
-    if blob != publication.get("taskbook_blob_sha1"):
-        raise DriverFollowupError("existing Task taskbook blob drift")
-    return [{"task_id": row["task_id"], "publication_id": row["publication_id"],
-             "record_path": relative,
-             "record_sha256": "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest(),
-             "taskbook_path": taskbook_relative, "taskbook_blob_sha1": blob}]
+        if continuation is not None:
+            source = heads.get(review.get("task_id"))
+            if not source or source.get("publication_id") != review.get("publication_id"):
+                raise DriverFollowupError("destination succession requires the current reviewed source Task")
+
+    # Keep the accepted reference in the row. Only the separately chosen
+    # destination can be newer. Reconstruct pins on every read, including
+    # intermediate publications, without silently chasing a later head.
+    pins = []
+    seen = set()
+    pid = selected
+    child = None
+    selected_scope = None
+    upper_time = _parse_time(bound_at, "bound_at")
+    while True:
+        if pid in seen:
+            raise DriverFollowupError("existing Task publication succession contains a cycle")
+        seen.add(pid)
+        publication = publications.get(pid)
+        if (publication is None or publication.get("task_id") != row["task_id"]
+                or publication.get("publication_id") != pid
+                or publication.get("parent_objective_id") != parent
+                or publication.get("publisher_role") != "RESEARCH_DRIVER"):
+            raise DriverFollowupError("existing destination must be the exact Driver-published Task in the reviewed parent")
+        stamp = _parse_time(publication.get("published_at"), "published_at")
+        if stamp > upper_time:
+            raise DriverFollowupError("existing Task publication postdates its binding or successor")
+        upper_time = stamp
+        relative = research_task_records.record_path(root, row["task_id"], pid).relative_to(root).as_posix()
+        path = (root / relative).resolve()
+        if not path.is_relative_to((root / "research_task_records").resolve()) or not path.is_file():
+            raise DriverFollowupError("existing Task raw publication is unavailable")
+        data = path.read_bytes()
+        raw = json.loads(data)
+        if not isinstance(raw, dict):
+            raise DriverFollowupError("existing Task raw publication must be an object")
+        for field in ("task_id", "publication_id", "parent_objective_id", "publisher_role", "publisher_id",
+                      "published_at", "task_lineage", "taskbook_path", "taskbook_blob_sha1"):
+            if raw.get(field) != publication.get(field):
+                raise DriverFollowupError("existing Task raw publication differs from its validated view")
+        if continuation is not None:
+            # An authority rebind can add scientific provenance, not silently
+            # repurpose the reviewed task or transfer ownership.
+            stable = ("kind", "task_lineage", "parent_task_id", "owner", "frontier",
+                      "next_action", "research_value", "terminal_scope")
+            if (raw.get("record_schema") != research_task_records.RECORD_SCHEMA
+                    or raw.get("record_state") != "ACTIVE"
+                    or raw.get("working_truth_granted") is not False
+                    or raw.get("canonical_promotion_granted") is not False
+                    or not all(isinstance(raw.get(k), str) and raw[k].strip()
+                               for k in ("publisher_id", "kind", "owner", "task_lineage", "frontier", "next_action"))
+                    or any(raw.get(k) != original.get(k) for k in stable)
+                    or raw != {k: v for k, v in publication.items() if not k.startswith("_")}):
+                raise DriverFollowupError("existing Task succession changes scope, owner or validated publication")
+            generation = raw.get("publication_generation")
+            if (type(generation) is not int or generation < 1
+                    or (child is not None and generation + 1 != child["publication_generation"])):
+                raise DriverFollowupError("existing Task succession requires adjacent publication generations")
+            migration = raw.get("migration_source")
+            if pid != row["publication_id"] and migration is not None:
+                if (not isinstance(migration, dict)
+                        or migration.get("source_task_id") != row["task_id"]
+                        or migration.get("source_publication_id") != raw.get("supersedes_publication_id")):
+                    raise DriverFollowupError("documentary migration disagrees with the publication chain")
+            child = raw
+        taskbook_relative = publication.get("taskbook_path")
+        taskbook = (root / str(taskbook_relative)).resolve()
+        if not taskbook.is_relative_to((root / "research_tasks").resolve()) or not taskbook.is_file():
+            raise DriverFollowupError("existing Task taskbook is unavailable")
+        blob = research_task_records.taskbook_blob(taskbook)
+        if blob != publication.get("taskbook_blob_sha1"):
+            raise DriverFollowupError("existing Task taskbook blob drift")
+        if continuation is not None:
+            scope = _review_destination_scope(taskbook, raw, successor=pid != row["publication_id"])
+            if selected_scope is not None and scope != selected_scope:
+                raise DriverFollowupError("existing Task succession changes taskbook scope or body")
+            selected_scope = scope
+        pins.append({"task_id": row["task_id"], "publication_id": pid,
+                     "record_path": relative, "record_sha256": "sha256:" + hashlib.sha256(data).hexdigest(),
+                     "taskbook_path": taskbook_relative, "taskbook_blob_sha1": blob})
+        if pid == row["publication_id"]:
+            return list(reversed(pins))
+        pid = _safe(raw.get("supersedes_publication_id"), "predecessor publication_id")
 
 
 def _source_review_record_pin(
@@ -1202,6 +1301,10 @@ def build_packet(
             raise DriverFollowupError("follow-up correction must explicitly name the current packet")
         previous_pin = _followup_record_pin(review_id, previous_id, root)
     identity_kwargs = {"supersedes_packet_id": previous_pin["packet_id"]} if previous_pin else {}
+    if decision == EXISTING_TASK_DECISION and current_destination_continuation is not None:
+        if len(rows) != 1:
+            raise DriverFollowupError("existing published Task requires one exact destination reference")
+        identity_kwargs["continuation_publication_id"] = _selected_destination(rows[0], current_destination_continuation)
     value = {
         "schema": SCHEMA,
         "policy": POLICY,
@@ -1268,14 +1371,15 @@ def build_packet(
     if decision == EXISTING_TASK_DECISION:
         if publisher is None:
             raise DriverFollowupError("existing published Task binding requires an authenticated current publisher")
-        if (terminal_scope is not None or portfolio_continuation is not None
-                or current_destination_continuation is not None):
-            raise DriverFollowupError("existing published Task binding is not Task/parent closure or destination succession")
+        if terminal_scope is not None or portfolio_continuation is not None:
+            raise DriverFollowupError("existing published Task binding is not Task/parent closure")
+        if current_destination_continuation is not None:
+            value["current_destination_continuation"] = current_destination_continuation
         value.update(
             task_publications=[], existing_task_publications=rows,
             existing_task_pins=_existing_published_task_pins(
                 review, rows, gates, parent, root, bound_at=created_at,
-                current_publication_required=True),
+                continuation=current_destination_continuation, current_publication_required=True),
             task_completion_granted=False, parent_completion_granted=False, parent_final_granted=False,
         )
     if decision == TASK_SCOPE_DECISION:
@@ -1424,11 +1528,11 @@ def validate_packet(
     elif decision == EXISTING_TASK_DECISION:
         if publisher is None:
             raise DriverFollowupError("existing published Task binding requires an authenticated current publisher")
-        if (packet.get("terminal_scope") is not None or packet.get("portfolio_continuation") is not None
-                or packet.get("current_destination_continuation") is not None):
-            raise DriverFollowupError("existing published Task binding is not Task/parent closure or destination succession")
+        if packet.get("terminal_scope") is not None or packet.get("portfolio_continuation") is not None:
+            raise DriverFollowupError("existing published Task binding is not Task/parent closure")
         pins = _existing_published_task_pins(
             review, rows, gates, parent, root, bound_at=packet.get("created_at"),
+            continuation=packet.get("current_destination_continuation"),
             current_publication_required=current_publication_required)
         if packet.get("existing_task_pins") != pins:
             raise DriverFollowupError("existing Task publication/taskbook pin drift")
@@ -1523,6 +1627,8 @@ def validate_packet(
             )
 
     identity_kwargs = {"supersedes_packet_id": previous_pin["packet_id"]} if previous_pin else {}
+    if decision == EXISTING_TASK_DECISION and packet.get("current_destination_continuation") is not None:
+        identity_kwargs["continuation_publication_id"] = pins[-1]["publication_id"]
     expected_id = packet_id(review_id, str(decision), [row["publication_id"] for row in rows], **identity_kwargs)
     if packet.get("packet_id") != expected_id:
         raise DriverFollowupError("follow-up packet_id mismatch")

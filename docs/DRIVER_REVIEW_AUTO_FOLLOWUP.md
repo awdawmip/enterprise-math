@@ -24,6 +24,12 @@ Formal Task/parent closure must state its actual scope and meet its own existing
 
 `EXISTING_PUBLISHED_TASK_BOUND` links the exact existing Driver-published Task named by one accepted immutable review; it does not retype lineage, republish a Task or create a CLAIM. `EXISTING_CONTROL_ASSET_BOUND` retains its exact-set integration binding meaning. An explicit `supersedes_followup_packet_id` correction preserves old RR/DR/DFU bytes and one source-preserving, hash-pinned chain; old invalid packets are not silently declared valid.
 
+An explicitly selected successor of a single review destination must preserve
+the scope and owner of that Task. Retain the exact original reference and
+supply the [separate continuation evidence](DRIVER_FLOW_OPERATIONS.md#single-review-destination-succession).
+This rule covers a verified authority rebind. No prior decision or recorded
+owner is edited.
+
 ## Work acquisition and resource waits
 
 The existing claim tool returns an already-open run when the caller also has its existing execution:prepare grant. It reuses the actual winning authorization. Legacy claim/open receipts remain usable and old open stays idempotent. Resume can renew only the current still-live own canonical claim through a uniquely journaled HEARTBEAT, subject to execution:claim; a local checkpoint timestamp does not renew ownership or take another owner’s claim.

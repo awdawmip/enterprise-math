@@ -321,7 +321,7 @@
         "PARENT_OBJECTIVE_CLOSURE": "No new tasks; parent Objective must already be canonically CLOSED.",
         "TASK_SCOPE_CLOSURE_PORTFOLIO_CONTINUATION": "No new tasks; accepted PASS/SUCCESS Task with SATISFIED hard target or the native pinned explicit Driver satisfaction assessment. Requires terminal_scope=TASK and portfolio_continuation; grants no parent completion.",
         "EXISTING_CONTROL_ASSET_BOUND": "No new tasks. Bind exactly the existing integration publication named by an ACCEPTED/FOLLOWUP_TASK exact-set synthesis. Require the current source Task publication, own active Driver session/DA, and current operational destination; any later destination generation requires explicit current_destination_continuation. Preserve historical authors and grant no Task or parent closure.",
-        "EXISTING_PUBLISHED_TASK_BOUND": "No new tasks or reviews. Bind the exact already-published Driver Task named by one operational ACCEPTED/FOLLOWUP_TASK immutable review, with own current Driver session/DA. Preserve its lineage, publisher, owner and completion state. Use explicit supersedes_followup_packet_id to correct an existing packet while retaining its original bytes. Supplies current source evidence; grants no new CLAIM, Task/parent completion or theorem acceptance."
+        "EXISTING_PUBLISHED_TASK_BOUND": "No new tasks or reviews. Bind the exact already-published Driver Task named by one operational ACCEPTED/FOLLOWUP_TASK immutable review, with own current Driver session/DA. Preserve its lineage, publisher, owner and completion state. Use explicit supersedes_followup_packet_id to correct an existing packet while retaining its original bytes. Use current_destination_continuation for a verified same-scope publication successor. Grants no new CLAIM, Task or parent completion, or theorem acceptance."
       },
       "conditional_required_fields": {
         "RESULT_ACCEPTED_TASK_OPEN_CONTINUATION": [
@@ -399,13 +399,13 @@
           "publication_id": {
             "type": "string",
             "minLength": 1,
-            "description": "Explicit current operational publication of the same destination Task, later than the exact synthesis destination."
+            "description": "Explicit current operational publication of the same destination Task, later than the exact review or synthesis destination."
           },
           "rationale": {
             "type": "string",
             "minLength": 1,
             "pattern": "\\S",
-            "description": "Current Driver judgment explaining why this continuation preserves the synthesis routing."
+            "description": "Current Driver judgment explaining why this continuation preserves the original routing."
           },
           "evidence_refs": {
             "type": "array",
@@ -420,9 +420,10 @@
           }
         },
         "rules": [
-          "Optional only for EXISTING_CONTROL_ASSET_BOUND; no implicit advance to a newer publication.",
+          "Optional for EXISTING_CONTROL_ASSET_BOUND and EXISTING_PUBLISHED_TASK_BOUND. Neither advances implicitly.",
           "The entire supersedes chain must reach the exact original destination and preserve Task ID and parent Objective.",
-          "Every chain publication must be Driver-published INTEGRATION or MAINTENANCE; the original remains INTEGRATION.",
+          "For a synthesis, every publication must be Driver-published INTEGRATION or MAINTENANCE. The original remains INTEGRATION.",
+          "For one immutable review, every publication must be Driver-published in adjacent generation order, retaining kind, lineage, parent task, owner, frontier, next action, research value and terminal scope. The reviewed source Task must still be current at write.",
           "The native writer generates and verifies every raw publication/taskbook pin; callers do not supply chain pins.",
           "No synthesis rewrite, duplicate Task, closure, or change of historical authorship is authorized."
         ]
