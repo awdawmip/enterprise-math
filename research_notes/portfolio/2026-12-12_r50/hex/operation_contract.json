@@ -1,0 +1,31 @@
+{
+  "schema": "EM_PORTABLE_HEX_ARITHMETIC_V1",
+  "scope": "Classical Eisenstein lattice arithmetic with an external hexagonal observer",
+  "driver": "EM-DVR-3EFD0A",
+  "formal_execution": false,
+  "independent_review": false,
+  "task_dependency_released": false,
+  "domain": "integer m = 3a+1, a >= 1; s=m-1, K=m*m-m+1; coordinates in Z^2",
+  "representatives": "max(abs(2q+r),abs(q+2r),abs(q-r)) <= s",
+  "quotient": "ell(q,r)=(q+mr) mod K; reduce(y)=representative(ell(y))",
+  "operations": {
+    "representative": "center the residue and divide once for its row, then test height and optionally translate by a kernel vector",
+    "reduce_by_adjugate": "check four pairs adjacent to the two floors of (mI-W)^(-1)y",
+    "add": "reduce coordinatewise sum",
+    "multiply": "reduce (qu-rv,qv+ru+rv)",
+    "J": "ell(q+r,-r) on a canonical representative",
+    "other": "q+(1-m)r mod K, a readout for the conjugate ideal",
+    "recover_product": "exact only for the unreduced binary product of two canonical representatives given its two modular readouts",
+    "identity": "original quaternary label of a coordinate class modulo m for m=4^t",
+    "ports": "retained with one point of height <m or boundary with two height-m ports and their separate quotient readouts",
+    "dual_label": "original identity n, site q,r and ell of the canonical point"
+  },
+  "field_assumption": false,
+  "original_integer_product_claim": false,
+  "change_of_scale": "A new modulus changes the ring interpretation and original ports",
+  "reproduction": [
+    "python3 -B verify.py",
+    "python3 -B verify.py --all",
+    "python3 -B count.py 4 16 64 256 1024 4096 16384 65536 262144 1048576 4194304"
+  ]
+}
