@@ -1,0 +1,365 @@
+{
+  "build_calls": 1415,
+  "checked_files": [
+    1010,
+    150
+  ],
+  "core_calls": 852614,
+  "micro": {
+    "attempts": 385,
+    "fields": 98,
+    "guard": {
+      "events": {
+        "candidate_row_visits": 1358,
+        "extra_source_norms": 359,
+        "full_continuations": 69,
+        "materialized_selected_rows": 780,
+        "pair_rejections": 148,
+        "pairs_tested": 562,
+        "prefix_comparisons": 595,
+        "prefix_rejections": 125,
+        "prefix_rows": 377,
+        "skipped_rows": 3400,
+        "unchanged_field_shortcuts": 28
+      },
+      "witnesses": {
+        "guard_pair": 148,
+        "guard_prefix": 125
+      }
+    },
+    "host": {
+      "events": {
+        "candidate_row_visits": 4758,
+        "materialized_selected_rows": 780,
+        "unchanged_field_shortcuts": 28
+      },
+      "witnesses": {}
+    },
+    "lazy": {
+      "events": {
+        "candidate_row_visits": 1506,
+        "extra_source_norms": 359,
+        "full_continuations": 69,
+        "materialized_selected_rows": 780,
+        "prefix_comparisons": 743,
+        "prefix_rejections": 273,
+        "prefix_rows": 377,
+        "skipped_rows": 3252,
+        "unchanged_field_shortcuts": 28
+      },
+      "witnesses": {
+        "guard_prefix": 273
+      }
+    },
+    "prefix": {
+      "events": {
+        "candidate_row_visits": 1452,
+        "early_candidates": 285,
+        "extra_source_rows": 995,
+        "materialized_selected_rows": 780,
+        "prefix_comparisons": 1380,
+        "skipped_rows": 3306,
+        "unchanged_field_shortcuts": 28
+      },
+      "witnesses": {
+        "early_prefix": 285
+      }
+    }
+  },
+  "solves": {
+    "143_inherited": {
+      "methods": {
+        "guard": {
+          "events": {
+            "candidate_row_visits": 8667,
+            "extra_source_norms": 1662,
+            "full_continuations": 459,
+            "materialized_selected_rows": 5320,
+            "pair_rejections": 655,
+            "pairs_tested": 2977,
+            "prefix_comparisons": 3276,
+            "prefix_rejections": 729,
+            "prefix_rows": 1799,
+            "skipped_rows": 20798,
+            "unchanged_field_shortcuts": 135
+          },
+          "witnesses": {
+            "guard_pair": 1310,
+            "guard_prefix": 1458
+          }
+        },
+        "host": {
+          "events": {
+            "candidate_row_visits": 29465,
+            "materialized_selected_rows": 5320,
+            "unchanged_field_shortcuts": 135
+          },
+          "witnesses": {}
+        },
+        "prefix": {
+          "events": {
+            "candidate_row_visits": 8815,
+            "early_candidates": 1494,
+            "extra_source_rows": 6175,
+            "materialized_selected_rows": 5320,
+            "prefix_comparisons": 8438,
+            "skipped_rows": 20650,
+            "unchanged_field_shortcuts": 135
+          },
+          "witnesses": {
+            "early_prefix": 2988
+          }
+        }
+      },
+      "outputs": 34,
+      "rng_requests": 895,
+      "solves": 8,
+      "successes": 8
+    },
+    "143_new": {
+      "methods": {
+        "guard": {
+          "events": {
+            "candidate_row_visits": 1070,
+            "extra_source_norms": 212,
+            "full_continuations": 50,
+            "materialized_selected_rows": 703,
+            "pair_rejections": 60,
+            "pairs_tested": 400,
+            "prefix_comparisons": 443,
+            "prefix_rejections": 121,
+            "prefix_rows": 231,
+            "skipped_rows": 2660,
+            "unchanged_field_shortcuts": 13
+          },
+          "witnesses": {
+            "guard_pair": 120,
+            "guard_prefix": 242
+          }
+        },
+        "host": {
+          "events": {
+            "candidate_row_visits": 3730,
+            "materialized_selected_rows": 703,
+            "unchanged_field_shortcuts": 13
+          },
+          "witnesses": {}
+        },
+        "prefix": {
+          "events": {
+            "candidate_row_visits": 1110,
+            "early_candidates": 186,
+            "extra_source_rows": 758,
+            "materialized_selected_rows": 703,
+            "prefix_comparisons": 1063,
+            "skipped_rows": 2620,
+            "unchanged_field_shortcuts": 13
+          },
+          "witnesses": {
+            "early_prefix": 372
+          }
+        }
+      },
+      "outputs": 4,
+      "rng_requests": 120,
+      "solves": 1,
+      "successes": 1
+    },
+    "323_inherited": {
+      "methods": {
+        "guard": {
+          "events": {
+            "candidate_row_visits": 5756,
+            "extra_source_norms": 1558,
+            "full_continuations": 321,
+            "materialized_selected_rows": 3013,
+            "pair_rejections": 671,
+            "pairs_tested": 2482,
+            "prefix_comparisons": 2632,
+            "prefix_rejections": 545,
+            "prefix_rows": 1630,
+            "skipped_rows": 12821,
+            "unchanged_field_shortcuts": 121
+          },
+          "witnesses": {
+            "guard_pair": 1342,
+            "guard_prefix": 1090
+          }
+        },
+        "host": {
+          "events": {
+            "candidate_row_visits": 18577,
+            "materialized_selected_rows": 3013,
+            "unchanged_field_shortcuts": 121
+          },
+          "witnesses": {}
+        },
+        "prefix": {
+          "events": {
+            "candidate_row_visits": 5964,
+            "early_candidates": 1299,
+            "extra_source_rows": 3809,
+            "materialized_selected_rows": 3013,
+            "prefix_comparisons": 5627,
+            "skipped_rows": 12613,
+            "unchanged_field_shortcuts": 121
+          },
+          "witnesses": {
+            "early_prefix": 2598
+          }
+        }
+      },
+      "outputs": 26,
+      "rng_requests": 722,
+      "solves": 8,
+      "successes": 8
+    },
+    "323_new": {
+      "methods": {
+        "guard": {
+          "events": {
+            "candidate_row_visits": 1197,
+            "extra_source_norms": 316,
+            "full_continuations": 69,
+            "materialized_selected_rows": 561,
+            "pair_rejections": 138,
+            "pairs_tested": 482,
+            "prefix_comparisons": 528,
+            "prefix_rejections": 89,
+            "prefix_rows": 332,
+            "skipped_rows": 2374,
+            "unchanged_field_shortcuts": 24
+          },
+          "witnesses": {
+            "guard_pair": 276,
+            "guard_prefix": 178
+          }
+        },
+        "host": {
+          "events": {
+            "candidate_row_visits": 3571,
+            "materialized_selected_rows": 561,
+            "unchanged_field_shortcuts": 24
+          },
+          "witnesses": {}
+        },
+        "prefix": {
+          "events": {
+            "candidate_row_visits": 1216,
+            "early_candidates": 248,
+            "extra_source_rows": 725,
+            "materialized_selected_rows": 561,
+            "prefix_comparisons": 1145,
+            "skipped_rows": 2355,
+            "unchanged_field_shortcuts": 24
+          },
+          "witnesses": {
+            "early_prefix": 496
+          }
+        }
+      },
+      "outputs": 5,
+      "rng_requests": 137,
+      "solves": 1,
+      "successes": 1
+    },
+    "391_inherited": {
+      "methods": {
+        "guard": {
+          "events": {
+            "candidate_row_visits": 6404,
+            "extra_source_norms": 1626,
+            "full_continuations": 318,
+            "materialized_selected_rows": 3452,
+            "pair_rejections": 693,
+            "pairs_tested": 2411,
+            "prefix_comparisons": 2666,
+            "prefix_rejections": 493,
+            "prefix_rows": 1680,
+            "skipped_rows": 15387,
+            "unchanged_field_shortcuts": 70
+          },
+          "witnesses": {
+            "guard_pair": 1386,
+            "guard_prefix": 986
+          }
+        },
+        "host": {
+          "events": {
+            "candidate_row_visits": 21791,
+            "materialized_selected_rows": 3452,
+            "unchanged_field_shortcuts": 70
+          },
+          "witnesses": {}
+        },
+        "prefix": {
+          "events": {
+            "candidate_row_visits": 6665,
+            "early_candidates": 1247,
+            "extra_source_rows": 4279,
+            "materialized_selected_rows": 3452,
+            "prefix_comparisons": 6336,
+            "skipped_rows": 15126,
+            "unchanged_field_shortcuts": 70
+          },
+          "witnesses": {
+            "early_prefix": 2494
+          }
+        }
+      },
+      "outputs": 22,
+      "rng_requests": 688,
+      "solves": 8,
+      "successes": 8
+    },
+    "391_new": {
+      "methods": {
+        "guard": {
+          "events": {
+            "candidate_row_visits": 339,
+            "extra_source_norms": 103,
+            "full_continuations": 14,
+            "materialized_selected_rows": 166,
+            "pair_rejections": 34,
+            "pairs_tested": 123,
+            "prefix_comparisons": 158,
+            "prefix_rejections": 23,
+            "prefix_rows": 107,
+            "skipped_rows": 724,
+            "unchanged_field_shortcuts": 2
+          },
+          "witnesses": {
+            "guard_pair": 68,
+            "guard_prefix": 46
+          }
+        },
+        "host": {
+          "events": {
+            "candidate_row_visits": 1063,
+            "materialized_selected_rows": 166,
+            "unchanged_field_shortcuts": 2
+          },
+          "witnesses": {}
+        },
+        "prefix": {
+          "events": {
+            "candidate_row_visits": 331,
+            "early_candidates": 62,
+            "extra_source_rows": 206,
+            "materialized_selected_rows": 166,
+            "prefix_comparisons": 315,
+            "skipped_rows": 732,
+            "unchanged_field_shortcuts": 2
+          },
+          "witnesses": {
+            "early_prefix": 124
+          }
+        }
+      },
+      "outputs": 1,
+      "rng_requests": 27,
+      "solves": 1,
+      "successes": 1
+    }
+  }
+}

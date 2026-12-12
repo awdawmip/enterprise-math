@@ -1,0 +1,247 @@
+{
+  "audited_solves": {
+    "audited_candidate_rows": 80925,
+    "candidates": 6078,
+    "complete_failures": 339,
+    "fields": 1488,
+    "guard_pair": 2251,
+    "guard_prefix": 2000,
+    "outputs": 92,
+    "returned_rows": 18216,
+    "rng_requests": 2589,
+    "solves": 27,
+    "successes": 27
+  },
+  "guard_instrumented_cpu_ns": {
+    "pair_cpu_ns": 1028459,
+    "prefix_cpu_ns": 2081103,
+    "setup_cpu_ns": 166429
+  },
+  "micro": {
+    "cpu_ns": {
+      "guard_faster_repeats": {
+        "host": 5,
+        "lazy": 3,
+        "prefix": 5
+      },
+      "median": {
+        "guard": 30242666,
+        "host": 54942516,
+        "lazy": 30506520,
+        "prefix": 31621081
+      }
+    },
+    "wall_ns": {
+      "guard_faster_repeats": {
+        "host": 5,
+        "lazy": 3,
+        "prefix": 5
+      },
+      "median": {
+        "guard": 30246567,
+        "host": 54946250,
+        "lazy": 30529230,
+        "prefix": 31624797
+      }
+    }
+  },
+  "pooled": {
+    "cpu_ns": {
+      "guard_faster_repeats": {
+        "host": 5,
+        "prefix": 2
+      },
+      "median": {
+        "guard": 10021794887,
+        "host": 10342675507,
+        "prefix": 9920278947
+      }
+    },
+    "wall_ns": {
+      "guard_faster_repeats": {
+        "host": 2,
+        "prefix": 1
+      },
+      "median": {
+        "guard": 10776089223,
+        "host": 10562207591,
+        "prefix": 10222931659
+      }
+    }
+  },
+  "single_repeat_events": {
+    "guard": {
+      "candidate_row_visits": 23433,
+      "extra_source_norms": 5477,
+      "full_continuations": 1231,
+      "materialized_selected_rows": 13215,
+      "pair_rejections": 2251,
+      "pairs_tested": 8875,
+      "prefix_comparisons": 9703,
+      "prefix_rejections": 2000,
+      "prefix_rows": 5779,
+      "skipped_rows": 54764,
+      "unchanged_field_shortcuts": 365
+    },
+    "host": {
+      "candidate_row_visits": 78197,
+      "materialized_selected_rows": 13215,
+      "unchanged_field_shortcuts": 365
+    },
+    "prefix": {
+      "candidate_row_visits": 24101,
+      "early_candidates": 4536,
+      "extra_source_rows": 15952,
+      "materialized_selected_rows": 13215,
+      "prefix_comparisons": 22924,
+      "skipped_rows": 54096,
+      "unchanged_field_shortcuts": 365
+    }
+  },
+  "solves": {
+    "143_inherited": {
+      "cpu_ns": {
+        "guard_faster_repeats": {
+          "host": 5,
+          "prefix": 2
+        },
+        "median": {
+          "guard": 2823161236,
+          "host": 2986128502,
+          "prefix": 2843309422
+        }
+      },
+      "wall_ns": {
+        "guard_faster_repeats": {
+          "host": 5,
+          "prefix": 2
+        },
+        "median": {
+          "guard": 2895527140,
+          "host": 3005221237,
+          "prefix": 2860682262
+        }
+      }
+    },
+    "143_new": {
+      "cpu_ns": {
+        "guard_faster_repeats": {
+          "host": 5,
+          "prefix": 2
+        },
+        "median": {
+          "guard": 322153579,
+          "host": 334106432,
+          "prefix": 318854566
+        }
+      },
+      "wall_ns": {
+        "guard_faster_repeats": {
+          "host": 5,
+          "prefix": 2
+        },
+        "median": {
+          "guard": 322725989,
+          "host": 335870779,
+          "prefix": 319174589
+        }
+      }
+    },
+    "323_inherited": {
+      "cpu_ns": {
+        "guard_faster_repeats": {
+          "host": 4,
+          "prefix": 3
+        },
+        "median": {
+          "guard": 2573089075,
+          "host": 2661815304,
+          "prefix": 2579664080
+        }
+      },
+      "wall_ns": {
+        "guard_faster_repeats": {
+          "host": 4,
+          "prefix": 3
+        },
+        "median": {
+          "guard": 2576939687,
+          "host": 2667245021,
+          "prefix": 2590289267
+        }
+      }
+    },
+    "323_new": {
+      "cpu_ns": {
+        "guard_faster_repeats": {
+          "host": 4,
+          "prefix": 0
+        },
+        "median": {
+          "guard": 487320571,
+          "host": 502300802,
+          "prefix": 480954259
+        }
+      },
+      "wall_ns": {
+        "guard_faster_repeats": {
+          "host": 4,
+          "prefix": 0
+        },
+        "median": {
+          "guard": 488913267,
+          "host": 507145660,
+          "prefix": 481543612
+        }
+      }
+    },
+    "391_inherited": {
+      "cpu_ns": {
+        "guard_faster_repeats": {
+          "host": 5,
+          "prefix": 2
+        },
+        "median": {
+          "guard": 3550800247,
+          "host": 3653450375,
+          "prefix": 3531136723
+        }
+      },
+      "wall_ns": {
+        "guard_faster_repeats": {
+          "host": 1,
+          "prefix": 1
+        },
+        "median": {
+          "guard": 4218244432,
+          "host": 3760556585,
+          "prefix": 3644136057
+        }
+      }
+    },
+    "391_new": {
+      "cpu_ns": {
+        "guard_faster_repeats": {
+          "host": 3,
+          "prefix": 2
+        },
+        "median": {
+          "guard": 175662378,
+          "host": 176160442,
+          "prefix": 174978150
+        }
+      },
+      "wall_ns": {
+        "guard_faster_repeats": {
+          "host": 3,
+          "prefix": 4
+        },
+        "median": {
+          "guard": 175940101,
+          "host": 180365895,
+          "prefix": 177221048
+        }
+      }
+    }
+  }
+}
