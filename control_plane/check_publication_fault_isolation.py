@@ -7,7 +7,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
+# With PYTHONPATH pointing at ROOT a script run by path still searches
+# control_plane/ first. Its review-store shim must not shadow the actual store.
+if str(ROOT) not in sys.path or (__name__ == "__main__" and sys.path[0] != str(ROOT)):
     sys.path.insert(0, str(ROOT))
 
 from control_plane import research_control_bootstrap  # noqa: E402
