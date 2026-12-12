@@ -1,0 +1,31 @@
+{
+  "schema": "ENTERPRISE_MATH_PARALLEL_REFERENCE_PASS_V1",
+  "intake_id": "PI-Q29N13-3EFD0A-20261212",
+  "task_id": "RS-P000-PHILOSOPHY-FIRST-RETURN-PROFILE-1WL-N13-COLLISION-FRONTIER",
+  "publication_ids": [
+    "TP2-2BB590EA80230A7A7D4C",
+    "TP2-6C812E92A7C937795A59"
+  ],
+  "result_ids": [
+    "RR-FB1330BF11DA90424B65"
+  ],
+  "evidence_set_sha256": "sha256:54136a240c998e63cb6477c849fcc7f8ebee5cb8be93ae80a21c5cc001c839d0",
+  "pass_number": 2,
+  "pass_id": "RP-Q29N13-3EFD0A-CONTROL-20261212",
+  "pass_kind": "ADVERSARIAL_CONTROL_CROSSCHECK",
+  "reviewer_id": "EM-DVR-3EFD0A",
+  "independence_status": "SHARED_CONTROL_CONTEXT_DISCLOSED",
+  "context_disclosure": "Both reference checks were performed by the same informed Driver, also responsible for the R50 reconstruction. No independent review or new Result disposition.",
+  "started_at": "2026-12-12T15:18:33.050390+00:00",
+  "completed_at": "2026-12-12T15:18:33.050490+00:00",
+  "findings_summary": "Dropping either the peer publication or the sole Result changes the evidence digest. Altering the pass set, publication set, Result set or its hash must fail closed. The original B, C and D archives are truncated, so the old default command fails. Two reconstructions match every frozen file and payload digest and pass the original verifier on a separate directory. A fresh cycle-space and coefficient implementation confirms 15529 distinct packets and mass 334553163840. This corrects reproducibility, without changing the old inputs or the historical decision.",
+  "recommendation": "Reject any assumption that the old files already pass in place, that N14 is newly opened or that either reference pass is an independent review. Select by exact execution ownership under both immutable publications.",
+  "working_truth_granted": false,
+  "canonical_promotion_granted": false,
+  "foundation_authority_granted": false,
+  "reconstruction_ref": "367bc9092618147133a1744ba424250f7a8b0dea:research_notes/portfolio/2026-12-12_r50/q29_recovery/README.md",
+  "old_inputs_complete_in_place": false,
+  "verified_shards": 4,
+  "old_shards_failing": 3,
+  "combined_packet_sha256": "67cb46560ac86552b1ac0103de24a01192f5d85ccc6ec98e9e46e239308efbae"
+}

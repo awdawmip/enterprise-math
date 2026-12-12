@@ -18,6 +18,7 @@ import sys
 import tempfile
 import unittest
 
+from tests.publication_forks_fixture import historical_registry
 from tests.test_research_task_record_compatibility import _write_semantic_fixture
 
 REPO = Path(__file__).resolve().parents[1]
@@ -248,7 +249,8 @@ class ExecutionPrepareCanonicalAuditTests(unittest.TestCase):
         self.assert_sources_preserved()
 
     def add_real_unresolved_fork(self):
-        payload = json.loads(self.capture(FORK_REGISTRY))
+        self.capture(FORK_REGISTRY)
+        payload = historical_registry()
         self.fork_row = next(row for row in payload["quarantines"]
                              if row["task_id"] == FORK_TASK)
         self.assertEqual(3, len(self.fork_row["publication_ids"]))

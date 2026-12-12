@@ -51,9 +51,11 @@ class TaskRecordAuditFaultIsolationTests(unittest.TestCase):
         self.assertNotIn(current["task_id"], current_isolation.validated_quarantines(ROOT))
 
     def test_fork_blocked_rows_track_live_forks_and_resolved_history_is_superseded(self):
+        from control_plane import research_control_bootstrap as bootstrap
         from control_plane import research_publication_fault_isolation as publication_isolation
         from tools import research_dispatch
 
+        bootstrap.install(ROOT)
         rows = {
             row["publication_id"]: row for row in audit_isolation.validated_rows(ROOT)
         }
@@ -72,26 +74,23 @@ class TaskRecordAuditFaultIsolationTests(unittest.TestCase):
             effective = set(fork.get("_effective_publication_ids", fork["publication_ids"]))
             self.assertIn(row["publication_id"], effective)
 
-        blocked_tasks = {
-            "RS-P000-L1-NATIVE-CARRIER-CONTACT-BRIDGE",
-            "RS-P000-PHILOSOPHY-FIRST-RETURN-PROFILE-1WL-N13-COLLISION-FRONTIER",
-            "RS-P022-OBSERVATION-HISTORY",
-            "RS-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M-PROOF",
-            "RS-R043C4-NATIVE-INTERFACE-LINK-SEPARATOR-CLOSURE",
+        restored = {
+            "RS-P000-L1-NATIVE-CARRIER-CONTACT-BRIDGE": "TP2-FBDBDBE1C5BDF65F97A0",
+            "RS-P000-PHILOSOPHY-FIRST-RETURN-PROFILE-1WL-N13-COLLISION-FRONTIER": "TP2-2BB590EA80230A7A7D4C",
+            "RS-P022-OBSERVATION-HISTORY": "TP2-DE338F269CA11E9BC01B",
+            "RS-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M-PROOF": "TP2-3EAC29B49F71ABB92BEA",
+            "RS-R043C4-NATIVE-INTERFACE-LINK-SEPARATOR-CLOSURE": "TP2-A63015C2EB99D00F2500",
         }
         current = publication_isolation.isolated_current_records(ROOT)
         definitions = {row["task_id"]: row for row in research_dispatch.merged_definitions(ROOT)}
-        for task in blocked_tasks:
+        for task, selected in restored.items():
             with self.subTest(task=task):
-                self.assertIn(task, forks)
-                self.assertEqual(publication_isolation.QUARANTINE_STATE, forks[task]["state"])
-                self.assertIsNone(forks[task]["operational_publication_id"])
-                self.assertNotIn(task, current)
-                self.assertEqual("BLOCKED", definitions[task]["base_state"])
-                self.assertIsNone(definitions[task]["publication_id"])
-
-        # Superseded generations remain valid history even when their family's
-        # later active heads still form an unresolved fork.
+                self.assertNotIn(task, forks)
+                self.assertEqual(selected, current[task]["publication_id"])
+                self.assertEqual(selected, definitions[task]["publication_id"])
+                self.assertNotEqual("BLOCKED", definitions[task]["base_state"])
+        self.assertNotIn("TP2-D78DBA0243911E0363FA", rows)
+        # Superseded records stay pinned after a valid operational reselection.
         for publication_id in (
             "TP2-D4A7C19E5B306F821472",
             "TP2-E5B7C19A3D604F821583",

@@ -7,12 +7,14 @@ from __future__ import annotations
 
 import copy
 import json
+import tempfile
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
 from types import SimpleNamespace
 from unittest import mock
 
+from tests.publication_forks_fixture import historical_source
 from control_plane import check_publication_fault_isolation as checker
 from control_plane import research_control_bootstrap as bootstrap
 from control_plane import research_publication_fault_isolation as fork
@@ -59,6 +61,11 @@ class OwnerUnresolvedPublicationForkTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         bootstrap.install(ROOT)
+        source = tempfile.TemporaryDirectory(prefix="em-five-historical-forks-")
+        cls.addClassCleanup(source.cleanup)
+        overlay = mock.patch(__name__ + ".ROOT", historical_source(source.name))
+        overlay.start()
+        cls.addClassCleanup(overlay.stop)
         cls.records = core.iter_records(ROOT)
 
     def test_five_exact_forks_block_without_selecting_any_head(self):

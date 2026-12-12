@@ -1,8 +1,8 @@
 {
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_ALLOCATION_MAP_V1",
-  "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
-  "inventory_snapshot_id": "INV-1f1ca90f94d44535a9e0aecbe8e1d06c",
-  "as_of": "2026-12-12T10:10:46.441569+00:00",
+  "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
+  "inventory_snapshot_id": "INV-fe021c23ad2dd33dfe5515f55f167237",
+  "as_of": "2026-12-12T15:25:28.626744+00:00",
   "authority": "RESOURCE_ALLOCATION_ONLY_NOT_OBJECTIVE_TASK_CLAIM_OR_MATHEMATICAL_AUTHORITY",
   "mapping_report_path": "research_notes/control_audits/2026-12-01_equal_mother_f8fa80/mother_problem_mapping.md",
   "mapping_audit_baseline": {
@@ -35,23 +35,23 @@
     }
   },
   "current_inventory_evidence": {
-    "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+    "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
     "native_execution_code_sha": "40f073dbd59f900e74bd80c90a4ae46c477d3653",
     "all_tasks": {
-      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-inv50c1",
-      "snapshot_id": "INV-1f1ca90f94d44535a9e0aecbe8e1d06c",
-      "as_of": "2026-12-12T10:10:46.441569+00:00",
+      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-inv50f1",
+      "snapshot_id": "INV-fe021c23ad2dd33dfe5515f55f167237",
+      "as_of": "2026-12-12T15:25:28.626744+00:00",
       "pages": 6,
       "unique_tasks_returned": 558,
-      "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7"
+      "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc"
     },
     "needs_dispatch": {
-      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-pend50c1",
-      "snapshot_id": "INV-098c8b168a8db1aaa0e4ee521f47a6b5",
-      "as_of": "2026-12-12T10:08:57.844439+00:00",
+      "initial_request_id": "codex-em-balance-20261212-072524-7f3c-pend50f1",
+      "snapshot_id": "INV-130a8fde990cefcbf6a0039c059ec1ed",
+      "as_of": "2026-12-12T15:27:21.049879+00:00",
       "pages": 4,
       "unique_tasks_returned": 354,
-      "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7"
+      "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc"
     },
     "dispatch_counts": {
       "NEEDS_DISPATCH": 354,
@@ -71,7 +71,7 @@
       "scope": "Historical activation only. The latest inventory receipts separately identify the execution code observed for this read."
     },
     "publication_pair_match": "Every native NEEDS_DISPATCH task and publication pair matched its assignment and every row matched the full inventory. The one additional registry binding is the exact publication now in native AWAITING_REVIEW.",
-    "source_verification": "Checked 355 active publication records, their 355 taskbook blobs, 25 objective heads and 25 SHA-256-bound generation records. All 760 selected files agree across the two listed Source commits. Two new ready RH publications map to the existing scientific mother. Prior 556 rows are unchanged.",
+    "source_verification": "The two pre-resolution page sets match the prior full and pending rows exactly. Verified all 760 files at the listed commits. New bindings use the separately identified offline projection until the next native read.",
     "source_routing_overlay": {
       "source_commit": "a5a155a9bdc7e8422a12f961f5cd234fc240edf2",
       "native_execution_code_sha": "ae9d00fc82e1a92aa19a781901f37816b4c77570",
@@ -335,9 +335,29 @@
       "native_execution_code_sha": "a9f134b17e95c2261383f0ef8dcd341f4ade2bcf"
     },
     "latest_verified_recheck": {
-      "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+      "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
       "native_execution_code_sha": "40f073dbd59f900e74bd80c90a4ae46c477d3653",
       "full_and_pending": {
+        "all": {
+          "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
+          "snapshot_id": "INV-fe021c23ad2dd33dfe5515f55f167237",
+          "as_of": "2026-12-12T15:25:28.626744+00:00",
+          "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50f1",
+          "pages": 6,
+          "rows": 558,
+          "canonical_rows_sha256": "075e84fc981710cd5762b1133846bb45a411cbb405380e19c0fa754174b14fc8"
+        },
+        "pending": {
+          "source_commit": "8decec19fdebade60377aae9f07c6fc647ca2dcc",
+          "snapshot_id": "INV-130a8fde990cefcbf6a0039c059ec1ed",
+          "as_of": "2026-12-12T15:27:21.049879+00:00",
+          "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50f1",
+          "pages": 4,
+          "rows": 354,
+          "canonical_rows_sha256": "8e99cbc8d7ba1aa7c66e3e072906c527c7782ceaba32cc74d4b3a8362bb7b3e1"
+        }
+      },
+      "prior_full_and_pending": {
         "all": {
           "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
           "snapshot_id": "INV-1f1ca90f94d44535a9e0aecbe8e1d06c",
@@ -357,41 +377,18 @@
           "canonical_rows_sha256": "8e99cbc8d7ba1aa7c66e3e072906c527c7782ceaba32cc74d4b3a8362bb7b3e1"
         }
       },
-      "prior_full_and_pending": {
-        "all": {
-          "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
-          "snapshot_id": "INV-682efa2646dd64932bb4c8443526b6f9",
-          "as_of": "2026-12-12T09:29:25.830309+00:00",
-          "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50b1",
-          "pages": 6,
-          "rows": 556,
-          "canonical_rows_sha256": "6a257e6e5307c963081d5a201f7b6a7dd2fed3ff8c5c91152a82881399e52081"
-        },
-        "pending": {
-          "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
-          "snapshot_id": "INV-440ba7e1ea33dc9e6c5fb3b3d3489d80",
-          "as_of": "2026-12-12T09:31:28.533167+00:00",
-          "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50b1",
-          "pages": 4,
-          "rows": 352,
-          "canonical_rows_sha256": "0f95fc1a975ab640debaa5b7900b3e6873b9131eaa1adb22f8907221b4987e8c"
-        }
-      },
       "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
-      "same_rows_and_fields_as_previous_verified_read": false,
-      "unchanged_full_rows": 556,
-      "added_tasks": [
-        "RS-RH-CRITICAL-JOINT-ENERGY-20261212",
-        "RS-RH-GROWING-FACTOR-LAYERS-20261212"
-      ],
+      "same_rows_and_fields_as_previous_verified_read": true,
+      "unchanged_full_rows": 558,
+      "added_tasks": [],
       "removed_tasks": [],
       "changed_existing_rows": 0,
       "same_exact_pending_rows_as_subset_of_all": true,
       "raw_source_file_count": 760,
       "selected_bytes_manifest_sha256": "f46631eae1f71401fe615e4856e4fe717deff0b01322731f21dce51695dab7ed",
       "matched_source_commits": [
-        "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
-        "27f203e654ecccd26158e5d50b8dd3325e4d90b9"
+        "8decec19fdebade60377aae9f07c6fc647ca2dcc",
+        "cb26d68b7701ba66eb4e60d850ee1cf67e95ed82"
       ],
       "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
       "pending_research_states": {
@@ -998,17 +995,145 @@
           "HANDOFF_READY": 10,
           "READY": 16
         }
+      },
+      {
+        "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+        "native_execution_code_sha": "40f073dbd59f900e74bd80c90a4ae46c477d3653",
+        "full_and_pending": {
+          "all": {
+            "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+            "snapshot_id": "INV-1f1ca90f94d44535a9e0aecbe8e1d06c",
+            "as_of": "2026-12-12T10:10:46.441569+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50c1",
+            "pages": 6,
+            "rows": 558,
+            "canonical_rows_sha256": "075e84fc981710cd5762b1133846bb45a411cbb405380e19c0fa754174b14fc8"
+          },
+          "pending": {
+            "source_commit": "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+            "snapshot_id": "INV-098c8b168a8db1aaa0e4ee521f47a6b5",
+            "as_of": "2026-12-12T10:08:57.844439+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50c1",
+            "pages": 4,
+            "rows": 354,
+            "canonical_rows_sha256": "8e99cbc8d7ba1aa7c66e3e072906c527c7782ceaba32cc74d4b3a8362bb7b3e1"
+          }
+        },
+        "prior_full_and_pending": {
+          "all": {
+            "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
+            "snapshot_id": "INV-682efa2646dd64932bb4c8443526b6f9",
+            "as_of": "2026-12-12T09:29:25.830309+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-inv50b1",
+            "pages": 6,
+            "rows": 556,
+            "canonical_rows_sha256": "6a257e6e5307c963081d5a201f7b6a7dd2fed3ff8c5c91152a82881399e52081"
+          },
+          "pending": {
+            "source_commit": "26c7779d5dcecf4059111f6a8bc47bd4acc21247",
+            "snapshot_id": "INV-440ba7e1ea33dc9e6c5fb3b3d3489d80",
+            "as_of": "2026-12-12T09:31:28.533167+00:00",
+            "initial_request": "codex-em-balance-20261212-072524-7f3c-pend50b1",
+            "pages": 4,
+            "rows": 352,
+            "canonical_rows_sha256": "0f95fc1a975ab640debaa5b7900b3e6873b9131eaa1adb22f8907221b4987e8c"
+          }
+        },
+        "digest_method": "SHA-256 of UTF-8 JSON array sorted by task_id, object keys sorted, no whitespace or ASCII escaping",
+        "same_rows_and_fields_as_previous_verified_read": false,
+        "unchanged_full_rows": 556,
+        "added_tasks": [
+          "RS-RH-CRITICAL-JOINT-ENERGY-20261212",
+          "RS-RH-GROWING-FACTOR-LAYERS-20261212"
+        ],
+        "removed_tasks": [],
+        "changed_existing_rows": 0,
+        "same_exact_pending_rows_as_subset_of_all": true,
+        "raw_source_file_count": 760,
+        "selected_bytes_manifest_sha256": "f46631eae1f71401fe615e4856e4fe717deff0b01322731f21dce51695dab7ed",
+        "matched_source_commits": [
+          "c3ce80dfbd826da271be7c025f77fa811fde5dd7",
+          "27f203e654ecccd26158e5d50b8dd3325e4d90b9"
+        ],
+        "source_digest_method": "Same compact encoding for the object keyed by repository path with blob (Git SHA-1) and sha256 for each original file.",
+        "pending_research_states": {
+          "READY": 222,
+          "HANDOFF_READY": 95,
+          "FROZEN_RETURN": 11
+        },
+        "pending_governance_states": {
+          "HANDOFF_READY": 10,
+          "READY": 16
+        }
       }
-    ]
+    ],
+    "publication_resolution_projection": {
+      "scope": "OFFLINE_REDUCER_WITH_SEVEN_REGISTRY_AND_EVIDENCE_CHANGES",
+      "native_snapshot": false,
+      "source_base": "cb26d68b7701ba66eb4e60d850ee1cf67e95ed82",
+      "execution_code_sha": "877ca2d95945fa1d3a64c37a1395dd2753c8f648",
+      "execution_code_set_sha256": "28b084347d3975a90e6309b2d489d6c1c02ab7a940aaff91000571f58aba7f88",
+      "events_sha256": "82b8c9eff0797c1356103c465842e12127c230cc6f5d2140236d09d73db128ad",
+      "evidence": "research_notes/portfolio/2026-12-12_r50/control/forks.md",
+      "changed_tasks": [
+        "RS-P000-L1-NATIVE-CARRIER-CONTACT-BRIDGE",
+        "RS-P000-PHILOSOPHY-FIRST-RETURN-PROFILE-1WL-N13-COLLISION-FRONTIER",
+        "RS-P022-OBSERVATION-HISTORY",
+        "RS-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M-PROOF",
+        "RS-R043C4-NATIVE-INTERFACE-LINK-SEPARATOR-CLOSURE"
+      ],
+      "new_bindings": [
+        "RS-P000-L1-NATIVE-CARRIER-CONTACT-BRIDGE",
+        "RS-P022-OBSERVATION-HISTORY",
+        "RS-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M-PROOF"
+      ],
+      "unchanged_rows": 553,
+      "counts_and_digests": {
+        "total": 558,
+        "pending": 357,
+        "bindings": 358,
+        "formal_heads": 25,
+        "distinct_parents": 71,
+        "formal_parent_count": 140,
+        "by_kind": {
+          "GOVERNANCE": 26,
+          "RESEARCH": 331
+        },
+        "dispatch": {
+          "NEEDS_DISPATCH": 357,
+          "DORMANT": 20,
+          "BLOCKED": 33,
+          "COMPLETE": 147,
+          "AWAITING_REVIEW": 1
+        },
+        "research": {
+          "READY": 222,
+          "HANDOFF_READY": 98,
+          "FROZEN_RETURN": 11
+        },
+        "governance": {
+          "HANDOFF_READY": 10,
+          "READY": 16
+        },
+        "pending_formal": 140,
+        "pending_parents": 70,
+        "available_science": 77,
+        "largest": 81,
+        "raw_source_files": 766,
+        "audit_sha256": "8e7024f92c325799798d19ca8b25e61c32df8e21e11c1d07fa7451a72d4d2e68",
+        "full_hash": "b599524f344eba21fd9c48580eb2ddb7ba02bd215a91fa65c0af2208410f76ff",
+        "pending_hash": "9897367b79f4f58e56bb363f9f8c86f1863a96bff5ea6bf525026ac0010465ad"
+      }
+    }
   },
   "counts": {
     "canonical_tasks_total": 558,
-    "candidate_tasks": 354,
-    "research_candidates": 328,
+    "candidate_tasks": 357,
+    "research_candidates": 331,
     "governance_candidates": 26,
-    "explicit_parent_labels": 69,
-    "tasks_with_formal_head_parent": 139,
-    "tasks_with_legacy_parent": 215,
+    "explicit_parent_labels": 70,
+    "tasks_with_formal_head_parent": 140,
+    "tasks_with_legacy_parent": 217,
     "formal_objective_heads": 25,
     "formal_open_objectives": 21,
     "formal_closed_objectives": 4,
@@ -1022,15 +1147,15 @@
     "portable_worker_mappings": 9,
     "cross_parent_task_references_preserved": 16,
     "outside_candidate_parent_task_references": 31,
-    "verified_source_files": 760
+    "verified_source_files": 766
   },
   "assignment_registry_counts": {
-    "publications": 355,
-    "research": 329,
+    "publications": 358,
+    "research": 332,
     "governance": 26,
-    "explicit_parent_labels": 70,
-    "with_formal_head_parent": 139,
-    "with_legacy_parent": 216,
+    "explicit_parent_labels": 71,
+    "with_formal_head_parent": 140,
+    "with_legacy_parent": 218,
     "cross_parent_task_references": 16,
     "distinct_outside_parent_tasks": 31
   },
@@ -2449,7 +2574,8 @@
         "https://github.com/awdawmip/enterprise-math/blob/dfe8564098c48f05dce58b5c33e9e80cfe120118/research_notes/portfolio/2026-12-12_r50/q30/collision.md",
         "https://github.com/awdawmip/enterprise-math/blob/e82fabcff054e2e5be561cedfee6506724f2fa43/research_notes/portfolio/2026-12-12_r50/q30_audit/README.md",
         "https://github.com/awdawmip/enterprise-math/blob/367bc9092618147133a1744ba424250f7a8b0dea/research_notes/portfolio/2026-12-12_r50/q29_recovery/README.md",
-        "https://github.com/awdawmip/enterprise-math/blob/937045c3ca2a50f888bf4c720b2bc7073dc9641a/research_notes/portfolio/2026-12-12_r50/q30/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/937045c3ca2a50f888bf4c720b2bc7073dc9641a/research_notes/portfolio/2026-12-12_r50/q30/README.md",
+        "research_task_records/RS-P000-L1-NATIVE-CARRIER-CONTACT-BRIDGE/TP2-FBDBDBE1C5BDF65F97A0.json"
       ],
       "recheck_after": null,
       "research_update": {
@@ -3040,7 +3166,8 @@
       "availability_reason": "CURRENT_SOURCE_CANDIDATE_OR_FROZEN_PORTABLE_UNIT; native execution gates remain required",
       "evidence": [
         "research_task_records/RS-PARITY-M7-ORIGINAL-TRACE-COMPACT-7-8-EXACT-CERTIFICATE/TP2-6498B953D91A8DE6B8CC.json",
-        "https://github.com/awdawmip/enterprise-math/blob/4a03c0995d9c262f2272999e09df0794236a1296/research_notes/portable_direct/2026-12-03_r1_parity_m7_beta_tilt_sharp_ratios_586d7879.md"
+        "https://github.com/awdawmip/enterprise-math/blob/4a03c0995d9c262f2272999e09df0794236a1296/research_notes/portable_direct/2026-12-03_r1_parity_m7_beta_tilt_sharp_ratios_586d7879.md",
+        "research_task_records/RS-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M-PROOF/TP2-3EAC29B49F71ABB92BEA.json"
       ],
       "recheck_after": null
     },
@@ -3173,7 +3300,8 @@
         "research_task_records/RS-P022-COMPOSITE-FRANEL-EQUAL-DEPTH-ESCAPE/TP2-E4537008BB8B0CCFF88F.json",
         "research_notes/driver/2026-12-02_portfolio_e37119_rotation2/franel.md",
         "research_notes/portable_direct/2026-12-03_r2_p022_rank_nine_reflection_closure_a6da97b5.md",
-        "https://github.com/awdawmip/enterprise-math/blob/b2c22c3add12ad6009acaa6b984dd3ae29a21642/research_notes/portfolio/2026-12-12_r50/p022/README.md"
+        "https://github.com/awdawmip/enterprise-math/blob/b2c22c3add12ad6009acaa6b984dd3ae29a21642/research_notes/portfolio/2026-12-12_r50/p022/README.md",
+        "research_task_records/RS-P022-OBSERVATION-HISTORY/TP2-DE338F269CA11E9BC01B.json"
       ],
       "recheck_after": null,
       "research_update": {
@@ -5119,6 +5247,13 @@
       "publication_id": "TP2-0B7E6C14F3A95D208E61",
       "source_ref": "research_task_records/RS-P000-FCC-NATIVE-COORDINATE-BRIDGE-ROTATION-ATLAS/TP2-0B7E6C14F3A95D208E61.json"
     },
+    "RS-P000-L1-NATIVE-CARRIER-CONTACT-BRIDGE": {
+      "mother_problem_id": "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
+      "status": "MAPPED",
+      "kind": "RESEARCH",
+      "publication_id": "TP2-FBDBDBE1C5BDF65F97A0",
+      "source_ref": "research_task_records/RS-P000-L1-NATIVE-CARRIER-CONTACT-BRIDGE/TP2-FBDBDBE1C5BDF65F97A0.json"
+    },
     "RS-P000-PHILOSOPHY-FIRST-BARE-SLICE-DESCENT-SEMANTICS": {
       "mother_problem_id": "OBJ-P000-ENTERPRISE-6D-ROTATION-TOMOGRAPHY",
       "status": "MAPPED",
@@ -5217,6 +5352,13 @@
       "publication_id": "TP2-E4537008BB8B0CCFF88F",
       "source_ref": "research_task_records/RS-P022-COMPOSITE-FRANEL-EQUAL-DEPTH-ESCAPE/TP2-E4537008BB8B0CCFF88F.json"
     },
+    "RS-P022-OBSERVATION-HISTORY": {
+      "mother_problem_id": "P022_OBSERVATION_HISTORY_IDENTIFIABILITY",
+      "status": "MAPPED",
+      "kind": "RESEARCH",
+      "publication_id": "TP2-DE338F269CA11E9BC01B",
+      "source_ref": "research_task_records/RS-P022-OBSERVATION-HISTORY/TP2-DE338F269CA11E9BC01B.json"
+    },
     "RS-P11-CORE98-EXISTING-MAGMA-MIXED-BIT": {
       "mother_problem_id": "OBJ-P000-SIX-AXIS-ARITHMETIC-TROPICAL-INTEGRATION",
       "status": "MAPPED",
@@ -5294,6 +5436,13 @@
       "publication_id": "TP2-63813372F40BFF2A57BB",
       "source_ref": "research_task_records/RS-PERFECT-PRIME-BETA-BERNSTEIN-PRIOR-ART-AUDIT/TP2-63813372F40BFF2A57BB.json"
     },
+    "RS-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M-PROOF": {
+      "mother_problem_id": "OBJ-ROUTE-A-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M",
+      "status": "MAPPED",
+      "kind": "RESEARCH",
+      "publication_id": "TP2-3EAC29B49F71ABB92BEA",
+      "source_ref": "research_task_records/RS-PERFECT-PRIME-TABLE-CRITICAL-COFACTOR-ALL-M-PROOF/TP2-3EAC29B49F71ABB92BEA.json"
+    },
     "RS-PFSS-JUSTIFIED-NONDEGENERATE-NULL-MECHANISM": {
       "mother_problem_id": "PROGRESSIVE_PLANE_PRIME_SEMIPRIME_COORDINATE_DISCOVERY",
       "status": "MAPPED",
@@ -5370,6 +5519,20 @@
       "kind": "RESEARCH",
       "publication_id": "TP2-D2EFEEFB3E6FCC346366",
       "source_ref": "research_task_records/RS-POWER-TASK-PRECISION-COMPILER-20261124/TP2-D2EFEEFB3E6FCC346366.json"
+    },
+    "RS-POWER-TRACE-LOCAL-GAP-CERTIFICATE-20261212": {
+      "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
+      "status": "MAPPED",
+      "kind": "RESEARCH",
+      "publication_id": "TP2-37EFC9F828B57BF0C293",
+      "source_ref": "research_task_records/RS-POWER-TRACE-LOCAL-GAP-CERTIFICATE-20261212/TP2-37EFC9F828B57BF0C293.json"
+    },
+    "RS-POWER-TRACE-PAIRED-WINDOW-REJECTION-20261212": {
+      "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
+      "status": "MAPPED",
+      "kind": "RESEARCH",
+      "publication_id": "TP2-59598EF07247D94C4B1A",
+      "source_ref": "research_task_records/RS-POWER-TRACE-PAIRED-WINDOW-REJECTION-20261212/TP2-59598EF07247D94C4B1A.json"
     },
     "RS-PRIME-COORD-FACTOR-BLIND-BENCHMARK-SUITE": {
       "mother_problem_id": "ENTERPRISE_BOTTOM_LAYER_LOGIC_BLIND_VALIDATION",
@@ -5518,6 +5681,20 @@
       "publication_id": "TP2-C026B13F6E5D1516A91C",
       "source_ref": "research_task_records/RS-RH-COMPOSITE-ROAD-ESCAPING-TAIL/TP2-C026B13F6E5D1516A91C.json"
     },
+    "RS-RH-CRITICAL-JOINT-ENERGY-20261212": {
+      "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
+      "status": "MAPPED",
+      "kind": "RESEARCH",
+      "publication_id": "TP2-52A2E811A3B03EE92247",
+      "source_ref": "research_task_records/RS-RH-CRITICAL-JOINT-ENERGY-20261212/TP2-52A2E811A3B03EE92247.json"
+    },
+    "RS-RH-GROWING-FACTOR-LAYERS-20261212": {
+      "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
+      "status": "MAPPED",
+      "kind": "RESEARCH",
+      "publication_id": "TP2-FADB0129CE58C035411F",
+      "source_ref": "research_task_records/RS-RH-GROWING-FACTOR-LAYERS-20261212/TP2-FADB0129CE58C035411F.json"
+    },
     "RS-RH-MATCHING-PRECISION-TRADEOFF-20261122": {
       "mother_problem_id": "OBJ-RH-APPLICATIONS-WEIGHTED-20261122",
       "status": "MAPPED",
@@ -5587,6 +5764,20 @@
       "kind": "RESEARCH",
       "publication_id": "TP2-0798C0D5D6CFA605184A",
       "source_ref": "research_task_records/RS-RSA-EXPONENT-COLLISION-EXTERNAL-PRIOR-ART-DUPLICATION-AUDIT/TP2-0798C0D5D6CFA605184A.json"
+    },
+    "RS-RST-EXACT-QUADRATIC-REPAIR-20261204": {
+      "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+      "status": "MAPPED",
+      "kind": "RESEARCH",
+      "publication_id": "TP2-F7D7144C17BB18584A9E",
+      "source_ref": "research_task_records/RS-RST-EXACT-QUADRATIC-REPAIR-20261204/TP2-F7D7144C17BB18584A9E.json"
+    },
+    "RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204": {
+      "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
+      "status": "MAPPED",
+      "kind": "RESEARCH",
+      "publication_id": "TP2-667E42D395EDB9CA8B6B",
+      "source_ref": "research_task_records/RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204/TP2-667E42D395EDB9CA8B6B.json"
     },
     "RS-SEMIPRIME-RESIDUAL-PRIORITY-HART-STREAMING-COST-AUDIT": {
       "mother_problem_id": "OBJ-SEMIPRIME-SQUARE-SHELL-FACTORIZATION",
@@ -5888,48 +6079,6 @@
       "kind": "RESEARCH",
       "publication_id": "TP2-7BA79BDB4A90F0E9D88D",
       "source_ref": "research_task_records/X6CM-SHORT-BALL-OVERLAP-GROWTH-20260917/TP2-7BA79BDB4A90F0E9D88D.json"
-    },
-    "RS-RST-EXACT-QUADRATIC-REPAIR-20261204": {
-      "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
-      "status": "MAPPED",
-      "kind": "RESEARCH",
-      "publication_id": "TP2-F7D7144C17BB18584A9E",
-      "source_ref": "research_task_records/RS-RST-EXACT-QUADRATIC-REPAIR-20261204/TP2-F7D7144C17BB18584A9E.json"
-    },
-    "RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204": {
-      "mother_problem_id": "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS",
-      "status": "MAPPED",
-      "kind": "RESEARCH",
-      "publication_id": "TP2-667E42D395EDB9CA8B6B",
-      "source_ref": "research_task_records/RS-RST-FINITE-RATIONAL-CERTIFICATES-20261204/TP2-667E42D395EDB9CA8B6B.json"
-    },
-    "RS-POWER-TRACE-LOCAL-GAP-CERTIFICATE-20261212": {
-      "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
-      "status": "MAPPED",
-      "kind": "RESEARCH",
-      "publication_id": "TP2-37EFC9F828B57BF0C293",
-      "source_ref": "research_task_records/RS-POWER-TRACE-LOCAL-GAP-CERTIFICATE-20261212/TP2-37EFC9F828B57BF0C293.json"
-    },
-    "RS-POWER-TRACE-PAIRED-WINDOW-REJECTION-20261212": {
-      "mother_problem_id": "OBJ-POWER-RESEARCH-TRANSFER-20261124",
-      "status": "MAPPED",
-      "kind": "RESEARCH",
-      "publication_id": "TP2-59598EF07247D94C4B1A",
-      "source_ref": "research_task_records/RS-POWER-TRACE-PAIRED-WINDOW-REJECTION-20261212/TP2-59598EF07247D94C4B1A.json"
-    },
-    "RS-RH-GROWING-FACTOR-LAYERS-20261212": {
-      "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
-      "status": "MAPPED",
-      "kind": "RESEARCH",
-      "publication_id": "TP2-FADB0129CE58C035411F",
-      "source_ref": "research_task_records/RS-RH-GROWING-FACTOR-LAYERS-20261212/TP2-FADB0129CE58C035411F.json"
-    },
-    "RS-RH-CRITICAL-JOINT-ENERGY-20261212": {
-      "mother_problem_id": "OBJ-RH-COMPOSITE-ROAD-UNIFORM-ENERGY",
-      "status": "MAPPED",
-      "kind": "RESEARCH",
-      "publication_id": "TP2-52A2E811A3B03EE92247",
-      "source_ref": "research_task_records/RS-RH-CRITICAL-JOINT-ENERGY-20261212/TP2-52A2E811A3B03EE92247.json"
     }
   },
   "portable_assignments": {

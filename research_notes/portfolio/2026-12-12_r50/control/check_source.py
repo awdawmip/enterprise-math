@@ -53,7 +53,7 @@ def blobs(tree, manifest):
         require(proc.wait() == 0, "git cat-file")
 
 
-def verify_source(rev, mapping, *, binding_count=351, formal_count=137, manifest_hash=MANIFEST):
+def verify_source(rev, mapping, *, binding_count=351, formal_count=137, parent_count=70, manifest_hash=MANIFEST):
     require(git("rev-parse", "--verify", rev + "^{commit}").decode().strip() == rev, rev)
     entries = git("ls-tree", "-rz", rev, "--", "research_task_records", "research_tasks",
                   "research_objective_heads", "research_objective_records")
@@ -89,7 +89,7 @@ def verify_source(rev, mapping, *, binding_count=351, formal_count=137, manifest
             read(book)
             require(rec["taskbook_blob_sha1"] == "sha1:" + manifest[book]["blob"], book)
             parents[task] = rec["parent_objective_id"]
-    require((len(heads), len(parents), len(set(parents.values()))) == (25, binding_count, 70), "roster size")
+    require((len(heads), len(parents), len(set(parents.values()))) == (25, binding_count, parent_count), "roster size")
     require(sum(p in heads for p in parents.values()) == formal_count, "formal bindings")
     require(len(manifest) == 50 + 2 * binding_count and digest(manifest) == manifest_hash, "selected Source manifest")
     print(rev, len(manifest), digest(manifest))
