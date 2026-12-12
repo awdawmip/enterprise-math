@@ -1,8 +1,10 @@
 # HBW · 保留端口质量的参考系修复
 
-在原 WL 三进制大纤维上，深度 2 的 **387,420,489 个六轴修复只有 6,561 个能再升一层**。这些点都能无限延伸。深度 3 的全部子点共有 847,288,609,443 个，用一个仿射同余模表示。原 WM 的三进制停止包有不同的作用、保护深度和答案。
+对任意固定有限包，[稳定增长与延伸判据](stability/README.md)给出可计算门槛。超过门槛后，每升一层的倍率由共同中心化子给出。同一组整系数不变量也决定还需向前检验多少层，才能判定某份修复能否无限延伸。
 
-本组是母题 `PO-HBW-WEIGHTED-REPAIR-20260927` 的知情前台作者研究，沿 `EM-DVR-3EFD0A` 保存。原 WL、WM 输入、单层森林和类双射算法及其定理候选归于 `EM-DIRECT-AD0416`。以下三个子问题按整合合同的逻辑次序研究。没有领取旧任务、改变正式依赖、独立审查或准入。无全局首创主张。
+[第 22 轮闭式的复算](stability/prior.md)给出一个具体例子。在原 WL 三进制大纤维上，深度 2 的 **387,420,489 个六轴修复只有 6,561 个能再升一层**。这些点都能无限延伸。深度 3 的全部子点共有 847,288,609,443 个，用一个仿射同余模表示。原 WM 的三进制停止包有不同的作用、保护深度和答案。
+
+本组是母题 `PO-HBW-WEIGHTED-REPAIR-20260927` 的知情前台作者研究，沿 `EM-DVR-3EFD0A` 保存。原 WL、WM 输入、单层森林和类双射算法及其定理候选归于 `EM-DIRECT-AD0416`。以下三个子问题按整合合同的逻辑次序研究。没有领取旧任务、改变正式依赖、独立审查或准入。[溯源表](stability/prior.md)逐项区分既有合同、单层轨道原理、实例闭式与本轮推导。
 
 | 原任务 | 这里得到的结果 |
 |---|---|
@@ -26,6 +28,7 @@ python3 -B sources.py --git
 python3 -B compare.py | cmp comparison.json -
 python3 -B check_image.py | cmp image_checks.json -
 python3 -B check_tower.py | cmp tower_checks.json -
+python3 -B stability/check_growth.py | cmp stability/results.json -
 ```
 
 | 当前复算记录 | SHA-256 |
@@ -33,5 +36,6 @@ python3 -B check_tower.py | cmp tower_checks.json -
 | [两版合同](comparison.json) | `8bc33d1dbc9d84e600e573f5fed82b8ec2fb135bc6cf2b0583248d8a61d3cc3e` |
 | [像核与障碍](image_checks.json) | `02fea0649690427b4e3a1b5d91ee342b05a0de2cea7b5dae9c00741288ca9876` |
 | [跨层族](tower_checks.json) | `87885befb68d511baccdd56e3fa8095c9c7f631832b4b9ec72aa587ff2b3b575` |
+| [稳定增长和可延伸层数](stability/results.json) | `3a953d7e75b3981bec9cbfe48ab1f61811fff43213b88dbb1346b24b7f189c78` |
 
-下一步可把高次数的前缀上界收紧，或对一般包求出可无限延伸的有效判定层数。当前通用算法要求给定有限目标，文中无限延伸结论依靠具体作用的块恒等式。
+一般包已有有效门槛，常数可能很大。后继可在没有有理运输见证时，利用局部结构提早认证稳定层。
