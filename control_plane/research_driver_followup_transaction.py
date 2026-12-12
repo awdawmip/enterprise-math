@@ -195,34 +195,37 @@ def materialize(
     import research_driver_followup as impl
     from tools import research_task_records
 
-    review = impl.review_map(root).get(review_id)
-    if review is None:
-        raise DriverFollowupTransactionError(f"unknown review_id: {review_id}")
-    if not impl.review_requires_followup(review):
-        raise DriverFollowupTransactionError(
-            "review predates automatic follow-up policy cutover"
-        )
-    result = impl.result_map(root).get(str(review.get("result_id")))
-    if result is None:
-        raise DriverFollowupTransactionError("reviewed result is unavailable")
-    parent = impl._source_parent_objective(review, result, root)
-    decision = spec.get("decision")
-    gates = spec.get("gate_decisions")
-    task_specs = spec.get("tasks", [])
-    if decision not in impl.DECISIONS:
-        raise DriverFollowupTransactionError("spec decision is invalid")
-    if decision == impl.RESULT_CONTINUATION_DECISION:
-        impl._result_continuation_spec(spec)
-    if not isinstance(task_specs, list):
-        raise DriverFollowupTransactionError("spec tasks must be a list")
+    from control_plane.research_read_view import driver_validation_phase
 
-    normalized_gates = impl._gate_map(gates)
-    impl._forced_gate_rules(review, result, normalized_gates)
-    timestamp = impl._now(created_at)
-    binding = impl._materialization_binding(
-        review_id, publishing_driver_id, publisher_session_id, timestamp, root,
-        require_current=True,
-    )
+    with driver_validation_phase(root):
+        review = impl.review_map(root).get(review_id)
+        if review is None:
+            raise DriverFollowupTransactionError(f"unknown review_id: {review_id}")
+        if not impl.review_requires_followup(review):
+            raise DriverFollowupTransactionError(
+                "review predates automatic follow-up policy cutover"
+            )
+        result = impl.result_map(root).get(str(review.get("result_id")))
+        if result is None:
+            raise DriverFollowupTransactionError("reviewed result is unavailable")
+        parent = impl._source_parent_objective(review, result, root)
+        decision = spec.get("decision")
+        gates = spec.get("gate_decisions")
+        task_specs = spec.get("tasks", [])
+        if decision not in impl.DECISIONS:
+            raise DriverFollowupTransactionError("spec decision is invalid")
+        if decision == impl.RESULT_CONTINUATION_DECISION:
+            impl._result_continuation_spec(spec)
+        if not isinstance(task_specs, list):
+            raise DriverFollowupTransactionError("spec tasks must be a list")
+
+        normalized_gates = impl._gate_map(gates)
+        impl._forced_gate_rules(review, result, normalized_gates)
+        timestamp = impl._now(created_at)
+        binding = impl._materialization_binding(
+            review_id, publishing_driver_id, publisher_session_id, timestamp, root,
+            require_current=True,
+        )
     prospective_args = {}
     if "prospective_result_authority_binding" in spec:
         from control_plane import research_prospective_result_authority_binding as prospective
@@ -282,25 +285,30 @@ def materialize(
             if binding is None:
                 raise DriverFollowupTransactionError("accepted-result continuation requires an authenticated current publisher")
             extra = {"result_continuation": spec.get("result_continuation")}
-        packet = impl.build_packet(
-            review_id=review_id,
-            decision=decision,
-            gate_decisions=[normalized_gates[name] for name in impl.GATES],
-            task_publications=existing_rows if decision in existing_decisions else [],
-            driver_id=str(review["driver_id"]),
-            created_at=timestamp,
-            root=root,
-            **extra,
-            **publisher_args,
-        )
+        with driver_validation_phase(root):
+            packet = impl.build_packet(
+                review_id=review_id,
+                decision=decision,
+                gate_decisions=[normalized_gates[name] for name in impl.GATES],
+                task_publications=existing_rows if decision in existing_decisions else [],
+                driver_id=str(review["driver_id"]),
+                created_at=timestamp,
+                root=root,
+                **extra,
+                **publisher_args,
+            )
         out = root / "research_driver_followups" / review_id / f"{packet['packet_id']}.json"
         planned = _tx.PlannedFile(out, _packet_bytes(packet))
         try:
-            _validate_packet_candidate(packet, root, persisted=False)
+            with driver_validation_phase(root):
+                _validate_packet_candidate(packet, root, persisted=False)
+            # Both live binding checks run outside every validation view.
             assert_current_binding()
+
             def postcheck():
                 assert_current_binding()
-                return _candidate_post_audit(packet, root, created=[planned])
+                with driver_validation_phase(root):
+                    return _candidate_post_audit(packet, root, created=[planned])
             _tx.commit([planned], postcheck=postcheck)
         except Exception as exc:
             raise DriverFollowupTransactionError(str(exc)) from exc
