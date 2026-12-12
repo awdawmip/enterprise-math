@@ -1,0 +1,227 @@
+{
+  "chains": [
+    {
+      "possible": 12,
+      "scales": 1,
+      "tested": 12
+    },
+    {
+      "possible": 24,
+      "scales": 2,
+      "tested": 288
+    },
+    {
+      "possible": 52,
+      "scales": 3,
+      "tested": 13824
+    },
+    {
+      "possible": 196,
+      "scales": 4,
+      "tested": 1327104
+    }
+  ],
+  "examples": {
+    "drop_pointer_2": {
+      "local": [
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "passing_masks": []
+    },
+    "extra_marker": {
+      "local": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "passing_masks": [
+        3
+      ]
+    },
+    "four_colorings": 274560,
+    "four_colors": {
+      "local": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "passing_masks": [
+        2,
+        3
+      ]
+    },
+    "only_pointers": {
+      "local": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "passing_masks": [
+        1,
+        3
+      ]
+    }
+  },
+  "graphs": {
+    "all_local": 208,
+    "all_pointers_required": 480,
+    "canonical_local": 2688,
+    "cases": 600,
+    "orbit_exists": 208,
+    "raw_exists": 208
+  },
+  "occupancy": {
+    "binary_direct": 262144,
+    "block_tables": 144,
+    "individual_counts": 387600,
+    "inversion_layers": 10,
+    "overlap_inequalities": 387000,
+    "sharp_cases": 10
+  },
+  "regression": [
+    {
+      "allowed_bits": [],
+      "high": [
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          2,
+          -2,
+          0,
+          0
+        ]
+      ],
+      "input": [
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          2,
+          0
+        ],
+        [
+          -3,
+          0,
+          3,
+          0
+        ]
+      ],
+      "low": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          -2,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "allowed_bits": [
+        0,
+        1
+      ],
+      "high": [
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          2,
+          -2,
+          0,
+          0
+        ]
+      ],
+      "input": [
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          2,
+          -2,
+          0,
+          0
+        ],
+        [
+          3,
+          -3,
+          0,
+          0
+        ]
+      ],
+      "low": [
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          2,
+          -2,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "squares": {
+    "both_descend": 160,
+    "cases": 5760,
+    "output_orbit": 129,
+    "raw": 102
+  },
+  "subgroups": {
+    "collision_orders": [
+      12,
+      24
+    ],
+    "groups": 30,
+    "profiles": 29
+  }
+}
