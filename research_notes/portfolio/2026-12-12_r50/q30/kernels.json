@@ -1,0 +1,763 @@
+{
+  "exact_source_revision": "87fb95d4d1d7cce27a8745a3a62ca604acd7e3aa",
+  "source_sha256": {
+    "research_checks/P000_PHILOSOPHY_FIRST_RETURN_PROFILE_ITERATED_REFINEMENT_FRONTIER_CHECK_20260831.py": "e0c6ce8d79fa4e725c89d0f7132c67d01ed48d47933a53c8f1aea45c3213fb14",
+    "research_artifacts/mcp/RS-P000-Q30-N15-FIRST-COLLISION-FRONTIER/MCP-6634360390c64e0788a1307fbc6d5fcb/95f3e4e690c012f7b2db/Q30_N15_SECTOR_COUNT_EXACT_CHECK_20261119.py": "48d00c451dd79989d7f055ac9b757c4221cce1370909778daa8cc0377b8aaad8",
+    "src/enterprise_math/division.py": "4421c6dc9acfaa61492137951e543973c010c6a127655126152cc18763cc35e9",
+    "src/enterprise_math/exact_arithmetic.py": "f4f8feead82dc53a35e5fec495b31e46e64820f7b115c9efd6034063e68f8ad6",
+    "src/enterprise_math/brc_weighted.py": "4f3e356227a1c964d33a3ddae94922463ba28097a43b8d1b8f6cd9ca5615fc9f"
+  },
+  "entrypoint": "python3 -B kernels.py --max-r 14",
+  "input_carrier": "connected cubic multigraphs with loops and labelled abstract half-edges",
+  "branch_identity_and_provenance": "cycle edge sets and positive stub-pairing orbits per kernel",
+  "observer_and_future_operation_scope": "Q30 stable branch cells, path lengths and available interior counts, root-cycle and global length multisets",
+  "operation_semantics": "CWM unit union, exact BRC orbit division and disjoint positive union. Integers in the symbolic proof are formal coefficients.",
+  "output_and_residual_certificate": "all pairing masses and divisions exact. two_halves_pairs satisfy the explicit characterization in collision.md. No unresolved named length assignments.",
+  "max_branch_vertices": 14,
+  "degree_two_vertices": "unbounded",
+  "sectors": [
+    {
+      "r": 2,
+      "generated": 2,
+      "kernels": 2,
+      "vertex_stub_cwm": {
+        "count": 2,
+        "total": 15,
+        "dominant": 9
+      },
+      "paired_target": 15,
+      "orbit_denominator_frequencies": [
+        [
+          8,
+          1
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "kernels_by_loop_count": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "ordered_kernel_digest": "7525bdba69ee76706d9a96bbd49a19a1dd8bb7923ecf6b0d9a27f75e8531a929",
+      "partitions": {
+        "alignments": 2,
+        "assignments": 12,
+        "multiple_lifts": 0,
+        "non_discrete_partitions": 2,
+        "size_profiles": 5,
+        "unweighted_quotients": 2
+      },
+      "reductions": {},
+      "unresolved_pairs": 0
+    },
+    {
+      "r": 4,
+      "generated": 6,
+      "kernels": 5,
+      "vertex_stub_cwm": {
+        "count": 5,
+        "total": 9720,
+        "dominant": 3888
+      },
+      "paired_target": 9720,
+      "orbit_denominator_frequencies": [
+        [
+          8,
+          1
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          48,
+          1
+        ]
+      ],
+      "kernels_by_loop_count": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "ordered_kernel_digest": "391b9d8faa91bcf38d8bc8ff013e2605f77214712e9bb1369a02f532b102ed39",
+      "partitions": {
+        "alignments": 36,
+        "assignments": 73,
+        "candidate_pairs": 8,
+        "inconsistent_interior_flags": 8,
+        "multiple_lifts": 0,
+        "non_discrete_partitions": 24,
+        "size_profiles": 25,
+        "unweighted_quotients": 12
+      },
+      "reductions": {},
+      "unresolved_pairs": 0
+    },
+    {
+      "r": 6,
+      "generated": 53,
+      "kernels": 17,
+      "vertex_stub_cwm": {
+        "count": 17,
+        "total": 32221800,
+        "dominant": 4199040
+      },
+      "paired_target": 32221800,
+      "orbit_denominator_frequencies": [
+        [
+          8,
+          3
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          48,
+          2
+        ],
+        [
+          72,
+          1
+        ],
+        [
+          128,
+          1
+        ]
+      ],
+      "kernels_by_loop_count": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "ordered_kernel_digest": "a31eff2cd4cbf361db6eecd94c86e8b8f2ff41456664905c888f7599be2ad225",
+      "partitions": {
+        "alignments": 209,
+        "assignments": 271,
+        "candidate_pairs": 11,
+        "inconsistent_interior_flags": 11,
+        "multiple_lifts": 0,
+        "non_discrete_partitions": 95,
+        "size_profiles": 98,
+        "unweighted_quotients": 49
+      },
+      "reductions": {},
+      "unresolved_pairs": 0
+    },
+    {
+      "r": 8,
+      "generated": 267,
+      "kernels": 71,
+      "vertex_stub_cwm": {
+        "count": 71,
+        "total": 298929657600,
+        "dominant": 16930529280
+      },
+      "paired_target": 298929657600,
+      "orbit_denominator_frequencies": [
+        [
+          4,
+          4
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          32,
+          17
+        ],
+        [
+          48,
+          1
+        ],
+        [
+          64,
+          11
+        ],
+        [
+          96,
+          2
+        ],
+        [
+          128,
+          2
+        ],
+        [
+          256,
+          2
+        ]
+      ],
+      "kernels_by_loop_count": [
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "ordered_kernel_digest": "5b13a33e59c895fc80cc1fabb94e91866c43a49c6f8ba1450106eb693abd0bad",
+      "partitions": {
+        "alignments": 627,
+        "assignments": 1412,
+        "candidate_pairs": 67,
+        "inconsistent_interior_flags": 48,
+        "multiple_lifts": 2,
+        "non_discrete_partitions": 292,
+        "size_profiles": 507,
+        "unweighted_quotients": 211,
+        "verified_pairs": 19
+      },
+      "reductions": {
+        "forced_direct_isomorphism": 2,
+        "power_2": 2,
+        "projected_isomorphism": 21,
+        "quadratic_relations": 135,
+        "subspaces": 42
+      },
+      "unresolved_pairs": 0
+    },
+    {
+      "r": 10,
+      "generated": 1381,
+      "kernels": 388,
+      "vertex_stub_cwm": {
+        "count": 388,
+        "total": 5915831150880000,
+        "dominant": 109709829734400
+      },
+      "paired_target": 5915831150880000,
+      "orbit_denominator_frequencies": [
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          25
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          60
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          16,
+          88
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          32,
+          89
+        ],
+        [
+          48,
+          5
+        ],
+        [
+          64,
+          67
+        ],
+        [
+          120,
+          1
+        ],
+        [
+          128,
+          27
+        ],
+        [
+          256,
+          6
+        ],
+        [
+          320,
+          2
+        ],
+        [
+          384,
+          2
+        ],
+        [
+          512,
+          4
+        ],
+        [
+          3072,
+          1
+        ]
+      ],
+      "kernels_by_loop_count": [
+        [
+          0,
+          91
+        ],
+        [
+          1,
+          106
+        ],
+        [
+          2,
+          102
+        ],
+        [
+          3,
+          55
+        ],
+        [
+          4,
+          25
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "ordered_kernel_digest": "cef87cbefdc3b00bc332c728aed6599c59c07dfe83a8a78a1f8ace2071f4477f",
+      "partitions": {
+        "alignments": 2852,
+        "assignments": 7449,
+        "candidate_pairs": 118,
+        "inconsistent_interior_flags": 108,
+        "multiple_lifts": 4,
+        "non_discrete_partitions": 1311,
+        "size_profiles": 2736,
+        "unweighted_quotients": 1016,
+        "verified_pairs": 10
+      },
+      "reductions": {
+        "forced_direct_isomorphism": 8,
+        "power_2": 1,
+        "projected_isomorphism": 1,
+        "quadratic_relations": 11,
+        "subspaces": 2
+      },
+      "unresolved_pairs": 0
+    },
+    {
+      "r": 12,
+      "generated": 8933,
+      "kernels": 2592,
+      "vertex_stub_cwm": {
+        "count": 2592,
+        "total": 213695549102407680000,
+        "dominant": 1042682221795737600
+      },
+      "paired_target": 213695549102407680000,
+      "orbit_denominator_frequencies": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          70
+        ],
+        [
+          4,
+          219
+        ],
+        [
+          8,
+          408
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          16,
+          529
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          24,
+          3
+        ],
+        [
+          32,
+          524
+        ],
+        [
+          36,
+          1
+        ],
+        [
+          48,
+          6
+        ],
+        [
+          64,
+          425
+        ],
+        [
+          96,
+          6
+        ],
+        [
+          128,
+          246
+        ],
+        [
+          256,
+          103
+        ],
+        [
+          384,
+          3
+        ],
+        [
+          512,
+          22
+        ],
+        [
+          768,
+          2
+        ],
+        [
+          1024,
+          12
+        ],
+        [
+          2048,
+          2
+        ],
+        [
+          3072,
+          1
+        ]
+      ],
+      "kernels_by_loop_count": [
+        [
+          0,
+          509
+        ],
+        [
+          1,
+          723
+        ],
+        [
+          2,
+          694
+        ],
+        [
+          3,
+          405
+        ],
+        [
+          4,
+          186
+        ],
+        [
+          5,
+          58
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "ordered_kernel_digest": "69e1460e9f903ba5ea2110c97e313ee236fae91fe09cf35c721a6400543ba7fb",
+      "partitions": {
+        "alignments": 15845,
+        "assignments": 60567,
+        "candidate_pairs": 1007,
+        "inconsistent_interior_flags": 899,
+        "multiple_lifts": 19,
+        "non_discrete_partitions": 6985,
+        "size_profiles": 19719,
+        "unweighted_quotients": 6121,
+        "verified_pairs": 108
+      },
+      "reductions": {
+        "forced_direct_isomorphism": 34,
+        "one_sided_equation": 15,
+        "positivity": 289,
+        "power_2": 23,
+        "power_3": 1,
+        "projected_isomorphism": 47,
+        "quadratic_relations": 425,
+        "subspaces": 522,
+        "unmatchable_form": 27
+      },
+      "unresolved_pairs": 0
+    },
+    {
+      "r": 14,
+      "generated": 67039,
+      "kernels": 21096,
+      "vertex_stub_cwm": {
+        "count": 21096,
+        "total": 12727858319596662802560000,
+        "dominant": 6831653917205672755200
+      },
+      "paired_target": 12727858319596662802560000,
+      "orbit_denominator_frequencies": [
+        [
+          1,
+          103
+        ],
+        [
+          2,
+          761
+        ],
+        [
+          4,
+          2025
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          8,
+          3378
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          16,
+          4094
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          28,
+          2
+        ],
+        [
+          32,
+          3952
+        ],
+        [
+          48,
+          7
+        ],
+        [
+          64,
+          3153
+        ],
+        [
+          96,
+          7
+        ],
+        [
+          128,
+          2027
+        ],
+        [
+          256,
+          1030
+        ],
+        [
+          336,
+          1
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          512,
+          379
+        ],
+        [
+          768,
+          4
+        ],
+        [
+          1024,
+          105
+        ],
+        [
+          1792,
+          2
+        ],
+        [
+          2048,
+          39
+        ],
+        [
+          4096,
+          10
+        ],
+        [
+          6144,
+          1
+        ],
+        [
+          32768,
+          1
+        ]
+      ],
+      "kernels_by_loop_count": [
+        [
+          0,
+          3608
+        ],
+        [
+          1,
+          5887
+        ],
+        [
+          2,
+          5705
+        ],
+        [
+          3,
+          3502
+        ],
+        [
+          4,
+          1648
+        ],
+        [
+          5,
+          560
+        ],
+        [
+          6,
+          154
+        ],
+        [
+          7,
+          28
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "ordered_kernel_digest": "8cd55dd5b31110cd0d20c076609a5c1a51756c4e041a83416a2ad12706cdad70",
+      "partitions": {
+        "alignments": 105732,
+        "assignments": 534626,
+        "candidate_pairs": 2391,
+        "inconsistent_interior_flags": 2236,
+        "multiple_lifts": 42,
+        "non_discrete_partitions": 44972,
+        "size_profiles": 157404,
+        "two_halves_pairs": 2,
+        "unweighted_quotients": 41555,
+        "verified_pairs": 153
+      },
+      "reductions": {
+        "forced_direct_isomorphism": 46,
+        "one_sided_equation": 14,
+        "positivity": 21827,
+        "power_2": 37,
+        "power_3": 3,
+        "projected_isomorphism": 437,
+        "quadratic_relations": 694,
+        "subspaces": 26949,
+        "unmatchable_form": 665
+      },
+      "unresolved_pairs": 0
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "n": 19,
+  "exact_source_revision": "87fb95d4d1d7cce27a8745a3a62ca604acd7e3aa",
+  "source_sha256": {
+    "research_checks/P000_PHILOSOPHY_FIRST_RETURN_PROFILE_ITERATED_REFINEMENT_FRONTIER_CHECK_20260831.py": "e0c6ce8d79fa4e725c89d0f7132c67d01ed48d47933a53c8f1aea45c3213fb14",
+    "research_artifacts/mcp/RS-P000-Q30-N15-FIRST-COLLISION-FRONTIER/MCP-6634360390c64e0788a1307fbc6d5fcb/95f3e4e690c012f7b2db/Q30_N15_SECTOR_COUNT_EXACT_CHECK_20261119.py": "48d00c451dd79989d7f055ac9b757c4221cce1370909778daa8cc0377b8aaad8",
+    "src/enterprise_math/division.py": "4421c6dc9acfaa61492137951e543973c010c6a127655126152cc18763cc35e9",
+    "src/enterprise_math/exact_arithmetic.py": "f4f8feead82dc53a35e5fec495b31e46e64820f7b115c9efd6034063e68f8ad6",
+    "src/enterprise_math/brc_weighted.py": "4f3e356227a1c964d33a3ddae94922463ba28097a43b8d1b8f6cd9ca5615fc9f"
+  },
+  "entrypoint": "python3 -B replay.py --run 19 --input n19lift.g6",
+  "graph6_sha256": "aef7f43f3edc86ce950a2682ee6fac89bf375da767c2d80131f5ec7a60110e1c",
+  "graph6_bytes": 329378844,
+  "census_cpp_sha256": "2c19eaa7378cbdc04a7108b73037c3d67f05fb6873ef71cd23345fd04452da3b",
+  "raw_stdout_sha256": "dc9b976f5ca15d3fa4f7333e9760e49d6fdc9530febdd3fc9877c8481d3b2675",
+  "cwm_table_sha256": "22508c7fb7d016de5399249206042ad34bc99bba2bf0e4e3672d56d281f247d5",
+  "input_carrier": "graph6, connected simple subcubic, r in {16,18} only",
+  "branch_identity_and_provenance": "graph6 row, vertex, cycle length and undirected cycle edge set. Orbit weights use distinct graph6 rows.",
+  "observer_and_future_operation_scope": "Degree refinement is a projection of Q30. All discrete representatives distinguished at depth n. Only non-discrete repeated degree rows require the full observer.",
+  "operation_semantics": "unit CWM union. CWM orbit weight by exact BRC division and serial propagation.",
+  "output_and_residual_certificate": "sector mass residuals and orbit division remainders all zero. final_ties lists every R_n collision.",
+  "excluded_connected_cycles": 0,
+  "overall_fixed_degree_cwm": {
+    "count": 10625124,
+    "total": 6494069102981267808000,
+    "dominant": 6402373705728000
+  },
+  "sectors": [
+    {
+      "r": 16,
+      "connected_target": 1006599726702618048000,
+      "orbit_cwm": {
+        "count": 9565959,
+        "total": 1006599726702618048000,
+        "dominant": 125536739328000
+      },
+      "aut_frequency_orbit": [
+        [
+          1,
+          6855570,
+          125536739328000
+        ],
+        [
+          2,
+          2028933,
+          62768369664000
+        ],
+        [
+          3,
+          59,
+          41845579776000
+        ],
+        [
+          4,
+          523187,
+          31384184832000
+        ],
+        [
+          6,
+          109,
+          20922789888000
+        ],
+        [
+          8,
+          124890,
+          15692092416000
+        ],
+        [
+          12,
+          42,
+          10461394944000
+        ],
+        [
+          16,
+          27402,
+          7846046208000
+        ],
+        [
+          24,
+          9,
+          5230697472000
+        ],
+        [
+          32,
+          5061,
+          3923023104000
+        ],
+        [
+          48,
+          15,
+          2615348736000
+        ],
+        [
+          64,
+          642,
+          1961511552000
+        ],
+        [
+          128,
+          36,
+          980755776000
+        ],
+        [
+          256,
+          2,
+          490377888000
+        ],
+        [
+          384,
+          2,
+          326918592000
+        ]
+      ]
+    },
+    {
+      "r": 18,
+      "connected_target": 5487469376278649760000,
+      "orbit_cwm": {
+        "count": 1059165,
+        "total": 5487469376278649760000,
+        "dominant": 6402373705728000
+      },
+      "aut_frequency_orbit": [
+        [
+          1,
+          714431,
+          6402373705728000
+        ],
+        [
+          2,
+          242499,
+          3201186852864000
+        ],
+        [
+          4,
+          73335,
+          1600593426432000
+        ],
+        [
+          8,
+          21390,
+          800296713216000
+        ],
+        [
+          16,
+          5809,
+          400148356608000
+        ],
+        [
+          32,
+          1399,
+          200074178304000
+        ],
+        [
+          64,
+          265,
+          100037089152000
+        ],
+        [
+          128,
+          34,
+          50018544576000
+        ],
+        [
+          256,
+          3,
+          25009272288000
+        ]
+      ]
+    }
+  ],
+  "representatives": 10625124,
+  "moment_bins": 184079,
+  "largest_moment_bin": 21,
+  "checked_by_both_cycle_methods_before_samples": 233307,
+  "checked_through_depth": 19,
+  "final_ties": [],
+  "last_tied_pair": [
+    10523402,
+    10523416
+  ],
+  "first_tied_pair_by_depth": {
+    "0": [
+      745098,
+      745140
+    ],
+    "1": [
+      756352,
+      756354
+    ],
+    "2": [
+      10523402,
+      10523416
+    ]
+  },
+  "frozen_samples": [
+    {
+      "line_zero_based": 0,
+      "graph6": "R?HY@eO?GCC@?AO?_?O?h_?G?PKO??",
+      "r": 18,
+      "stabilization": 0
+    },
+    {
+      "line_zero_based": 9,
+      "graph6": "R?hY@cO?GCC@?AO?_?O?h_?G?PK@??",
+      "r": 18,
+      "stabilization": 0
+    },
+    {
+      "line_zero_based": 745098,
+      "graph6": "RI??WI?CQ?E@@??oo@D?@AG?GAG@_?",
+      "r": 18,
+      "stabilization": 1
+    },
+    {
+      "line_zero_based": 745140,
+      "graph6": "RI??WAGCA?E@B??oo@D?@?S?D?G@_?",
+      "r": 18,
+      "stabilization": 0
+    },
+    {
+      "line_zero_based": 756352,
+      "graph6": "RA??WKG?[@ABO?K?K???F_?a_?GW??",
+      "r": 18,
+      "stabilization": 1
+    },
+    {
+      "line_zero_based": 756354,
+      "graph6": "RA?GWCG?[@ABO?K?K???F_?a_?GI??",
+      "r": 18,
+      "stabilization": 1
+    },
+    {
+      "line_zero_based": 968413,
+      "graph6": "RAmBH?@@A?_A_@?@?@G?A?Gc??O@@G",
+      "r": 16,
+      "stabilization": 0
+    },
+    {
+      "line_zero_based": 968492,
+      "graph6": "R?hY@eO?@???O@?@?BG?A?Ce??O@_G",
+      "r": 16,
+      "stabilization": 0
+    },
+    {
+      "line_zero_based": 10523402,
+      "graph6": "RlCG?KI@_Bg?G@?@??W?A??G??O??w",
+      "r": 16,
+      "stabilization": 2
+    },
+    {
+      "line_zero_based": 10523416,
+      "graph6": "RlCG?KI@_Bg?G@?@??W?A??G??G??w",
+      "r": 16,
+      "stabilization": 2
+    }
+  ],
+  "degree_discrete_unique_by_r": {
+    "16": 6855341,
+    "18": 714180
+  },
+  "degree_non_discrete_singletons_by_r": {
+    "16": 2521880,
+    "18": 300416
+  },
+  "degree_rows_remaining_for_exact_profiles": 233307,
+  "rechecked_inside_repeated_moment_bins": 79660,
+  "all_residual_profiles_crosschecked": true,
+  "lift19_c_sha256": "e85a94d1a1b9e011c69519b87972b7df1bd2a8463f5e234aede74903c1bd15be",
+  "first_injective_residual_only": 3,
+  "depths_residual_only": [
+    {
+      "depth": 0,
+      "classes": 184079,
+      "pairs": 91206,
+      "graphs_in_ties": 79660,
+      "largest": 21,
+      "same_sector_pairs_by_ascending_r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        87100,
+        4106
+      ]
+    },
+    {
+      "depth": 1,
+      "classes": 232056,
+      "pairs": 1280,
+      "graphs_in_ties": 2473,
+      "largest": 3,
+      "same_sector_pairs_by_ascending_r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1261,
+        19
+      ]
+    },
+    {
+      "depth": 2,
+      "classes": 233303,
+      "pairs": 4,
+      "graphs_in_ties": 8,
+      "largest": 2,
+      "same_sector_pairs_by_ascending_r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ]
+    },
+    {
+      "depth": 3,
+      "classes": 233307,
+      "pairs": 0,
+      "graphs_in_ties": 0,
+      "largest": 1,
+      "same_sector_pairs_by_ascending_r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "all_representatives_unique_at_n": true,
+  "depth_scope": "Moment bins, depth counts, tied witnesses and earliest separating layer refer only to repeated non-discrete degree rows. No minimum depth claim for n=19."
+}

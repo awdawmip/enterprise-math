@@ -1,0 +1,803 @@
+{
+  "n": 18,
+  "exact_source_revision": "87fb95d4d1d7cce27a8745a3a62ca604acd7e3aa",
+  "source_sha256": {
+    "research_checks/P000_PHILOSOPHY_FIRST_RETURN_PROFILE_ITERATED_REFINEMENT_FRONTIER_CHECK_20260831.py": "e0c6ce8d79fa4e725c89d0f7132c67d01ed48d47933a53c8f1aea45c3213fb14",
+    "research_artifacts/mcp/RS-P000-Q30-N15-FIRST-COLLISION-FRONTIER/MCP-6634360390c64e0788a1307fbc6d5fcb/95f3e4e690c012f7b2db/Q30_N15_SECTOR_COUNT_EXACT_CHECK_20261119.py": "48d00c451dd79989d7f055ac9b757c4221cce1370909778daa8cc0377b8aaad8",
+    "src/enterprise_math/division.py": "4421c6dc9acfaa61492137951e543973c010c6a127655126152cc18763cc35e9",
+    "src/enterprise_math/exact_arithmetic.py": "f4f8feead82dc53a35e5fec495b31e46e64820f7b115c9efd6034063e68f8ad6",
+    "src/enterprise_math/brc_weighted.py": "4f3e356227a1c964d33a3ddae94922463ba28097a43b8d1b8f6cd9ca5615fc9f"
+  },
+  "entrypoint": "python3 -B replay.py --run 18 --input n18.g6",
+  "graph6_sha256": "a3af477df9e0859a680f17ea24e22ab401cc7ffd1408107f2e3bfad85be701d9",
+  "graph6_bytes": 407192072,
+  "census_cpp_sha256": "2c19eaa7378cbdc04a7108b73037c3d67f05fb6873ef71cd23345fd04452da3b",
+  "raw_stdout_sha256": "a867f0d6fa606cc60a93010b75c0b8f72d2e5e46b0fc62c142c283310af2e43c",
+  "cwm_table_sha256": "22508c7fb7d016de5399249206042ad34bc99bba2bf0e4e3672d56d281f247d5",
+  "input_carrier": "graph6, connected simple subcubic, degrees in {2,3}, r>0",
+  "branch_identity_and_provenance": "graph6 row, vertex, cycle length and undirected cycle edge set. Orbit weights use distinct graph6 rows.",
+  "observer_and_future_operation_scope": "root counts and n multiset refinements. Fixed-degree orbit mass by sector only.",
+  "operation_semantics": "unit CWM union. CWM orbit weight by exact BRC division and serial propagation.",
+  "output_and_residual_certificate": "sector mass residuals and orbit division remainders all zero. final_ties lists every R_n collision.",
+  "excluded_connected_cycles": 1,
+  "overall_fixed_degree_cwm": {
+    "count": 14542573,
+    "total": 232608770604142128000,
+    "dominant": 6402373705728000
+  },
+  "sectors": [
+    {
+      "r": 2,
+      "connected_target": 999063217152000,
+      "orbit_cwm": {
+        "count": 78,
+        "total": 999063217152000,
+        "dominant": 20922789888000
+      },
+      "aut_frequency_orbit": [
+        [
+          2,
+          21,
+          20922789888000
+        ],
+        [
+          4,
+          50,
+          10461394944000
+        ],
+        [
+          8,
+          7,
+          5230697472000
+        ]
+      ]
+    },
+    {
+      "r": 4,
+      "connected_target": 4269164509209600,
+      "orbit_cwm": {
+        "count": 4350,
+        "total": 4269164509209600,
+        "dominant": 2092278988800
+      },
+      "aut_frequency_orbit": [
+        [
+          1,
+          844,
+          2092278988800
+        ],
+        [
+          2,
+          1572,
+          1046139494400
+        ],
+        [
+          4,
+          1386,
+          523069747200
+        ],
+        [
+          8,
+          475,
+          261534873600
+        ],
+        [
+          16,
+          73,
+          130767436800
+        ]
+      ]
+    },
+    {
+      "r": 6,
+      "connected_target": 17716725301968000,
+      "orbit_cwm": {
+        "count": 88547,
+        "total": 17716725301968000,
+        "dominant": 344881152000
+      },
+      "aut_frequency_orbit": [
+        [
+          1,
+          28988,
+          344881152000
+        ],
+        [
+          2,
+          33827,
+          172440576000
+        ],
+        [
+          4,
+          18663,
+          86220288000
+        ],
+        [
+          6,
+          14,
+          57480192000
+        ],
+        [
+          8,
+          5838,
+          43110144000
+        ],
+        [
+          12,
+          9,
+          28740096000
+        ],
+        [
+          16,
+          1054,
+          21555072000
+        ],
+        [
+          32,
+          137,
+          10777536000
+        ],
+        [
+          48,
+          8,
+          7185024000
+        ],
+        [
+          64,
+          6,
+          5388768000
+        ],
+        [
+          128,
+          3,
+          2694384000
+        ]
+      ]
+    },
+    {
+      "r": 8,
+      "connected_target": 74850581264256000,
+      "orbit_cwm": {
+        "count": 760254,
+        "total": 74850581264256000,
+        "dominant": 146313216000
+      },
+      "aut_frequency_orbit": [
+        [
+          1,
+          343427,
+          146313216000
+        ],
+        [
+          2,
+          274687,
+          73156608000
+        ],
+        [
+          4,
+          107585,
+          36578304000
+        ],
+        [
+          8,
+          28402,
+          18289152000
+        ],
+        [
+          16,
+          5424,
+          9144576000
+        ],
+        [
+          32,
+          663,
+          4572288000
+        ],
+        [
+          64,
+          63,
+          2286144000
+        ],
+        [
+          128,
+          1,
+          1143072000
+        ],
+        [
+          256,
+          2,
+          571536000
+        ]
+      ]
+    },
+    {
+      "r": 10,
+      "connected_target": 327753016270848000,
+      "orbit_cwm": {
+        "count": 2997154,
+        "total": 327753016270848000,
+        "dominant": 146313216000
+      },
+      "aut_frequency_orbit": [
+        [
+          1,
+          1689037,
+          146313216000
+        ],
+        [
+          2,
+          941127,
+          73156608000
+        ],
+        [
+          4,
+          284576,
+          36578304000
+        ],
+        [
+          8,
+          67852,
+          18289152000
+        ],
+        [
+          16,
+          12787,
+          9144576000
+        ],
+        [
+          32,
+          1612,
+          4572288000
+        ],
+        [
+          64,
+          150,
+          2286144000
+        ],
+        [
+          128,
+          11,
+          1143072000
+        ],
+        [
+          256,
+          2,
+          571536000
+        ]
+      ]
+    },
+    {
+      "r": 12,
+      "connected_target": 1498050819718992000,
+      "orbit_cwm": {
+        "count": 5434111,
+        "total": 1498050819718992000,
+        "dominant": 344881152000
+      },
+      "aut_frequency_orbit": [
+        [
+          1,
+          3526071,
+          344881152000
+        ],
+        [
+          2,
+          1421877,
+          172440576000
+        ],
+        [
+          3,
+          20,
+          114960384000
+        ],
+        [
+          4,
+          377818,
+          86220288000
+        ],
+        [
+          6,
+          66,
+          57480192000
+        ],
+        [
+          8,
+          88211,
+          43110144000
+        ],
+        [
+          12,
+          48,
+          28740096000
+        ],
+        [
+          16,
+          17275,
+          21555072000
+        ],
+        [
+          24,
+          4,
+          14370048000
+        ],
+        [
+          32,
+          2452,
+          10777536000
+        ],
+        [
+          48,
+          11,
+          7185024000
+        ],
+        [
+          64,
+          237,
+          5388768000
+        ],
+        [
+          96,
+          6,
+          3592512000
+        ],
+        [
+          128,
+          14,
+          2694384000
+        ],
+        [
+          384,
+          1,
+          898128000
+        ]
+      ]
+    },
+    {
+      "r": 14,
+      "connected_target": 7164285583036982400,
+      "orbit_cwm": {
+        "count": 4159098,
+        "total": 7164285583036982400,
+        "dominant": 2092278988800
+      },
+      "aut_frequency_orbit": [
+        [
+          1,
+          2877931,
+          2092278988800
+        ],
+        [
+          2,
+          947623,
+          1046139494400
+        ],
+        [
+          4,
+          254566,
+          523069747200
+        ],
+        [
+          8,
+          62725,
+          261534873600
+        ],
+        [
+          16,
+          13639,
+          130767436800
+        ],
+        [
+          32,
+          2328,
+          65383718400
+        ],
+        [
+          64,
+          258,
+          32691859200
+        ],
+        [
+          128,
+          26,
+          16345929600
+        ],
+        [
+          256,
+          2,
+          8172964800
+        ]
+      ]
+    },
+    {
+      "r": 16,
+      "connected_target": 35857122276463488000,
+      "orbit_cwm": {
+        "count": 1057680,
+        "total": 35857122276463488000,
+        "dominant": 41845579776000
+      },
+      "aut_frequency_orbit": [
+        [
+          1,
+          714430,
+          41845579776000
+        ],
+        [
+          2,
+          242463,
+          20922789888000
+        ],
+        [
+          4,
+          72920,
+          10461394944000
+        ],
+        [
+          8,
+          20922,
+          5230697472000
+        ],
+        [
+          16,
+          5489,
+          2615348736000
+        ],
+        [
+          32,
+          1224,
+          1307674368000
+        ],
+        [
+          64,
+          211,
+          653837184000
+        ],
+        [
+          128,
+          19,
+          326918592000
+        ],
+        [
+          256,
+          2,
+          163459296000
+        ]
+      ]
+    },
+    {
+      "r": 18,
+      "connected_target": 187663723374359232000,
+      "orbit_cwm": {
+        "count": 41301,
+        "total": 187663723374359232000,
+        "dominant": 6402373705728000
+      },
+      "aut_frequency_orbit": [
+        [
+          1,
+          22124,
+          6402373705728000
+        ],
+        [
+          2,
+          11447,
+          3201186852864000
+        ],
+        [
+          3,
+          2,
+          2134124568576000
+        ],
+        [
+          4,
+          4633,
+          1600593426432000
+        ],
+        [
+          6,
+          29,
+          1067062284288000
+        ],
+        [
+          8,
+          1934,
+          800296713216000
+        ],
+        [
+          12,
+          38,
+          533531142144000
+        ],
+        [
+          16,
+          733,
+          400148356608000
+        ],
+        [
+          18,
+          3,
+          355687428096000
+        ],
+        [
+          24,
+          5,
+          266765571072000
+        ],
+        [
+          32,
+          246,
+          200074178304000
+        ],
+        [
+          36,
+          2,
+          177843714048000
+        ],
+        [
+          48,
+          9,
+          133382785536000
+        ],
+        [
+          64,
+          72,
+          100037089152000
+        ],
+        [
+          72,
+          1,
+          88921857024000
+        ],
+        [
+          96,
+          3,
+          66691392768000
+        ],
+        [
+          128,
+          14,
+          50018544576000
+        ],
+        [
+          216,
+          1,
+          29640619008000
+        ],
+        [
+          256,
+          2,
+          25009272288000
+        ],
+        [
+          288,
+          1,
+          22230464256000
+        ],
+        [
+          384,
+          2,
+          16672848192000
+        ]
+      ]
+    }
+  ],
+  "representatives": 14542573,
+  "moment_bins": 9948529,
+  "largest_moment_bin": 485,
+  "checked_by_both_cycle_methods_before_samples": 6355790,
+  "depths_through_first_injective": [
+    {
+      "depth": 0,
+      "classes": 9948530,
+      "pairs": 25962517,
+      "graphs_in_ties": 6355790,
+      "largest": 485,
+      "same_sector_pairs_by_ascending_r": [
+        0,
+        17541,
+        840795,
+        5870909,
+        10663135,
+        6833184,
+        1628509,
+        108169,
+        275
+      ]
+    },
+    {
+      "depth": 1,
+      "classes": 14250904,
+      "pairs": 343206,
+      "graphs_in_ties": 550866,
+      "largest": 18,
+      "same_sector_pairs_by_ascending_r": [
+        0,
+        1682,
+        26143,
+        93528,
+        127762,
+        75521,
+        17517,
+        1053,
+        0
+      ]
+    },
+    {
+      "depth": 2,
+      "classes": 14535825,
+      "pairs": 6810,
+      "graphs_in_ties": 13437,
+      "largest": 4,
+      "same_sector_pairs_by_ascending_r": [
+        0,
+        112,
+        874,
+        2154,
+        2331,
+        1139,
+        194,
+        6,
+        0
+      ]
+    },
+    {
+      "depth": 3,
+      "classes": 14542563,
+      "pairs": 10,
+      "graphs_in_ties": 20,
+      "largest": 2,
+      "same_sector_pairs_by_ascending_r": [
+        0,
+        1,
+        2,
+        4,
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "depth": 4,
+      "classes": 14542573,
+      "pairs": 0,
+      "graphs_in_ties": 0,
+      "largest": 1,
+      "same_sector_pairs_by_ascending_r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "first_injective": 4,
+  "checked_through_depth": 18,
+  "final_ties": [],
+  "last_tied_pair": [
+    2424836,
+    4518192
+  ],
+  "first_tied_pair_by_depth": {
+    "0": [
+      0,
+      1924
+    ],
+    "1": [
+      9,
+      45
+    ],
+    "2": [
+      147,
+      1579
+    ],
+    "3": [
+      2424836,
+      4518192
+    ]
+  },
+  "frozen_samples": [
+    {
+      "line_zero_based": 0,
+      "graph6": "Q???????C?W?M?L?@W?L?OS??w?",
+      "r": 6,
+      "stabilization": 1
+    },
+    {
+      "line_zero_based": 9,
+      "graph6": "Q???????C?W?M?H_?M?w?Oo??w?",
+      "r": 6,
+      "stabilization": 3
+    },
+    {
+      "line_zero_based": 45,
+      "graph6": "Q???????C?K?F?Co@oA@__K?`G?",
+      "r": 6,
+      "stabilization": 4
+    },
+    {
+      "line_zero_based": 120,
+      "graph6": "Q???????E?W?M?H_AK?I_AgB?O?",
+      "r": 8,
+      "stabilization": 1
+    },
+    {
+      "line_zero_based": 124,
+      "graph6": "Q???????E?S?S?I??w?L?CS?Go?",
+      "r": 4,
+      "stabilization": 4
+    },
+    {
+      "line_zero_based": 147,
+      "graph6": "Q???????E?S?E?D?GW?P_@o?_o?",
+      "r": 4,
+      "stabilization": 2
+    },
+    {
+      "line_zero_based": 988,
+      "graph6": "Q???????E?F?M?@o?sCA_OKB_??",
+      "r": 10,
+      "stabilization": 1
+    },
+    {
+      "line_zero_based": 1394,
+      "graph6": "Q???????F?Y?i?@o?s?a_AK?h??",
+      "r": 12,
+      "stabilization": 1
+    },
+    {
+      "line_zero_based": 1579,
+      "graph6": "Q??????_A?S?S?I?@o?B_D_?@g?",
+      "r": 4,
+      "stabilization": 5
+    },
+    {
+      "line_zero_based": 1924,
+      "graph6": "Q??????_A?S?E?H_?iAD?EA?@a?",
+      "r": 6,
+      "stabilization": 5
+    },
+    {
+      "line_zero_based": 8534,
+      "graph6": "Q??????_E?K?K?E?@_?K??w?@o?",
+      "r": 2,
+      "stabilization": 6
+    },
+    {
+      "line_zero_based": 191974,
+      "graph6": "Q??????_F?[?[?B_@K?M?CK?WO?",
+      "r": 14,
+      "stabilization": 1
+    },
+    {
+      "line_zero_based": 555215,
+      "graph6": "Q??????oD_U?J?E_@g?L?OW@A_?",
+      "r": 16,
+      "stabilization": 0
+    },
+    {
+      "line_zero_based": 557645,
+      "graph6": "Q??????wF?R?U?D_?w?L?AW?`_?",
+      "r": 18,
+      "stabilization": 0
+    },
+    {
+      "line_zero_based": 2424836,
+      "graph6": "Q????A?O@_D?D?A_?g@E?aG@CO?",
+      "r": 6,
+      "stabilization": 3
+    },
+    {
+      "line_zero_based": 4518192,
+      "graph6": "Q????A?OC@E?I?D??WCS?HO@OO?",
+      "r": 6,
+      "stabilization": 3
+    }
+  ]
+}
