@@ -24,11 +24,21 @@ terminalization, or task-selection policy is changed here.
 """
 from __future__ import annotations
 
+from pathlib import Path
+
+if __name__ == "__main__":
+    import sys
+
+    # Load the facade once under its canonical name before bootstrap wraps it.
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from tools.research_dispatch import main
+
+    raise SystemExit(main())
+
 import copy
 from datetime import datetime, timezone
 from contextlib import contextmanager
 from control_plane import research_result_authority_fault_isolation as _result_authority
-from pathlib import Path
 from typing import Any
 
 from tools import research_dispatch_core as _core
@@ -672,9 +682,12 @@ for _name in dir(_core):
     globals().setdefault(_name, getattr(_core, _name))
 
 
-if __name__ == "__main__":
+def main() -> int:
+    from control_plane import research_control_bootstrap
+
     try:
-        raise SystemExit(_core.main())
+        research_control_bootstrap.install(ROOT)
+        return _core.main()
     except _core.DispatchError as exc:
         print("ERROR:", exc)
-        raise SystemExit(1)
+        return 1
