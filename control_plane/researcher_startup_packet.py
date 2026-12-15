@@ -20,8 +20,10 @@ from typing import Any, Iterable
 
 if __package__:
     from .research_normative_context import current_normative_context
+    from .research_strategy_context import explicit_free_phase_a, load_current_research_strategy
 else:
     from research_normative_context import current_normative_context
+    from research_strategy_context import explicit_free_phase_a, load_current_research_strategy
 
 ROOT = Path(__file__).resolve().parents[1]
 POLICY_PATH = ROOT / "research_context_budget.json"
@@ -349,6 +351,8 @@ def build_packet(receipt: dict[str, Any], root: Path = ROOT) -> dict[str, Any]:
     packet: dict[str, Any] = {
         "schema": SCHEMA,
         "current_normative_context": current_normative_context(),
+        "current_research_strategy": load_current_research_strategy(
+            root=root, free_phase_a=explicit_free_phase_a(receipt, route)),
         "request_id": request_id,
         "generated_at": receipt.get("generated_at"),
         "source_sha": source_sha,
@@ -413,6 +417,12 @@ def build_packet(receipt: dict[str, Any], root: Path = ROOT) -> dict[str, Any]:
     if isinstance(target, dict) and target.get("task_id"):
         publication, publication_path = _publication_for_target(root, target)
         projection, metadata = _task_projection(root, publication)
+        packet["current_research_strategy"] = load_current_research_strategy(
+            root=root, task=publication, metadata=metadata, runtime=target,
+            source_commit=source_sha,
+            restricted=metadata.get("source_firewall") is not None,
+            free_phase_a=explicit_free_phase_a(receipt, route, target),
+        )
         first_dependency = _first_dependency_ref(root, publication, metadata, target)
         packet["read_plan"]["first_dependency_ref"] = first_dependency
         packet["task"] = {
@@ -450,6 +460,15 @@ def build_packet(receipt: dict[str, Any], root: Path = ROOT) -> dict[str, Any]:
                 packet["task"][field] = target[field]
 
     size = _annotate_packet_size(packet)
+    strategy = packet["current_research_strategy"].get("strategy")
+    if size > hard_max and isinstance(strategy, dict) and "common_guidance" in strategy:
+        # Preserve the actual selected-mother route and author evidence inline.
+        # The shared method is already linked; do not trade exact Task text for
+        # its repeated general guidance on the compact cold-start surface.
+        strategy.pop("common_guidance")
+        packet["current_research_strategy"]["omitted_fields"] = ["strategy.common_guidance"]
+        packet["current_research_strategy"]["omission_reason"] = "COMPACT_PACKET_BUDGET; READ_SOURCES_STRATEGY_IF_NEEDED"
+        size = _annotate_packet_size(packet)
     if (
         size > hard_max
         and packet["task"] is not None
@@ -460,11 +479,43 @@ def build_packet(receipt: dict[str, Any], root: Path = ROOT) -> dict[str, Any]:
         packet["task"]["taskbook_title"] = None
         packet["task"]["projection_mode"] = "EXACT_TASKBOOK_REQUIRED_PACKET_BUDGET"
         size = _annotate_packet_size(packet)
+    if (size > hard_max and packet["task"] is not None
+            and "original_task_obligation" in packet["current_research_strategy"]):
+        # The exact old frontier/action already occur in this same packet.
+        # Deduplicate only that repeated view, never the actual new mother
+        # route or author summary; the reference requires no extra source read.
+        packet["current_research_strategy"]["original_task_obligation"] = {
+            "packet_ref": "/task", "meaning": "UNCHANGED_TASK_OBLIGATION; FRONTIER_AND_NEXT_ACTION_IN_SAME_PACKET"}
+        size = _annotate_packet_size(packet)
     liveness = packet.get("liveness_targets")
     while size > hard_max and liveness is not None and liveness["items"]:
         liveness["items"].pop()
         liveness["omitted"] += 1
         liveness["next_index"] = len(liveness["items"])
+        size = _annotate_packet_size(packet)
+    if size > hard_max:
+        context = packet["current_research_strategy"]
+        if context.get("mother_problem_id") and context.get("sources"):
+            deferred = {
+                "state": "BUDGET_DEFERRED", "mother_problem_id": context["mother_problem_id"],
+                "required_source_reads": context["sources"],
+                "source_access": "EXISTING_TASK_AND_EXPOSURE_RULES_STILL_APPLY",
+                "authority_granted": False,
+            }
+            if isinstance(context.get("strategy"), dict):
+                deferred["strategy_version"] = context["strategy"].get("version")
+            author = context.get("author_frontier", {})
+            if author.get("status") == "AUTHOR_EVIDENCE":
+                deferred["author_frontier"] = {key: author[key] for key in ("status", "source") if key in author}
+            packet["current_research_strategy"] = deferred
+            size = _annotate_packet_size(packet)
+    if size > hard_max:
+        # A current route is an enhancement, not a new startup admission gate.
+        # Preserve the legacy packet when even an explicitly deferred view
+        # cannot fit. Workers resolve current Source context on field absence.
+        packet.pop("current_research_strategy")
+        packet["current_normative_context"]["project"].pop("strategy_path", None)
+        packet["current_normative_context"]["project"].pop("strategy_context_field", None)
         size = _annotate_packet_size(packet)
     _require(
         size <= hard_max,
@@ -502,4 +553,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
 

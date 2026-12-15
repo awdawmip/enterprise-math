@@ -114,7 +114,8 @@ global denominator.
   "prior_execution_safely_released": true,
   "allowed_task_kinds": ["RESEARCH"],
   "portable_candidates": [],
-  "review_candidates": []
+  "review_candidates": [],
+  "within_mother_preferences": []
 }
 ```
 
@@ -129,7 +130,9 @@ updated authoritative mapping. Creation time is not fabricated waiting age.
 Use a fresh random `selection_seed` once for a new platform run and keep it for
 retries. The shared ticket records it. The seed chooses among equal mother
 service counts. Within the selected mother only, existing P0/P1/P2/P3
-40/30/20/10 shares and verifiable waiting/claim evidence influence child choice.
+40/30/20/10 shares and verifiable waiting/claim evidence influence the default
+canonical-task choice. An applicable source-backed preference below may select
+another eligible task or work mode within that same mother.
 If the projection lacks that history, the plan explicitly reports missing
 history rather than fabricating an unclaimed bonus or past waiting debt.
 
@@ -160,6 +163,61 @@ A driver mathematical review candidate is:
 Reading an inventory with zero LEASED tasks is not evidence that a portable
 worker is idle. Reconcile the worker's actual own activity before asserting the
 two reserve boundary booleans.
+
+### Optional source-backed choice within the selected mother
+
+The worker reads the current strategy and real author frontier, identifies the
+present bottleneck, and may supply ordered **exact selectors** for already
+available lawful candidates. The strategy's general `preferred_work_modes` is
+guidance for this judgment; it is not a candidate, a role, a CLAIM, or Driver
+authorization. No general research-value score changes the mother budget.
+
+```json
+{
+  "within_mother_preferences": [
+    {
+      "mother_problem_id": "<shared allocation group>",
+      "strategy_ref": "<actual strategy commit:path and version read by this worker>",
+      "frontier_ref": "<actual current author frontier source>",
+      "rationale": "<why this work addresses the current mathematical gap>",
+      "preferred_work": [
+        {"mode": "REVIEW", "result_ref": "<exact existing review candidate result_ref>"},
+        {"mode": "PORTABLE", "frontier_ref": "<exact existing portable candidate frontier_ref>"},
+        {"mode": "CANONICAL_TASK", "task_id": "<exact task>", "publication_id": "<exact current publication>"}
+      ]
+    }
+  ]
+}
+```
+
+The outer waterline and seeded mother draw run first and do not consume this
+advice. For the selected mother, the planner tries selectors in their supplied
+order. A formal selector must match both task and publication in the already
+filtered native inventory. Review and portable selectors must uniquely match
+their respective current candidate pools by `result_ref` or `frontier_ref`.
+Missing, stale, ambiguous, or source-ineligible matches are skipped. A preference
+cannot create a candidate, import work from another mother, reopen an owned
+task, or restore a publication excluded for Driver review.
+
+With no applicable advice, the default remains canonical task, then review,
+then portable; each mode keeps its existing seeded chooser. If no selector can
+be used, the same default applies in the **already selected mother**. A malformed
+optional advice entry or multiple entries for that mother also falls back
+without stopping research. Unrelated mothers' advice and an empty list have no
+effect. The planner records provenance strings; it performs no remote source
+verification and does not infer that a source or authorization is genuine.
+
+For an applied preference,
+`ledger_after.runs[run_id].selection.selection` records method
+`SOURCE_BOUND_PREFERENCE_WITHIN_SELECTED_MOTHER`, the strategy and frontier
+references, the rationale, and zero-based `preference_index`.
+`diagnostics.within_mother_preference.status` is `APPLIED`,
+`FALLBACK_INVALID_ADVICE`, `FALLBACK_AMBIGUOUS_ADVICE`, or
+`FALLBACK_NO_UNIQUE_MATCH` when advice for that mother is considered. Fallback
+diagnostics include the reason. The committed run retains its original choice
+on retry even if a later request changes the advice. Actual start still requires
+the existing same-mother native, portable, or review evidence, and lawful
+same-mother replacement after a stale candidate remains available.
 
 ### Commit a plan through the existing connector
 
@@ -246,12 +304,15 @@ must not initialize its own empty ledger when a read fails.
 
 ## Verification
 
-`python tests/test_research_equal_share.py` runs ten focused offline regressions.
+`python tests/test_research_equal_share.py` runs focused offline regressions.
 Each operation fixture is also executed through the portable JS in an IO-free
 VM, and its complete returned plan is compared with Python. These cover child
 multiplicity, priority imbalance, unfinished continuations, concurrent CAS,
 idempotent retries, cancellation, interruption, deadline saving, portable and
 review evidence, role-specific global fairness, temporarily blocked reentry,
-and current-publication mapping. These tests execute no real research or remote
+current-publication mapping, exact source-backed work preferences across all
+three modes, unchanged outer allocation, stale/ambiguous preference fallback,
+and preserved retry/start boundaries. These tests execute no real research or remote
 mutation. The implementation does not claim to measure or enforce physical CPU
 or token equality.
+

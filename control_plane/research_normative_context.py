@@ -15,6 +15,8 @@ def current_normative_context() -> dict[str, object]:
             "repository": "awdawmip/enterprise-math",
             "ref": "main",
             "path": "research_priorities/research_method.json",
+            "strategy_path": "research_priorities/current_strategy.json",
+            "strategy_context_field": "current_research_strategy",
             "apply_when": "TASK_DRIVER_OR_FROZEN_FREE_PHASE_B",
         },
         "authorized_account_only": {
@@ -31,3 +33,4 @@ def current_normative_context() -> dict[str, object]:
         "scientific_input_pins": "PRESERVE_EXISTING_TASK_PINS_AND_SOURCE_FIREWALLS",
         "authority_granted": False,
     }
+

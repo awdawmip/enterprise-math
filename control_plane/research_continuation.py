@@ -21,6 +21,7 @@ from typing import Any, Mapping
 from urllib.parse import unquote, urlsplit
 
 from control_plane.research_normative_context import current_normative_context
+from control_plane.research_strategy_context import load_current_research_strategy
 
 SCHEMA = "ENTERPRISE_MATH_CLAIM_CONTINUATION_V1"
 REPOSITORY = "awdawmip/enterprise-math"
@@ -575,27 +576,47 @@ def checkpoint_frontier(task_id: str, publication_id: str, *, root: Path,
 
 
 def _fixed_source_candidate(ref: Any, provenance: str) -> dict[str, Any] | None:
+    """Normalize a named immutable input, without reading or admitting its bytes.
+
+    Historical ``commit:path`` references belong to the original commit. They
+    must reach the existing immutable reader, never the current Source manifest
+    or the checkpoint/Result path merely because their spelling was recognized.
+    """
     commit, path = None, None
     if isinstance(ref, dict):
         if ref.get("repository", REPOSITORY) != REPOSITORY:
+            return None
+        if (ref.get("commit") is not None and ref.get("source_commit") is not None
+                and ref["commit"] != ref["source_commit"]):
             return None
         commit, path = ref.get("commit", ref.get("source_commit")), ref.get("path")
         if commit is None:
             ref = ref.get("url", ref.get("ref"))
     if isinstance(ref, str):
-        url = urlsplit(ref)
-        match = re.fullmatch(r"/awdawmip/enterprise-math/blob/([0-9a-f]{40})/(.+)", url.path)
-        if url.scheme == "https" and url.netloc == "github.com" and match:
-            commit, path = match[1], unquote(match[2])
+        if any(ord(char) < 32 or ord(char) == 127 for char in ref):
+            return None
+        pinned_path = re.fullmatch(r"([0-9a-f]{40}):(.+)", ref)
+        if pinned_path:
+            commit, path = pinned_path[1], pinned_path[2]
         else:
-            pinned_file = re.fullmatch(r"([^\s@]+)@([0-9a-f]{40})", ref)
-            if pinned_file and PurePosixPath(pinned_file[1]).suffix:
-                # Repository taskbooks also use explicit file@commit notation.
-                # Branch-only labels and @blob: identities remain lookup hints.
-                path, commit = pinned_file[1], pinned_file[2]
+            try:
+                url = urlsplit(ref)
+            except ValueError:
+                return None
+            match = re.fullmatch(r"/awdawmip/enterprise-math/blob/([0-9a-f]{40})/(.+)", url.path)
+            if url.scheme == "https" and url.netloc == "github.com" and match:
+                commit, path = match[1], unquote(match[2])
+            else:
+                pinned_file = re.fullmatch(r"([^\s@]+)@([0-9a-f]{40})", ref)
+                if pinned_file and PurePosixPath(pinned_file[1]).suffix:
+                    # Repository taskbooks also use explicit file@commit notation.
+                    # Branch-only labels and @blob: identities remain lookup hints.
+                    path, commit = pinned_file[1], pinned_file[2]
     if not isinstance(commit, str) or not HEX40.fullmatch(commit) or not _text(path):
         return None
-    if PurePosixPath(path).is_absolute() or set(PurePosixPath(path).parts) & {"..", ".git"} or "\\" in path:
+    if (PurePosixPath(path).is_absolute() or "\\" in path or ":" in path
+            or any(part in {"", ".", "..", ".git"} for part in path.split("/"))
+            or any(ord(char) < 32 or ord(char) == 127 for char in path)):
         return None
     return {"repository": REPOSITORY, "source_commit": commit, "path": path,
             "verification": "PENDING_IMMUTABLE_READBACK", "provenance": provenance}
@@ -659,6 +680,12 @@ def continuation_packet(task_id: str, *, root: Path, events: list[dict[str, Any]
                     external.append(fixed)
                 else:
                     withheld_count += 1
+                continue
+            if isinstance(ref, dict) and (ref.get("repository", REPOSITORY) != REPOSITORY
+                    or any(key in ref for key in ("commit", "source_commit", "url", "ref"))):
+                # An invalid explicit location must not silently read current
+                # bytes just because a same-named path exists in this snapshot.
+                unresolved_refs.append(ref)
                 continue
             candidate = ref.get("path") if isinstance(ref, dict) else ref
             if isinstance(candidate, str) and candidate and not candidate.startswith(("http:", "https:")):
@@ -853,6 +880,9 @@ def continuation_packet(task_id: str, *, root: Path, events: list[dict[str, Any]
                      "activity_barrier_is_not_independent_session_liveness_proof": True}
     return {"schema": "ENTERPRISE_MATH_CONTINUATION_PACKET_V1", "source_commit": source_commit,
             "current_normative_context": current_normative_context(),
+            "current_research_strategy": load_current_research_strategy(
+                root=root, task=record, metadata=metadata, runtime=state,
+                result_state=result_state, source_commit=source_commit, restricted=restricted),
             "related_research_context": related_research_hints(task_id, root=root, source_commit=source_commit, restricted=restricted),
             "observed_at": now.isoformat(), "task_id": task_id, "publication_id": record["publication_id"],
             "task": copy.deepcopy(record), "runtime": state, "route": _route(state, result_available=result_available),
@@ -1035,3 +1065,4 @@ This preflight grants no authority and manufactures no server comment envelope.
     return {"ready_to_submit": True, "execution_authorized": False,
             "actual_control_source_commit": source_commit, "execution_record_path": er_path,
             "claim_event_unchanged": True}
+

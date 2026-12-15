@@ -266,6 +266,62 @@ def _candidates(allocation_map, inventory, request, groups):
     return by_group, diagnostics
 
 
+def _choose_work(pool, request, group_id, seed, now):
+    # Advice ranks only current candidates inside the already selected mother.
+    # It neither creates a candidate nor supplies any execution authorization.
+    diagnostic = None
+
+    def text(value):
+        return isinstance(value, str) and bool(value.strip())
+
+    def fallback(status, reason):
+        return {"status": status, "mother_problem_id": group_id, "reason": reason}
+
+    if "within_mother_preferences" in request:
+        preferences = request["within_mother_preferences"]
+        if not isinstance(preferences, list):
+            diagnostic = fallback("FALLBACK_INVALID_ADVICE", "within_mother_preferences must be a list")
+        else:
+            matching = [p for p in preferences if isinstance(p, dict) and p.get("mother_problem_id") == group_id]
+            if len(matching) > 1:
+                diagnostic = fallback("FALLBACK_AMBIGUOUS_ADVICE", "multiple advice entries name the selected mother")
+            elif len(matching) == 1:
+                advice = matching[0]
+                if (not all(text(advice.get(field)) for field in ("strategy_ref", "frontier_ref", "rationale"))
+                        or not isinstance(advice.get("preferred_work"), list) or not advice["preferred_work"]):
+                    diagnostic = fallback("FALLBACK_INVALID_ADVICE", "advice needs source references, rationale, and ordered exact work selectors")
+                else:
+                    for index, selector in enumerate(advice["preferred_work"]):
+                        if not isinstance(selector, dict):
+                            continue
+                        matches = []
+                        mode = selector.get("mode")
+                        if mode == "CANONICAL_TASK" and text(selector.get("task_id")) and text(selector.get("publication_id")):
+                            matches = [t for t in pool["tasks"] if t["task_id"] == selector["task_id"] and t["publication_id"] == selector["publication_id"]]
+                        elif mode == "REVIEW" and text(selector.get("result_ref")):
+                            matches = [r for r in pool["reviews"] if r["result_ref"] == selector["result_ref"]]
+                        elif mode == "PORTABLE" and text(selector.get("frontier_ref")):
+                            matches = [p for p in pool["portable"] if p["frontier_ref"] == selector["frontier_ref"]]
+                        if len(matches) != 1:
+                            continue
+                        chosen = matches[0]
+                        choice = ({"mode": "CANONICAL_TASK", "task_id": chosen["task_id"], "publication_id": chosen["publication_id"]}
+                                  if mode == "CANONICAL_TASK" else {**copy.deepcopy(chosen), "mode": mode})
+                        choice["selection"] = {"method": "SOURCE_BOUND_PREFERENCE_WITHIN_SELECTED_MOTHER",
+                                               "strategy_ref": advice["strategy_ref"], "frontier_ref": advice["frontier_ref"],
+                                               "rationale": advice["rationale"], "preference_index": index}
+                        return choice, {"status": "APPLIED", "mother_problem_id": group_id, "preference_index": index}
+                    diagnostic = fallback("FALLBACK_NO_UNIQUE_MATCH", "no exact selector uniquely matches a current eligible candidate")
+    if pool["tasks"]:
+        chosen, detail = _choose_task(pool["tasks"], seed, now)
+        return {"mode": "CANONICAL_TASK", "task_id": chosen["task_id"], "publication_id": chosen["publication_id"], "selection": detail}, diagnostic
+    if pool["reviews"]:
+        chosen = min(pool["reviews"], key=lambda p: _digest_race(seed, "review-result", p["result_ref"]))
+        return {**copy.deepcopy(chosen), "mode": "REVIEW"}, diagnostic
+    chosen = min(pool["portable"], key=lambda p: _digest_race(seed, "portable-frontier", p["frontier_ref"]))
+    return {**copy.deepcopy(chosen), "mode": "PORTABLE"}, diagnostic
+
+
 def _request_run(request, ledger):
     run_id = nonempty(request.get("run_id"), "actual platform run_id")
     worker_id = nonempty(request.get("worker_id"), "worker_id")
@@ -381,17 +437,9 @@ def plan(operation, allocation_map, ledger, inventory, request, *, ledger_raw=No
                     next_action = "RESERVE_EXECUTABLE_MINIMUM"
             if next_action == "RESERVE_EXECUTABLE_MINIMUM":
                 group_id = min(tied, key=lambda g: _digest_race(seed, "equal-mother-tie", g))
-                pool = candidates[group_id]
-                if pool["tasks"]:
-                    chosen, detail = _choose_task(pool["tasks"], seed, now)
-                    choice = {"mode": "CANONICAL_TASK", "task_id": chosen["task_id"],
-                              "publication_id": chosen["publication_id"], "selection": detail}
-                elif pool["reviews"]:
-                    chosen = min(pool["reviews"], key=lambda p: _digest_race(seed, "review-result", p["result_ref"]))
-                    choice = {**copy.deepcopy(chosen), "mode": "REVIEW"}
-                else:
-                    chosen = min(pool["portable"], key=lambda p: _digest_race(seed, "portable-frontier", p["frontier_ref"]))
-                    choice = {**copy.deepcopy(chosen), "mode": "PORTABLE"}
+                choice, preference_diagnostic = _choose_work(candidates[group_id], request, group_id, seed, now)
+                if preference_diagnostic:
+                    diagnostics["within_mother_preference"] = preference_diagnostic
                 run = {"run_id": run_id, "worker_id": worker_id,
                        "worker_role": request["worker_role"],
                        "source_role": request.get("source_role"),
@@ -569,3 +617,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

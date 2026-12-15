@@ -147,6 +147,63 @@ const ResearchEqualShare = (() => {
       selected_task_weight: weight, canonical_waiting_history_available: known,
       canonical_claim_count_available: countKnown, waiting_days: days}];
   }
+  function chooseWork(pool, request, group, seed, now) {
+    // Advice ranks only current candidates inside the already selected mother.
+    // It neither creates a candidate nor supplies any execution authorization.
+    let diagnostic = null;
+    const text = value => typeof value === 'string' && value.trim().length > 0;
+    const object = value => value !== null && typeof value === 'object' && !Array.isArray(value);
+    const fallback = (status, reason) => { diagnostic = {status, mother_problem_id: group, reason}; };
+    if (Object.hasOwn(request, 'within_mother_preferences')) {
+      const preferences = request.within_mother_preferences;
+      if (!Array.isArray(preferences)) {
+        fallback('FALLBACK_INVALID_ADVICE', 'within_mother_preferences must be a list');
+      } else {
+        const matching = preferences.filter(p => object(p) && p.mother_problem_id === group);
+        if (matching.length > 1) {
+          fallback('FALLBACK_AMBIGUOUS_ADVICE', 'multiple advice entries name the selected mother');
+        } else if (matching.length === 1) {
+          const advice = matching[0];
+          if (!['strategy_ref','frontier_ref','rationale'].every(field => text(advice[field])) ||
+              !Array.isArray(advice.preferred_work) || !advice.preferred_work.length) {
+            fallback('FALLBACK_INVALID_ADVICE', 'advice needs source references, rationale, and ordered exact work selectors');
+          } else {
+            for (const [index, selector] of advice.preferred_work.entries()) {
+              if (!object(selector)) continue;
+              let matches = [];
+              if (selector.mode === 'CANONICAL_TASK' && text(selector.task_id) && text(selector.publication_id)) {
+                matches = pool.tasks.filter(t => t.task_id === selector.task_id && t.publication_id === selector.publication_id);
+              } else if (selector.mode === 'REVIEW' && text(selector.result_ref)) {
+                matches = pool.reviews.filter(r => r.result_ref === selector.result_ref);
+              } else if (selector.mode === 'PORTABLE' && text(selector.frontier_ref)) {
+                matches = pool.portable.filter(p => p.frontier_ref === selector.frontier_ref);
+              }
+              if (matches.length !== 1) continue;
+              const chosen = matches[0];
+              const choice = selector.mode === 'CANONICAL_TASK'
+                ? {mode: 'CANONICAL_TASK', task_id: chosen.task_id, publication_id: chosen.publication_id}
+                : {...clone(chosen), mode: selector.mode};
+              choice.selection = {method: 'SOURCE_BOUND_PREFERENCE_WITHIN_SELECTED_MOTHER',
+                strategy_ref: advice.strategy_ref, frontier_ref: advice.frontier_ref,
+                rationale: advice.rationale, preference_index: index};
+              return [choice, {status: 'APPLIED', mother_problem_id: group, preference_index: index}];
+            }
+            fallback('FALLBACK_NO_UNIQUE_MATCH', 'no exact selector uniquely matches a current eligible candidate');
+          }
+        }
+      }
+    }
+    if (pool.tasks.length) {
+      const [chosen, detail] = chooseTask(pool.tasks, seed, now);
+      return [{mode: 'CANONICAL_TASK', task_id: chosen.task_id, publication_id: chosen.publication_id, selection: detail}, diagnostic];
+    }
+    if (pool.reviews.length) {
+      const chosen = minimum(pool.reviews, p => race(seed, 'review-result', p.result_ref));
+      return [{...clone(chosen), mode: 'REVIEW'}, diagnostic];
+    }
+    const chosen = minimum(pool.portable, p => race(seed, 'portable-frontier', p.frontier_ref));
+    return [{...clone(chosen), mode: 'PORTABLE'}, diagnostic];
+  }
   function candidates(map, inventory, request, groups) {
     const byGroup = {}, diagnostics = {unmapped_tasks: [], role_mismatch_tasks: [], stale_mapping_tasks: [], excluded_group_tasks: [], review_only_tasks: [], unknown_waiting_history: true};
     const allowed = request.allowed_task_kinds || ['RESEARCH'];
@@ -260,17 +317,8 @@ const ResearchEqualShare = (() => {
           if (!available.length) nextAction = 'NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER';
           else {
           const group = minimum(available, g => race(seed,'equal-mother-tie',g));
-          const pool = poolByGroup[group]; let choice;
-          if (pool.tasks.length) {
-            const [chosen,detail] = chooseTask(pool.tasks,seed,now);
-            choice = {mode:'CANONICAL_TASK',task_id:chosen.task_id,publication_id:chosen.publication_id,selection:detail};
-          } else if (pool.reviews.length) {
-            const chosen = minimum(pool.reviews, p => race(seed,'review-result',p.result_ref));
-            choice = {...clone(chosen),mode:'REVIEW'};
-          } else {
-            const chosen = minimum(pool.portable, p => race(seed,'portable-frontier',p.frontier_ref));
-            choice = {...clone(chosen),mode:'PORTABLE'};
-          }
+          const [choice, preferenceDiagnostic] = chooseWork(poolByGroup[group], request, group, seed, now);
+          if (preferenceDiagnostic) diagnostics.within_mother_preference = preferenceDiagnostic;
           run = {run_id:id,worker_id:worker,worker_role:request.worker_role,source_role:request.source_role||null,
             run_identity_ref:request.run_identity_ref,mother_problem_id:group,state:'RESERVED',reserved_at:at(now),
             nominal_seconds:600,allocation_map_source_commit:map.source_commit||null,selection_seed:seed,selection:choice,recovery_required:false,
@@ -363,3 +411,4 @@ const ResearchEqualShare = (() => {
   return Object.freeze({plan,newLedger,encoded,PlanError,
     MAP_SCHEMA,LEDGER_SCHEMA,PLAN_SCHEMA,QUANTUM_SECONDS,SAVE_MARGIN_SECONDS});
 })();
+

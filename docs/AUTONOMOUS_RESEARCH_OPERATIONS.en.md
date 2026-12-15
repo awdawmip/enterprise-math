@@ -6,6 +6,14 @@ Status: ACTIVE. This document governs execution orchestration; it adds no task a
 
 ## Lightweight consumption in each run
 
+The [current-route worker entry](RESEARCH_ROUTE_WORKER.md) connects the actual
+model executor to `research_priorities/current_strategy.json`, the selected
+mother's current author frontier, and exact within-mother work preferences.
+Consume the route body alongside the original Task and separately accepted
+evidence; do not treat its locator as already-read guidance. A worker can read
+the current Source entry directly while a native backend retains an older
+reviewed code pin. Existing source restrictions and FREE Phase A isolation apply.
+
 Follow the already-read GK entry to current behavioral rules. Scheduled scientific work consumes the current small policy, allocation map and shared service ledger under [equal mother-problem shares](MOTHER_PROBLEM_EQUAL_SHARE.md). Each real scheduled run obtains a mother-problem slot before selecting a scientific unit within it. Reconcile original unknown requests and safely persist a genuinely started unit first; a saved frontier or permanently OPEN objective is not an entitlement to another slot. Preserve identities and frozen scientific inputs. Formal Tasks retain exact prepare or predecessor-aware continuation, a real winning CLAIM and open. Sites uses existing native tools and advertised worker_transition.native; GitHub Chat may use advertised worker_pull. Recovery hints do not replace allocation. Without a newly advertised tool, use the existing exact Task route without changing subjects, borrowing identities, scanning all history or inventing authority.
 
 Save existing results to GitHub, then let the original author update the same Activity under the existing rules: `tools/research_activity.py checkpoint` or connector JSON with the same schema and non-force CAS. This Source bookkeeping uses existing GitHub write permission and requires no MCP session key. There is currently no `activity_checkpoint` service operation; its absence or a missing old session key does not block this Source path. Preserve the original RA, SID and Researcher-ID; reference the existing scientific commit, path, SHA256 and actual complete readback rather than uploading the scientific body again. Activity bookkeeping is not a CLAIM, execution authorization or a formal semantic checkpoint; author-branch preservation alone does not establish an Activity update. If no published Task matches the current research, report the missing binding and preserve that frontier, without claiming another direction's recommendation. Apply this at actual work boundaries. Scheduled scientific work adds only the small current allocation inputs, not a full state scan each turn.
@@ -108,3 +116,4 @@ A neutral archive preserves complete/incomplete staging and original request pro
 After recovery, first consume verified Source checkpoints. For native frontiers such as D24, `continuation_prepare` uses only the new successful packet's `packet_request_id` and `reason`, without rewriting the frontier. For initial-publication input seeds such as P11, read the exact seed pin and retain `completed_units=[]`; place prior parent results in provenance/no-repeat units. Without a seed, do not substitute repeated parent Result reads for repair. Neither path claims/opens early or recomputes completed research.
 
 Acceptance must record separately: completed neutral preservation, one's own close/new identity and inherited contributions, successful continuation_prepare for the real task, and subsequent lawful execution recovery. Archive completion, document publication, or support-ticket closure alone must not be described as recovered research or accepted results.
+

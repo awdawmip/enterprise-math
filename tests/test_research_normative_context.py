@@ -123,6 +123,95 @@ class ResearchNormativeContextTests(unittest.TestCase):
         self.assertIn("PROJECT_METHOD_ROUTE_DEFERRED", packet["current_normative_context"]["free_phase_a"])
         self.assertFalse(packet["execution_authorized"])
 
+    def install_current_strategy(self):
+        from test_research_strategy_context import ALLOCATION
+        # Use the real current method's size, not a tiny stand-in that would
+        # miss a compact-packet regression when the shared guidance is present.
+        strategy = json.loads((ROOT / "research_priorities/current_strategy.json").read_text())
+        for path, value in (("research_priorities/current_strategy.json", strategy),
+                            ("research_controls/mother_problem_allocation_map.json", ALLOCATION)):
+            output = self.root / path
+            output.parent.mkdir(parents=True, exist_ok=True)
+            output.write_text(json.dumps(value))
+
+    def test_actual_current_route_and_author_frontier_reach_both_packet_paths(self):
+        self.install_current_strategy()
+        self.state.update(frontier="Verified through B30.", next_action="Assemble B31.")
+        self.receipt["route"]["target"] = {**self.record, **self.state}
+        original = copy.deepcopy((self.receipt, self.record, self.state, self.metadata))
+        modern = self.continuation_packet()
+        compact = startup.build_packet(self.receipt, self.root)
+        for packet in (modern, compact):
+            value = packet["current_research_strategy"]
+            self.assertEqual("AVAILABLE", value["state"])
+            self.assertTrue(value["strategy"]["objective"])
+            self.assertTrue(value["strategy"]["critical_gap"])
+            self.assertTrue(value["strategy"]["next_decision"])
+            self.assertIn("128", value["author_frontier"]["summary_zh"])
+            self.assertEqual("AUTHOR_EVIDENCE", value["author_frontier"]["status"])
+            self.assertEqual("Assemble B31.", value["original_task_obligation"]["next_action"])
+            self.assertFalse(value["task_completion_granted"])
+        self.assertEqual("NOT_FOUND", modern["persisted_checkpoint"]["state"])
+        self.assertIsNone(modern["durable_frontier"])
+        self.assertEqual("Assemble B31.", modern["runtime"]["next_action"])
+        self.assertEqual(EVIDENCE_SOURCE, modern["immutable_external_artifact_candidates"][0]["source_commit"])
+        self.assertEqual(self.record, modern["task"])
+        self.assertEqual(original, (self.receipt, self.record, self.state, self.metadata))
+        self.assertLessEqual(compact["packet_bytes"], 8192)
+
+    def test_packet_source_boundaries_do_not_load_strategy_files(self):
+        original_read = Path.read_text
+        def guarded_read(path, *args, **kwargs):
+            self.assertNotIn(path.name, {"current_strategy.json", "mother_problem_allocation_map.json"})
+            return original_read(path, *args, **kwargs)
+        with mock.patch.object(Path, "read_text", guarded_read):
+            restricted = self.continuation_packet(restricted=True)
+            self.assertEqual("WITHHELD_BY_SCIENTIFIC_SOURCE_FIREWALL", restricted["current_research_strategy"]["state"])
+            free_receipt = copy.deepcopy(self.receipt)
+            free_receipt["route"]["phase"] = "FREE_PHASE_A"
+            free = startup.build_packet(free_receipt, self.root)
+            self.assertEqual("WITHHELD_FOR_FREE_PHASE_A", free["current_research_strategy"]["state"])
+            self.assertNotIn("author_frontier", free["current_research_strategy"])
+
+    def test_compact_budget_deduplicates_old_obligation_but_keeps_actual_route(self):
+        self.install_current_strategy()
+        self.receipt["route"]["target"] = {
+            **self.record, "frontier": "Frozen B30 statement remains the exact original obligation. " * 10,
+            "next_action": "Assemble B31 under the original task.",
+        }
+        packet = startup.build_packet(self.receipt, self.root)
+        value = packet["current_research_strategy"]
+        self.assertEqual("/task", value["original_task_obligation"]["packet_ref"])
+        self.assertEqual(self.receipt["route"]["target"]["frontier"], packet["task"]["frontier"])
+        self.assertEqual("Assemble B31 under the original task.", packet["task"]["next_action"])
+        self.assertTrue(value["strategy"]["objective"])
+        self.assertIn("128", value["author_frontier"]["summary_zh"])
+        self.assertLessEqual(packet["packet_bytes"], 8192)
+
+    def test_nearly_full_legacy_packet_is_not_blocked_by_current_route(self):
+        self.install_current_strategy()
+        self.receipt["route"]["reason"] = ""
+        legacy = startup.build_packet(self.receipt, self.root)
+        legacy.pop("current_research_strategy")
+        legacy["current_normative_context"]["project"].pop("strategy_path")
+        legacy["current_normative_context"]["project"].pop("strategy_context_field")
+        for field in ("projection", "taskbook_metadata", "taskbook_title"):
+            legacy["task"][field] = None
+        legacy["task"]["projection_mode"] = "EXACT_TASKBOOK_REQUIRED_PACKET_BUDGET"
+        padding = 8180 - startup._annotate_packet_size(legacy)
+        self.assertGreater(padding, 0)
+        self.receipt["route"]["reason"] = "x" * padding
+        packet = startup.build_packet(self.receipt, self.root)
+        self.assertNotIn("current_research_strategy", packet)
+        self.assertNotIn("strategy_path", packet["current_normative_context"]["project"])
+        self.assertEqual(self.record["taskbook_blob_sha1"], packet["task"]["taskbook_blob_sha1"])
+        self.assertEqual(self.receipt["route"]["reason"], packet["reason"])
+        self.assertGreater(packet["packet_bytes"], 8100)
+        self.assertLessEqual(packet["packet_bytes"], 8192)
+        self.receipt["route"]["reason"] += "x" * 100
+        with self.assertRaises(startup.StartupPacketError):
+            startup.build_packet(self.receipt, self.root)
+
     def test_direct_startup_script_keeps_its_supported_entrypoint(self):
         receipt_path = self.root / "receipt.json"
         output_path = self.root / "packet.json"
@@ -141,3 +230,4 @@ class ResearchNormativeContextTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

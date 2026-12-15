@@ -6,6 +6,8 @@
 
 ## 每轮的轻量消费路径
 
+[当前路线执行入口](RESEARCH_ROUTE_WORKER.md) 将真正调用模型的执行器接到 `research_priorities/current_strategy.json`、所选母题的最新作者前沿与母题内精确工作建议。实际消费路线正文，并列保留原 Task 义务与已接纳证据；不能把定位符当作已经读过的指导。原生后台保留较旧已审代码版本时，worker 可以直接读取当前 Source 入口。既有输入限制与 FREE Phase A 隔离继续适用。
+
 沿已读的 GK 项目入口进入当前规则。定时科研按 [母问题等额份额](MOTHER_PROBLEM_EQUAL_SHARE.md) 读取当前小型 policy、allocation map 与共享 service ledger；每个真实运行先取得母问题时隙，再在该母问题内选择科学单元。先核对本 lane 未落定原请求，保全真正已开始的单元并合法交接；已保存前沿和永久 OPEN 目标不能自动续占。复用身份与验证过的科学输入。正式 Task 读取精确任务，经自身 prepare／有前任的 typed continuation → 真实获胜 CLAIM → open；选择和登记不等于领取。Sites 沿现有原生工具和实际宣告的 worker_transition.native；GitHub Chat 可用实际宣告的 worker_pull，但恢复建议不越过新轮份额。没有新工具时沿已有精确任务路线；不换 subject、借身份、全扫历史或虚构授权。
 
 已有成果先保存 GitHub，并由原作者按既有 activity 规则更新原 Activity：`tools/research_activity.py checkpoint` 或同 schema 的 connector JSON／非强制 CAS 均可。此 Source 记账使用已有 GitHub 写权限，不要求 MCP session key；当前无 `activity_checkpoint` 服务操作，缺它或缺旧 session key 不阻止这条 Source 路径。保留原 RA／SID／Researcher-ID，引用已有科研文件的 commit、path、SHA256 和真实完整读回，不重复上传科研正文。它是活动记账，不是 CLAIM、执行授权或正式 semantic checkpoint；不能把仅有作者分支保存称为 activity 已回写。没有匹配当前研究的已发布 Task 时，明确报告缺的绑定，保留原研究，不把另一方向的推荐冒称已领取。以上按真实工作边界执行；定时科研只增加当前公平预算的小型读取，不要求每轮完整状态扫描。
@@ -108,4 +110,5 @@ Sites 用户先读 `em_sites_connection_status` 和 `em_status`。若当前 owne
 恢复后优先消费 Source 的已验证 checkpoint。D24 这类 native frontier 的 `continuation_prepare` 仅用新成功 packet 的 `packet_request_id` 和 `reason`，不重写 frontier。P11 这类初始 publication 输入 seed 则读取精确 seed pin、保留 `completed_units=[]`，既有父成果放来源/不重做项；没有 seed 不用重复父 Result 阅读替代修复。两路均不提前 CLAIM/open、不重算已完成研究。
 
 验收必须分别记录：中立保全完成、own close/新身份与贡献继承、真实任务 continuation_prepare 成功、后续合法执行恢复。单凭 archive、文档发布或支持单关闭，不得宣称科研恢复或成果验收。
+
 

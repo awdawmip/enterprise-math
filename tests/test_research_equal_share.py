@@ -110,6 +110,12 @@ class SlotTests(unittest.TestCase):
             "safe_boundary_verified": True, "pending_mutation_resolved": True,
             "outcome": "PARTIAL", "release_receipt_ref": "test-native:checkpoint-release-true", **evidence}})
 
+    def preference(self, group, *selectors):
+        return {"mother_problem_id": group, "strategy_ref": "test-source:strategy-commit:current_strategy.json",
+                "frontier_ref": "test-source:frontier-commit:" + group,
+                "rationale": "Resolve the current proof gap using the named candidate.",
+                "preferred_work": list(selectors)}
+
     def test_children_priorities_and_unfinished_tasks_do_not_buy_extra_mother_slots(self):
         for i in range(9):
             req = self.request("continued-science-" + str(i))
@@ -327,6 +333,131 @@ class SlotTests(unittest.TestCase):
         self.assertEqual(len(refused["diagnostics"]["stale_mapping_tasks"]),10)
         self.assertFalse(refused["execution_authorized"])
 
+    def test_source_advice_selects_across_work_modes_after_unchanged_mother_draw(self):
+        request = self.request()
+        original = self.calculate("reserve", request)
+        group = original["mother_problem_id"]
+        portable = {"mother_problem_id": group, "frontier_ref": "test:bounded-reproduction",
+                    "source_permission_ref": "test:portable-permission", "author_ref": "test:actual-author"}
+        review = {"mother_problem_id": group, "result_ref": "test:submitted-result",
+                  "driver_authorization_receipt_ref": "test:driver-receipt", "author_ref": "test:actual-driver"}
+        request.update(portable_candidates=[portable], review_candidates=[review])
+        # Merely supplying more modes keeps the original default decision and bytes.
+        self.assertEqual(original, self.calculate("reserve", request))
+        selectors = [{"mode": "REVIEW", "result_ref": review["result_ref"]},
+                     {"mode": "PORTABLE", "frontier_ref": portable["frontier_ref"]},
+                     {"mode": "CANONICAL_TASK", "task_id": original["exact_task_id"],
+                      "publication_id": "PUB-" + original["exact_task_id"]}]
+        for index, selector in enumerate(selectors):
+            with self.subTest(mode=selector["mode"]):
+                advice = self.preference(group, selector, *selectors[:index], *selectors[index + 1:])
+                result = self.calculate("reserve", {**request, "within_mother_preferences": [advice]})
+                self.assertEqual(result["execution_mode"], selector["mode"])
+                self.assertEqual(result["mother_problem_id"], group)
+                self.assertEqual(result["ledger_after"]["groups"], original["ledger_after"]["groups"])
+                run = result["ledger_after"]["runs"][request["run_id"]]
+                self.assertEqual(run["selection_seed"], request["selection_seed"])
+                self.assertEqual(run["nominal_seconds"], 600)
+                self.assertEqual(run["selection"]["selection"]["strategy_ref"], advice["strategy_ref"])
+                self.assertEqual(run["selection"]["selection"]["rationale"], advice["rationale"])
+                self.assertEqual(result["diagnostics"]["within_mother_preference"]["status"], "APPLIED")
+                self.assertFalse(result["execution_authorized"])
+                self.assertFalse(result["selection_is_claim"])
+
+    def test_irrelevant_advice_and_nonexistent_work_cannot_change_mother_or_create_candidate(self):
+        request = self.request()
+        original = self.calculate("reserve", request)
+        group = original["mother_problem_id"]
+        other = next(g for g in ["A", "B", "C"] if g != group)
+        advice = self.preference(other, {"mode": "CANONICAL_TASK", "task_id": other + "0", "publication_id": "PUB-" + other + "0"})
+        self.assertEqual(original, self.calculate("reserve", {**request, "within_mother_preferences": [advice]}))
+        self.assertEqual(original, self.calculate("reserve", {**request, "within_mother_preferences": []}))
+        fabricated = self.preference(group, {"mode": "REVIEW", "result_ref": "test:not-a-candidate"},
+                                    {"mode": "CANONICAL_TASK", "task_id": other + "0", "publication_id": "PUB-" + other + "0"})
+        result = self.calculate("reserve", {**request, "within_mother_preferences": [fabricated]})
+        self.assertEqual(result["ledger_after_text"], original["ledger_after_text"])
+        self.assertEqual(result["diagnostics"]["within_mother_preference"]["status"], "FALLBACK_NO_UNIQUE_MATCH")
+        empty = self.calculate("reserve", {**request, "within_mother_preferences": [fabricated]}, inventory={"tasks": []})
+        self.assertFalse(empty["commit_required"])
+        self.assertEqual(empty["next_action"], "NO_SLOT_FOR_ROLE_FIND_AUTHORIZED_FRONTIER")
+
+    def test_advice_skips_stale_publications_and_source_ineligible_tasks(self):
+        inventory = copy.deepcopy(self.inventory)
+        inventory["tasks"] = [t for t in inventory["tasks"] if t["task_id"].startswith("A")]
+        tasks = inventory["tasks"]
+        tasks[0]["dispatch_state"] = "OWNED"
+        tasks[1]["continuation"]["required_role"] = "RESEARCH_DRIVER"
+        tasks[2]["review_required_for_research_continuation"] = True
+        tasks[3]["publication_id"] = "NEW-UNMAPPED-PUBLICATION"
+        selectors = [{"mode": "CANONICAL_TASK", "task_id": "A" + str(i), "publication_id": "PUB-A" + str(i)} for i in range(4)]
+        selectors += [{"mode": "CANONICAL_TASK", "task_id": "A4", "publication_id": "OLD-PUB-A4"},
+                      {"mode": "CANONICAL_TASK", "task_id": "A4", "publication_id": "PUB-A4"}]
+        request = self.request(within_mother_preferences=[self.preference("A", *selectors)])
+        result = self.calculate("reserve", request, inventory=inventory)
+        self.assertEqual(result["exact_task_id"], "A4")
+        self.assertEqual(result["diagnostics"]["within_mother_preference"]["preference_index"], 5)
+        self.assertEqual(result["diagnostics"]["role_mismatch_tasks"], ["A1"])
+        self.assertEqual(result["diagnostics"]["review_only_tasks"], ["A2"])
+        self.assertEqual(result["diagnostics"]["stale_mapping_tasks"], ["A3"])
+
+    def test_invalid_or_ambiguous_optional_advice_falls_back_without_blocking_research(self):
+        request = self.request()
+        original = self.calculate("reserve", request)
+        group = original["mother_problem_id"]
+        selector = {"mode": "CANONICAL_TASK", "task_id": original["exact_task_id"],
+                    "publication_id": "PUB-" + original["exact_task_id"]}
+        valid = self.preference(group, selector)
+        cases = [(None, "FALLBACK_INVALID_ADVICE"),
+                 ({group: valid}, "FALLBACK_INVALID_ADVICE"),
+                 ([{**valid, "strategy_ref": "  "}], "FALLBACK_INVALID_ADVICE"),
+                 ([{**valid, "preferred_work": "REVIEW"}], "FALLBACK_INVALID_ADVICE"),
+                 ([{**valid, "preferred_work": [None, {}, {"mode": "CANONICAL_TASK", "task_id": original["exact_task_id"]}]}], "FALLBACK_NO_UNIQUE_MATCH"),
+                 ([valid, valid], "FALLBACK_AMBIGUOUS_ADVICE")]
+        for preferences, status in cases:
+            with self.subTest(preferences=preferences):
+                result = self.calculate("reserve", {**request, "within_mother_preferences": preferences})
+                self.assertEqual(result["ledger_after_text"], original["ledger_after_text"])
+                self.assertEqual(result["diagnostics"]["within_mother_preference"]["status"], status)
+
+    def test_ambiguous_candidate_reference_advances_to_next_exact_preference(self):
+        request = self.request()
+        group = self.calculate("reserve", request)["mother_problem_id"]
+        reviews = [{"mother_problem_id": group, "result_ref": "test:same-result",
+                    "driver_authorization_receipt_ref": "test:driver-" + str(i), "author_ref": "test:driver"} for i in range(2)]
+        portable = {"mother_problem_id": group, "frontier_ref": "test:unique-frontier",
+                    "source_permission_ref": "test:portable-permission", "author_ref": "test:author"}
+        advice = self.preference(group, {"mode": "REVIEW", "result_ref": "test:same-result"},
+                                 {"mode": "PORTABLE", "frontier_ref": portable["frontier_ref"]})
+        result = self.calculate("reserve", {**request, "review_candidates": reviews, "portable_candidates": [portable],
+                                            "within_mother_preferences": [advice]})
+        self.assertEqual(result["execution_mode"], "PORTABLE")
+        self.assertEqual(result["diagnostics"]["within_mother_preference"]["preference_index"], 1)
+
+    def test_advice_retry_keeps_original_choice_and_start_still_needs_same_mother_authorization(self):
+        request = self.request()
+        group = self.calculate("reserve", request)["mother_problem_id"]
+        portable = {"mother_problem_id": group, "frontier_ref": "test:bounded-frontier",
+                    "source_permission_ref": "test:portable-permission", "author_ref": "test:author"}
+        advice = self.preference(group, {"mode": "PORTABLE", "frontier_ref": portable["frontier_ref"]})
+        request.update(portable_candidates=[portable], within_mother_preferences=[advice])
+        reserved = self.commit("reserve", request)
+        retry = self.calculate("reserve", {**request, "within_mother_preferences": None, "portable_candidates": []})
+        self.assertFalse(retry["commit_required"])
+        self.assertEqual(retry["execution_mode"], "PORTABLE")
+        self.assertEqual(retry["ledger_after_text"], reserved["ledger_after_text"])
+        other = next(g for g in ["A", "B", "C"] if g != group)
+        self.calculate("start", {**request, "reservation_cas_verified": True,
+                                 "execution": {**portable, "mode": "PORTABLE", "mother_problem_id": other}},
+                       expect_error="portable execution must belong")
+        self.calculate("start", {**request, "reservation_cas_verified": True,
+                                 "execution": {"mode": "CANONICAL_TASK", "task_id": group + "0", "publication_id": "PUB-" + group + "0"}},
+                       expect_error="genuine current native authorization receipt")
+        execution = {**portable, "mode": "PORTABLE"}
+        started = self.commit("start", {**request, "reservation_cas_verified": True, "execution": execution})
+        self.assertEqual(started["state"], "STARTED")
+        self.assertEqual(sum(g["inflight_slots"] for g in self.server.ledger["groups"].values()), 1)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
