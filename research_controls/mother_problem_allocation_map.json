@@ -4324,16 +4324,16 @@
         "unit": "FAMILY129_AAB_ABOVE_THIRTEEN_ONE_PUBLIC_EXIT",
         "parent_generation": "OG-9C0E1497D407F544BF64",
         "source_commit_for_parent": "152fbe7fca3147669439bf2715a2d8bb648e4a90",
-        "bounded_next_action_and_acceptance": "保留 R37 全包、词 aab 及唯一公开具名出口，允许任意双出。判定能否超过十三态并同时固定 s 问、自适应两问。分开左右出口和首问未决块数。给更大真机或覆盖相应情形的可复算排除。限定互斥证书形状的上界须单列。",
+        "bounded_next_action_and_acceptance": "保留 R37 全包、词 aab、唯一公开具名出口、允许任意双出，作者侧容量 13≤C≤14。十四态左出口已有作者排除，右出口 near14 的一/二公开槽编辑已条件性穷尽（勿重复）。下一步从不同种子或至少三槽编辑寻找 f=14,d=2 真机，或以全部91个单点对合并面板均碰撞为必要条件构建全局 SAT 排除，不限定互斥证书形状。保持原 Task 与独立接纳边界，复核 R37 等价适用性。",
         "native_claim_or_result_granted": false,
         "previous_hold": {
           "reason": "RECHECK_SOURCE_TERMINAL_REVIEW_FOUND; TP2-61D08EEA98B46ED15916 bound to this OPEN generation. RR-9FFBBB42790CCECD2FF8 SUCCESS records both fixed formal comparators actually passed; DR-9B722991A865BCD49B36 ACCEPTED/ARCHIVE terminal Source review. No remaining authorized comparator rerun per Result; the original read returned CONTROL_REQUEST_NOT_FOUND, and fresh exact read e37119-rotation12-recheck-family SUCCEEDED at 2026-12-02T13:33:15Z: Task DONE/COMPLETE with no active claim. Four pages of INV-1920b56621dd70bfe56e57125c8fa2d4 (as of 13:33:52Z) independently matched all 349 pending task/publication pairs to the allocation map; none maps to this parent. No separate executable unit within the narrow first-round family129 scope established. Early 07:30 recheck (2026-12-03 Asia/Shanghai): exact OPEN gen1 objective head/record at b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 verified; original Result and ACCEPTED Review blobs match immutable originals. Source compare a3b3c950d10a5fcb149f172fafa0150d18b05ed9..b5c9bd4114940c3dbbca0e4d802681a74f9a2ed6 (28 commits) has no Objective, publication, Result or Review changes. Full six-page inventory INV-d941bee1f8119f9385f28e29baca1350 as of 2026-12-02T22:53:27.342585Z has all 349 pending publication pairs matched; no pending task maps to this mother. New inventory backlog-20261203-0730-inventory QUEUED at observation. No distinct executable unit newly verified, not an independent-science ban. Recheck by 2026-12-03 00:30Z or earlier on new evidence.",
           "recheck_after": "2026-12-03T00:30:00Z",
           "recovery_condition": "Restore on a distinct executable unit in the narrow original family129 scope, or record an authorized parent-level disposition. Keep the completed two-comparator result, the OPEN account with its earned priority, and separate accounting for the seven OAI mothers. The current exact child state is verified by e37119-rotation12-recheck-family."
         },
-        "frontier_ref": "b6ab3da453e6d15aadc1c807adecb65bbcd806d4:research_notes/portfolio/2026-12-12_r50/family/extension/thirteen/README.md",
+        "frontier_ref": "73a74a26d4125a59a4db7d9b0f0bb95e3620351b:research_notes/portable/2026-12-15_family129_right_exit_near14_radius2_25a1fd24.md",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; research_objective_records/OBJ-PUBLIC-MATH-ABSORPTION-20261007/OG-9C0E1497D407F544BF64.json @ 152fbe7fca3147669439bf2715a2d8bb648e4a90; preserve the informed public source, original terminal child and stated scope.",
-        "frontier_git_blob": "31b72c2b7d65a7c3f990bca6c6e92fcf33b1532b",
+        "frontier_git_blob": "bc752ab4011f07f19545eed746ee09fe89bb27e0",
         "earlier_completed_portable_units": [
           {
             "unit": "FAMILY129_SHARED_POSITIVE_AND_NEGATIVE_CERTIFICATE_COST",
@@ -4454,24 +4454,32 @@
             "evidence_ref": "ce3cd93e124db3cf0610f275fc047ca09e2cb0e7:research_notes/portfolio/2026-12-12_r50/family/lower/README.md",
             "evidence_git_blob": "71a5218e1916e22ecf53285d545817a7adfbde4c",
             "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
+          },
+          {
+            "unit": "FAMILY129_AAB_ONE_PUBLIC_EXIT_CAPACITY",
+            "specification_ref": "8decec19fdebade60377aae9f07c6fc647ca2dcc:research_controls/mother_problem_allocation_map.json",
+            "original_frontier_ref": "ce3cd93e124db3cf0610f275fc047ca09e2cb0e7:research_notes/portfolio/2026-12-12_r50/family/lower/README.md",
+            "evidence_ref": "b6ab3da453e6d15aadc1c807adecb65bbcd806d4:research_notes/portfolio/2026-12-12_r50/family/extension/thirteen/README.md",
+            "evidence_git_blob": "31b72c2b7d65a7c3f990bca6c6e92fcf33b1532b",
+            "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
           }
         ],
-        "successor_source_ref": "b6ab3da453e6d15aadc1c807adecb65bbcd806d4:research_notes/portfolio/2026-12-12_r50/family/extension/thirteen/README.md",
+        "successor_source_ref": "73a74a26d4125a59a4db7d9b0f0bb95e3620351b:research_notes/portable/2026-12-15_family129_right_exit_near14_radius2_25a1fd24.md",
         "previous_completed_portable_unit": {
-          "unit": "FAMILY129_AAB_ONE_PUBLIC_EXIT_CAPACITY",
-          "specification_ref": "8decec19fdebade60377aae9f07c6fc647ca2dcc:research_controls/mother_problem_allocation_map.json",
-          "original_frontier_ref": "ce3cd93e124db3cf0610f275fc047ca09e2cb0e7:research_notes/portfolio/2026-12-12_r50/family/lower/README.md",
-          "evidence_ref": "b6ab3da453e6d15aadc1c807adecb65bbcd806d4:research_notes/portfolio/2026-12-12_r50/family/extension/thirteen/README.md",
-          "evidence_git_blob": "31b72c2b7d65a7c3f990bca6c6e92fcf33b1532b",
+          "unit": "FAMILY129_AAB_RIGHT_EXIT_NEAR14_RADIUS_TWO",
+          "specification_ref": "e4e465b2f085fb3c7c2217954fcf0853e49c4bb9:research_controls/mother_problem_allocation_map.json",
+          "original_frontier_ref": "b6ab3da453e6d15aadc1c807adecb65bbcd806d4:research_notes/portfolio/2026-12-12_r50/family/extension/thirteen/README.md",
+          "evidence_ref": "73a74a26d4125a59a4db7d9b0f0bb95e3620351b:research_notes/portable/2026-12-15_family129_right_exit_near14_radius2_25a1fd24.md",
+          "evidence_git_blob": "bc752ab4011f07f19545eed746ee09fe89bb27e0",
           "status": "AUTHOR_SIDE_BOUNDED_RESULT_VERIFIED"
         }
       },
       "research_update": {
         "status": "AUTHOR_EVIDENCE",
-        "at": "2026-12-12T22:02:41Z",
+        "at": "2026-12-15T03:32:05Z",
         "service_credit": false,
-        "source": "https://github.com/awdawmip/enterprise-math/blob/6f6ab14fc6e817c8d784443ba4cf2a4b4da753c7/research_notes/portfolio/2026-12-12_r50/family/fifteen/complement/README.md",
-        "summary_zh": "十五态保留任意成功首问时固定面板最坏恰需十四问。单个公开具名出口的容量缩至十三或十四态。"
+        "source": "https://github.com/awdawmip/enterprise-math/blob/73a74a26d4125a59a4db7d9b0f0bb95e3620351b/research_notes/portable/2026-12-15_family129_right_exit_near14_radius2_25a1fd24.md",
+        "summary_zh": "R37 双标记 profile 等价条件下，十四态右出口 near14 表全部 265096 个一/二公开槽编辑表中不存在 f=14、d=2。197700 表不可全区分，67352 表可合并为十三问，余 44 表无成功二问树；1047 表另行直接面板核对。全局容量仍为十三或十四态，非独立数学接纳。"
       },
       "earlier_research_updates": [
         {
@@ -4564,6 +4572,13 @@
           "service_credit": false,
           "source": "https://github.com/awdawmip/enterprise-math/blob/0555b1f793117355ed31a0438b3edee68e4ebbd3/research_notes/portfolio/2026-12-12_r50/family/replay.md",
           "summary_zh": "九个模型共 57 个分支、3,608,335 步 RUP 逐项复算通过，并检查错配拒收。给出按原程序重建、按目录验证或汇总运行的方法。"
+        },
+        {
+          "status": "AUTHOR_EVIDENCE",
+          "at": "2026-12-12T22:02:41Z",
+          "service_credit": false,
+          "source": "https://github.com/awdawmip/enterprise-math/blob/6f6ab14fc6e817c8d784443ba4cf2a4b4da753c7/research_notes/portfolio/2026-12-12_r50/family/fifteen/complement/README.md",
+          "summary_zh": "十五态保留任意成功首问时固定面板最坏恰需十四问。单个公开具名出口的容量缩至十三或十四态。"
         }
       ]
     },
