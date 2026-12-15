@@ -130,7 +130,10 @@ separate proof-of-reading registry.
 Publish and read back actual evidence through the authorized existing path.
 Use genuine release/freeze/review operations only at their real scope; a
 portable reproduction remains `UNREVIEWED / NOT_ADMITTED` until independently
-admitted. Persist `finish`, or truthfully `interrupt` when effects remain
+admitted. At a meaningful research checkpoint, apply the current account
+progress-journal protocol by linking the durable Source artifact rather than
+copying the mathematics. A Source save alone does not discharge required account
+capture; record an unavailable destination as actual sync debt. Persist `finish`, or truthfully `interrupt` when effects remain
 unresolved, using the planner's actual evidence fields. Begun failed work counts
 as service; a successful document write alone does not imply successful science.
 An OPEN parent or a saved next action does not reserve the next invocation.
