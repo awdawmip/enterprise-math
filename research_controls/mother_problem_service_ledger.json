@@ -1,7 +1,5 @@
 {
-  "active_run_by_worker": {
-    "Automation_456f4c41af4881918890feaf9c7d817c": "8c30444a-c3c4-8330-9f6a-590401fe65a1"
-  },
+  "active_run_by_worker": {},
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -253,9 +251,9 @@
       "started_slots": 3
     },
     "OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE": {
-      "inflight_slots": 1,
-      "observed_wall_elapsed_seconds": 0,
-      "served_slots": 0,
+      "inflight_slots": 0,
+      "observed_wall_elapsed_seconds": 117.761,
+      "served_slots": 1,
       "started_slots": 1
     },
     "OBJ-GEOMETRY-BRC-RESIDUAL-ACCUMULATION-SYSTEMS": {
@@ -465,7 +463,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 679,
+  "revision": 680,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -5918,6 +5916,7 @@
     "8c30444a-c3c4-8330-9f6a-590401fe65a1": {
       "allocation_map_source_commit": "283b21fd37a26e66e965f060182242a7aa586738",
       "deadline_at": "2026-12-15T02:40:11.693Z",
+      "ended_at": "2026-12-15T02:32:09.454Z",
       "execution": {
         "author_ref": "ChatGPT informed portable researcher; own invocation 8c30444a-c3c4-8330-9f6a-590401fe65a1",
         "frontier_ref": "dc561c8cc7ab42e5979036cf5d4c3843d8b660c5:research_notes/portfolio/2026-12-12_r50/factor/adaptive/average/README.md",
@@ -5925,9 +5924,21 @@
         "mother_problem_id": "OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE",
         "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; research_objective_records/OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE/OG-15318E228599F6A76626.json @ 152fbe7fca3147669439bf2715a2d8bb648e4a90; preserve the informed public source, original terminal child and stated scope."
       },
+      "finish_evidence": {
+        "activity_status": "Separate Activity registration not established; own portable author invocation, no native SID borrowed, no protected run or release necessary",
+        "boundary_note": "D-depth mean limits 595/288 vs 614/288 at same S/T=3/8, D+2 phase-dependent first-order formulas. 26 capacity instances and 20000 weighted comparisons executed. Prior p-adic classification not independently re-proved; no factorization speedup. Next: sharpen critical O(D) capacity gap and arithmetic phases; preserve original accepted child and all author evidence.",
+        "frontier_checkpoint_ref": "https://github.com/awdawmip/enterprise-math/blob/9d930877f08e4234345efc7e9e2bbb96d4868f92/research_notes/portable_direct/2026-12-15_qr_trace_critical_mean_8c30444a.md",
+        "outcome": "CRITICAL_DYADIC_SUBSEQUENCE_LIMIT_SEPARATION_AND_D_PLUS_2_TAIL_FORMULAS_DERIVED_CONDITIONAL_ON_PINNED_AUTHOR_LEMMAS_UNREVIEWED_NOT_ADMITTED",
+        "pending_mutation_resolved": true,
+        "safe_boundary_verified": true,
+        "source_evidence_ref": "https://github.com/awdawmip/enterprise-math/blob/9d930877f08e4234345efc7e9e2bbb96d4868f92/research_notes/portable_direct/2026-12-15_qr_trace_critical_mean_8c30444a.md blob b11c499d7843a1c7c31dc46452291fdc6545add1; exact immutable full-text readback verified",
+        "source_save_status": "DURABLE"
+      },
       "inventory_snapshot_id": null,
       "mother_problem_id": "OBJ-FACTOR-BLIND-SQUARE-MULTIPLICATIVE-SHELL-BRIDGE",
       "nominal_seconds": 600,
+      "observed_wall_elapsed_seconds": 117.761,
+      "overrun_wall_seconds": 0,
       "recovery_required": false,
       "reserved_at": "2026-12-15T02:30:03.544Z",
       "run_id": "8c30444a-c3c4-8330-9f6a-590401fe65a1",
@@ -5951,7 +5962,7 @@
       "service_score_before": 0,
       "source_role": "TASK_RESEARCH",
       "started_at": "2026-12-15T02:30:11.693Z",
-      "state": "STARTED",
+      "state": "YIELDED",
       "worker_id": "Automation_456f4c41af4881918890feaf9c7d817c",
       "worker_role": "RESEARCHER"
     },
@@ -11066,5 +11077,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-15T02:30:11.693Z"
+  "updated_at": "2026-12-15T02:32:09.454Z"
 }
