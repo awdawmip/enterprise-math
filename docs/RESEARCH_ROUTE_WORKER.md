@@ -133,7 +133,22 @@ portable reproduction remains `UNREVIEWED / NOT_ADMITTED` until independently
 admitted. At a meaningful research checkpoint, apply the current account
 progress-journal protocol by linking the durable Source artifact rather than
 copying the mathematics. A Source save alone does not discharge required account
-capture; record an unavailable destination as actual sync debt. Persist `finish`, or truthfully `interrupt` when effects remain
+capture; record an unavailable destination as actual sync debt.
+
+When the scientific frontier has actually advanced, update the selected mother's
+existing author-frontier and portable continuation fields with the immutable
+saved evidence and its real remaining question. Preserve the previous update
+and unit history, author/conditional status, original Task obligations and all
+allocation/availability fields. A repeated check alone need not replace a newer
+frontier. Use current-map CAS and readback; this metadata update adds no service
+credit or mathematical acceptance. If a genuine permission or concurrency limit
+prevents it, retain the new note in the existing finish/checkpoint evidence and
+record that exact route-update debt so the next worker can discover it.
+
+On later allocation, compare the mapped frontier with newer completed runs'
+saved evidence for that same mother before choosing work. Resolve a stale pointer
+from exact artifacts; do not infer completion from filenames, dates or a budget
+status. Persist `finish`, or truthfully `interrupt` when effects remain
 unresolved, using the planner's actual evidence fields. Begun failed work counts
 as service; a successful document write alone does not imply successful science.
 An OPEN parent or a saved next action does not reserve the next invocation.

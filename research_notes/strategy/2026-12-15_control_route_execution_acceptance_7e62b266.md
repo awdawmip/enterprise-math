@@ -40,6 +40,18 @@ The control acceptance reread that complete immutable note and re-executed its e
 
 At this first observation the research note was durably saved in EM but the run's report did not capture a required account-journal event. The parent implementation turn captures this coherent batch through the current global append route and clarifies that existing obligation in the worker entry/prompt. No new registration or review gate was added.
 
+The same acceptance found that the map still named the consumed critical-ratio
+question after the scientific note had been saved. The parent control turn
+therefore advances only this mother's existing `research_update` and
+`portable_frontier` to the exact new author note and its unresolved critical
+window/premise questions, preserving the preceding unit and update history.
+It retains AUTHOR_EVIDENCE, adds no service credit, and leaves every mother,
+availability flag, Task mapping and budget count unchanged. The worker now
+performs this Source-backed update when a real frontier advances and checks newer
+same-mother finish/checkpoint evidence if a pointer is stale. This closes the
+specific discovered repeat-work path without creating a second registry or
+promoting the conditional result.
+
 ## Native backend boundary
 
 A live post-publication `em_status` reported Source `8d8ce49...` but reviewed execution code `877ca2d95945fa1d3a64c37a1395dd2753c8f648`, with `CODE_UPGRADE_AVAILABLE`. The hosted worker successfully consumed the current Source route directly, so this native pin did not block the observed research cycle.
