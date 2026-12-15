@@ -1,5 +1,7 @@
 {
-  "active_run_by_worker": {},
+  "active_run_by_worker": {
+    "Automation_456f4c41af4881918890feaf9c7d817c": "25a1fd24-e3c4-8330-9f63-c57f3a75d6ab"
+  },
   "created_at": "2026-12-01T11:33:21Z",
   "epoch_id": "MOTHER-PROBLEM-EQUAL-SHARE-20261201",
   "execution_authorized": false,
@@ -316,6 +318,12 @@
       "served_slots": 3,
       "started_slots": 3
     },
+    "OBJ-PUBLIC-MATH-ABSORPTION-20261007": {
+      "inflight_slots": 1,
+      "observed_wall_elapsed_seconds": 0,
+      "served_slots": 0,
+      "started_slots": 0
+    },
     "OBJ-R043-G0-STATIONARY-FUTURE-SUFFICIENCY-CLOSURE": {
       "inflight_slots": 0,
       "observed_wall_elapsed_seconds": 1126.137,
@@ -463,7 +471,7 @@
   },
   "measurement": "NOMINAL_RESEARCH_SLOTS_NOT_CPU_OR_TOKENS",
   "quantum_seconds": 600,
-  "revision": 680,
+  "revision": 681,
   "runs": {
     "006956d4-5fac-8321-bf9e-ab6266321ce8": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -1673,6 +1681,36 @@
       "state": "YIELDED",
       "worker_id": "6aca19ad73b48191855f3936035e18f4",
       "worker_role": "TASK_RESEARCH"
+    },
+    "25a1fd24-e3c4-8330-9f63-c57f3a75d6ab": {
+      "allocation_map_source_commit": "283b21fd37a26e66e965f060182242a7aa586738",
+      "inventory_snapshot_id": null,
+      "mother_problem_id": "OBJ-PUBLIC-MATH-ABSORPTION-20261007",
+      "nominal_seconds": 600,
+      "recovery_required": false,
+      "reserved_at": "2026-12-15T03:27:24.669Z",
+      "run_id": "25a1fd24-e3c4-8330-9f63-c57f3a75d6ab",
+      "run_identity_ref": "peek last_run 25a1fd24-e3c4-8330-9f63-c57f3a75d6ab in_progress started 2026-12-15T03:26:11.898683Z",
+      "selection": {
+        "author_ref": "ChatGPT conversation 6b209361-9f68-83ee-99b3-03db42393c03; actual run 25a1fd24-e3c4-8330-9f63-c57f3a75d6ab; portable author, native SID unconfirmed",
+        "frontier_ref": "b6ab3da453e6d15aadc1c807adecb65bbcd806d4:research_notes/portfolio/2026-12-12_r50/family/extension/thirteen/README.md",
+        "mode": "PORTABLE",
+        "mother_problem_id": "OBJ-PUBLIC-MATH-ABSORPTION-20261007",
+        "selection": {
+          "frontier_ref": "6f6ab14fc6e817c8d784443ba4cf2a4b4da753c7:research_notes/portfolio/2026-12-12_r50/family/fifteen/complement/README.md",
+          "method": "SOURCE_BOUND_PREFERENCE_WITHIN_SELECTED_MOTHER",
+          "preference_index": 0,
+          "rationale": "Thirteen attained, fourteen right-exit unresolved, fifteen-plus excluded author-side; derive stronger fixed-panel compression criterion for fourteen-state right exit, rather than repeating terminal comparators or thirteen-state construction.",
+          "strategy_ref": "research_priorities/current_strategy.json blob 34669595ca86c0208cc72ea696d4e6379e6eed03 version 1; common guidance"
+        },
+        "source_permission_ref": "docs/PORTABLE_RESEARCH_PROTOCOL.md; research_objective_records/OBJ-PUBLIC-MATH-ABSORPTION-20261007/OG-9C0E1497D407F544BF64.json @ 152fbe7fca3147669439bf2715a2d8bb648e4a90; preserve the informed public source, original terminal child and stated scope."
+      },
+      "selection_seed": "25a1fd24-e3c4-8330-9f63-c57f3a75d6ab",
+      "service_score_before": 0,
+      "source_role": "PORTABLE_AUTHOR",
+      "state": "RESERVED",
+      "worker_id": "Automation_456f4c41af4881918890feaf9c7d817c",
+      "worker_role": "PUBLIC_MATH_INTAKE"
     },
     "264c96a7-1060-8321-aafb-436e0b49548b": {
       "allocation_map_source_commit": "7a19cc17df741f4f41277b9b60484009dccc4dd3",
@@ -11077,5 +11115,5 @@
     }
   },
   "schema": "ENTERPRISE_MATH_MOTHER_PROBLEM_SERVICE_LEDGER_V1",
-  "updated_at": "2026-12-15T02:32:09.454Z"
+  "updated_at": "2026-12-15T03:27:24.669Z"
 }
